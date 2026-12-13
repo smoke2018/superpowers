@@ -202,12 +202,12 @@ add_text(s, 1.25, 4.95, 10.8, 0.8,
          size=19, color=TEXT)
 
 # ============ 4 情境探究 ============
-s = new_slide("观察图象：寻找“增减转换点”", tag="引入")
+s = new_slide("观察图象：寻找“山峰”与“山谷”", tag="引入")
 s.shapes.add_picture(FIG1, Inches(0.85), Inches(1.45), width=Inches(6.3))
 qs = [
     ("问题1", "求 f′(x)，说出 f(x) 的单调区间。"),
-    ("问题2", "图象在 x = -1、x = 1 处发生了什么变化？"),
-    ("问题3", "这两个点附近的函数值，处于什么地位？"),
+    ("问题2", "图象的“山顶”“山谷”分别在 x 取何值？"),
+    ("问题3", "这两处峰、谷附近，函数值处于什么地位？"),
 ]
 for i, (q, d) in enumerate(qs):
     top = 1.55 + i * 1.62
@@ -219,25 +219,25 @@ add_text(s, 7.5, 6.45, 5.0, 0.4, "提示：用“附近”“局部”来描述"
 # ============ 5 概念生成 ============
 s = new_slide("极大值与极小值", tag="概念")
 add_text(s, 0.95, 1.42, 11.4, 0.45,
-         "设函数 y = f(x) 在点 x₀ 附近有定义：", size=19, color=TEXT)
+         "设函数 y = f(x) 在包含 x₀ 的一个区间 (a,b) 内有定义：", size=19, color=TEXT)
 
 card(s, 0.95, 2.0, 5.6, 2.45, fill=WHITE, line_color=LINE)
 bar(s, 0.95, 2.0, 5.6, 0.08, ORANGE)
 add_text(s, 1.25, 2.2, 5.0, 0.4, "极大值", size=20, bold=True, color=ORANGE)
 add_text(s, 1.25, 2.62, 5.0, 1.5,
-         [("若对 x₀ 附近的所有 x，", {"size": 17}),
-          ("都有 f(x) < f(x₀)，", {"size": 17, "space_before": 5}),
-          ("则称 f(x₀) 为极大值，", {"size": 17, "space_before": 5}),
-          ("x₀ 为极大值点。", {"size": 17, "space_before": 5})])
+         [("若对该区间内任何不为 x₀ 的 x，", {"size": 16}),
+          ("都有 f(x) < f(x₀)，", {"size": 16, "space_before": 5}),
+          ("则称 x₀ 为极大值点，", {"size": 16, "space_before": 5}),
+          ("f(x₀) 为极大值。", {"size": 16, "space_before": 5})])
 
 card(s, 6.75, 2.0, 5.6, 2.45, fill=WHITE, line_color=LINE)
 bar(s, 6.75, 2.0, 5.6, 0.08, NAVY_MID)
 add_text(s, 7.05, 2.2, 5.0, 0.4, "极小值", size=20, bold=True, color=NAVY_MID)
 add_text(s, 7.05, 2.62, 5.0, 1.5,
-         [("若对 x₀ 附近的所有 x，", {"size": 17}),
-          ("都有 f(x) > f(x₀)，", {"size": 17, "space_before": 5}),
-          ("则称 f(x₀) 为极小值，", {"size": 17, "space_before": 5}),
-          ("x₀ 为极小值点。", {"size": 17, "space_before": 5})])
+         [("若对该区间内任何不为 x₀ 的 x，", {"size": 16}),
+          ("都有 f(x) > f(x₀)，", {"size": 16, "space_before": 5}),
+          ("则称 x₀ 为极小值点，", {"size": 16, "space_before": 5}),
+          ("f(x₀) 为极小值。", {"size": 16, "space_before": 5})])
 
 card(s, 0.95, 4.6, 11.4, 1.15, fill=RGBColor(0xFD, 0xF3, 0xEA))
 add_text(s, 1.25, 4.82, 10.8, 0.7,
@@ -250,7 +250,7 @@ add_text(s, 0.95, 5.95, 11.4, 0.5,
 # ============ 6 概念辨析 ============
 s = new_slide("辨析三个关键词", tag="概念")
 keys = [
-    ("“附近”", "极值是局部性质，只与 x₀ 附近的函数值比较，不与整个定义域比较。",
+    ("“区间”", "极值是局部性质，只在包含 x₀ 的某个区间内比较函数值，不与整个定义域比较。",
      "极大值 ≠ 最大值"),
     ("极值点 / 极值", "极值点 x₀ 是自变量的取值；极值 f(x₀) 是函数值。二者不是同一个对象。",
      "x₀  ↔  f(x₀)"),
