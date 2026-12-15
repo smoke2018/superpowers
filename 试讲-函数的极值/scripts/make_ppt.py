@@ -206,15 +206,15 @@ s = new_slide("观察图象：寻找“山峰”与“山谷”", tag="引入")
 s.shapes.add_picture(FIG1, Inches(0.85), Inches(1.45), width=Inches(6.3))
 qs = [
     ("问题1", "求 f′(x)，说出 f(x) 的单调区间。"),
-    ("问题2", "图象的“山顶”“山谷”分别在 x 取何值？"),
-    ("问题3", "这两处峰、谷附近，函数值处于什么地位？"),
+    ("问题2", "“山顶”“山谷”分别在 x 取何值？"),
+    ("问题3", "在 x = -1 附近的一小段上，f(-1)=2 是最大值吗？在 R 上呢？"),
 ]
 for i, (q, d) in enumerate(qs):
     top = 1.55 + i * 1.62
     card(s, 7.5, top, 5.0, 1.35)
     add_text(s, 7.78, top + 0.14, 1.2, 0.35, q, size=14, bold=True, color=ORANGE)
     add_text(s, 7.78, top + 0.55, 4.4, 0.75, d, size=16, color=TEXT)
-add_text(s, 7.5, 6.45, 5.0, 0.4, "提示：用“附近”“局部”来描述", size=13, color=GRAY)
+add_text(s, 7.5, 6.45, 5.0, 0.4, "提示：先看一小段，再看整个定义域", size=13, color=GRAY)
 
 # ============ 5 概念生成 ============
 s = new_slide("极大值与极小值", tag="概念")
