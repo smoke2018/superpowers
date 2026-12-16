@@ -1,0 +1,3242 @@
+{
+ "page": 40,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1860,
+ "body_size": 12.75,
+ "leading": 57,
+ "gap_med": 15,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 222,
+   "x1": 911,
+   "y0": 2901,
+   "y1": 2934
+  },
+  {
+   "text": "150",
+   "x0": 91,
+   "x1": 157,
+   "y0": 2905,
+   "y1": 2933
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "it.",
+       544,
+       278,
+       33,
+       30
+      ],
+      [
+       "For",
+       609,
+       279,
+       60,
+       29
+      ],
+      [
+       "example,",
+       687,
+       276,
+       161,
+       42
+      ],
+      [
+       "the",
+       872,
+       276,
+       53,
+       31
+      ],
+      [
+       "child",
+       944,
+       276,
+       85,
+       31
+      ],
+      [
+       "may",
+       1045,
+       287,
+       72,
+       30
+      ],
+      [
+       "get",
+       1134,
+       284,
+       53,
+       33
+      ],
+      [
+       "confused",
+       1204,
+       275,
+       155,
+       32
+      ],
+      [
+       "hearing",
+       1375,
+       275,
+       131,
+       41
+      ],
+      [
+       "the",
+       1522,
+       275,
+       53,
+       31
+      ],
+      [
+       "color",
+       1594,
+       275,
+       90,
+       31
+      ],
+      [
+       "of",
+       1701,
+       275,
+       40,
+       31
+      ],
+      [
+       "white",
+       1750,
+       275,
+       99,
+       31
+      ]
+     ],
+     "text": "it. For example, the child may get confused hearing the color of white",
+     "x0": 544,
+     "x1": 1849,
+     "y0": 275,
+     "y1": 318,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "used",
+       544,
+       335,
+       78,
+       31
+      ],
+      [
+       "for",
+       640,
+       335,
+       49,
+       31
+      ],
+      [
+       "paper",
+       706,
+       346,
+       96,
+       30
+      ],
+      [
+       "when",
+       820,
+       334,
+       97,
+       31
+      ],
+      [
+       "he/she",
+       936,
+       334,
+       120,
+       31
+      ],
+      [
+       "first",
+       1075,
+       333,
+       63,
+       32
+      ],
+      [
+       "thought",
+       1156,
+       333,
+       138,
+       42
+      ],
+      [
+       "it",
+       1311,
+       335,
+       23,
+       30
+      ],
+      [
+       "as",
+       1351,
+       345,
+       29,
+       19
+      ],
+      [
+       "the",
+       1399,
+       333,
+       53,
+       31
+      ],
+      [
+       "word",
+       1470,
+       333,
+       92,
+       31
+      ],
+      [
+       "for",
+       1580,
+       333,
+       50,
+       31
+      ],
+      [
+       "snow.",
+       1646,
+       344,
+       102,
+       20
+      ],
+      [
+       "The",
+       1778,
+       332,
+       72,
+       31
+      ]
+     ],
+     "text": "used for paper when he/she first thought it as the word for snow. The",
+     "x0": 544,
+     "x1": 1850,
+     "y0": 332,
+     "y1": 376,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "common",
+       545,
+       404,
+       158,
+       20
+      ],
+      [
+       "denial",
+       720,
+       392,
+       104,
+       31
+      ],
+      [
+       "that",
+       840,
+       392,
+       65,
+       31
+      ],
+      [
+       "birds",
+       921,
+       392,
+       83,
+       31
+      ],
+      [
+       "are",
+       1022,
+       403,
+       49,
+       20
+      ],
+      [
+       "animals",
+       1088,
+       392,
+       127,
+       31
+      ],
+      [
+       "among",
+       1232,
+       402,
+       120,
+       30
+      ],
+      [
+       "very",
+       1368,
+       403,
+       76,
+       29
+      ],
+      [
+       "young",
+       1459,
+       402,
+       113,
+       30
+      ],
+      [
+       "children",
+       1588,
+       391,
+       142,
+       30
+      ],
+      [
+       "is",
+       1747,
+       392,
+       23,
+       29
+      ],
+      [
+       "also",
+       1788,
+       390,
+       61,
+       31
+      ]
+     ],
+     "text": "common denial that birds are animals among very young children is also",
+     "x0": 545,
+     "x1": 1849,
+     "y0": 390,
+     "y1": 432,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       545,
+       462,
+       16,
+       20
+      ],
+      [
+       "typical",
+       579,
+       450,
+       113,
+       41
+      ],
+      [
+       "example",
+       711,
+       450,
+       144,
+       41
+      ],
+      [
+       "of",
+       874,
+       449,
+       41,
+       31
+      ],
+      [
+       "under-extension.",
+       926,
+       449,
+       296,
+       31
+      ]
+     ],
+     "text": "a typical example of under-extension.",
+     "x0": 545,
+     "x1": 1222,
+     "y0": 449,
+     "y1": 491,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 544,
+   "x1": 1850,
+   "y0": 275,
+   "y1": 491,
+   "kind": "body",
+   "cells": [
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "it. For example, the child may get confused hearing the color of white used for paper when he/she first thought it as the word for snow. The common denial that birds are animals among very young children is also a typical example of under-extension.",
+   "size": 12.75,
+   "text": "it. For example, the child may get confused hearing the color of white used for paper when he/she first thought it as the word for snow. The common denial that birds are animals among very young children is also a typical example of under-extension.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2)",
+       543,
+       567,
+       37,
+       37
+      ],
+      [
+       "Over-extension",
+       614,
+       565,
+       303,
+       31
+      ]
+     ],
+     "text": "2) Over-extension",
+     "x0": 543,
+     "x1": 917,
+     "y0": 565,
+     "y1": 604,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 543,
+   "x1": 917,
+   "y0": 565,
+   "y1": 604,
+   "kind": "heading",
+   "cells": [
+    [
+     543
+    ]
+   ],
+   "style": "heading",
+   "num": "2)",
+   "title": "Over-extension",
+   "size": 14.01,
+   "text": "2) Over-extension",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Overextension",
+       638,
+       623,
+       260,
+       30
+      ],
+      [
+       "happens",
+       916,
+       621,
+       140,
+       41
+      ],
+      [
+       "when",
+       1074,
+       621,
+       97,
+       30
+      ],
+      [
+       "a",
+       1175,
+       616,
+       18,
+       50
+      ],
+      [
+       "child",
+       1224,
+       621,
+       84,
+       30
+      ],
+      [
+       "takes",
+       1326,
+       621,
+       84,
+       30
+      ],
+      [
+       "a",
+       1429,
+       632,
+       16,
+       19
+      ],
+      [
+       "property",
+       1464,
+       629,
+       150,
+       32
+      ],
+      [
+       "of",
+       1634,
+       620,
+       40,
+       31
+      ],
+      [
+       "an",
+       1686,
+       632,
+       39,
+       19
+      ],
+      [
+       "object",
+       1745,
+       620,
+       106,
+       41
+      ]
+     ],
+     "text": "Overextension happens when a child takes a property of an object",
+     "x0": 638,
+     "x1": 1851,
+     "y0": 616,
+     "y1": 666,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       546,
+       679,
+       62,
+       31
+      ],
+      [
+       "generalizes",
+       627,
+       679,
+       188,
+       40
+      ],
+      [
+       "it.",
+       840,
+       680,
+       32,
+       29
+      ],
+      [
+       "It",
+       911,
+       680,
+       25,
+       29
+      ],
+      [
+       "is",
+       960,
+       680,
+       23,
+       29
+      ],
+      [
+       "likely",
+       1008,
+       678,
+       95,
+       40
+      ],
+      [
+       "to",
+       1128,
+       687,
+       33,
+       22
+      ],
+      [
+       "occur",
+       1187,
+       689,
+       98,
+       20
+      ],
+      [
+       "later",
+       1309,
+       678,
+       75,
+       31
+      ],
+      [
+       "rather",
+       1408,
+       678,
+       103,
+       31
+      ],
+      [
+       "than",
+       1536,
+       677,
+       74,
+       31
+      ],
+      [
+       "immediately",
+       1635,
+       678,
+       216,
+       40
+      ]
+     ],
+     "text": "and generalizes it. It is likely to occur later rather than immediately",
+     "x0": 546,
+     "x1": 1851,
+     "y0": 677,
+     "y1": 719,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "following",
+       546,
+       736,
+       168,
+       41
+      ],
+      [
+       "the",
+       732,
+       736,
+       53,
+       31
+      ],
+      [
+       "acquisition",
+       807,
+       737,
+       187,
+       40
+      ],
+      [
+       "of",
+       1017,
+       735,
+       40,
+       31
+      ],
+      [
+       "a",
+       1072,
+       747,
+       15,
+       19
+      ],
+      [
+       "word.",
+       1108,
+       735,
+       103,
+       31
+      ],
+      [
+       "Over-extension",
+       1246,
+       736,
+       275,
+       30
+      ],
+      [
+       "is",
+       1544,
+       737,
+       22,
+       29
+      ],
+      [
+       "based",
+       1588,
+       735,
+       94,
+       31
+      ],
+      [
+       "on",
+       1705,
+       746,
+       44,
+       20
+      ],
+      [
+       "both",
+       1771,
+       735,
+       80,
+       31
+      ]
+     ],
+     "text": "following the acquisition of a word. Over-extension is based on both",
+     "x0": 546,
+     "x1": 1851,
+     "y0": 735,
+     "y1": 777,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       547,
+       793,
+       53,
+       32
+      ],
+      [
+       "extension",
+       619,
+       795,
+       167,
+       29
+      ],
+      [
+       "of",
+       804,
+       793,
+       40,
+       31
+      ],
+      [
+       "categories",
+       859,
+       794,
+       170,
+       40
+      ],
+      [
+       "(apple",
+       1055,
+       790,
+       107,
+       44
+      ],
+      [
+       "for",
+       1182,
+       792,
+       50,
+       31
+      ],
+      [
+       "all",
+       1252,
+       792,
+       36,
+       31
+      ],
+      [
+       "fruit)",
+       1310,
+       790,
+       94,
+       41
+      ],
+      [
+       "or",
+       1435,
+       804,
+       37,
+       20
+      ],
+      [
+       "analogies",
+       1493,
+       792,
+       155,
+       41
+      ],
+      [
+       "(",
+       1674,
+       791,
+       12,
+       39
+      ],
+      [
+       "apple",
+       1700,
+       792,
+       82,
+       41
+      ],
+      [
+       "for",
+       1803,
+       792,
+       49,
+       31
+      ]
+     ],
+     "text": "the extension of categories (apple for all fruit) or analogies ( apple for",
+     "x0": 547,
+     "x1": 1852,
+     "y0": 790,
+     "y1": 834,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "anything",
+       546,
+       851,
+       154,
+       41
+      ],
+      [
+       "round)",
+       716,
+       848,
+       125,
+       40
+      ],
+      [
+       "and",
+       867,
+       851,
+       63,
+       30
+      ],
+      [
+       "the",
+       947,
+       850,
+       53,
+       31
+      ],
+      [
+       "extension",
+       1019,
+       851,
+       166,
+       30
+      ],
+      [
+       "of",
+       1204,
+       850,
+       40,
+       31
+      ],
+      [
+       "family",
+       1255,
+       850,
+       107,
+       41
+      ],
+      [
+       "resemblances",
+       1379,
+       849,
+       227,
+       32
+      ],
+      [
+       "such",
+       1624,
+       850,
+       78,
+       31
+      ],
+      [
+       "as",
+       1720,
+       861,
+       29,
+       19
+      ],
+      [
+       "clocks",
+       1768,
+       850,
+       84,
+       30
+      ]
+     ],
+     "text": "anything round) and the extension of family resemblances such as clocks",
+     "x0": 546,
+     "x1": 1852,
+     "y0": 848,
+     "y1": 892,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "extended",
+       547,
+       908,
+       160,
+       31
+      ],
+      [
+       "both",
+       724,
+       908,
+       80,
+       31
+      ],
+      [
+       "to",
+       824,
+       916,
+       32,
+       23
+      ],
+      [
+       "bracelet",
+       877,
+       908,
+       112,
+       30
+      ],
+      [
+       "and",
+       1005,
+       907,
+       62,
+       31
+      ],
+      [
+       "to",
+       1085,
+       916,
+       33,
+       22
+      ],
+      [
+       "the",
+       1138,
+       907,
+       52,
+       31
+      ],
+      [
+       "sound",
+       1209,
+       907,
+       104,
+       31
+      ],
+      [
+       "of",
+       1332,
+       907,
+       41,
+       31
+      ],
+      [
+       "dripping",
+       1385,
+       907,
+       148,
+       41
+      ],
+      [
+       "of",
+       1552,
+       907,
+       40,
+       31
+      ],
+      [
+       "water,",
+       1604,
+       915,
+       114,
+       30
+      ],
+      [
+       "which",
+       1743,
+       907,
+       109,
+       31
+      ]
+     ],
+     "text": "extended both to bracelet and to the sound of dripping of water, which",
+     "x0": 547,
+     "x1": 1852,
+     "y0": 907,
+     "y1": 948,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sounds",
+       546,
+       966,
+       118,
+       30
+      ],
+      [
+       "like",
+       681,
+       965,
+       62,
+       31
+      ],
+      [
+       "tick,",
+       762,
+       965,
+       68,
+       39
+      ],
+      [
+       "tick,",
+       855,
+       965,
+       68,
+       39
+      ],
+      [
+       "tick.",
+       947,
+       965,
+       61,
+       31
+      ],
+      [
+       "Take",
+       1038,
+       965,
+       87,
+       31
+      ],
+      [
+       "the",
+       1143,
+       965,
+       53,
+       31
+      ],
+      [
+       "word",
+       1213,
+       965,
+       93,
+       31
+      ],
+      [
+       "“daddy”",
+       1324,
+       962,
+       141,
+       43
+      ],
+      [
+       "for",
+       1488,
+       965,
+       50,
+       31
+      ],
+      [
+       "example.",
+       1555,
+       965,
+       155,
+       40
+      ],
+      [
+       "At",
+       1739,
+       966,
+       42,
+       29
+      ],
+      [
+       "the",
+       1799,
+       965,
+       52,
+       31
+      ]
+     ],
+     "text": "sounds like tick, tick, tick. Take the word “daddy” for example. At the",
+     "x0": 546,
+     "x1": 1851,
+     "y0": 962,
+     "y1": 1005,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "very",
+       546,
+       1034,
+       76,
+       29
+      ],
+      [
+       "beginning",
+       644,
+       1023,
+       177,
+       40
+      ],
+      [
+       "a",
+       846,
+       1034,
+       16,
+       19
+      ],
+      [
+       "young",
+       886,
+       1034,
+       113,
+       29
+      ],
+      [
+       "child",
+       1024,
+       1022,
+       84,
+       31
+      ],
+      [
+       "calls",
+       1135,
+       1022,
+       68,
+       31
+      ],
+      [
+       "all",
+       1229,
+       1022,
+       37,
+       31
+      ],
+      [
+       "adults",
+       1292,
+       1022,
+       98,
+       31
+      ],
+      [
+       "“",
+       1417,
+       1021,
+       17,
+       10
+      ],
+      [
+       "Daddy”.",
+       1448,
+       1020,
+       150,
+       43
+      ],
+      [
+       "In",
+       1638,
+       1024,
+       34,
+       29
+      ],
+      [
+       "this",
+       1699,
+       1022,
+       59,
+       31
+      ],
+      [
+       "case",
+       1785,
+       1034,
+       67,
+       19
+      ]
+     ],
+     "text": "very beginning a young child calls all adults “ Daddy”. In this case",
+     "x0": 546,
+     "x1": 1852,
+     "y0": 1020,
+     "y1": 1063,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“Daddy”",
+       549,
+       1077,
+       162,
+       44
+      ],
+      [
+       "has",
+       736,
+       1080,
+       52,
+       31
+      ],
+      [
+       "the",
+       805,
+       1080,
+       53,
+       31
+      ],
+      [
+       "meaning",
+       875,
+       1082,
+       150,
+       39
+      ],
+      [
+       "feature",
+       1040,
+       1080,
+       118,
+       31
+      ],
+      [
+       "[",
+       1178,
+       1076,
+       11,
+       42
+      ],
+      [
+       "+",
+       1215,
+       1084,
+       23,
+       23
+      ],
+      [
+       "Adult].",
+       1259,
+       1076,
+       137,
+       43
+      ],
+      [
+       "If",
+       1426,
+       1080,
+       31,
+       31
+      ],
+      [
+       "the",
+       1467,
+       1080,
+       52,
+       31
+      ],
+      [
+       "child",
+       1537,
+       1080,
+       84,
+       31
+      ],
+      [
+       "calls",
+       1638,
+       1080,
+       68,
+       31
+      ],
+      [
+       "all",
+       1723,
+       1080,
+       37,
+       31
+      ],
+      [
+       "men",
+       1776,
+       1092,
+       76,
+       19
+      ]
+     ],
+     "text": "“Daddy” has the meaning feature [ + Adult]. If the child calls all men",
+     "x0": 549,
+     "x1": 1852,
+     "y0": 1076,
+     "y1": 1121,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“Daddy”",
+       549,
+       1135,
+       155,
+       44
+      ],
+      [
+       ",",
+       720,
+       1164,
+       8,
+       12
+      ],
+      [
+       "and",
+       752,
+       1138,
+       61,
+       31
+      ],
+      [
+       "refers",
+       830,
+       1137,
+       92,
+       32
+      ],
+      [
+       "to",
+       940,
+       1146,
+       33,
+       22
+      ],
+      [
+       "women",
+       990,
+       1149,
+       133,
+       19
+      ],
+      [
+       "in",
+       1139,
+       1139,
+       33,
+       29
+      ],
+      [
+       "some",
+       1188,
+       1149,
+       89,
+       20
+      ],
+      [
+       "other",
+       1295,
+       1137,
+       92,
+       32
+      ],
+      [
+       "way,",
+       1403,
+       1149,
+       87,
+       29
+      ],
+      [
+       "we",
+       1513,
+       1149,
+       50,
+       20
+      ],
+      [
+       "can",
+       1581,
+       1149,
+       58,
+       20
+      ],
+      [
+       "say",
+       1655,
+       1149,
+       51,
+       30
+      ],
+      [
+       "that",
+       1722,
+       1138,
+       65,
+       31
+      ],
+      [
+       "for",
+       1804,
+       1137,
+       49,
+       32
+      ]
+     ],
+     "text": "“Daddy” , and refers to women in some other way, we can say that for",
+     "x0": 549,
+     "x1": 1853,
+     "y0": 1135,
+     "y1": 1179,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "him",
+       547,
+       1195,
+       69,
+       31
+      ],
+      [
+       "“",
+       635,
+       1192,
+       16,
+       13
+      ],
+      [
+       "Daddy”",
+       661,
+       1192,
+       130,
+       44
+      ],
+      [
+       "means",
+       816,
+       1207,
+       107,
+       19
+      ]
+     ],
+     "text": "him “ Daddy” means",
+     "x0": 547,
+     "x1": 923,
+     "y0": 1192,
+     "y1": 1236,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 638,
+   "x1": 1853,
+   "y0": 616,
+   "y1": 1236,
+   "kind": "body",
+   "cells": [
+    [
+     638
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Overextension happens when a child takes a property of an object and generalizes it. It is likely to occur later rather than immediately following the acquisition of a word. Over-extension is based on both the extension of categories (apple for all fruit) or analogies ( apple for anything round) and the extension of family resemblances such as clocks extended both to bracelet and to the sound of dripping of water, which sounds like tick, tick, tick. Take the word “daddy” for example. At the very beginning a young child calls all adults “ Daddy”. In this case “Daddy” has the meaning feature [ + Adult]. If the child calls all men “Daddy” , and refers to women in some other way, we can say that for him “ Daddy” means",
+   "size": 12.69,
+   "text": "Overextension happens when a child takes a property of an object and generalizes it. It is likely to occur later rather than immediately following the acquisition of a word. Over-extension is based on both the extension of categories (apple for all fruit) or analogies ( apple for anything round) and the extension of family resemblances such as clocks extended both to bracelet and to the sound of dripping of water, which sounds like tick, tick, tick. Take the word “daddy” for example. At the very beginning a young child calls all adults “ Daddy”. In this case “Daddy” has the meaning feature [ + Adult]. If the child calls all men “Daddy” , and refers to women in some other way, we can say that for him “ Daddy” means",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "|",
+       647,
+       1250,
+       5,
+       40
+      ],
+      [
+       "+",
+       687,
+       1257,
+       17,
+       24
+      ],
+      [
+       "Adult}",
+       712,
+       1249,
+       114,
+       41
+      ]
+     ],
+     "text": "| + Adult}",
+     "x0": 647,
+     "x1": 826,
+     "y0": 1249,
+     "y1": 1290,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 647,
+   "x1": 826,
+   "y0": 1249,
+   "y1": 1290,
+   "kind": "body",
+   "cells": [
+    [
+     647
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "| + Adult}",
+   "size": 12.75,
+   "text": "| + Adult}",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "|",
+       648,
+       1309,
+       4,
+       39
+      ],
+      [
+       "+",
+       680,
+       1315,
+       24,
+       24
+      ],
+      [
+       "Male}",
+       728,
+       1308,
+       102,
+       40
+      ]
+     ],
+     "text": "| + Male}",
+     "x0": 648,
+     "x1": 830,
+     "y0": 1308,
+     "y1": 1348,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 830,
+   "y0": 1308,
+   "y1": 1348,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "| + Male}",
+   "size": 12.75,
+   "text": "| + Male}",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       640,
+       1370,
+       36,
+       29
+      ],
+      [
+       "other",
+       697,
+       1368,
+       93,
+       31
+      ],
+      [
+       "words,",
+       815,
+       1368,
+       122,
+       38
+      ],
+      [
+       "children",
+       970,
+       1368,
+       142,
+       31
+      ],
+      [
+       "“",
+       1140,
+       1367,
+       16,
+       10
+      ],
+      [
+       "over-extend”",
+       1170,
+       1366,
+       238,
+       33
+      ],
+      [
+       "the",
+       1442,
+       1368,
+       52,
+       31
+      ],
+      [
+       "meanings",
+       1521,
+       1370,
+       163,
+       39
+      ],
+      [
+       "of",
+       1711,
+       1369,
+       41,
+       30
+      ],
+      [
+       "early",
+       1771,
+       1369,
+       82,
+       40
+      ]
+     ],
+     "text": "In other words, children “ over-extend” the meanings of early",
+     "x0": 640,
+     "x1": 1853,
+     "y0": 1366,
+     "y1": 1409,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "words.",
+       547,
+       1426,
+       117,
+       30
+      ],
+      [
+       "Later",
+       709,
+       1427,
+       89,
+       29
+      ],
+      [
+       "the",
+       831,
+       1425,
+       53,
+       31
+      ],
+      [
+       "child",
+       917,
+       1425,
+       85,
+       31
+      ],
+      [
+       "will",
+       1034,
+       1425,
+       64,
+       31
+      ],
+      [
+       "acquire",
+       1131,
+       1427,
+       125,
+       39
+      ],
+      [
+       "the",
+       1290,
+       1425,
+       53,
+       31
+      ],
+      [
+       "conventional",
+       1377,
+       1426,
+       227,
+       31
+      ],
+      [
+       "meaning",
+       1637,
+       1428,
+       151,
+       39
+      ],
+      [
+       "of",
+       1820,
+       1426,
+       40,
+       31
+      ]
+     ],
+     "text": "words. Later the child will acquire the conventional meaning of",
+     "x0": 547,
+     "x1": 1860,
+     "y0": 1425,
+     "y1": 1467,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“Daddy”",
+       550,
+       1480,
+       155,
+       43
+      ],
+      [
+       ",",
+       721,
+       1508,
+       8,
+       12
+      ],
+      [
+       "i.e.",
+       752,
+       1484,
+       53,
+       29
+      ]
+     ],
+     "text": "“Daddy” , i.e.",
+     "x0": 550,
+     "x1": 805,
+     "y0": 1480,
+     "y1": 1523,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 640,
+   "x1": 1860,
+   "y0": 1366,
+   "y1": 1523,
+   "kind": "body",
+   "cells": [
+    [
+     640
+    ],
+    [
+     547
+    ],
+    [
+     550
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In other words, children “ over-extend” the meanings of early words. Later the child will acquire the conventional meaning of “Daddy” , i.e.",
+   "size": 13.11,
+   "text": "In other words, children “ over-extend” the meanings of early words. Later the child will acquire the conventional meaning of “Daddy” , i.e.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "|",
+       648,
+       1536,
+       4,
+       40
+      ],
+      [
+       "+",
+       680,
+       1544,
+       24,
+       23
+      ],
+      [
+       "Adult}",
+       728,
+       1536,
+       114,
+       41
+      ]
+     ],
+     "text": "| + Adult}",
+     "x0": 648,
+     "x1": 842,
+     "y0": 1536,
+     "y1": 1577,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 842,
+   "y0": 1536,
+   "y1": 1577,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "| + Adult}",
+   "size": 12.75,
+   "text": "| + Adult}",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "|",
+       648,
+       1594,
+       4,
+       41
+      ],
+      [
+       "+",
+       680,
+       1601,
+       24,
+       24
+      ],
+      [
+       "Male}",
+       728,
+       1594,
+       103,
+       42
+      ]
+     ],
+     "text": "| + Male}",
+     "x0": 648,
+     "x1": 831,
+     "y0": 1594,
+     "y1": 1636,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 831,
+   "y0": 1594,
+   "y1": 1636,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "| + Male}",
+   "size": 12.75,
+   "text": "| + Male}",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "|",
+       648,
+       1651,
+       5,
+       42
+      ],
+      [
+       "+",
+       685,
+       1659,
+       18,
+       25
+      ],
+      [
+       "Parent}",
+       713,
+       1652,
+       128,
+       41
+      ]
+     ],
+     "text": "| + Parent}",
+     "x0": 648,
+     "x1": 841,
+     "y0": 1651,
+     "y1": 1693,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 841,
+   "y0": 1651,
+   "y1": 1693,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "| + Parent}",
+   "size": 12.75,
+   "text": "| + Parent}",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "and",
+       548,
+       1714,
+       62,
+       30
+      ],
+      [
+       "in",
+       627,
+       1715,
+       33,
+       29
+      ],
+      [
+       "speech",
+       678,
+       1713,
+       116,
+       41
+      ],
+      [
+       "he",
+       812,
+       1713,
+       41,
+       31
+      ],
+      [
+       "will",
+       871,
+       1713,
+       64,
+       31
+      ],
+      [
+       "formally",
+       953,
+       1713,
+       144,
+       41
+      ],
+      [
+       "distinguish",
+       1115,
+       1713,
+       185,
+       41
+      ],
+      [
+       "his",
+       1319,
+       1714,
+       45,
+       31
+      ],
+      [
+       "father",
+       1382,
+       1713,
+       100,
+       32
+      ],
+      [
+       "from",
+       1499,
+       1714,
+       85,
+       31
+      ],
+      [
+       "all",
+       1602,
+       1714,
+       37,
+       31
+      ],
+      [
+       "other",
+       1657,
+       1714,
+       93,
+       31
+      ],
+      [
+       "adult",
+       1768,
+       1715,
+       86,
+       30
+      ]
+     ],
+     "text": "and in speech he will formally distinguish his father from all other adult",
+     "x0": 548,
+     "x1": 1854,
+     "y0": 1713,
+     "y1": 1754,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "males.",
+       548,
+       1771,
+       105,
+       30
+      ]
+     ],
+     "text": "males.",
+     "x0": 548,
+     "x1": 653,
+     "y0": 1771,
+     "y1": 1801,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 548,
+   "x1": 1854,
+   "y0": 1713,
+   "y1": 1801,
+   "kind": "body",
+   "cells": [
+    [
+     548
+    ],
+    [
+     548
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "and in speech he will formally distinguish his father from all other adult males.",
+   "size": 12.75,
+   "text": "and in speech he will formally distinguish his father from all other adult males.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       641,
+       1830,
+       36,
+       28
+      ],
+      [
+       "addition",
+       695,
+       1828,
+       142,
+       31
+      ],
+      [
+       "to",
+       856,
+       1836,
+       33,
+       23
+      ],
+      [
+       "the",
+       910,
+       1828,
+       53,
+       31
+      ],
+      [
+       "above",
+       983,
+       1828,
+       101,
+       31
+      ],
+      [
+       "semantic",
+       1104,
+       1830,
+       151,
+       29
+      ],
+      [
+       "features",
+       1275,
+       1828,
+       131,
+       31
+      ],
+      [
+       "analysis",
+       1427,
+       1829,
+       126,
+       40
+      ],
+      [
+       "theory,",
+       1573,
+       1829,
+       130,
+       40
+      ],
+      [
+       "lexical",
+       1728,
+       1829,
+       125,
+       31
+      ]
+     ],
+     "text": "In addition to the above semantic features analysis theory, lexical",
+     "x0": 641,
+     "x1": 1853,
+     "y0": 1828,
+     "y1": 1869,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "contrast",
+       549,
+       1891,
+       158,
+       25
+      ],
+      [
+       "and",
+       730,
+       1885,
+       62,
+       31
+      ],
+      [
+       "prototype",
+       819,
+       1891,
+       193,
+       35
+      ],
+      [
+       "theories",
+       1041,
+       1886,
+       136,
+       30
+      ],
+      [
+       "are",
+       1205,
+       1897,
+       49,
+       20
+      ],
+      [
+       "also",
+       1282,
+       1886,
+       62,
+       31
+      ],
+      [
+       "proposed",
+       1372,
+       1886,
+       161,
+       41
+      ],
+      [
+       "to",
+       1561,
+       1894,
+       33,
+       23
+      ],
+      [
+       "explain",
+       1623,
+       1887,
+       124,
+       40
+      ],
+      [
+       "how",
+       1776,
+       1887,
+       78,
+       31
+      ]
+     ],
+     "text": "contrast and prototype theories are also proposed to explain how",
+     "x0": 549,
+     "x1": 1854,
+     "y0": 1885,
+     "y1": 1927,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "children",
+       549,
+       1943,
+       142,
+       31
+      ],
+      [
+       "acquire",
+       709,
+       1944,
+       126,
+       40
+      ],
+      [
+       "their",
+       853,
+       1943,
+       81,
+       31
+      ],
+      [
+       "vocabulary",
+       949,
+       1943,
+       190,
+       41
+      ],
+      [
+       "or",
+       1156,
+       1954,
+       36,
+       20
+      ],
+      [
+       "lexicon.",
+       1207,
+       1943,
+       138,
+       31
+      ],
+      [
+       "The",
+       1374,
+       1943,
+       71,
+       31
+      ],
+      [
+       "lexical",
+       1462,
+       1944,
+       109,
+       30
+      ],
+      [
+       "contrast",
+       1588,
+       1952,
+       136,
+       23
+      ],
+      [
+       "theory",
+       1741,
+       1944,
+       113,
+       41
+      ]
+     ],
+     "text": "children acquire their vocabulary or lexicon. The lexical contrast theory",
+     "x0": 549,
+     "x1": 1854,
+     "y0": 1943,
+     "y1": 1985,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "holds",
+       548,
+       2000,
+       91,
+       31
+      ],
+      [
+       "that",
+       667,
+       2000,
+       64,
+       31
+      ],
+      [
+       "children",
+       762,
+       2000,
+       142,
+       31
+      ],
+      [
+       "have",
+       934,
+       2000,
+       80,
+       31
+      ],
+      [
+       "conventional",
+       1046,
+       2001,
+       226,
+       31
+      ],
+      [
+       "words",
+       1302,
+       2001,
+       106,
+       31
+      ],
+      [
+       "for",
+       1439,
+       2001,
+       50,
+       31
+      ],
+      [
+       "things.",
+       1519,
+       2001,
+       113,
+       41
+      ],
+      [
+       "They",
+       1676,
+       2001,
+       92,
+       41
+      ],
+      [
+       "use",
+       1800,
+       2013,
+       53,
+       19
+      ]
+     ],
+     "text": "holds that children have conventional words for things. They use",
+     "x0": 548,
+     "x1": 1853,
+     "y0": 2000,
+     "y1": 2042,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "conventional",
+       549,
+       2057,
+       227,
+       32
+      ],
+      [
+       "words",
+       794,
+       2058,
+       105,
+       31
+      ],
+      [
+       "for",
+       916,
+       2057,
+       50,
+       31
+      ],
+      [
+       "something",
+       981,
+       2058,
+       183,
+       41
+      ],
+      [
+       "else",
+       1180,
+       2058,
+       60,
+       31
+      ],
+      [
+       "when",
+       1256,
+       2058,
+       98,
+       31
+      ],
+      [
+       "a",
+       1371,
+       2070,
+       16,
+       19
+      ],
+      [
+       "proper",
+       1403,
+       2069,
+       117,
+       30
+      ],
+      [
+       "word",
+       1535,
+       2058,
+       94,
+       32
+      ],
+      [
+       "is",
+       1645,
+       2060,
+       22,
+       30
+      ],
+      [
+       "available",
+       1684,
+       2059,
+       147,
+       31
+      ],
+      [
+       ",",
+       1841,
+       2085,
+       7,
+       12
+      ]
+     ],
+     "text": "conventional words for something else when a proper word is available ,",
+     "x0": 549,
+     "x1": 1848,
+     "y0": 2057,
+     "y1": 2099,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "then",
+       549,
+       2115,
+       76,
+       32
+      ],
+      [
+       "they",
+       654,
+       2116,
+       75,
+       40
+      ],
+      [
+       "contrast",
+       761,
+       2124,
+       135,
+       23
+      ],
+      [
+       "it",
+       928,
+       2117,
+       23,
+       30
+      ],
+      [
+       "with",
+       982,
+       2116,
+       79,
+       31
+      ],
+      [
+       "other",
+       1094,
+       2116,
+       92,
+       31
+      ],
+      [
+       "word(s).",
+       1217,
+       2114,
+       172,
+       41
+      ],
+      [
+       "The",
+       1433,
+       2116,
+       71,
+       32
+      ],
+      [
+       "prototype",
+       1537,
+       2125,
+       171,
+       33
+      ],
+      [
+       "theory",
+       1741,
+       2117,
+       113,
+       41
+      ]
+     ],
+     "text": "then they contrast it with other word(s). The prototype theory",
+     "x0": 549,
+     "x1": 1854,
+     "y0": 2114,
+     "y1": 2158,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "believes",
+       547,
+       2173,
+       138,
+       32
+      ],
+      [
+       "that",
+       704,
+       2173,
+       64,
+       32
+      ],
+      [
+       "children",
+       786,
+       2173,
+       142,
+       32
+      ],
+      [
+       "may",
+       944,
+       2185,
+       73,
+       30
+      ],
+      [
+       "begin",
+       1033,
+       2174,
+       97,
+       41
+      ],
+      [
+       "a",
+       1147,
+       2186,
+       15,
+       19
+      ],
+      [
+       "word",
+       1179,
+       2174,
+       93,
+       31
+      ],
+      [
+       "with",
+       1288,
+       2174,
+       79,
+       31
+      ],
+      [
+       "a",
+       1384,
+       2186,
+       16,
+       19
+      ],
+      [
+       "prototype",
+       1416,
+       2183,
+       171,
+       33
+      ],
+      [
+       "and",
+       1605,
+       2175,
+       61,
+       31
+      ],
+      [
+       "extend",
+       1684,
+       2175,
+       117,
+       31
+      ],
+      [
+       "its",
+       1818,
+       2177,
+       36,
+       29
+      ]
+     ],
+     "text": "believes that children may begin a word with a prototype and extend its",
+     "x0": 547,
+     "x1": 1854,
+     "y0": 2173,
+     "y1": 2216,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "features",
+       549,
+       2231,
+       131,
+       31
+      ],
+      [
+       "later.",
+       698,
+       2231,
+       85,
+       32
+      ]
+     ],
+     "text": "features later.",
+     "x0": 549,
+     "x1": 783,
+     "y0": 2231,
+     "y1": 2263,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 641,
+   "x1": 1854,
+   "y0": 1828,
+   "y1": 2263,
+   "kind": "body",
+   "cells": [
+    [
+     641
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     548
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     547
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In addition to the above semantic features analysis theory, lexical contrast and prototype theories are also proposed to explain how children acquire their vocabulary or lexicon. The lexical contrast theory holds that children have conventional words for things. They use conventional words for something else when a proper word is available , then they contrast it with other word(s). The prototype theory believes that children may begin a word with a prototype and extend its features later.",
+   "size": 12.21,
+   "text": "In addition to the above semantic features analysis theory, lexical contrast and prototype theories are also proposed to explain how children acquire their vocabulary or lexicon. The lexical contrast theory holds that children have conventional words for things. They use conventional words for something else when a proper word is available , then they contrast it with other word(s). The prototype theory believes that children may begin a word with a prototype and extend its features later.",
+   "nlines": 8
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "10.5.3",
+       368,
+       2418,
+       148,
+       32
+      ]
+     ],
+     "text": "10.5.3",
+     "x0": 368,
+     "x1": 516,
+     "y0": 2418,
+     "y1": 2450,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Grammatical",
+       559,
+       2414,
+       266,
+       37
+      ],
+      [
+       "development",
+       843,
+       2415,
+       268,
+       45
+      ]
+     ],
+     "text": "Grammatical development",
+     "x0": 559,
+     "x1": 1111,
+     "y0": 2414,
+     "y1": 2460,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 368,
+   "x1": 1111,
+   "y0": 2418,
+   "y1": 2460,
+   "kind": "heading",
+   "num_x0": 368,
+   "title_x0": 559,
+   "merged_num": true,
+   "cells": [
+    [
+     368
+    ],
+    [
+     559
+    ]
+   ],
+   "style": "heading",
+   "num": "10.5.3",
+   "title": "Grammatical development",
+   "size": 13.73,
+   "text": "10.5.3 Grammatical development",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Around",
+       549,
+       2553,
+       137,
+       30
+      ],
+      [
+       "the",
+       720,
+       2553,
+       53,
+       30
+      ],
+      [
+       "age",
+       812,
+       2564,
+       56,
+       29
+      ],
+      [
+       "of",
+       907,
+       2553,
+       40,
+       31
+      ],
+      [
+       "two,",
+       979,
+       2561,
+       83,
+       30
+      ],
+      [
+       "children",
+       1107,
+       2553,
+       142,
+       31
+      ],
+      [
+       "begin",
+       1287,
+       2554,
+       96,
+       40
+      ],
+      [
+       "to",
+       1422,
+       2562,
+       33,
+       23
+      ],
+      [
+       "produce",
+       1494,
+       2554,
+       144,
+       41
+      ],
+      [
+       "two-word",
+       1677,
+       2555,
+       178,
+       31
+      ]
+     ],
+     "text": "Around the age of two, children begin to produce two-word",
+     "x0": 549,
+     "x1": 1855,
+     "y0": 2553,
+     "y1": 2595,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "utterances.",
+       550,
+       2617,
+       185,
+       23
+      ],
+      [
+       "They",
+       767,
+       2610,
+       92,
+       40
+      ],
+      [
+       "are",
+       882,
+       2621,
+       49,
+       19
+      ],
+      [
+       "typically",
+       955,
+       2610,
+       145,
+       40
+      ],
+      [
+       "examples",
+       1123,
+       2611,
+       157,
+       40
+      ],
+      [
+       "of",
+       1304,
+       2611,
+       40,
+       30
+      ],
+      [
+       "telegraphic",
+       1359,
+       2611,
+       219,
+       40
+      ],
+      [
+       "speech.",
+       1601,
+       2612,
+       142,
+       40
+      ],
+      [
+       "This",
+       1778,
+       2612,
+       77,
+       31
+      ]
+     ],
+     "text": "utterances. They are typically examples of telegraphic speech. This",
+     "x0": 550,
+     "x1": 1855,
+     "y0": 2610,
+     "y1": 2652,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "kind",
+       550,
+       2666,
+       78,
+       31
+      ],
+      [
+       "of",
+       648,
+       2666,
+       40,
+       31
+      ],
+      [
+       "speech",
+       704,
+       2667,
+       116,
+       40
+      ],
+      [
+       "contains",
+       843,
+       2668,
+       142,
+       30
+      ],
+      [
+       "content",
+       1009,
+       2673,
+       149,
+       25
+      ],
+      [
+       "words",
+       1181,
+       2668,
+       119,
+       30
+      ],
+      [
+       "which",
+       1323,
+       2668,
+       109,
+       31
+      ],
+      [
+       "provide",
+       1456,
+       2669,
+       134,
+       40
+      ],
+      [
+       "listeners",
+       1614,
+       2669,
+       138,
+       31
+      ],
+      [
+       "with",
+       1776,
+       2669,
+       79,
+       31
+      ]
+     ],
+     "text": "kind of speech contains content words which provide listeners with",
+     "x0": 550,
+     "x1": 1855,
+     "y0": 2666,
+     "y1": 2709,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "some",
+       549,
+       2735,
+       90,
+       19
+      ],
+      [
+       "information",
+       657,
+       2723,
+       207,
+       32
+      ],
+      [
+       "and",
+       883,
+       2724,
+       61,
+       31
+      ],
+      [
+       "lack",
+       963,
+       2724,
+       69,
+       31
+      ],
+      [
+       "the",
+       1051,
+       2724,
+       53,
+       31
+      ],
+      [
+       "function",
+       1123,
+       2725,
+       167,
+       31
+      ],
+      [
+       "elements,",
+       1309,
+       2725,
+       191,
+       38
+      ],
+      [
+       "or",
+       1527,
+       2737,
+       37,
+       19
+      ],
+      [
+       "function",
+       1583,
+       2726,
+       146,
+       31
+      ],
+      [
+       "words",
+       1749,
+       2727,
+       106,
+       30
+      ]
+     ],
+     "text": "some information and lack the function elements, or function words",
+     "x0": 549,
+     "x1": 1855,
+     "y0": 2723,
+     "y1": 2763,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 549,
+   "x1": 1855,
+   "y0": 2553,
+   "y1": 2763,
+   "kind": "body",
+   "cells": [
+    [
+     549
+    ],
+    [
+     550
+    ],
+    [
+     550
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Around the age of two, children begin to produce two-word utterances. They are typically examples of telegraphic speech. This kind of speech contains content words which provide listeners with some information and lack the function elements, or function words",
+   "size": 12.75,
+   "text": "Around the age of two, children begin to produce two-word utterances. They are typically examples of telegraphic speech. This kind of speech contains content words which provide listeners with some information and lack the function elements, or function words",
+   "nlines": 4
+  }
+ ]
+}

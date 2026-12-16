@@ -1,0 +1,3191 @@
+{
+ "page": 22,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1853,
+ "body_size": 13.01,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [
+  {
+   "text": "Sapir-Whort Hypothesis —",
+   "x0": 564,
+   "x1": 1217,
+   "y0": 1283,
+   "y1": 1355,
+   "bar": [
+    28,
+    1255,
+    1391,
+    1364
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "128 | A New Concise Course in Linguistics for Students of English",
+   "x0": 82,
+   "x1": 898,
+   "y0": 2886,
+   "y1": 2928
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Rather,",
+       536,
+       268,
+       140,
+       39
+      ],
+      [
+       "culture",
+       698,
+       268,
+       122,
+       32
+      ],
+      [
+       "is",
+       836,
+       270,
+       23,
+       29
+      ],
+      [
+       "a",
+       884,
+       280,
+       7,
+       19
+      ],
+      [
+       "wider",
+       907,
+       268,
+       101,
+       31
+      ],
+      [
+       "system",
+       1023,
+       276,
+       116,
+       33
+      ],
+      [
+       "which",
+       1154,
+       267,
+       109,
+       32
+      ],
+      [
+       "completely",
+       1280,
+       267,
+       194,
+       42
+      ],
+      [
+       "includes",
+       1488,
+       267,
+       142,
+       32
+      ],
+      [
+       "language",
+       1646,
+       267,
+       153,
+       42
+      ],
+      [
+       "as",
+       1816,
+       279,
+       28,
+       19
+      ]
+     ],
+     "text": "Rather, culture is a wider system which completely includes language as",
+     "x0": 536,
+     "x1": 1844,
+     "y0": 267,
+     "y1": 309,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       536,
+       341,
+       16,
+       19
+      ],
+      [
+       "subsystem.",
+       569,
+       329,
+       185,
+       40
+      ],
+      [
+       "Just",
+       779,
+       330,
+       68,
+       39
+      ],
+      [
+       "as",
+       868,
+       340,
+       29,
+       19
+      ],
+      [
+       "speech",
+       918,
+       328,
+       116,
+       41
+      ],
+      [
+       "behavior",
+       1055,
+       328,
+       154,
+       31
+      ],
+      [
+       "is",
+       1229,
+       330,
+       23,
+       29
+      ],
+      [
+       "one",
+       1274,
+       339,
+       64,
+       20
+      ],
+      [
+       "variety",
+       1359,
+       330,
+       119,
+       39
+      ],
+      [
+       "of",
+       1500,
+       328,
+       40,
+       31
+      ],
+      [
+       "social",
+       1554,
+       328,
+       94,
+       31
+      ],
+      [
+       "behavior,",
+       1669,
+       328,
+       170,
+       38
+      ]
+     ],
+     "text": "a subsystem. Just as speech behavior is one variety of social behavior,",
+     "x0": 536,
+     "x1": 1839,
+     "y0": 328,
+     "y1": 369,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "linguistic",
+       535,
+       389,
+       157,
+       40
+      ],
+      [
+       "competence",
+       711,
+       397,
+       212,
+       32
+      ],
+      [
+       "is",
+       942,
+       390,
+       23,
+       29
+      ],
+      [
+       "a",
+       985,
+       400,
+       16,
+       18
+      ],
+      [
+       "variety",
+       1021,
+       389,
+       119,
+       39
+      ],
+      [
+       "of",
+       1160,
+       388,
+       40,
+       30
+      ],
+      [
+       "cultural",
+       1214,
+       388,
+       130,
+       30
+      ],
+      [
+       "competence.",
+       1365,
+       396,
+       223,
+       32
+      ],
+      [
+       "The",
+       1621,
+       388,
+       71,
+       30
+      ],
+      [
+       "relation",
+       1713,
+       388,
+       132,
+       30
+      ]
+     ],
+     "text": "linguistic competence is a variety of cultural competence. The relation",
+     "x0": 535,
+     "x1": 1845,
+     "y0": 388,
+     "y1": 429,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       537,
+       448,
+       40,
+       31
+      ],
+      [
+       "language",
+       587,
+       448,
+       153,
+       40
+      ],
+      [
+       "to",
+       759,
+       457,
+       33,
+       22
+      ],
+      [
+       "culture",
+       812,
+       448,
+       121,
+       31
+      ],
+      [
+       "is",
+       952,
+       449,
+       23,
+       29
+      ],
+      [
+       "that",
+       993,
+       448,
+       65,
+       30
+      ],
+      [
+       "of",
+       1077,
+       447,
+       40,
+       31
+      ],
+      [
+       "part",
+       1128,
+       456,
+       66,
+       32
+      ],
+      [
+       "to",
+       1213,
+       456,
+       33,
+       22
+      ],
+      [
+       "whole.",
+       1265,
+       448,
+       119,
+       30
+      ]
+     ],
+     "text": "of language to culture is that of part to whole.",
+     "x0": 537,
+     "x1": 1384,
+     "y0": 447,
+     "y1": 488,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 536,
+   "x1": 1845,
+   "y0": 267,
+   "y1": 488,
+   "kind": "body",
+   "cells": [
+    [
+     536
+    ],
+    [
+     536
+    ],
+    [
+     535
+    ],
+    [
+     537
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Rather, culture is a wider system which completely includes language as a subsystem. Just as speech behavior is one variety of social behavior, linguistic competence is a variety of cultural competence. The relation of language to culture is that of part to whole.",
+   "size": 13.16,
+   "text": "Rather, culture is a wider system which completely includes language as a subsystem. Just as speech behavior is one variety of social behavior, linguistic competence is a variety of cultural competence. The relation of language to culture is that of part to whole.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "To",
+       628,
+       509,
+       52,
+       29
+      ],
+      [
+       "sum",
+       704,
+       518,
+       71,
+       20
+      ],
+      [
+       "up,",
+       802,
+       518,
+       61,
+       30
+      ],
+      [
+       "since",
+       896,
+       509,
+       84,
+       29
+      ],
+      [
+       "the",
+       1009,
+       507,
+       54,
+       31
+      ],
+      [
+       "knowledge",
+       1090,
+       507,
+       194,
+       41
+      ],
+      [
+       "and",
+       1312,
+       507,
+       62,
+       31
+      ],
+      [
+       "beliefs",
+       1401,
+       507,
+       108,
+       31
+      ],
+      [
+       "that",
+       1538,
+       507,
+       65,
+       31
+      ],
+      [
+       "constitute",
+       1631,
+       509,
+       170,
+       29
+      ],
+      [
+       "a",
+       1830,
+       519,
+       15,
+       19
+      ]
+     ],
+     "text": "To sum up, since the knowledge and beliefs that constitute a",
+     "x0": 628,
+     "x1": 1845,
+     "y0": 507,
+     "y1": 548,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "people’s",
+       536,
+       568,
+       141,
+       41
+      ],
+      [
+       "culture",
+       707,
+       568,
+       122,
+       31
+      ],
+      [
+       "are",
+       862,
+       579,
+       50,
+       19
+      ],
+      [
+       "imperceptibly",
+       945,
+       567,
+       243,
+       41
+      ],
+      [
+       "encoded",
+       1221,
+       567,
+       148,
+       31
+      ],
+      [
+       "and",
+       1402,
+       568,
+       62,
+       30
+      ],
+      [
+       "transmitted",
+       1496,
+       568,
+       196,
+       30
+      ],
+      [
+       "in",
+       1725,
+       569,
+       33,
+       29
+      ],
+      [
+       "the",
+       1792,
+       568,
+       53,
+       30
+      ]
+     ],
+     "text": "people’s culture are imperceptibly encoded and transmitted in the",
+     "x0": 536,
+     "x1": 1845,
+     "y0": 567,
+     "y1": 609,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       536,
+       628,
+       152,
+       41
+      ],
+      [
+       "of",
+       708,
+       628,
+       40,
+       31
+      ],
+      [
+       "the",
+       759,
+       628,
+       52,
+       31
+      ],
+      [
+       "people,",
+       828,
+       628,
+       134,
+       41
+      ],
+      [
+       "it",
+       984,
+       629,
+       23,
+       30
+      ],
+      [
+       "is",
+       1023,
+       629,
+       23,
+       30
+      ],
+      [
+       "extremely",
+       1063,
+       627,
+       174,
+       41
+      ],
+      [
+       "difficult",
+       1254,
+       627,
+       135,
+       32
+      ],
+      [
+       "to",
+       1405,
+       636,
+       34,
+       22
+      ],
+      [
+       "separate",
+       1456,
+       636,
+       136,
+       33
+      ],
+      [
+       "the",
+       1609,
+       628,
+       54,
+       31
+      ],
+      [
+       "two.",
+       1680,
+       636,
+       78,
+       23
+      ],
+      [
+       "On",
+       1788,
+       629,
+       57,
+       30
+      ]
+     ],
+     "text": "language of the people, it is extremely difficult to separate the two. On",
+     "x0": 536,
+     "x1": 1845,
+     "y0": 627,
+     "y1": 669,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       537,
+       688,
+       54,
+       31
+      ],
+      [
+       "one",
+       609,
+       699,
+       63,
+       20
+      ],
+      [
+       "hand,",
+       688,
+       688,
+       102,
+       38
+      ],
+      [
+       "language",
+       811,
+       688,
+       152,
+       40
+      ],
+      [
+       "as",
+       980,
+       699,
+       29,
+       20
+      ],
+      [
+       "an",
+       1026,
+       699,
+       38,
+       20
+      ],
+      [
+       "integral",
+       1080,
+       688,
+       131,
+       40
+      ],
+      [
+       "part",
+       1226,
+       696,
+       68,
+       32
+      ],
+      [
+       "of",
+       1310,
+       687,
+       40,
+       32
+      ],
+      [
+       "human",
+       1360,
+       688,
+       121,
+       31
+      ],
+      [
+       "being",
+       1496,
+       688,
+       98,
+       40
+      ],
+      [
+       "permeates",
+       1609,
+       696,
+       174,
+       33
+      ],
+      [
+       "his",
+       1800,
+       688,
+       46,
+       31
+      ]
+     ],
+     "text": "the one hand, language as an integral part of human being permeates his",
+     "x0": 537,
+     "x1": 1846,
+     "y0": 687,
+     "y1": 729,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "thinking",
+       537,
+       748,
+       149,
+       40
+      ],
+      [
+       "and",
+       704,
+       748,
+       61,
+       31
+      ],
+      [
+       "way",
+       781,
+       759,
+       71,
+       29
+      ],
+      [
+       "of",
+       869,
+       747,
+       40,
+       32
+      ],
+      [
+       "viewing",
+       918,
+       749,
+       142,
+       39
+      ],
+      [
+       "the",
+       1076,
+       747,
+       53,
+       31
+      ],
+      [
+       "world.",
+       1145,
+       747,
+       114,
+       32
+      ],
+      [
+       "It",
+       1290,
+       749,
+       25,
+       29
+      ],
+      [
+       "both",
+       1331,
+       747,
+       82,
+       31
+      ],
+      [
+       "expresses",
+       1429,
+       758,
+       156,
+       30
+      ],
+      [
+       "and",
+       1602,
+       748,
+       62,
+       31
+      ],
+      [
+       "embodies",
+       1681,
+       747,
+       165,
+       32
+      ]
+     ],
+     "text": "thinking and way of viewing the world. It both expresses and embodies",
+     "x0": 537,
+     "x1": 1846,
+     "y0": 747,
+     "y1": 788,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cultural",
+       538,
+       808,
+       131,
+       31
+      ],
+      [
+       "reality.",
+       691,
+       808,
+       116,
+       40
+      ],
+      [
+       "On",
+       847,
+       809,
+       58,
+       30
+      ],
+      [
+       "the",
+       932,
+       808,
+       54,
+       30
+      ],
+      [
+       "other,",
+       1013,
+       808,
+       109,
+       38
+      ],
+      [
+       "language,",
+       1154,
+       808,
+       170,
+       40
+      ],
+      [
+       "as",
+       1358,
+       819,
+       29,
+       20
+      ],
+      [
+       "a",
+       1414,
+       819,
+       16,
+       20
+      ],
+      [
+       "system",
+       1457,
+       816,
+       115,
+       32
+      ],
+      [
+       "of",
+       1600,
+       808,
+       40,
+       31
+      ],
+      [
+       "spoken",
+       1660,
+       808,
+       122,
+       41
+      ],
+      [
+       "or",
+       1810,
+       820,
+       37,
+       19
+      ]
+     ],
+     "text": "cultural reality. On the other, language, as a system of spoken or",
+     "x0": 538,
+     "x1": 1847,
+     "y0": 808,
+     "y1": 849,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "written",
+       537,
+       870,
+       127,
+       29
+      ],
+      [
+       "symbols",
+       682,
+       868,
+       138,
+       41
+      ],
+      [
+       "used",
+       836,
+       868,
+       78,
+       31
+      ],
+      [
+       "by",
+       928,
+       868,
+       43,
+       41
+      ],
+      [
+       "people",
+       985,
+       868,
+       117,
+       41
+      ],
+      [
+       "in",
+       1118,
+       870,
+       34,
+       29
+      ],
+      [
+       "a",
+       1167,
+       880,
+       16,
+       19
+      ],
+      [
+       "shared",
+       1198,
+       868,
+       110,
+       31
+      ],
+      [
+       "culture",
+       1324,
+       869,
+       122,
+       30
+      ],
+      [
+       "to",
+       1462,
+       877,
+       34,
+       23
+      ],
+      [
+       "communicate",
+       1513,
+       870,
+       238,
+       30
+      ],
+      [
+       "with",
+       1766,
+       869,
+       80,
+       31
+      ]
+     ],
+     "text": "written symbols used by people in a shared culture to communicate with",
+     "x0": 537,
+     "x1": 1846,
+     "y0": 868,
+     "y1": 909,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "each",
+       538,
+       929,
+       78,
+       31
+      ],
+      [
+       "other,",
+       636,
+       929,
+       108,
+       38
+      ],
+      [
+       "reflects",
+       774,
+       929,
+       121,
+       31
+      ],
+      [
+       "and",
+       920,
+       929,
+       62,
+       31
+      ],
+      [
+       "affects",
+       1005,
+       929,
+       106,
+       31
+      ],
+      [
+       "a",
+       1136,
+       940,
+       16,
+       20
+      ],
+      [
+       "culture’s",
+       1176,
+       929,
+       146,
+       31
+      ],
+      [
+       "way",
+       1347,
+       941,
+       71,
+       29
+      ],
+      [
+       "of",
+       1442,
+       929,
+       41,
+       31
+      ],
+      [
+       "thinking",
+       1500,
+       929,
+       149,
+       41
+      ],
+      [
+       "and",
+       1673,
+       930,
+       62,
+       31
+      ],
+      [
+       "helps",
+       1759,
+       929,
+       87,
+       42
+      ]
+     ],
+     "text": "each other, reflects and affects a culture’s way of thinking and helps",
+     "x0": 538,
+     "x1": 1846,
+     "y0": 929,
+     "y1": 971,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "perpetuate",
+       536,
+       998,
+       185,
+       32
+      ],
+      [
+       "and",
+       738,
+       990,
+       62,
+       30
+      ],
+      [
+       "change",
+       815,
+       989,
+       121,
+       41
+      ],
+      [
+       "the",
+       952,
+       989,
+       54,
+       31
+      ],
+      [
+       "culture",
+       1022,
+       990,
+       122,
+       30
+      ],
+      [
+       "and",
+       1159,
+       990,
+       62,
+       30
+      ],
+      [
+       "its",
+       1236,
+       991,
+       36,
+       30
+      ],
+      [
+       "influence,",
+       1288,
+       989,
+       177,
+       39
+      ],
+      [
+       "which",
+       1486,
+       990,
+       109,
+       31
+      ],
+      [
+       "also",
+       1611,
+       990,
+       62,
+       31
+      ],
+      [
+       "facilitates",
+       1689,
+       990,
+       157,
+       31
+      ]
+     ],
+     "text": "perpetuate and change the culture and its influence, which also facilitates",
+     "x0": 536,
+     "x1": 1846,
+     "y0": 989,
+     "y1": 1030,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       538,
+       1050,
+       53,
+       30
+      ],
+      [
+       "development",
+       610,
+       1050,
+       230,
+       40
+      ],
+      [
+       "of",
+       858,
+       1049,
+       40,
+       31
+      ],
+      [
+       "this",
+       909,
+       1049,
+       59,
+       31
+      ],
+      [
+       "language",
+       986,
+       1050,
+       153,
+       40
+      ],
+      [
+       "at",
+       1157,
+       1058,
+       30,
+       22
+      ],
+      [
+       "the",
+       1205,
+       1049,
+       53,
+       31
+      ],
+      [
+       "same",
+       1276,
+       1061,
+       84,
+       20
+      ],
+      [
+       "time.",
+       1379,
+       1051,
+       89,
+       30
+      ]
+     ],
+     "text": "the development of this language at the same time.",
+     "x0": 538,
+     "x1": 1468,
+     "y0": 1049,
+     "y1": 1090,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 628,
+   "x1": 1847,
+   "y0": 507,
+   "y1": 1090,
+   "kind": "body",
+   "cells": [
+    [
+     628
+    ],
+    [
+     536
+    ],
+    [
+     536
+    ],
+    [
+     537
+    ],
+    [
+     537
+    ],
+    [
+     538
+    ],
+    [
+     537
+    ],
+    [
+     538
+    ],
+    [
+     536
+    ],
+    [
+     538
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "To sum up, since the knowledge and beliefs that constitute a people’s culture are imperceptibly encoded and transmitted in the language of the people, it is extremely difficult to separate the two. On the one hand, language as an integral part of human being permeates his thinking and way of viewing the world. It both expresses and embodies cultural reality. On the other, language, as a system of spoken or written symbols used by people in a shared culture to communicate with each other, reflects and affects a culture’s way of thinking and helps perpetuate and change the culture and its influence, which also facilitates the development of this language at the same time.",
+   "size": 13.01,
+   "text": "To sum up, since the knowledge and beliefs that constitute a people’s culture are imperceptibly encoded and transmitted in the language of the people, it is extremely difficult to separate the two. On the one hand, language as an integral part of human being permeates his thinking and way of viewing the world. It both expresses and embodies cultural reality. On the other, language, as a system of spoken or written symbols used by people in a shared culture to communicate with each other, reflects and affects a culture’s way of thinking and helps perpetuate and change the culture and its influence, which also facilitates the development of this language at the same time.",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       538,
+       1508,
+       72,
+       30
+      ],
+      [
+       "discussion",
+       630,
+       1508,
+       172,
+       31
+      ],
+      [
+       "about",
+       825,
+       1508,
+       98,
+       31
+      ],
+      [
+       "the",
+       946,
+       1508,
+       53,
+       31
+      ],
+      [
+       "relationship",
+       1022,
+       1508,
+       201,
+       41
+      ],
+      [
+       "between",
+       1246,
+       1508,
+       151,
+       31
+      ],
+      [
+       "language",
+       1418,
+       1509,
+       153,
+       40
+      ],
+      [
+       "and",
+       1595,
+       1509,
+       61,
+       30
+      ],
+      [
+       "culture",
+       1680,
+       1509,
+       121,
+       31
+      ],
+      [
+       "is",
+       1824,
+       1511,
+       24,
+       29
+      ]
+     ],
+     "text": "The discussion about the relationship between language and culture is",
+     "x0": 538,
+     "x1": 1848,
+     "y0": 1508,
+     "y1": 1549,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "incomplete",
+       538,
+       1567,
+       196,
+       41
+      ],
+      [
+       "without",
+       755,
+       1568,
+       139,
+       30
+      ],
+      [
+       "touching",
+       917,
+       1567,
+       157,
+       41
+      ],
+      [
+       "on",
+       1096,
+       1579,
+       45,
+       19
+      ],
+      [
+       "that",
+       1164,
+       1568,
+       65,
+       31
+      ],
+      [
+       "between",
+       1251,
+       1568,
+       151,
+       31
+      ],
+      [
+       "language",
+       1424,
+       1568,
+       153,
+       41
+      ],
+      [
+       "and",
+       1601,
+       1569,
+       62,
+       30
+      ],
+      [
+       "thought.",
+       1687,
+       1569,
+       148,
+       40
+      ]
+     ],
+     "text": "incomplete without touching on that between language and thought.",
+     "x0": 538,
+     "x1": 1835,
+     "y0": 1567,
+     "y1": 1609,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Edward",
+       538,
+       1627,
+       137,
+       30
+      ],
+      [
+       "Sapir",
+       701,
+       1628,
+       87,
+       39
+      ],
+      [
+       "and",
+       814,
+       1627,
+       62,
+       31
+      ],
+      [
+       "Benjamin",
+       900,
+       1628,
+       170,
+       39
+      ],
+      [
+       "Whorf,",
+       1096,
+       1627,
+       134,
+       38
+      ],
+      [
+       "with",
+       1262,
+       1627,
+       81,
+       31
+      ],
+      [
+       "their",
+       1369,
+       1628,
+       81,
+       30
+      ],
+      [
+       "studies",
+       1476,
+       1628,
+       115,
+       31
+      ],
+      [
+       "of",
+       1618,
+       1628,
+       40,
+       31
+      ],
+      [
+       "American",
+       1677,
+       1629,
+       171,
+       30
+      ]
+     ],
+     "text": "Edward Sapir and Benjamin Whorf, with their studies of American",
+     "x0": 538,
+     "x1": 1848,
+     "y0": 1627,
+     "y1": 1667,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Indian",
+       540,
+       1687,
+       110,
+       31
+      ],
+      [
+       "languages,",
+       668,
+       1686,
+       183,
+       41
+      ],
+      [
+       "proclaimed",
+       875,
+       1687,
+       197,
+       41
+      ],
+      [
+       "that",
+       1093,
+       1687,
+       65,
+       31
+      ],
+      [
+       "the",
+       1179,
+       1687,
+       53,
+       31
+      ],
+      [
+       "structure",
+       1253,
+       1696,
+       154,
+       23
+      ],
+      [
+       "of",
+       1429,
+       1687,
+       40,
+       31
+      ],
+      [
+       "the",
+       1483,
+       1688,
+       54,
+       31
+      ],
+      [
+       "language",
+       1557,
+       1688,
+       153,
+       41
+      ],
+      [
+       "people",
+       1731,
+       1688,
+       117,
+       41
+      ]
+     ],
+     "text": "Indian languages, proclaimed that the structure of the language people",
+     "x0": 540,
+     "x1": 1848,
+     "y0": 1686,
+     "y1": 1729,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "habitually",
+       539,
+       1747,
+       169,
+       40
+      ],
+      [
+       "use",
+       729,
+       1758,
+       53,
+       20
+      ],
+      [
+       "influences",
+       807,
+       1747,
+       174,
+       31
+      ],
+      [
+       "the",
+       1007,
+       1747,
+       53,
+       31
+      ],
+      [
+       "ways",
+       1085,
+       1759,
+       83,
+       29
+      ],
+      [
+       "they",
+       1194,
+       1747,
+       75,
+       41
+      ],
+      [
+       "think",
+       1294,
+       1748,
+       92,
+       31
+      ],
+      [
+       "and",
+       1410,
+       1748,
+       62,
+       31
+      ],
+      [
+       "behave.",
+       1496,
+       1748,
+       133,
+       32
+      ],
+      [
+       "To",
+       1666,
+       1750,
+       52,
+       30
+      ],
+      [
+       "put",
+       1743,
+       1758,
+       57,
+       32
+      ],
+      [
+       "it",
+       1826,
+       1750,
+       22,
+       30
+      ]
+     ],
+     "text": "habitually use influences the ways they think and behave. To put it",
+     "x0": 539,
+     "x1": 1848,
+     "y0": 1747,
+     "y1": 1790,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "simply,",
+       539,
+       1807,
+       130,
+       41
+      ],
+      [
+       "different",
+       693,
+       1807,
+       147,
+       32
+      ],
+      [
+       "languages",
+       857,
+       1808,
+       166,
+       40
+      ],
+      [
+       "offer",
+       1043,
+       1808,
+       81,
+       31
+      ],
+      [
+       "people",
+       1141,
+       1808,
+       115,
+       41
+      ],
+      [
+       "different",
+       1275,
+       1808,
+       148,
+       32
+      ],
+      [
+       "ways",
+       1440,
+       1820,
+       85,
+       30
+      ],
+      [
+       "of",
+       1544,
+       1809,
+       40,
+       31
+      ],
+      [
+       "expressing",
+       1596,
+       1811,
+       180,
+       39
+      ],
+      [
+       "the",
+       1794,
+       1810,
+       53,
+       30
+      ]
+     ],
+     "text": "simply, different languages offer people different ways of expressing the",
+     "x0": 539,
+     "x1": 1847,
+     "y0": 1807,
+     "y1": 1850,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "world",
+       539,
+       1867,
+       104,
+       31
+      ],
+      [
+       "around,",
+       660,
+       1868,
+       140,
+       38
+      ],
+      [
+       "and",
+       824,
+       1867,
+       62,
+       32
+      ],
+      [
+       "so",
+       904,
+       1879,
+       34,
+       20
+      ],
+      [
+       "they",
+       957,
+       1867,
+       75,
+       42
+      ],
+      [
+       "think",
+       1051,
+       1868,
+       92,
+       31
+      ],
+      [
+       "and",
+       1160,
+       1868,
+       62,
+       31
+      ],
+      [
+       "speak",
+       1239,
+       1868,
+       95,
+       41
+      ],
+      [
+       "differently:",
+       1351,
+       1868,
+       195,
+       42
+      ],
+      [
+       "this",
+       1571,
+       1869,
+       59,
+       31
+      ],
+      [
+       "is",
+       1648,
+       1870,
+       23,
+       30
+      ],
+      [
+       "the",
+       1689,
+       1869,
+       53,
+       31
+      ],
+      [
+       "well-",
+       1760,
+       1870,
+       91,
+       31
+      ]
+     ],
+     "text": "world around, and so they think and speak differently: this is the well-",
+     "x0": 539,
+     "x1": 1851,
+     "y0": 1867,
+     "y1": 1910,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "known",
+       539,
+       1928,
+       124,
+       31
+      ],
+      [
+       "linguistic",
+       684,
+       1928,
+       180,
+       41
+      ],
+      [
+       "relativity.",
+       890,
+       1928,
+       186,
+       42
+      ],
+      [
+       "Sapir",
+       1114,
+       1930,
+       87,
+       40
+      ],
+      [
+       "and",
+       1226,
+       1929,
+       62,
+       31
+      ],
+      [
+       "Whorf",
+       1312,
+       1929,
+       126,
+       31
+      ],
+      [
+       "believe",
+       1456,
+       1929,
+       123,
+       32
+      ],
+      [
+       "that",
+       1605,
+       1930,
+       65,
+       31
+      ],
+      [
+       "language",
+       1695,
+       1930,
+       153,
+       41
+      ]
+     ],
+     "text": "known linguistic relativity. Sapir and Whorf believe that language",
+     "x0": 539,
+     "x1": 1848,
+     "y0": 1928,
+     "y1": 1971,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "filters",
+       539,
+       1989,
+       94,
+       31
+      ],
+      [
+       "people’s",
+       649,
+       1989,
+       140,
+       41
+      ],
+      [
+       "perception",
+       805,
+       1990,
+       187,
+       40
+      ],
+      [
+       "and",
+       1008,
+       1990,
+       62,
+       30
+      ],
+      [
+       "the",
+       1086,
+       1990,
+       53,
+       30
+      ],
+      [
+       "way",
+       1155,
+       2001,
+       71,
+       30
+      ],
+      [
+       "they",
+       1242,
+       1990,
+       76,
+       41
+      ],
+      [
+       "categorize",
+       1333,
+       1992,
+       176,
+       40
+      ],
+      [
+       "their",
+       1526,
+       1990,
+       81,
+       32
+      ],
+      [
+       "experiences.",
+       1623,
+       1992,
+       213,
+       40
+      ]
+     ],
+     "text": "filters people’s perception and the way they categorize their experiences.",
+     "x0": 539,
+     "x1": 1836,
+     "y0": 1989,
+     "y1": 2032,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "This",
+       539,
+       2049,
+       77,
+       32
+      ],
+      [
+       "interdependence",
+       634,
+       2050,
+       292,
+       41
+      ],
+      [
+       "of",
+       945,
+       2050,
+       40,
+       31
+      ],
+      [
+       "language",
+       996,
+       2050,
+       152,
+       42
+      ],
+      [
+       "and",
+       1167,
+       2051,
+       62,
+       31
+      ],
+      [
+       "thought",
+       1247,
+       2051,
+       139,
+       41
+      ],
+      [
+       "is",
+       1403,
+       2053,
+       24,
+       29
+      ],
+      [
+       "now",
+       1445,
+       2063,
+       78,
+       20
+      ],
+      [
+       "known",
+       1541,
+       2052,
+       125,
+       31
+      ],
+      [
+       "as",
+       1684,
+       2064,
+       29,
+       19
+      ],
+      [
+       "Sapir-",
+       1733,
+       2053,
+       120,
+       40
+      ]
+     ],
+     "text": "This interdependence of language and thought is now known as Sapir-",
+     "x0": 539,
+     "x1": 1853,
+     "y0": 2049,
+     "y1": 2093,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Whorf",
+       538,
+       2110,
+       136,
+       31
+      ],
+      [
+       "Hypothesis",
+       682,
+       2111,
+       219,
+       41
+      ],
+      [
+       "(SWH).",
+       919,
+       2112,
+       163,
+       38
+      ],
+      [
+       "Since",
+       1109,
+       2113,
+       93,
+       30
+      ],
+      [
+       "its",
+       1218,
+       2113,
+       36,
+       30
+      ],
+      [
+       "formulation,",
+       1270,
+       2112,
+       225,
+       39
+      ],
+      [
+       "the",
+       1517,
+       2112,
+       53,
+       32
+      ],
+      [
+       "hypothesis",
+       1587,
+       2113,
+       182,
+       41
+      ],
+      [
+       "was",
+       1786,
+       2125,
+       62,
+       20
+      ]
+     ],
+     "text": "Whorf Hypothesis (SWH). Since its formulation, the hypothesis was",
+     "x0": 538,
+     "x1": 1848,
+     "y0": 2110,
+     "y1": 2154,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "subject",
+       539,
+       2171,
+       121,
+       41
+      ],
+      [
+       "to",
+       677,
+       2180,
+       33,
+       22
+      ],
+      [
+       "fierce",
+       726,
+       2171,
+       95,
+       32
+      ],
+      [
+       "controversy",
+       837,
+       2181,
+       206,
+       31
+      ],
+      [
+       "and",
+       1059,
+       2172,
+       61,
+       31
+      ],
+      [
+       "scorn.",
+       1136,
+       2184,
+       103,
+       20
+      ],
+      [
+       "Until",
+       1267,
+       2173,
+       93,
+       31
+      ],
+      [
+       "recently,",
+       1376,
+       2173,
+       156,
+       41
+      ],
+      [
+       "with",
+       1554,
+       2174,
+       79,
+       31
+      ],
+      [
+       "the",
+       1650,
+       2174,
+       53,
+       31
+      ],
+      [
+       "revived",
+       1719,
+       2175,
+       130,
+       30
+      ]
+     ],
+     "text": "subject to fierce controversy and scorn. Until recently, with the revived",
+     "x0": 539,
+     "x1": 1849,
+     "y0": 2171,
+     "y1": 2214,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "interest",
+       539,
+       2233,
+       128,
+       29
+      ],
+      [
+       "in",
+       684,
+       2233,
+       33,
+       29
+      ],
+      [
+       "this",
+       736,
+       2232,
+       58,
+       31
+      ],
+      [
+       "issue,",
+       812,
+       2233,
+       97,
+       38
+      ],
+      [
+       "it",
+       933,
+       2234,
+       23,
+       29
+      ],
+      [
+       "regains",
+       974,
+       2234,
+       120,
+       39
+      ],
+      [
+       "people’s",
+       1112,
+       2233,
+       141,
+       40
+      ],
+      [
+       "attention.",
+       1271,
+       2235,
+       167,
+       29
+      ]
+     ],
+     "text": "interest in this issue, it regains people’s attention.",
+     "x0": 539,
+     "x1": 1438,
+     "y0": 2232,
+     "y1": 2273,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 538,
+   "x1": 1853,
+   "y0": 1508,
+   "y1": 2273,
+   "kind": "body",
+   "cells": [
+    [
+     538
+    ],
+    [
+     538
+    ],
+    [
+     538
+    ],
+    [
+     540
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     538
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The discussion about the relationship between language and culture is incomplete without touching on that between language and thought. Edward Sapir and Benjamin Whorf, with their studies of American Indian languages, proclaimed that the structure of the language people habitually use influences the ways they think and behave. To put it simply, different languages offer people different ways of expressing the world around, and so they think and speak differently: this is the well- known linguistic relativity. Sapir and Whorf believe that language filters people’s perception and the way they categorize their experiences. This interdependence of language and thought is now known as Sapir- Whorf Hypothesis (SWH). Since its formulation, the hypothesis was subject to fierce controversy and scorn. Until recently, with the revived interest in this issue, it regains people’s attention.",
+   "size": 12.93,
+   "text": "The discussion about the relationship between language and culture is incomplete without touching on that between language and thought. Edward Sapir and Benjamin Whorf, with their studies of American Indian languages, proclaimed that the structure of the language people habitually use influences the ways they think and behave. To put it simply, different languages offer people different ways of expressing the world around, and so they think and speak differently: this is the well- known linguistic relativity. Sapir and Whorf believe that language filters people’s perception and the way they categorize their experiences. This interdependence of language and thought is now known as Sapir- Whorf Hypothesis (SWH). Since its formulation, the hypothesis was subject to fierce controversy and scorn. Until recently, with the revived interest in this issue, it regains people’s attention.",
+   "nlines": 13
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Now",
+       632,
+       2293,
+       92,
+       29
+      ],
+      [
+       "there",
+       752,
+       2292,
+       88,
+       31
+      ],
+      [
+       "are",
+       871,
+       2304,
+       50,
+       19
+      ],
+      [
+       "mainly",
+       953,
+       2293,
+       118,
+       40
+      ],
+      [
+       "two",
+       1102,
+       2301,
+       67,
+       22
+      ],
+      [
+       "different",
+       1201,
+       2293,
+       148,
+       31
+      ],
+      [
+       "interpretations",
+       1380,
+       2295,
+       253,
+       39
+      ],
+      [
+       "about",
+       1665,
+       2294,
+       98,
+       31
+      ],
+      [
+       "the",
+       1795,
+       2295,
+       53,
+       31
+      ]
+     ],
+     "text": "Now there are mainly two different interpretations about the",
+     "x0": 632,
+     "x1": 1848,
+     "y0": 2292,
+     "y1": 2334,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "hypothesis;",
+       540,
+       2352,
+       199,
+       41
+      ],
+      [
+       "a",
+       763,
+       2364,
+       16,
+       19
+      ],
+      [
+       "strong",
+       797,
+       2361,
+       109,
+       32
+      ],
+      [
+       "version",
+       922,
+       2354,
+       127,
+       30
+      ],
+      [
+       "and",
+       1067,
+       2353,
+       62,
+       31
+      ],
+      [
+       "a",
+       1146,
+       2365,
+       16,
+       19
+      ],
+      [
+       "weak",
+       1180,
+       2354,
+       92,
+       30
+      ],
+      [
+       "one.",
+       1290,
+       2365,
+       74,
+       20
+      ],
+      [
+       "While",
+       1395,
+       2354,
+       108,
+       31
+      ],
+      [
+       "the",
+       1523,
+       2355,
+       53,
+       30
+      ],
+      [
+       "strong",
+       1596,
+       2363,
+       109,
+       33
+      ],
+      [
+       "version",
+       1722,
+       2357,
+       127,
+       29
+      ]
+     ],
+     "text": "hypothesis; a strong version and a weak one. While the strong version",
+     "x0": 540,
+     "x1": 1849,
+     "y0": 2352,
+     "y1": 2396,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "believes",
+       539,
+       2412,
+       137,
+       31
+      ],
+      [
+       "that",
+       716,
+       2412,
+       64,
+       31
+      ],
+      [
+       "language",
+       821,
+       2413,
+       153,
+       40
+      ],
+      [
+       "patterns",
+       1016,
+       2421,
+       136,
+       33
+      ],
+      [
+       "determine",
+       1194,
+       2414,
+       177,
+       31
+      ],
+      [
+       "people’s",
+       1414,
+       2415,
+       141,
+       40
+      ],
+      [
+       "thinking",
+       1598,
+       2415,
+       148,
+       41
+      ],
+      [
+       "and",
+       1788,
+       2416,
+       62,
+       30
+      ]
+     ],
+     "text": "believes that language patterns determine people’s thinking and",
+     "x0": 539,
+     "x1": 1850,
+     "y0": 2412,
+     "y1": 2456,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "behavior,",
+       539,
+       2471,
+       170,
+       39
+      ],
+      [
+       "the",
+       734,
+       2472,
+       53,
+       31
+      ],
+      [
+       "weak",
+       805,
+       2472,
+       92,
+       31
+      ],
+      [
+       "one",
+       918,
+       2484,
+       63,
+       19
+      ],
+      [
+       "holds",
+       1003,
+       2472,
+       91,
+       32
+      ],
+      [
+       "that",
+       1116,
+       2473,
+       65,
+       31
+      ],
+      [
+       "the",
+       1202,
+       2473,
+       53,
+       31
+      ],
+      [
+       "former",
+       1277,
+       2473,
+       120,
+       32
+      ],
+      [
+       "influences",
+       1416,
+       2474,
+       175,
+       31
+      ],
+      [
+       "the",
+       1613,
+       2475,
+       53,
+       31
+      ],
+      [
+       "later.",
+       1686,
+       2475,
+       86,
+       31
+      ],
+      [
+       "So",
+       1806,
+       2476,
+       42,
+       31
+      ]
+     ],
+     "text": "behavior, the weak one holds that the former influences the later. So",
+     "x0": 539,
+     "x1": 1848,
+     "y0": 2471,
+     "y1": 2510,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "far,",
+       540,
+       2532,
+       60,
+       38
+      ],
+      [
+       "many",
+       625,
+       2543,
+       95,
+       30
+      ],
+      [
+       "researches",
+       744,
+       2533,
+       173,
+       30
+      ],
+      [
+       "and",
+       941,
+       2533,
+       61,
+       31
+      ],
+      [
+       "experiments",
+       1025,
+       2535,
+       213,
+       39
+      ],
+      [
+       "conducted",
+       1262,
+       2534,
+       184,
+       31
+      ],
+      [
+       "in",
+       1469,
+       2536,
+       33,
+       29
+      ],
+      [
+       "various",
+       1524,
+       2536,
+       124,
+       30
+      ],
+      [
+       "disciplines",
+       1672,
+       2536,
+       177,
+       40
+      ]
+     ],
+     "text": "far, many researches and experiments conducted in various disciplines",
+     "x0": 540,
+     "x1": 1849,
+     "y0": 2532,
+     "y1": 2576,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "have",
+       540,
+       2592,
+       80,
+       31
+      ],
+      [
+       "provided",
+       640,
+       2593,
+       156,
+       40
+      ],
+      [
+       "support",
+       820,
+       2602,
+       132,
+       31
+      ],
+      [
+       "to",
+       976,
+       2602,
+       33,
+       22
+      ],
+      [
+       "the",
+       1034,
+       2593,
+       53,
+       31
+      ],
+      [
+       "weak",
+       1111,
+       2594,
+       92,
+       30
+      ],
+      [
+       "version.",
+       1226,
+       2596,
+       137,
+       29
+      ],
+      [
+       "These",
+       1400,
+       2595,
+       104,
+       31
+      ],
+      [
+       "studies",
+       1528,
+       2596,
+       115,
+       30
+      ],
+      [
+       "have",
+       1668,
+       2596,
+       79,
+       31
+      ],
+      [
+       "shed",
+       1772,
+       2596,
+       78,
+       31
+      ]
+     ],
+     "text": "have provided support to the weak version. These studies have shed",
+     "x0": 540,
+     "x1": 1850,
+     "y0": 2592,
+     "y1": 2633,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "new",
+       540,
+       2664,
+       74,
+       18
+      ],
+      [
+       "light",
+       632,
+       2652,
+       78,
+       40
+      ],
+      [
+       "on",
+       729,
+       2664,
+       43,
+       19
+      ],
+      [
+       "our",
+       793,
+       2664,
+       60,
+       19
+      ],
+      [
+       "understanding",
+       873,
+       2653,
+       249,
+       41
+      ],
+      [
+       "of",
+       1141,
+       2654,
+       41,
+       30
+      ],
+      [
+       "the",
+       1195,
+       2654,
+       53,
+       31
+      ],
+      [
+       "hypothesis:",
+       1270,
+       2654,
+       199,
+       41
+      ],
+      [
+       "people",
+       1496,
+       2656,
+       116,
+       40
+      ],
+      [
+       "tend",
+       1634,
+       2656,
+       77,
+       31
+      ],
+      [
+       "to",
+       1731,
+       2665,
+       33,
+       22
+      ],
+      [
+       "sort",
+       1786,
+       2665,
+       63,
+       22
+      ]
+     ],
+     "text": "new light on our understanding of the hypothesis: people tend to sort",
+     "x0": 540,
+     "x1": 1849,
+     "y0": 2652,
+     "y1": 2696,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "out",
+       541,
+       2720,
+       57,
+       22
+      ],
+      [
+       "and",
+       621,
+       2712,
+       61,
+       30
+      ],
+      [
+       "distinguish",
+       709,
+       2712,
+       185,
+       40
+      ],
+      [
+       "experiences",
+       922,
+       2714,
+       202,
+       39
+      ],
+      [
+       "differently",
+       1152,
+       2713,
+       179,
+       41
+      ],
+      [
+       "according",
+       1358,
+       2714,
+       172,
+       41
+      ],
+      [
+       "to",
+       1556,
+       2723,
+       33,
+       22
+      ],
+      [
+       "the",
+       1618,
+       2715,
+       52,
+       30
+      ],
+      [
+       "semantic",
+       1698,
+       2717,
+       150,
+       29
+      ]
+     ],
+     "text": "out and distinguish experiences differently according to the semantic",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 2712,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 632,
+   "x1": 1850,
+   "y0": 2292,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     632
+    ],
+    [
+     540
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     540
+    ],
+    [
+     540
+    ],
+    [
+     540
+    ],
+    [
+     541
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Now there are mainly two different interpretations about the hypothesis; a strong version and a weak one. While the strong version believes that language patterns determine people’s thinking and behavior, the weak one holds that the former influences the later. So far, many researches and experiments conducted in various disciplines have provided support to the weak version. These studies have shed new light on our understanding of the hypothesis: people tend to sort out and distinguish experiences differently according to the semantic",
+   "size": 13.01,
+   "text": "Now there are mainly two different interpretations about the hypothesis; a strong version and a weak one. While the strong version believes that language patterns determine people’s thinking and behavior, the weak one holds that the former influences the later. So far, many researches and experiments conducted in various disciplines have provided support to the weak version. These studies have shed new light on our understanding of the hypothesis: people tend to sort out and distinguish experiences differently according to the semantic",
+   "nlines": 8
+  }
+ ]
+}

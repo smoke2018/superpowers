@@ -1,0 +1,3229 @@
+{
+ "page": 37,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1923,
+ "body_size": 12.8,
+ "leading": 60.0,
+ "gap_med": 18.0,
+ "banners": [
+  {
+   "text": "Gp _ 10. 4 Language environment ante cial rerio Hypomesis",
+   "x0": 239,
+   "x1": 1882,
+   "y0": 305,
+   "y1": 465,
+   "bar": [
+    28,
+    311,
+    1934,
+    426
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 10 Language Acquisition | 147",
+   "x0": 1403,
+   "x1": 2016,
+   "y0": 2890,
+   "y1": 2933
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "All",
+       605,
+       560,
+       51,
+       31
+      ],
+      [
+       "child",
+       675,
+       560,
+       85,
+       31
+      ],
+      [
+       "language",
+       775,
+       560,
+       153,
+       41
+      ],
+      [
+       "acquisition",
+       945,
+       561,
+       188,
+       40
+      ],
+      [
+       "theories",
+       1152,
+       560,
+       136,
+       30
+      ],
+      [
+       "talk",
+       1305,
+       559,
+       62,
+       31
+      ],
+      [
+       "about",
+       1384,
+       560,
+       98,
+       30
+      ],
+      [
+       "the",
+       1499,
+       559,
+       53,
+       31
+      ],
+      [
+       "roles",
+       1569,
+       559,
+       80,
+       31
+      ],
+      [
+       "of",
+       1667,
+       559,
+       40,
+       31
+      ],
+      [
+       "two",
+       1718,
+       568,
+       66,
+       22
+      ],
+      [
+       "factors",
+       1802,
+       559,
+       112,
+       31
+      ]
+     ],
+     "text": "All child language acquisition theories talk about the roles of two factors",
+     "x0": 605,
+     "x1": 1914,
+     "y0": 559,
+     "y1": 601,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       606,
+       628,
+       33,
+       23
+      ],
+      [
+       "different",
+       658,
+       620,
+       148,
+       31
+      ],
+      [
+       "degrees;",
+       824,
+       620,
+       145,
+       40
+      ],
+      [
+       "the",
+       994,
+       619,
+       53,
+       31
+      ],
+      [
+       "linguistic",
+       1065,
+       619,
+       157,
+       41
+      ],
+      [
+       "environment",
+       1242,
+       621,
+       227,
+       29
+      ],
+      [
+       "children",
+       1488,
+       619,
+       143,
+       31
+      ],
+      [
+       "are",
+       1650,
+       630,
+       50,
+       20
+      ],
+      [
+       "exposed",
+       1720,
+       619,
+       141,
+       40
+      ],
+      [
+       "to",
+       1880,
+       627,
+       33,
+       23
+      ]
+     ],
+     "text": "to different degrees; the linguistic environment children are exposed to",
+     "x0": 606,
+     "x1": 1913,
+     "y0": 619,
+     "y1": 660,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       606,
+       680,
+       61,
+       31
+      ],
+      [
+       "the",
+       686,
+       680,
+       54,
+       31
+      ],
+      [
+       "age",
+       764,
+       691,
+       56,
+       29
+      ],
+      [
+       "they",
+       845,
+       680,
+       75,
+       40
+      ],
+      [
+       "start",
+       943,
+       688,
+       72,
+       22
+      ],
+      [
+       "to",
+       1039,
+       688,
+       33,
+       23
+      ],
+      [
+       "learn",
+       1096,
+       679,
+       86,
+       31
+      ],
+      [
+       "the",
+       1206,
+       679,
+       54,
+       31
+      ],
+      [
+       "language.",
+       1283,
+       679,
+       164,
+       41
+      ],
+      [
+       "These",
+       1484,
+       679,
+       104,
+       31
+      ],
+      [
+       "two",
+       1614,
+       687,
+       66,
+       23
+      ],
+      [
+       "factors",
+       1706,
+       678,
+       111,
+       32
+      ],
+      [
+       "bear",
+       1841,
+       679,
+       74,
+       31
+      ]
+     ],
+     "text": "and the age they start to learn the language. These two factors bear",
+     "x0": 606,
+     "x1": 1915,
+     "y0": 678,
+     "y1": 720,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "remarkable",
+       606,
+       739,
+       193,
+       32
+      ],
+      [
+       "relevance",
+       818,
+       740,
+       163,
+       30
+      ],
+      [
+       "to",
+       1000,
+       748,
+       34,
+       22
+      ],
+      [
+       "their",
+       1053,
+       739,
+       81,
+       31
+      ],
+      [
+       "language",
+       1152,
+       739,
+       152,
+       41
+      ],
+      [
+       "development.",
+       1323,
+       739,
+       239,
+       41
+      ]
+     ],
+     "text": "remarkable relevance to their language development.",
+     "x0": 606,
+     "x1": 1562,
+     "y0": 739,
+     "y1": 780,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 605,
+   "x1": 1915,
+   "y0": 559,
+   "y1": 780,
+   "kind": "body",
+   "cells": [
+    [
+     605
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "All child language acquisition theories talk about the roles of two factors to different degrees; the linguistic environment children are exposed to and the age they start to learn the language. These two factors bear remarkable relevance to their language development.",
+   "size": 12.8,
+   "text": "All child language acquisition theories talk about the roles of two factors to different degrees; the linguistic environment children are exposed to and the age they start to learn the language. These two factors bear remarkable relevance to their language development.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       699,
+       802,
+       35,
+       29
+      ],
+      [
+       "behaviorist",
+       752,
+       800,
+       191,
+       31
+      ],
+      [
+       "approach,",
+       963,
+       800,
+       176,
+       41
+      ],
+      [
+       "language",
+       1164,
+       800,
+       153,
+       40
+      ],
+      [
+       "environment",
+       1339,
+       801,
+       227,
+       30
+      ],
+      [
+       "plays",
+       1586,
+       800,
+       84,
+       40
+      ],
+      [
+       "a",
+       1691,
+       811,
+       15,
+       19
+      ],
+      [
+       "major",
+       1727,
+       801,
+       101,
+       39
+      ],
+      [
+       "role",
+       1848,
+       800,
+       66,
+       30
+      ]
+     ],
+     "text": "In behaviorist approach, language environment plays a major role",
+     "x0": 699,
+     "x1": 1914,
+     "y0": 800,
+     "y1": 841,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       606,
+       861,
+       33,
+       30
+      ],
+      [
+       "providing",
+       660,
+       860,
+       172,
+       41
+      ],
+      [
+       "both",
+       856,
+       860,
+       81,
+       31
+      ],
+      [
+       "language",
+       963,
+       860,
+       152,
+       40
+      ],
+      [
+       "models",
+       1142,
+       859,
+       123,
+       31
+      ],
+      [
+       "to",
+       1291,
+       867,
+       34,
+       23
+      ],
+      [
+       "be",
+       1350,
+       859,
+       41,
+       31
+      ],
+      [
+       "imitated",
+       1417,
+       860,
+       143,
+       30
+      ],
+      [
+       "and",
+       1586,
+       859,
+       62,
+       31
+      ],
+      [
+       "the",
+       1675,
+       859,
+       53,
+       31
+      ],
+      [
+       "necessary",
+       1754,
+       871,
+       161,
+       29
+      ]
+     ],
+     "text": "in providing both language models to be imitated and the necessary",
+     "x0": 606,
+     "x1": 1915,
+     "y0": 859,
+     "y1": 901,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "feedback,",
+       606,
+       920,
+       171,
+       38
+      ],
+      [
+       "among",
+       824,
+       931,
+       120,
+       29
+      ],
+      [
+       "which",
+       987,
+       919,
+       109,
+       31
+      ],
+      [
+       "the",
+       1142,
+       919,
+       53,
+       31
+      ],
+      [
+       "positive",
+       1240,
+       920,
+       134,
+       40
+      ],
+      [
+       "reinforcement",
+       1420,
+       919,
+       248,
+       31
+      ],
+      [
+       "or",
+       1713,
+       930,
+       37,
+       20
+      ],
+      [
+       "reward",
+       1793,
+       919,
+       123,
+       31
+      ]
+     ],
+     "text": "feedback, among which the positive reinforcement or reward",
+     "x0": 606,
+     "x1": 1916,
+     "y0": 919,
+     "y1": 960,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "encourages",
+       607,
+       990,
+       193,
+       29
+      ],
+      [
+       "children’s",
+       819,
+       979,
+       167,
+       30
+      ],
+      [
+       "efforts",
+       1005,
+       978,
+       107,
+       31
+      ],
+      [
+       "and",
+       1130,
+       979,
+       62,
+       30
+      ],
+      [
+       "facilitates",
+       1209,
+       978,
+       158,
+       31
+      ],
+      [
+       "the",
+       1385,
+       979,
+       53,
+       30
+      ],
+      [
+       "“correct”",
+       1458,
+       976,
+       170,
+       33
+      ],
+      [
+       "learning",
+       1651,
+       978,
+       142,
+       40
+      ],
+      [
+       "of",
+       1810,
+       978,
+       40,
+       31
+      ],
+      [
+       "the",
+       1861,
+       978,
+       54,
+       31
+      ]
+     ],
+     "text": "encourages children’s efforts and facilitates the “correct” learning of the",
+     "x0": 607,
+     "x1": 1915,
+     "y0": 976,
+     "y1": 1019,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       606,
+       1038,
+       152,
+       40
+      ],
+      [
+       "while",
+       796,
+       1038,
+       96,
+       30
+      ],
+      [
+       "the",
+       933,
+       1038,
+       53,
+       31
+      ],
+      [
+       "negative",
+       1028,
+       1039,
+       145,
+       39
+      ],
+      [
+       "feedback",
+       1214,
+       1037,
+       154,
+       31
+      ],
+      [
+       "discourages",
+       1409,
+       1037,
+       198,
+       41
+      ],
+      [
+       "children",
+       1648,
+       1037,
+       143,
+       31
+      ],
+      [
+       "from",
+       1832,
+       1037,
+       83,
+       31
+      ]
+     ],
+     "text": "language while the negative feedback discourages children from",
+     "x0": 606,
+     "x1": 1915,
+     "y0": 1037,
+     "y1": 1078,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "repeating",
+       607,
+       1099,
+       162,
+       40
+      ],
+      [
+       "the",
+       786,
+       1098,
+       54,
+       30
+      ],
+      [
+       "“mistakes”.",
+       858,
+       1095,
+       209,
+       33
+      ],
+      [
+       "However,",
+       1096,
+       1099,
+       183,
+       37
+      ],
+      [
+       "the",
+       1302,
+       1097,
+       53,
+       31
+      ],
+      [
+       "innatist",
+       1372,
+       1099,
+       125,
+       29
+      ],
+      [
+       "view",
+       1512,
+       1099,
+       86,
+       29
+      ],
+      [
+       "emphasizes",
+       1615,
+       1098,
+       192,
+       40
+      ],
+      [
+       "more",
+       1824,
+       1109,
+       91,
+       19
+      ]
+     ],
+     "text": "repeating the “mistakes”. However, the innatist view emphasizes more",
+     "x0": 607,
+     "x1": 1915,
+     "y0": 1095,
+     "y1": 1139,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "on",
+       607,
+       1169,
+       45,
+       19
+      ],
+      [
+       "children’s",
+       670,
+       1157,
+       167,
+       31
+      ],
+      [
+       "internal",
+       856,
+       1157,
+       132,
+       31
+      ],
+      [
+       "processing",
+       1004,
+       1159,
+       182,
+       39
+      ],
+      [
+       "of",
+       1202,
+       1157,
+       41,
+       31
+      ],
+      [
+       "the",
+       1252,
+       1157,
+       53,
+       31
+      ],
+      [
+       "language",
+       1322,
+       1157,
+       153,
+       41
+      ],
+      [
+       "items",
+       1492,
+       1158,
+       91,
+       30
+      ],
+      [
+       "to",
+       1600,
+       1166,
+       33,
+       22
+      ],
+      [
+       "be",
+       1650,
+       1157,
+       40,
+       31
+      ],
+      [
+       "learnt.",
+       1707,
+       1157,
+       108,
+       31
+      ],
+      [
+       "The",
+       1844,
+       1157,
+       71,
+       31
+      ]
+     ],
+     "text": "on children’s internal processing of the language items to be learnt. The",
+     "x0": 607,
+     "x1": 1915,
+     "y0": 1157,
+     "y1": 1198,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "environment",
+       607,
+       1219,
+       227,
+       29
+      ],
+      [
+       "functions",
+       852,
+       1217,
+       161,
+       31
+      ],
+      [
+       "as",
+       1032,
+       1228,
+       29,
+       20
+      ],
+      [
+       "a",
+       1083,
+       1228,
+       16,
+       19
+      ],
+      [
+       "stimulus",
+       1120,
+       1217,
+       143,
+       31
+      ],
+      [
+       "that",
+       1285,
+       1217,
+       65,
+       30
+      ],
+      [
+       "triggers",
+       1371,
+       1218,
+       128,
+       39
+      ],
+      [
+       "and",
+       1521,
+       1217,
+       61,
+       31
+      ],
+      [
+       "activates",
+       1604,
+       1218,
+       144,
+       30
+      ],
+      [
+       "the",
+       1770,
+       1217,
+       53,
+       31
+      ],
+      [
+       "pre-",
+       1844,
+       1228,
+       75,
+       29
+      ]
+     ],
+     "text": "environment functions as a stimulus that triggers and activates the pre-",
+     "x0": 607,
+     "x1": 1919,
+     "y0": 1217,
+     "y1": 1257,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "equipped",
+       607,
+       1277,
+       163,
+       41
+      ],
+      [
+       "LAD",
+       797,
+       1278,
+       86,
+       29
+      ],
+      [
+       "to",
+       917,
+       1285,
+       33,
+       22
+      ],
+      [
+       "process",
+       983,
+       1288,
+       125,
+       29
+      ],
+      [
+       "the",
+       1141,
+       1276,
+       53,
+       31
+      ],
+      [
+       "materials",
+       1227,
+       1276,
+       151,
+       31
+      ],
+      [
+       "provided",
+       1410,
+       1276,
+       158,
+       41
+      ],
+      [
+       "by",
+       1599,
+       1277,
+       42,
+       40
+      ],
+      [
+       "the",
+       1674,
+       1277,
+       53,
+       30
+      ],
+      [
+       "linguistic",
+       1759,
+       1276,
+       156,
+       41
+      ]
+     ],
+     "text": "equipped LAD to process the materials provided by the linguistic",
+     "x0": 607,
+     "x1": 1915,
+     "y0": 1276,
+     "y1": 1318,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "environment",
+       608,
+       1338,
+       226,
+       29
+      ],
+      [
+       "around",
+       852,
+       1336,
+       124,
+       31
+      ],
+      [
+       "the",
+       995,
+       1336,
+       53,
+       31
+      ],
+      [
+       "children.",
+       1070,
+       1336,
+       154,
+       31
+      ],
+      [
+       "The",
+       1256,
+       1336,
+       72,
+       31
+      ],
+      [
+       "interactionist",
+       1349,
+       1338,
+       226,
+       29
+      ],
+      [
+       "view",
+       1596,
+       1338,
+       84,
+       29
+      ],
+      [
+       "calls",
+       1702,
+       1336,
+       69,
+       31
+      ],
+      [
+       "for",
+       1792,
+       1336,
+       50,
+       31
+      ],
+      [
+       "the",
+       1862,
+       1336,
+       53,
+       32
+      ]
+     ],
+     "text": "environment around the children. The interactionist view calls for the",
+     "x0": 608,
+     "x1": 1915,
+     "y0": 1336,
+     "y1": 1368,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "quality",
+       608,
+       1396,
+       117,
+       41
+      ],
+      [
+       "of",
+       744,
+       1396,
+       40,
+       31
+      ],
+      [
+       "the",
+       796,
+       1396,
+       52,
+       31
+      ],
+      [
+       "language",
+       869,
+       1396,
+       153,
+       41
+      ],
+      [
+       "samples",
+       1042,
+       1395,
+       131,
+       42
+      ],
+      [
+       "available",
+       1194,
+       1396,
+       146,
+       31
+      ],
+      [
+       "in",
+       1360,
+       1397,
+       34,
+       29
+      ],
+      [
+       "the",
+       1415,
+       1396,
+       53,
+       31
+      ],
+      [
+       "linguistic",
+       1488,
+       1396,
+       157,
+       41
+      ],
+      [
+       "environment.",
+       1667,
+       1398,
+       236,
+       29
+      ]
+     ],
+     "text": "quality of the language samples available in the linguistic environment.",
+     "x0": 608,
+     "x1": 1903,
+     "y0": 1395,
+     "y1": 1437,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Only",
+       608,
+       1456,
+       90,
+       41
+      ],
+      [
+       "when",
+       723,
+       1456,
+       98,
+       32
+      ],
+      [
+       "the",
+       852,
+       1456,
+       52,
+       31
+      ],
+      [
+       "language",
+       935,
+       1456,
+       153,
+       41
+      ],
+      [
+       "is",
+       1118,
+       1458,
+       24,
+       30
+      ],
+      [
+       "modified",
+       1172,
+       1456,
+       158,
+       32
+      ],
+      [
+       "and",
+       1360,
+       1457,
+       61,
+       31
+      ],
+      [
+       "adjusted",
+       1451,
+       1456,
+       141,
+       42
+      ],
+      [
+       "to",
+       1623,
+       1465,
+       34,
+       23
+      ],
+      [
+       "the",
+       1688,
+       1457,
+       53,
+       31
+      ],
+      [
+       "level",
+       1771,
+       1457,
+       81,
+       31
+      ],
+      [
+       "of",
+       1883,
+       1457,
+       40,
+       32
+      ]
+     ],
+     "text": "Only when the language is modified and adjusted to the level of",
+     "x0": 608,
+     "x1": 1923,
+     "y0": 1456,
+     "y1": 1498,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "children’s",
+       608,
+       1517,
+       167,
+       31
+      ],
+      [
+       "comprehension",
+       795,
+       1517,
+       269,
+       41
+      ],
+      [
+       "do",
+       1088,
+       1517,
+       43,
+       31
+      ],
+      [
+       "they",
+       1155,
+       1517,
+       75,
+       41
+      ],
+      [
+       "process",
+       1252,
+       1528,
+       124,
+       30
+      ],
+      [
+       "and",
+       1399,
+       1517,
+       62,
+       31
+      ],
+      [
+       "internalize",
+       1483,
+       1518,
+       181,
+       30
+      ],
+      [
+       "the",
+       1688,
+       1517,
+       53,
+       31
+      ],
+      [
+       "language",
+       1763,
+       1518,
+       153,
+       40
+      ]
+     ],
+     "text": "children’s comprehension do they process and internalize the language",
+     "x0": 608,
+     "x1": 1916,
+     "y0": 1517,
+     "y1": 1558,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "items.",
+       608,
+       1578,
+       101,
+       30
+      ],
+      [
+       "Despite",
+       750,
+       1578,
+       131,
+       40
+      ],
+      [
+       "the",
+       915,
+       1577,
+       53,
+       30
+      ],
+      [
+       "differences,",
+       1000,
+       1577,
+       204,
+       38
+      ],
+      [
+       "one",
+       1243,
+       1588,
+       63,
+       20
+      ],
+      [
+       "thing",
+       1338,
+       1577,
+       92,
+       41
+      ],
+      [
+       "is",
+       1461,
+       1579,
+       23,
+       29
+      ],
+      [
+       "certain",
+       1517,
+       1579,
+       118,
+       29
+      ],
+      [
+       "that",
+       1667,
+       1577,
+       65,
+       31
+      ],
+      [
+       "language",
+       1764,
+       1578,
+       151,
+       40
+      ]
+     ],
+     "text": "items. Despite the differences, one thing is certain that language",
+     "x0": 608,
+     "x1": 1915,
+     "y0": 1577,
+     "y1": 1618,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "environment",
+       608,
+       1638,
+       227,
+       29
+      ],
+      [
+       "is",
+       858,
+       1638,
+       23,
+       29
+      ],
+      [
+       "essential",
+       908,
+       1636,
+       140,
+       31
+      ],
+      [
+       "in",
+       1075,
+       1638,
+       34,
+       29
+      ],
+      [
+       "providing",
+       1135,
+       1637,
+       171,
+       40
+      ],
+      [
+       "input",
+       1332,
+       1638,
+       92,
+       39
+      ],
+      [
+       "for",
+       1450,
+       1636,
+       50,
+       32
+      ],
+      [
+       "language",
+       1525,
+       1637,
+       153,
+       40
+      ],
+      [
+       "acquisition,",
+       1706,
+       1638,
+       204,
+       39
+      ]
+     ],
+     "text": "environment is essential in providing input for language acquisition,",
+     "x0": 608,
+     "x1": 1910,
+     "y0": 1636,
+     "y1": 1677,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "without",
+       608,
+       1696,
+       139,
+       31
+      ],
+      [
+       "which",
+       765,
+       1696,
+       109,
+       31
+      ],
+      [
+       "language",
+       891,
+       1696,
+       153,
+       41
+      ],
+      [
+       "acquisition",
+       1063,
+       1697,
+       188,
+       40
+      ],
+      [
+       "seems",
+       1269,
+       1707,
+       100,
+       20
+      ],
+      [
+       "impossible.",
+       1386,
+       1696,
+       193,
+       40
+      ]
+     ],
+     "text": "without which language acquisition seems impossible.",
+     "x0": 608,
+     "x1": 1579,
+     "y0": 1696,
+     "y1": 1737,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 699,
+   "x1": 1923,
+   "y0": 800,
+   "y1": 1737,
+   "kind": "body",
+   "cells": [
+    [
+     699
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     607
+    ],
+    [
+     606
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In behaviorist approach, language environment plays a major role in providing both language models to be imitated and the necessary feedback, among which the positive reinforcement or reward encourages children’s efforts and facilitates the “correct” learning of the language while the negative feedback discourages children from repeating the “mistakes”. However, the innatist view emphasizes more on children’s internal processing of the language items to be learnt. The environment functions as a stimulus that triggers and activates the pre- equipped LAD to process the materials provided by the linguistic environment around the children. The interactionist view calls for the quality of the language samples available in the linguistic environment. Only when the language is modified and adjusted to the level of children’s comprehension do they process and internalize the language items. Despite the differences, one thing is certain that language environment is essential in providing input for language acquisition, without which language acquisition seems impossible.",
+   "size": 12.66,
+   "text": "In behaviorist approach, language environment plays a major role in providing both language models to be imitated and the necessary feedback, among which the positive reinforcement or reward encourages children’s efforts and facilitates the “correct” learning of the language while the negative feedback discourages children from repeating the “mistakes”. However, the innatist view emphasizes more on children’s internal processing of the language items to be learnt. The environment functions as a stimulus that triggers and activates the pre- equipped LAD to process the materials provided by the linguistic environment around the children. The interactionist view calls for the quality of the language samples available in the linguistic environment. Only when the language is modified and adjusted to the level of children’s comprehension do they process and internalize the language items. Despite the differences, one thing is certain that language environment is essential in providing input for language acquisition, without which language acquisition seems impossible.",
+   "nlines": 16
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Closely",
+       701,
+       1756,
+       129,
+       40
+      ],
+      [
+       "related",
+       860,
+       1756,
+       116,
+       31
+      ],
+      [
+       "to",
+       1009,
+       1764,
+       33,
+       23
+      ],
+      [
+       "the",
+       1077,
+       1756,
+       52,
+       31
+      ],
+      [
+       "external",
+       1163,
+       1756,
+       140,
+       31
+      ],
+      [
+       "language",
+       1334,
+       1756,
+       153,
+       41
+      ],
+      [
+       "environment,",
+       1521,
+       1757,
+       244,
+       38
+      ],
+      [
+       "age",
+       1804,
+       1768,
+       56,
+       29
+      ],
+      [
+       "is",
+       1894,
+       1758,
+       22,
+       29
+      ]
+     ],
+     "text": "Closely related to the external language environment, age is",
+     "x0": 701,
+     "x1": 1916,
+     "y0": 1756,
+     "y1": 1797,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "another",
+       608,
+       1816,
+       134,
+       30
+      ],
+      [
+       "factor",
+       762,
+       1815,
+       100,
+       31
+      ],
+      [
+       "that",
+       887,
+       1816,
+       64,
+       30
+      ],
+      [
+       "is",
+       976,
+       1817,
+       22,
+       29
+      ],
+      [
+       "worth",
+       1023,
+       1815,
+       107,
+       31
+      ],
+      [
+       "mentioning",
+       1154,
+       1817,
+       205,
+       39
+      ],
+      [
+       "in",
+       1382,
+       1817,
+       34,
+       29
+      ],
+      [
+       "first",
+       1440,
+       1815,
+       64,
+       32
+      ],
+      [
+       "language",
+       1528,
+       1816,
+       152,
+       41
+      ],
+      [
+       "acquisition.",
+       1706,
+       1817,
+       198,
+       40
+      ]
+     ],
+     "text": "another factor that is worth mentioning in first language acquisition.",
+     "x0": 608,
+     "x1": 1904,
+     "y0": 1815,
+     "y1": 1857,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Observed",
+       609,
+       1875,
+       169,
+       31
+      ],
+      [
+       "is",
+       802,
+       1877,
+       23,
+       29
+      ],
+      [
+       "that",
+       855,
+       1875,
+       64,
+       31
+      ],
+      [
+       "children’s",
+       948,
+       1875,
+       167,
+       31
+      ],
+      [
+       "ability",
+       1144,
+       1875,
+       106,
+       41
+      ],
+      [
+       "to",
+       1279,
+       1884,
+       34,
+       23
+      ],
+      [
+       "develop",
+       1342,
+       1876,
+       137,
+       41
+      ],
+      [
+       "normal",
+       1509,
+       1876,
+       123,
+       31
+      ],
+      [
+       "behaviors",
+       1660,
+       1876,
+       166,
+       31
+      ],
+      [
+       "and",
+       1855,
+       1876,
+       63,
+       31
+      ]
+     ],
+     "text": "Observed is that children’s ability to develop normal behaviors and",
+     "x0": 609,
+     "x1": 1918,
+     "y0": 1875,
+     "y1": 1917,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "knowledge",
+       608,
+       1935,
+       194,
+       41
+      ],
+      [
+       "in",
+       828,
+       1937,
+       33,
+       29
+      ],
+      [
+       "environments",
+       890,
+       1937,
+       240,
+       29
+      ],
+      [
+       "does",
+       1160,
+       1936,
+       76,
+       30
+      ],
+      [
+       "not",
+       1265,
+       1944,
+       58,
+       22
+      ],
+      [
+       "continue",
+       1352,
+       1937,
+       153,
+       30
+      ],
+      [
+       "indefinitely",
+       1535,
+       1936,
+       198,
+       41
+      ],
+      [
+       "and",
+       1761,
+       1936,
+       62,
+       31
+      ],
+      [
+       "that",
+       1852,
+       1936,
+       65,
+       32
+      ]
+     ],
+     "text": "knowledge in environments does not continue indefinitely and that",
+     "x0": 608,
+     "x1": 1917,
+     "y0": 1935,
+     "y1": 1977,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "children",
+       609,
+       1995,
+       143,
+       31
+      ],
+      [
+       "who",
+       770,
+       1995,
+       77,
+       31
+      ],
+      [
+       "have",
+       866,
+       1995,
+       79,
+       31
+      ],
+      [
+       "never",
+       965,
+       2007,
+       97,
+       19
+      ],
+      [
+       "learned",
+       1080,
+       1995,
+       127,
+       31
+      ],
+      [
+       "language",
+       1224,
+       1995,
+       152,
+       41
+      ],
+      [
+       "(",
+       1384,
+       1989,
+       19,
+       52
+      ],
+      [
+       "for",
+       1399,
+       1993,
+       73,
+       40
+      ],
+      [
+       "various",
+       1488,
+       1997,
+       125,
+       30
+      ],
+      [
+       "reasons)",
+       1630,
+       1994,
+       144,
+       40
+      ],
+      [
+       "cannot",
+       1800,
+       2005,
+       117,
+       22
+      ]
+     ],
+     "text": "children who have never learned language ( for various reasons) cannot",
+     "x0": 609,
+     "x1": 1917,
+     "y0": 1989,
+     "y1": 2041,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "return",
+       608,
+       2064,
+       109,
+       22
+      ],
+      [
+       "to",
+       745,
+       2064,
+       33,
+       22
+      ],
+      [
+       "normal",
+       812,
+       2055,
+       124,
+       31
+      ],
+      [
+       "if",
+       968,
+       2055,
+       29,
+       31
+      ],
+      [
+       "these",
+       1024,
+       2055,
+       86,
+       31
+      ],
+      [
+       "deprivations",
+       1143,
+       2055,
+       213,
+       41
+      ],
+      [
+       "go",
+       1389,
+       2067,
+       42,
+       29
+      ],
+      [
+       "on",
+       1465,
+       2067,
+       44,
+       19
+      ],
+      [
+       "for",
+       1542,
+       2055,
+       50,
+       31
+      ],
+      [
+       "too",
+       1624,
+       2064,
+       57,
+       23
+      ],
+      [
+       "long.",
+       1714,
+       2056,
+       87,
+       41
+      ],
+      [
+       "Eric",
+       1846,
+       2057,
+       71,
+       30
+      ]
+     ],
+     "text": "return to normal if these deprivations go on for too long. Eric",
+     "x0": 608,
+     "x1": 1917,
+     "y0": 2055,
+     "y1": 2097,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Lenneberg,",
+       608,
+       2115,
+       205,
+       41
+      ],
+      [
+       "a",
+       842,
+       2126,
+       16,
+       20
+      ],
+      [
+       "biologist,",
+       884,
+       2115,
+       166,
+       41
+      ],
+      [
+       "argued",
+       1083,
+       2115,
+       119,
+       41
+      ],
+      [
+       "that",
+       1228,
+       2115,
+       66,
+       31
+      ],
+      [
+       "the",
+       1320,
+       2115,
+       54,
+       31
+      ],
+      [
+       "LAD,",
+       1400,
+       2116,
+       106,
+       38
+      ],
+      [
+       "like",
+       1538,
+       2115,
+       63,
+       31
+      ],
+      [
+       "other",
+       1629,
+       2115,
+       93,
+       32
+      ],
+      [
+       "biological",
+       1747,
+       2115,
+       171,
+       41
+      ]
+     ],
+     "text": "Lenneberg, a biologist, argued that the LAD, like other biological",
+     "x0": 608,
+     "x1": 1918,
+     "y0": 2115,
+     "y1": 2156,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "functions,",
+       608,
+       2174,
+       178,
+       38
+      ],
+      [
+       "works",
+       813,
+       2174,
+       107,
+       31
+      ],
+      [
+       "successfully",
+       946,
+       2174,
+       198,
+       41
+      ],
+      [
+       "only",
+       1170,
+       2174,
+       77,
+       41
+      ],
+      [
+       "when",
+       1272,
+       2174,
+       99,
+       31
+      ],
+      [
+       "it",
+       1397,
+       2176,
+       23,
+       29
+      ],
+      [
+       "is",
+       1446,
+       2176,
+       23,
+       29
+      ],
+      [
+       "stimulated",
+       1495,
+       2175,
+       179,
+       31
+      ],
+      [
+       "at",
+       1700,
+       2183,
+       30,
+       23
+      ],
+      [
+       "the",
+       1755,
+       2175,
+       54,
+       31
+      ],
+      [
+       "right",
+       1835,
+       2175,
+       83,
+       41
+      ]
+     ],
+     "text": "functions, works successfully only when it is stimulated at the right",
+     "x0": 608,
+     "x1": 1918,
+     "y0": 2174,
+     "y1": 2216,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "time",
+       609,
+       2236,
+       77,
+       29
+      ],
+      [
+       "—",
+       707,
+       2249,
+       39,
+       2
+      ],
+      [
+       "a",
+       755,
+       2230,
+       17,
+       50
+      ],
+      [
+       "specific",
+       804,
+       2234,
+       127,
+       40
+      ],
+      [
+       "and",
+       953,
+       2235,
+       62,
+       30
+      ],
+      [
+       "limited",
+       1036,
+       2234,
+       124,
+       31
+      ],
+      [
+       "time",
+       1182,
+       2236,
+       77,
+       29
+      ],
+      [
+       "period",
+       1282,
+       2234,
+       113,
+       41
+      ],
+      [
+       "for",
+       1418,
+       2234,
+       49,
+       31
+      ],
+      [
+       "language",
+       1488,
+       2234,
+       153,
+       41
+      ],
+      [
+       "acquisition",
+       1664,
+       2236,
+       188,
+       40
+      ],
+      [
+       "—",
+       1876,
+       2250,
+       40,
+       3
+      ]
+     ],
+     "text": "time — a specific and limited time period for language acquisition —",
+     "x0": 609,
+     "x1": 1916,
+     "y0": 2230,
+     "y1": 2280,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       608,
+       2294,
+       110,
+       31
+      ],
+      [
+       "is",
+       736,
+       2295,
+       23,
+       29
+      ],
+      [
+       "referred",
+       778,
+       2293,
+       136,
+       32
+      ],
+      [
+       "to",
+       933,
+       2302,
+       33,
+       23
+      ],
+      [
+       "as",
+       985,
+       2305,
+       29,
+       20
+      ],
+      [
+       "the",
+       1033,
+       2294,
+       53,
+       31
+      ],
+      [
+       "Critical",
+       1105,
+       2294,
+       146,
+       31
+      ],
+      [
+       "Period",
+       1269,
+       2294,
+       131,
+       31
+      ],
+      [
+       "Hypothesis",
+       1418,
+       2294,
+       220,
+       41
+      ],
+      [
+       "(CPH).",
+       1658,
+       2296,
+       152,
+       38
+      ]
+     ],
+     "text": "which is referred to as the Critical Period Hypothesis (CPH).",
+     "x0": 608,
+     "x1": 1810,
+     "y0": 2293,
+     "y1": 2335,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 701,
+   "x1": 1918,
+   "y0": 1756,
+   "y1": 2335,
+   "kind": "body",
+   "cells": [
+    [
+     701
+    ],
+    [
+     608
+    ],
+    [
+     609
+    ],
+    [
+     608
+    ],
+    [
+     609
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     609
+    ],
+    [
+     608
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Closely related to the external language environment, age is another factor that is worth mentioning in first language acquisition. Observed is that children’s ability to develop normal behaviors and knowledge in environments does not continue indefinitely and that children who have never learned language ( for various reasons) cannot return to normal if these deprivations go on for too long. Eric Lenneberg, a biologist, argued that the LAD, like other biological functions, works successfully only when it is stimulated at the right time — a specific and limited time period for language acquisition — which is referred to as the Critical Period Hypothesis (CPH).",
+   "size": 14.03,
+   "text": "Closely related to the external language environment, age is another factor that is worth mentioning in first language acquisition. Observed is that children’s ability to develop normal behaviors and knowledge in environments does not continue indefinitely and that children who have never learned language ( for various reasons) cannot return to normal if these deprivations go on for too long. Eric Lenneberg, a biologist, argued that the LAD, like other biological functions, works successfully only when it is stimulated at the right time — a specific and limited time period for language acquisition — which is referred to as the Critical Period Hypothesis (CPH).",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "There",
+       701,
+       2354,
+       106,
+       31
+      ],
+      [
+       "are",
+       825,
+       2365,
+       50,
+       20
+      ],
+      [
+       "two",
+       892,
+       2362,
+       67,
+       23
+      ],
+      [
+       "versions",
+       976,
+       2355,
+       139,
+       30
+      ],
+      [
+       "of",
+       1132,
+       2354,
+       40,
+       31
+      ],
+      [
+       "the",
+       1182,
+       2354,
+       53,
+       31
+      ],
+      [
+       "CPH.",
+       1252,
+       2355,
+       102,
+       30
+      ],
+      [
+       "While",
+       1382,
+       2354,
+       108,
+       31
+      ],
+      [
+       "the",
+       1507,
+       2354,
+       53,
+       31
+      ],
+      [
+       "strong",
+       1577,
+       2363,
+       109,
+       33
+      ],
+      [
+       "one",
+       1701,
+       2366,
+       63,
+       19
+      ],
+      [
+       "suggests",
+       1781,
+       2364,
+       137,
+       32
+      ]
+     ],
+     "text": "There are two versions of the CPH. While the strong one suggests",
+     "x0": 701,
+     "x1": 1918,
+     "y0": 2354,
+     "y1": 2396,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       610,
+       2414,
+       65,
+       31
+      ],
+      [
+       "children",
+       697,
+       2414,
+       143,
+       31
+      ],
+      [
+       "must",
+       862,
+       2422,
+       83,
+       23
+      ],
+      [
+       "acquire",
+       967,
+       2416,
+       126,
+       39
+      ],
+      [
+       "their",
+       1115,
+       2414,
+       82,
+       31
+      ],
+      [
+       "first",
+       1218,
+       2414,
+       64,
+       31
+      ],
+      [
+       "language",
+       1302,
+       2415,
+       153,
+       40
+      ],
+      [
+       "by",
+       1476,
+       2414,
+       44,
+       41
+      ],
+      [
+       "puberty",
+       1541,
+       2415,
+       136,
+       40
+      ],
+      [
+       "or",
+       1699,
+       2426,
+       37,
+       19
+      ],
+      [
+       "they",
+       1757,
+       2415,
+       75,
+       40
+      ],
+      [
+       "will",
+       1853,
+       2415,
+       65,
+       31
+      ]
+     ],
+     "text": "that children must acquire their first language by puberty or they will",
+     "x0": 610,
+     "x1": 1918,
+     "y0": 2414,
+     "y1": 2455,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "never",
+       610,
+       2485,
+       98,
+       19
+      ],
+      [
+       "be",
+       724,
+       2474,
+       41,
+       30
+      ],
+      [
+       "able",
+       784,
+       2473,
+       68,
+       31
+      ],
+      [
+       "to",
+       874,
+       2482,
+       33,
+       22
+      ],
+      [
+       "learn",
+       928,
+       2473,
+       85,
+       31
+      ],
+      [
+       "from",
+       1034,
+       2473,
+       85,
+       31
+      ],
+      [
+       "subsequent",
+       1139,
+       2474,
+       193,
+       40
+      ],
+      [
+       "exposure,",
+       1353,
+       2485,
+       173,
+       30
+      ],
+      [
+       "the",
+       1554,
+       2474,
+       53,
+       31
+      ],
+      [
+       "weak",
+       1628,
+       2475,
+       92,
+       30
+      ],
+      [
+       "holds",
+       1741,
+       2475,
+       91,
+       30
+      ],
+      [
+       "that",
+       1853,
+       2475,
+       65,
+       30
+      ]
+     ],
+     "text": "never be able to learn from subsequent exposure, the weak holds that",
+     "x0": 610,
+     "x1": 1918,
+     "y0": 2473,
+     "y1": 2515,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       609,
+       2533,
+       153,
+       41
+      ],
+      [
+       "learning",
+       779,
+       2533,
+       142,
+       41
+      ],
+      [
+       "will",
+       942,
+       2533,
+       65,
+       31
+      ],
+      [
+       "be",
+       1028,
+       2533,
+       40,
+       31
+      ],
+      [
+       "more",
+       1091,
+       2544,
+       91,
+       20
+      ],
+      [
+       "difficult",
+       1204,
+       2533,
+       134,
+       31
+      ],
+      [
+       "and",
+       1360,
+       2534,
+       62,
+       30
+      ],
+      [
+       "incomplete",
+       1444,
+       2534,
+       196,
+       40
+      ],
+      [
+       "after",
+       1662,
+       2534,
+       77,
+       31
+      ],
+      [
+       "puberty.",
+       1760,
+       2534,
+       145,
+       41
+      ]
+     ],
+     "text": "language learning will be more difficult and incomplete after puberty.",
+     "x0": 609,
+     "x1": 1905,
+     "y0": 2533,
+     "y1": 2575,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "These",
+       610,
+       2593,
+       104,
+       31
+      ],
+      [
+       "two",
+       737,
+       2601,
+       67,
+       23
+      ],
+      [
+       "views",
+       829,
+       2594,
+       99,
+       30
+      ],
+      [
+       "can",
+       954,
+       2604,
+       58,
+       20
+      ],
+      [
+       "find",
+       1038,
+       2593,
+       68,
+       31
+      ],
+      [
+       "some",
+       1131,
+       2605,
+       90,
+       19
+      ],
+      [
+       "support",
+       1248,
+       2602,
+       131,
+       32
+      ],
+      [
+       "respectively",
+       1405,
+       2594,
+       205,
+       41
+      ],
+      [
+       "in",
+       1636,
+       2595,
+       33,
+       30
+      ],
+      [
+       "Victor’s",
+       1694,
+       2595,
+       136,
+       30
+      ],
+      [
+       "and",
+       1857,
+       2595,
+       62,
+       30
+      ]
+     ],
+     "text": "These two views can find some support respectively in Victor’s and",
+     "x0": 610,
+     "x1": 1919,
+     "y0": 2593,
+     "y1": 2635,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Genie’s",
+       611,
+       2654,
+       129,
+       30
+      ],
+      [
+       "cases.",
+       759,
+       2665,
+       91,
+       19
+      ]
+     ],
+     "text": "Genie’s cases.",
+     "x0": 611,
+     "x1": 850,
+     "y0": 2654,
+     "y1": 2684,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 701,
+   "x1": 1919,
+   "y0": 2354,
+   "y1": 2684,
+   "kind": "body",
+   "cells": [
+    [
+     701
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     609
+    ],
+    [
+     610
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "There are two versions of the CPH. While the strong one suggests that children must acquire their first language by puberty or they will never be able to learn from subsequent exposure, the weak holds that language learning will be more difficult and incomplete after puberty. These two views can find some support respectively in Victor’s and Genie’s cases.",
+   "size": 11.87,
+   "text": "There are two versions of the CPH. While the strong one suggests that children must acquire their first language by puberty or they will never be able to learn from subsequent exposure, the weak holds that language learning will be more difficult and incomplete after puberty. These two views can find some support respectively in Victor’s and Genie’s cases.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Victor",
+       702,
+       2715,
+       113,
+       29
+      ],
+      [
+       "had",
+       833,
+       2714,
+       61,
+       30
+      ],
+      [
+       "been",
+       910,
+       2714,
+       83,
+       30
+      ],
+      [
+       "deprived",
+       1010,
+       2714,
+       153,
+       40
+      ],
+      [
+       "of",
+       1179,
+       2714,
+       40,
+       31
+      ],
+      [
+       "language",
+       1228,
+       2714,
+       152,
+       41
+      ],
+      [
+       "contact",
+       1398,
+       2723,
+       126,
+       22
+      ],
+      [
+       "for",
+       1540,
+       2714,
+       49,
+       31
+      ],
+      [
+       "12",
+       1606,
+       2716,
+       38,
+       29
+      ],
+      [
+       "years",
+       1662,
+       2726,
+       86,
+       29
+      ],
+      [
+       "when",
+       1764,
+       2715,
+       98,
+       31
+      ],
+      [
+       "he",
+       1878,
+       2715,
+       40,
+       31
+      ]
+     ],
+     "text": "Victor had been deprived of language contact for 12 years when he",
+     "x0": 702,
+     "x1": 1918,
+     "y0": 2714,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 702,
+   "x1": 1918,
+   "y0": 2714,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     702
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Victor had been deprived of language contact for 12 years when he",
+   "size": 12.8,
+   "text": "Victor had been deprived of language contact for 12 years when he",
+   "nlines": 1
+  }
+ ]
+}

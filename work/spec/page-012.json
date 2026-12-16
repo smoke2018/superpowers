@@ -1,0 +1,3649 @@
+{
+ "page": 12,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1866,
+ "body_size": 12.74,
+ "leading": 60.0,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 220,
+   "x1": 910,
+   "y0": 2890,
+   "y1": 2924
+  },
+  {
+   "text": "116",
+   "x0": 95,
+   "x1": 160,
+   "y0": 2893,
+   "y1": 2920
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "his/her",
+       550,
+       260,
+       129,
+       31
+      ],
+      [
+       "gender",
+       697,
+       260,
+       119,
+       41
+      ],
+      [
+       "and",
+       832,
+       259,
+       62,
+       32
+      ],
+      [
+       "age",
+       909,
+       271,
+       56,
+       30
+      ],
+      [
+       "jointly",
+       976,
+       259,
+       118,
+       41
+      ],
+      [
+       "determine",
+       1110,
+       259,
+       177,
+       31
+      ],
+      [
+       "the",
+       1304,
+       259,
+       53,
+       31
+      ],
+      [
+       "way",
+       1373,
+       270,
+       71,
+       30
+      ],
+      [
+       "he/she",
+       1460,
+       259,
+       121,
+       32
+      ],
+      [
+       "talks.",
+       1599,
+       259,
+       85,
+       31
+      ],
+      [
+       "And",
+       1712,
+       259,
+       76,
+       31
+      ],
+      [
+       "the",
+       1803,
+       259,
+       53,
+       31
+      ]
+     ],
+     "text": "his/her gender and age jointly determine the way he/she talks. And the",
+     "x0": 550,
+     "x1": 1856,
+     "y0": 259,
+     "y1": 301,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       549,
+       321,
+       152,
+       40
+      ],
+      [
+       "he/she",
+       720,
+       320,
+       120,
+       32
+      ],
+      [
+       "uses,",
+       859,
+       331,
+       85,
+       27
+      ],
+      [
+       "which",
+       968,
+       320,
+       110,
+       31
+      ],
+      [
+       "bears",
+       1097,
+       320,
+       87,
+       31
+      ],
+      [
+       "distinctive",
+       1204,
+       320,
+       177,
+       31
+      ],
+      [
+       "features",
+       1402,
+       319,
+       131,
+       32
+      ],
+      [
+       "of",
+       1554,
+       319,
+       40,
+       32
+      ],
+      [
+       "his/her",
+       1608,
+       320,
+       128,
+       30
+      ],
+      [
+       "own,",
+       1757,
+       331,
+       94,
+       26
+      ]
+     ],
+     "text": "language he/she uses, which bears distinctive features of his/her own,",
+     "x0": 549,
+     "x1": 1851,
+     "y0": 319,
+     "y1": 361,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       550,
+       382,
+       23,
+       29
+      ],
+      [
+       "his/her",
+       600,
+       380,
+       128,
+       32
+      ],
+      [
+       "idiolect.",
+       752,
+       381,
+       141,
+       30
+      ],
+      [
+       "In",
+       932,
+       382,
+       36,
+       29
+      ],
+      [
+       "a",
+       994,
+       392,
+       16,
+       19
+      ],
+      [
+       "narrower",
+       1037,
+       392,
+       161,
+       19
+      ],
+      [
+       "sense,",
+       1223,
+       392,
+       105,
+       26
+      ],
+      [
+       "what",
+       1360,
+       380,
+       85,
+       31
+      ],
+      [
+       "makes",
+       1471,
+       380,
+       107,
+       31
+      ],
+      [
+       "up",
+       1605,
+       391,
+       43,
+       30
+      ],
+      [
+       "a",
+       1675,
+       392,
+       15,
+       19
+      ],
+      [
+       "person’s",
+       1717,
+       380,
+       140,
+       41
+      ]
+     ],
+     "text": "is his/her idiolect. In a narrower sense, what makes up a person’s",
+     "x0": 550,
+     "x1": 1857,
+     "y0": 380,
+     "y1": 421,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "idiolect",
+       550,
+       440,
+       130,
+       31
+      ],
+      [
+       "also",
+       701,
+       440,
+       62,
+       31
+      ],
+      [
+       "includes",
+       789,
+       440,
+       142,
+       31
+      ],
+      [
+       "such",
+       956,
+       440,
+       78,
+       31
+      ],
+      [
+       "factors",
+       1060,
+       440,
+       112,
+       31
+      ],
+      [
+       "as",
+       1198,
+       451,
+       29,
+       20
+      ],
+      [
+       "voice",
+       1252,
+       441,
+       94,
+       30
+      ],
+      [
+       "quality,",
+       1374,
+       440,
+       133,
+       40
+      ],
+      [
+       "pitch",
+       1539,
+       440,
+       89,
+       40
+      ],
+      [
+       "and",
+       1654,
+       440,
+       62,
+       31
+      ],
+      [
+       "speech",
+       1741,
+       440,
+       117,
+       40
+      ]
+     ],
+     "text": "idiolect also includes such factors as voice quality, pitch and speech",
+     "x0": 550,
+     "x1": 1858,
+     "y0": 440,
+     "y1": 480,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "tempo",
+       551,
+       508,
+       111,
+       33
+      ],
+      [
+       "and",
+       679,
+       500,
+       62,
+       31
+      ],
+      [
+       "rhythm.",
+       755,
+       500,
+       140,
+       40
+      ],
+      [
+       "While",
+       922,
+       500,
+       109,
+       31
+      ],
+      [
+       "the",
+       1047,
+       499,
+       53,
+       31
+      ],
+      [
+       "language",
+       1115,
+       499,
+       152,
+       41
+      ],
+      [
+       "system",
+       1283,
+       507,
+       115,
+       33
+      ],
+      [
+       "provides",
+       1412,
+       499,
+       148,
+       41
+      ],
+      [
+       "all",
+       1576,
+       499,
+       37,
+       31
+      ],
+      [
+       "its",
+       1628,
+       501,
+       36,
+       29
+      ],
+      [
+       "users",
+       1680,
+       511,
+       82,
+       19
+      ],
+      [
+       "with",
+       1777,
+       499,
+       80,
+       31
+      ]
+     ],
+     "text": "tempo and rhythm. While the language system provides all its users with",
+     "x0": 551,
+     "x1": 1857,
+     "y0": 499,
+     "y1": 541,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       551,
+       560,
+       53,
+       31
+      ],
+      [
+       "same",
+       636,
+       571,
+       84,
+       20
+      ],
+      [
+       "set",
+       756,
+       568,
+       44,
+       23
+      ],
+      [
+       "of",
+       837,
+       560,
+       40,
+       30
+      ],
+      [
+       "potentials,",
+       906,
+       560,
+       183,
+       40
+      ],
+      [
+       "the",
+       1132,
+       559,
+       53,
+       31
+      ],
+      [
+       "realization",
+       1222,
+       560,
+       179,
+       30
+      ],
+      [
+       "of",
+       1438,
+       559,
+       41,
+       31
+      ],
+      [
+       "these",
+       1508,
+       559,
+       87,
+       31
+      ],
+      [
+       "potentials",
+       1632,
+       560,
+       166,
+       40
+      ],
+      [
+       "is",
+       1834,
+       561,
+       23,
+       29
+      ]
+     ],
+     "text": "the same set of potentials, the realization of these potentials is",
+     "x0": 551,
+     "x1": 1857,
+     "y0": 559,
+     "y1": 600,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "individualized",
+       551,
+       619,
+       245,
+       32
+      ],
+      [
+       "by",
+       813,
+       620,
+       43,
+       40
+      ],
+      [
+       "a",
+       873,
+       631,
+       17,
+       19
+      ],
+      [
+       "number",
+       907,
+       619,
+       138,
+       31
+      ],
+      [
+       "of",
+       1063,
+       619,
+       41,
+       31
+      ],
+      [
+       "social",
+       1114,
+       619,
+       94,
+       31
+      ],
+      [
+       "factors,",
+       1225,
+       619,
+       130,
+       38
+      ],
+      [
+       "resulting",
+       1379,
+       619,
+       150,
+       41
+      ],
+      [
+       "in",
+       1546,
+       620,
+       33,
+       30
+      ],
+      [
+       "idiolects.",
+       1597,
+       619,
+       153,
+       31
+      ],
+      [
+       "This",
+       1781,
+       619,
+       77,
+       31
+      ]
+     ],
+     "text": "individualized by a number of social factors, resulting in idiolects. This",
+     "x0": 551,
+     "x1": 1858,
+     "y0": 619,
+     "y1": 660,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "makes",
+       551,
+       680,
+       106,
+       31
+      ],
+      [
+       "it",
+       680,
+       682,
+       22,
+       29
+      ],
+      [
+       "possible",
+       729,
+       680,
+       134,
+       41
+      ],
+      [
+       "for",
+       891,
+       680,
+       50,
+       31
+      ],
+      [
+       "us",
+       967,
+       691,
+       35,
+       20
+      ],
+      [
+       "to",
+       1031,
+       688,
+       33,
+       23
+      ],
+      [
+       "recognize",
+       1092,
+       681,
+       168,
+       39
+      ],
+      [
+       "a",
+       1288,
+       691,
+       16,
+       19
+      ],
+      [
+       "speaker",
+       1331,
+       679,
+       129,
+       42
+      ],
+      [
+       "by",
+       1486,
+       679,
+       43,
+       41
+      ],
+      [
+       "the",
+       1557,
+       679,
+       53,
+       32
+      ],
+      [
+       "way",
+       1638,
+       691,
+       71,
+       29
+      ],
+      [
+       "he/she",
+       1736,
+       680,
+       121,
+       31
+      ]
+     ],
+     "text": "makes it possible for us to recognize a speaker by the way he/she",
+     "x0": 551,
+     "x1": 1857,
+     "y0": 679,
+     "y1": 721,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speaks.",
+       551,
+       740,
+       117,
+       41
+      ]
+     ],
+     "text": "speaks.",
+     "x0": 551,
+     "x1": 668,
+     "y0": 740,
+     "y1": 781,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 550,
+   "x1": 1858,
+   "y0": 259,
+   "y1": 781,
+   "kind": "body",
+   "cells": [
+    [
+     550
+    ],
+    [
+     549
+    ],
+    [
+     550
+    ],
+    [
+     550
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "his/her gender and age jointly determine the way he/she talks. And the language he/she uses, which bears distinctive features of his/her own, is his/her idiolect. In a narrower sense, what makes up a person’s idiolect also includes such factors as voice quality, pitch and speech tempo and rhythm. While the language system provides all its users with the same set of potentials, the realization of these potentials is individualized by a number of social factors, resulting in idiolects. This makes it possible for us to recognize a speaker by the way he/she speaks.",
+   "size": 12.74,
+   "text": "his/her gender and age jointly determine the way he/she talks. And the language he/she uses, which bears distinctive features of his/her own, is his/her idiolect. In a narrower sense, what makes up a person’s idiolect also includes such factors as voice quality, pitch and speech tempo and rhythm. While the language system provides all its users with the same set of potentials, the realization of these potentials is individualized by a number of social factors, resulting in idiolects. This makes it possible for us to recognize a speaker by the way he/she speaks.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.2.1.6",
+       360,
+       861,
+       149,
+       29
+      ]
+     ],
+     "text": "8.2.1.6",
+     "x0": 360,
+     "x1": 509,
+     "y0": 861,
+     "y1": 890,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Ethnic",
+       552,
+       860,
+       122,
+       30
+      ],
+      [
+       "dialect",
+       692,
+       860,
+       123,
+       30
+      ]
+     ],
+     "text": "Ethnic dialect",
+     "x0": 552,
+     "x1": 815,
+     "y0": 860,
+     "y1": 890,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 360,
+   "x1": 815,
+   "y0": 861,
+   "y1": 890,
+   "kind": "heading",
+   "num_x0": 360,
+   "title_x0": 552,
+   "merged_num": true,
+   "cells": [
+    [
+     360
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "heading",
+   "num": "8.2.1.6",
+   "title": "Ethnic dialect",
+   "size": 12.62,
+   "text": "8.2.1.6 Ethnic dialect",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "An",
+       552,
+       943,
+       52,
+       29
+      ],
+      [
+       "ethnic",
+       623,
+       942,
+       106,
+       31
+      ],
+      [
+       "dialect",
+       747,
+       942,
+       112,
+       31
+      ],
+      [
+       "is",
+       874,
+       943,
+       23,
+       30
+      ],
+      [
+       "a",
+       914,
+       953,
+       16,
+       20
+      ],
+      [
+       "social",
+       946,
+       942,
+       94,
+       31
+      ],
+      [
+       "dialect",
+       1057,
+       941,
+       111,
+       32
+      ],
+      [
+       "of",
+       1185,
+       941,
+       41,
+       32
+      ],
+      [
+       "a",
+       1235,
+       953,
+       15,
+       20
+      ],
+      [
+       "language",
+       1266,
+       942,
+       153,
+       40
+      ],
+      [
+       "that",
+       1436,
+       942,
+       65,
+       31
+      ],
+      [
+       "cuts",
+       1518,
+       951,
+       66,
+       22
+      ],
+      [
+       "across",
+       1601,
+       954,
+       100,
+       19
+      ],
+      [
+       "regional",
+       1718,
+       943,
+       140,
+       40
+      ]
+     ],
+     "text": "An ethnic dialect is a social dialect of a language that cuts across regional",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 941,
+     "y1": 983,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "differences;",
+       552,
+       1002,
+       202,
+       38
+      ],
+      [
+       "it",
+       778,
+       1003,
+       23,
+       29
+      ],
+      [
+       "is",
+       818,
+       1003,
+       24,
+       29
+      ],
+      [
+       "mainly",
+       862,
+       1002,
+       117,
+       40
+      ],
+      [
+       "spoken",
+       999,
+       1001,
+       123,
+       41
+      ],
+      [
+       "by",
+       1141,
+       1002,
+       43,
+       40
+      ],
+      [
+       "a",
+       1189,
+       997,
+       18,
+       50
+      ],
+      [
+       "less",
+       1240,
+       1002,
+       56,
+       30
+      ],
+      [
+       "privileged",
+       1316,
+       1002,
+       174,
+       40
+      ],
+      [
+       "population",
+       1510,
+       1002,
+       189,
+       41
+      ],
+      [
+       "that",
+       1720,
+       1002,
+       66,
+       31
+      ],
+      [
+       "has",
+       1806,
+       1003,
+       52,
+       30
+      ]
+     ],
+     "text": "differences; it is mainly spoken by a less privileged population that has",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 997,
+     "y1": 1047,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "experienced",
+       552,
+       1062,
+       212,
+       40
+      ],
+      [
+       "some",
+       781,
+       1073,
+       89,
+       19
+      ],
+      [
+       "form",
+       887,
+       1061,
+       85,
+       31
+      ],
+      [
+       "of",
+       988,
+       1061,
+       40,
+       31
+      ],
+      [
+       "social",
+       1038,
+       1061,
+       93,
+       31
+      ],
+      [
+       "isolation",
+       1148,
+       1061,
+       145,
+       32
+      ],
+      [
+       "such",
+       1309,
+       1062,
+       77,
+       30
+      ],
+      [
+       "as",
+       1403,
+       1073,
+       29,
+       19
+      ],
+      [
+       "racial",
+       1449,
+       1062,
+       90,
+       31
+      ],
+      [
+       "discrimination",
+       1555,
+       1062,
+       251,
+       31
+      ],
+      [
+       "or",
+       1822,
+       1074,
+       37,
+       19
+      ]
+     ],
+     "text": "experienced some form of social isolation such as racial discrimination or",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 1061,
+     "y1": 1102,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "segregation.",
+       552,
+       1123,
+       206,
+       39
+      ],
+      [
+       "An",
+       793,
+       1123,
+       52,
+       29
+      ],
+      [
+       "ethnic",
+       873,
+       1121,
+       107,
+       31
+      ],
+      [
+       "dialect",
+       1007,
+       1121,
+       112,
+       31
+      ],
+      [
+       "of",
+       1147,
+       1121,
+       40,
+       31
+      ],
+      [
+       "English",
+       1206,
+       1121,
+       129,
+       41
+      ],
+      [
+       "that",
+       1362,
+       1121,
+       65,
+       31
+      ],
+      [
+       "has",
+       1455,
+       1122,
+       51,
+       30
+      ],
+      [
+       "received",
+       1534,
+       1122,
+       147,
+       31
+      ],
+      [
+       "a",
+       1709,
+       1133,
+       15,
+       20
+      ],
+      [
+       "lot",
+       1752,
+       1122,
+       45,
+       31
+      ],
+      [
+       "of",
+       1825,
+       1122,
+       40,
+       31
+      ]
+     ],
+     "text": "segregation. An ethnic dialect of English that has received a lot of",
+     "x0": 552,
+     "x1": 1865,
+     "y0": 1121,
+     "y1": 1162,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "attention",
+       552,
+       1183,
+       155,
+       30
+      ],
+      [
+       "in",
+       725,
+       1183,
+       33,
+       29
+      ],
+      [
+       "recent",
+       776,
+       1190,
+       108,
+       23
+      ],
+      [
+       "studies",
+       903,
+       1182,
+       115,
+       31
+      ],
+      [
+       "of",
+       1039,
+       1181,
+       40,
+       32
+      ],
+      [
+       "sociolinguistics",
+       1093,
+       1181,
+       260,
+       41
+      ],
+      [
+       "is",
+       1374,
+       1183,
+       22,
+       30
+      ],
+      [
+       "Black",
+       1416,
+       1181,
+       98,
+       32
+      ],
+      [
+       "English,",
+       1533,
+       1182,
+       146,
+       41
+      ],
+      [
+       "the",
+       1706,
+       1182,
+       53,
+       32
+      ],
+      [
+       "kind",
+       1780,
+       1182,
+       79,
+       32
+      ]
+     ],
+     "text": "attention in recent studies of sociolinguistics is Black English, the kind",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 1181,
+     "y1": 1223,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       552,
+       1241,
+       40,
+       31
+      ],
+      [
+       "English",
+       616,
+       1241,
+       128,
+       41
+      ],
+      [
+       "spoken",
+       779,
+       1242,
+       123,
+       41
+      ],
+      [
+       "mostly",
+       937,
+       1242,
+       116,
+       40
+      ],
+      [
+       "by",
+       1088,
+       1242,
+       42,
+       40
+      ],
+      [
+       "a",
+       1166,
+       1253,
+       15,
+       20
+      ],
+      [
+       "large",
+       1216,
+       1242,
+       83,
+       41
+      ],
+      [
+       "section",
+       1335,
+       1244,
+       121,
+       29
+      ],
+      [
+       "of",
+       1492,
+       1242,
+       40,
+       31
+      ],
+      [
+       "non-middle-class",
+       1561,
+       1243,
+       297,
+       31
+      ]
+     ],
+     "text": "of English spoken mostly by a large section of non-middle-class",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 1241,
+     "y1": 1283,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "American",
+       552,
+       1303,
+       169,
+       30
+      ],
+      [
+       "Blacks.",
+       744,
+       1302,
+       120,
+       31
+      ],
+      [
+       "Black",
+       901,
+       1302,
+       97,
+       30
+      ],
+      [
+       "English",
+       1024,
+       1302,
+       127,
+       41
+      ],
+      [
+       "often",
+       1176,
+       1302,
+       89,
+       31
+      ],
+      [
+       "impresses",
+       1290,
+       1303,
+       162,
+       40
+      ],
+      [
+       "people",
+       1477,
+       1302,
+       116,
+       41
+      ],
+      [
+       "as",
+       1619,
+       1314,
+       29,
+       19
+      ],
+      [
+       "“bad”",
+       1675,
+       1300,
+       115,
+       34
+      ],
+      [
+       "or",
+       1822,
+       1315,
+       37,
+       19
+      ]
+     ],
+     "text": "American Blacks. Black English often impresses people as “bad” or",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 1300,
+     "y1": 1343,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“poor”",
+       554,
+       1359,
+       128,
+       43
+      ],
+      [
+       "or",
+       707,
+       1373,
+       37,
+       20
+      ],
+      [
+       "“uneducated”",
+       760,
+       1359,
+       248,
+       34
+      ],
+      [
+       "speech.",
+       1029,
+       1362,
+       126,
+       41
+      ],
+      [
+       "Such",
+       1184,
+       1362,
+       85,
+       31
+      ],
+      [
+       "an",
+       1284,
+       1374,
+       39,
+       19
+      ],
+      [
+       "evaluation",
+       1339,
+       1362,
+       178,
+       31
+      ],
+      [
+       "is",
+       1532,
+       1364,
+       23,
+       29
+      ],
+      [
+       "to",
+       1572,
+       1371,
+       33,
+       23
+      ],
+      [
+       "a",
+       1621,
+       1374,
+       16,
+       20
+      ],
+      [
+       "large",
+       1651,
+       1363,
+       83,
+       41
+      ],
+      [
+       "extent",
+       1750,
+       1372,
+       109,
+       22
+      ]
+     ],
+     "text": "“poor” or “uneducated” speech. Such an evaluation is to a large extent",
+     "x0": 554,
+     "x1": 1859,
+     "y0": 1359,
+     "y1": 1404,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "socially",
+       552,
+       1422,
+       125,
+       40
+      ],
+      [
+       "prejudiced.",
+       702,
+       1422,
+       194,
+       41
+      ],
+      [
+       "As",
+       937,
+       1423,
+       43,
+       30
+      ],
+      [
+       "far",
+       1010,
+       1422,
+       43,
+       31
+      ],
+      [
+       "as",
+       1082,
+       1433,
+       29,
+       20
+      ],
+      [
+       "we",
+       1140,
+       1433,
+       50,
+       20
+      ],
+      [
+       "understand,",
+       1220,
+       1422,
+       208,
+       39
+      ],
+      [
+       "Black",
+       1463,
+       1422,
+       97,
+       31
+      ],
+      [
+       "English",
+       1589,
+       1423,
+       128,
+       41
+      ],
+      [
+       "is",
+       1746,
+       1424,
+       24,
+       30
+      ],
+      [
+       "just",
+       1793,
+       1425,
+       66,
+       39
+      ]
+     ],
+     "text": "socially prejudiced. As far as we understand, Black English is just",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 1422,
+     "y1": 1464,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "another",
+       552,
+       1482,
+       134,
+       32
+      ],
+      [
+       "non-standard",
+       707,
+       1482,
+       229,
+       32
+      ],
+      [
+       "variety",
+       960,
+       1484,
+       119,
+       40
+      ],
+      [
+       "of",
+       1104,
+       1482,
+       41,
+       32
+      ],
+      [
+       "English,",
+       1163,
+       1482,
+       145,
+       42
+      ],
+      [
+       "which",
+       1340,
+       1483,
+       108,
+       32
+      ],
+      [
+       "differs",
+       1474,
+       1483,
+       105,
+       31
+      ],
+      [
+       "from",
+       1605,
+       1483,
+       85,
+       32
+      ],
+      [
+       "standard",
+       1715,
+       1484,
+       144,
+       31
+      ]
+     ],
+     "text": "another non-standard variety of English, which differs from standard",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 1482,
+     "y1": 1524,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English",
+       551,
+       1543,
+       129,
+       41
+      ],
+      [
+       "in",
+       697,
+       1545,
+       33,
+       29
+      ],
+      [
+       "ways",
+       747,
+       1555,
+       83,
+       29
+      ],
+      [
+       "similar",
+       847,
+       1544,
+       115,
+       31
+      ],
+      [
+       "to",
+       978,
+       1552,
+       33,
+       22
+      ],
+      [
+       "those",
+       1029,
+       1543,
+       90,
+       31
+      ],
+      [
+       "in",
+       1136,
+       1545,
+       33,
+       29
+      ],
+      [
+       "which",
+       1186,
+       1544,
+       108,
+       31
+      ],
+      [
+       "other",
+       1312,
+       1544,
+       93,
+       31
+      ],
+      [
+       "non-standard",
+       1421,
+       1545,
+       229,
+       30
+      ],
+      [
+       "varieties",
+       1666,
+       1546,
+       141,
+       30
+      ],
+      [
+       "of",
+       1825,
+       1545,
+       41,
+       31
+      ]
+     ],
+     "text": "English in ways similar to those in which other non-standard varieties of",
+     "x0": 551,
+     "x1": 1866,
+     "y0": 1543,
+     "y1": 1584,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English",
+       552,
+       1603,
+       128,
+       41
+      ],
+      [
+       "differ",
+       699,
+       1603,
+       92,
+       31
+      ],
+      [
+       "from",
+       808,
+       1603,
+       84,
+       31
+      ],
+      [
+       "the",
+       909,
+       1603,
+       53,
+       31
+      ],
+      [
+       "standard",
+       979,
+       1604,
+       144,
+       30
+      ],
+      [
+       "variety.",
+       1138,
+       1605,
+       129,
+       39
+      ],
+      [
+       "Like",
+       1296,
+       1604,
+       76,
+       31
+      ],
+      [
+       "other",
+       1390,
+       1604,
+       93,
+       31
+      ],
+      [
+       "varieties",
+       1498,
+       1605,
+       142,
+       30
+      ],
+      [
+       "of",
+       1657,
+       1604,
+       41,
+       31
+      ],
+      [
+       "English,",
+       1707,
+       1605,
+       145,
+       40
+      ]
+     ],
+     "text": "English differ from the standard variety. Like other varieties of English,",
+     "x0": 552,
+     "x1": 1852,
+     "y0": 1603,
+     "y1": 1645,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Black",
+       552,
+       1663,
+       97,
+       31
+      ],
+      [
+       "English",
+       665,
+       1663,
+       129,
+       41
+      ],
+      [
+       "has",
+       813,
+       1663,
+       51,
+       31
+      ],
+      [
+       "its",
+       883,
+       1664,
+       36,
+       30
+      ],
+      [
+       "own",
+       940,
+       1674,
+       78,
+       20
+      ],
+      [
+       "features",
+       1037,
+       1663,
+       132,
+       31
+      ],
+      [
+       "at",
+       1188,
+       1672,
+       30,
+       22
+      ],
+      [
+       "the",
+       1237,
+       1663,
+       53,
+       31
+      ],
+      [
+       "phonological,",
+       1310,
+       1664,
+       245,
+       40
+      ],
+      [
+       "morphological,",
+       1581,
+       1664,
+       272,
+       41
+      ]
+     ],
+     "text": "Black English has its own features at the phonological, morphological,",
+     "x0": 552,
+     "x1": 1853,
+     "y0": 1663,
+     "y1": 1705,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "syntactic,",
+       552,
+       1724,
+       166,
+       39
+      ],
+      [
+       "and",
+       742,
+       1723,
+       62,
+       31
+      ],
+      [
+       "lexical",
+       821,
+       1723,
+       110,
+       31
+      ],
+      [
+       "level.",
+       947,
+       1723,
+       92,
+       31
+      ]
+     ],
+     "text": "syntactic, and lexical level.",
+     "x0": 552,
+     "x1": 1039,
+     "y0": 1723,
+     "y1": 1763,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 552,
+   "x1": 1866,
+   "y0": 941,
+   "y1": 1763,
+   "kind": "body",
+   "cells": [
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     554
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     551
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "An ethnic dialect is a social dialect of a language that cuts across regional differences; it is mainly spoken by a less privileged population that has experienced some form of social isolation such as racial discrimination or segregation. An ethnic dialect of English that has received a lot of attention in recent studies of sociolinguistics is Black English, the kind of English spoken mostly by a large section of non-middle-class American Blacks. Black English often impresses people as “bad” or “poor” or “uneducated” speech. Such an evaluation is to a large extent socially prejudiced. As far as we understand, Black English is just another non-standard variety of English, which differs from standard English in ways similar to those in which other non-standard varieties of English differ from the standard variety. Like other varieties of English, Black English has its own features at the phonological, morphological, syntactic, and lexical level.",
+   "size": 12.74,
+   "text": "An ethnic dialect is a social dialect of a language that cuts across regional differences; it is mainly spoken by a less privileged population that has experienced some form of social isolation such as racial discrimination or segregation. An ethnic dialect of English that has received a lot of attention in recent studies of sociolinguistics is Black English, the kind of English spoken mostly by a large section of non-middle-class American Blacks. Black English often impresses people as “bad” or “poor” or “uneducated” speech. Such an evaluation is to a large extent socially prejudiced. As far as we understand, Black English is just another non-standard variety of English, which differs from standard English in ways similar to those in which other non-standard varieties of English differ from the standard variety. Like other varieties of English, Black English has its own features at the phonological, morphological, syntactic, and lexical level.",
+   "nlines": 14
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "A",
+       643,
+       1784,
+       30,
+       29
+      ],
+      [
+       "prominent",
+       709,
+       1784,
+       186,
+       40
+      ],
+      [
+       "phonological",
+       934,
+       1783,
+       228,
+       41
+      ],
+      [
+       "feature",
+       1202,
+       1783,
+       118,
+       31
+      ],
+      [
+       "of",
+       1361,
+       1783,
+       40,
+       32
+      ],
+      [
+       "Black",
+       1434,
+       1784,
+       97,
+       31
+      ],
+      [
+       "English",
+       1571,
+       1784,
+       129,
+       41
+      ],
+      [
+       "is",
+       1741,
+       1786,
+       22,
+       30
+      ],
+      [
+       "the",
+       1805,
+       1785,
+       53,
+       31
+      ]
+     ],
+     "text": "A prominent phonological feature of Black English is the",
+     "x0": 643,
+     "x1": 1858,
+     "y0": 1783,
+     "y1": 1825,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "simplification",
+       552,
+       1843,
+       234,
+       41
+      ],
+      [
+       "of",
+       805,
+       1843,
+       40,
+       31
+      ],
+      [
+       "consonant",
+       856,
+       1852,
+       178,
+       23
+      ],
+      [
+       "clusters",
+       1052,
+       1843,
+       124,
+       32
+      ],
+      [
+       "at",
+       1195,
+       1852,
+       29,
+       23
+      ],
+      [
+       "the",
+       1242,
+       1844,
+       53,
+       31
+      ],
+      [
+       "end",
+       1315,
+       1844,
+       64,
+       31
+      ],
+      [
+       "of",
+       1398,
+       1844,
+       40,
+       31
+      ],
+      [
+       "a",
+       1451,
+       1856,
+       15,
+       19
+      ],
+      [
+       "word.",
+       1485,
+       1845,
+       103,
+       31
+      ],
+      [
+       "According",
+       1620,
+       1845,
+       185,
+       41
+      ],
+      [
+       "to",
+       1824,
+       1854,
+       34,
+       23
+      ]
+     ],
+     "text": "simplification of consonant clusters at the end of a word. According to",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 1843,
+     "y1": 1886,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "this",
+       553,
+       1903,
+       58,
+       32
+      ],
+      [
+       "consonant",
+       640,
+       1912,
+       176,
+       23
+      ],
+      [
+       "deletion",
+       845,
+       1904,
+       140,
+       31
+      ],
+      [
+       "rule,",
+       1013,
+       1904,
+       84,
+       39
+      ],
+      [
+       "the",
+       1131,
+       1904,
+       53,
+       31
+      ],
+      [
+       "final-position",
+       1212,
+       1904,
+       231,
+       42
+      ],
+      [
+       "consonants",
+       1471,
+       1914,
+       191,
+       23
+      ],
+      [
+       "are",
+       1690,
+       1917,
+       50,
+       20
+      ],
+      [
+       "often",
+       1769,
+       1906,
+       89,
+       31
+      ]
+     ],
+     "text": "this consonant deletion rule, the final-position consonants are often",
+     "x0": 553,
+     "x1": 1858,
+     "y0": 1903,
+     "y1": 1946,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "deleted",
+       553,
+       1964,
+       144,
+       39
+      ],
+      [
+       ";",
+       690,
+       1957,
+       14,
+       53
+      ],
+      [
+       "thus",
+       718,
+       1964,
+       71,
+       32
+      ],
+      [
+       "passed",
+       801,
+       1965,
+       103,
+       41
+      ],
+      [
+       "is",
+       917,
+       1966,
+       23,
+       30
+      ],
+      [
+       "pronounced",
+       955,
+       1965,
+       213,
+       41
+      ],
+      [
+       "[",
+       1188,
+       1961,
+       6,
+       43
+      ],
+      [
+       "pars",
+       1210,
+       1961,
+       100,
+       44
+      ],
+      [
+       "|,",
+       1328,
+       1992,
+       7,
+       12
+      ],
+      [
+       "mend",
+       1358,
+       1966,
+       85,
+       31
+      ],
+      [
+       "[",
+       1463,
+       1961,
+       9,
+       44
+      ],
+      [
+       "men],",
+       1484,
+       1962,
+       127,
+       43
+      ],
+      [
+       "desk",
+       1634,
+       1967,
+       67,
+       31
+      ],
+      [
+       "[",
+       1720,
+       1962,
+       10,
+       44
+      ],
+      [
+       "des],",
+       1743,
+       1963,
+       109,
+       43
+      ]
+     ],
+     "text": "deleted ; thus passed is pronounced [ pars |, mend [ men], desk [ des],",
+     "x0": 553,
+     "x1": 1852,
+     "y0": 1957,
+     "y1": 2010,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       552,
+       2027,
+       62,
+       30
+      ],
+      [
+       "told",
+       633,
+       2027,
+       57,
+       30
+      ],
+      [
+       "[",
+       711,
+       2023,
+       11,
+       42
+      ],
+      [
+       "toul",
+       734,
+       2023,
+       96,
+       43
+      ],
+      [
+       "|.",
+       844,
+       2053,
+       4,
+       4
+      ]
+     ],
+     "text": "and told [ toul |.",
+     "x0": 552,
+     "x1": 848,
+     "y0": 2023,
+     "y1": 2066,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 643,
+   "x1": 1858,
+   "y0": 1783,
+   "y1": 2066,
+   "kind": "body",
+   "cells": [
+    [
+     643
+    ],
+    [
+     552
+    ],
+    [
+     553
+    ],
+    [
+     553
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "A prominent phonological feature of Black English is the simplification of consonant clusters at the end of a word. According to this consonant deletion rule, the final-position consonants are often deleted ; thus passed is pronounced [ pars |, mend [ men], desk [ des], and told [ toul |.",
+   "size": 13.26,
+   "text": "A prominent phonological feature of Black English is the simplification of consonant clusters at the end of a word. According to this consonant deletion rule, the final-position consonants are often deleted ; thus passed is pronounced [ pars |, mend [ men], desk [ des], and told [ toul |.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "A",
+       644,
+       2088,
+       28,
+       29
+      ],
+      [
+       "syntactic",
+       691,
+       2088,
+       149,
+       39
+      ],
+      [
+       "feature",
+       864,
+       2087,
+       117,
+       31
+      ],
+      [
+       "of",
+       1005,
+       2087,
+       40,
+       31
+      ],
+      [
+       "Black",
+       1061,
+       2087,
+       97,
+       31
+      ],
+      [
+       "English",
+       1181,
+       2088,
+       128,
+       40
+      ],
+      [
+       "that",
+       1333,
+       2088,
+       65,
+       31
+      ],
+      [
+       "has",
+       1421,
+       2088,
+       52,
+       31
+      ],
+      [
+       "often",
+       1497,
+       2088,
+       89,
+       31
+      ],
+      [
+       "been",
+       1609,
+       2089,
+       84,
+       31
+      ],
+      [
+       "cited",
+       1717,
+       2090,
+       84,
+       30
+      ],
+      [
+       "to",
+       1824,
+       2098,
+       34,
+       22
+      ]
+     ],
+     "text": "A syntactic feature of Black English that has often been cited to",
+     "x0": 644,
+     "x1": 1858,
+     "y0": 2087,
+     "y1": 2128,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "show",
+       552,
+       2147,
+       92,
+       30
+      ],
+      [
+       "its",
+       664,
+       2148,
+       35,
+       29
+      ],
+      [
+       "illogicality",
+       724,
+       2147,
+       180,
+       40
+      ],
+      [
+       "is",
+       928,
+       2148,
+       23,
+       29
+      ],
+      [
+       "the",
+       976,
+       2147,
+       53,
+       30
+      ],
+      [
+       "deletion",
+       1055,
+       2147,
+       141,
+       31
+      ],
+      [
+       "of",
+       1220,
+       2147,
+       40,
+       31
+      ],
+      [
+       "the",
+       1279,
+       2148,
+       53,
+       30
+      ],
+      [
+       "link",
+       1357,
+       2148,
+       66,
+       30
+      ],
+      [
+       "verb",
+       1448,
+       2148,
+       76,
+       31
+      ],
+      [
+       "“be”.",
+       1552,
+       2146,
+       111,
+       33
+      ],
+      [
+       "In",
+       1702,
+       2151,
+       34,
+       28
+      ],
+      [
+       "Black",
+       1761,
+       2150,
+       98,
+       30
+      ]
+     ],
+     "text": "show its illogicality is the deletion of the link verb “be”. In Black",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 2146,
+     "y1": 2187,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English",
+       552,
+       2206,
+       128,
+       41
+      ],
+      [
+       "we",
+       698,
+       2218,
+       51,
+       19
+      ],
+      [
+       "frequently",
+       769,
+       2206,
+       178,
+       41
+      ],
+      [
+       "come",
+       968,
+       2218,
+       94,
+       20
+      ],
+      [
+       "across",
+       1084,
+       2218,
+       100,
+       20
+      ],
+      [
+       "sentences",
+       1205,
+       2216,
+       162,
+       23
+      ],
+      [
+       "without",
+       1388,
+       2208,
+       139,
+       31
+      ],
+      [
+       "the",
+       1548,
+       2208,
+       53,
+       31
+      ],
+      [
+       "copula",
+       1624,
+       2209,
+       114,
+       40
+      ],
+      [
+       "verb:",
+       1758,
+       2209,
+       94,
+       36
+      ]
+     ],
+     "text": "English we frequently come across sentences without the copula verb:",
+     "x0": 552,
+     "x1": 1852,
+     "y0": 2206,
+     "y1": 2249,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“They",
+       555,
+       2264,
+       118,
+       43
+      ],
+      [
+       "mine”,",
+       692,
+       2264,
+       134,
+       41
+      ],
+      [
+       "“You",
+       857,
+       2265,
+       103,
+       33
+      ],
+      [
+       "crazy”,",
+       984,
+       2265,
+       135,
+       43
+      ],
+      [
+       "“Her",
+       1150,
+       2265,
+       97,
+       34
+      ],
+      [
+       "hands",
+       1268,
+       2268,
+       98,
+       31
+      ],
+      [
+       "cold”,",
+       1390,
+       2266,
+       119,
+       41
+      ],
+      [
+       "and",
+       1538,
+       2269,
+       61,
+       31
+      ],
+      [
+       "“That",
+       1624,
+       2267,
+       111,
+       33
+      ],
+      [
+       "house",
+       1758,
+       2270,
+       100,
+       31
+      ]
+     ],
+     "text": "“They mine”, “You crazy”, “Her hands cold”, and “That house",
+     "x0": 555,
+     "x1": 1858,
+     "y0": 2264,
+     "y1": 2308,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "big”.",
+       552,
+       2324,
+       91,
+       44
+      ],
+      [
+       "In",
+       675,
+       2328,
+       36,
+       30
+      ],
+      [
+       "fact,",
+       735,
+       2327,
+       76,
+       38
+      ],
+      [
+       "copula",
+       842,
+       2327,
+       115,
+       41
+      ],
+      [
+       "verb",
+       979,
+       2327,
+       77,
+       32
+      ],
+      [
+       "deletion",
+       1081,
+       2328,
+       142,
+       31
+      ],
+      [
+       "is",
+       1246,
+       2329,
+       23,
+       30
+      ],
+      [
+       "not",
+       1293,
+       2336,
+       59,
+       24
+      ],
+      [
+       "a",
+       1376,
+       2340,
+       15,
+       20
+      ],
+      [
+       "unique",
+       1416,
+       2330,
+       120,
+       40
+      ],
+      [
+       "feature",
+       1561,
+       2329,
+       118,
+       32
+      ],
+      [
+       "of",
+       1704,
+       2329,
+       40,
+       32
+      ],
+      [
+       "Black",
+       1761,
+       2330,
+       97,
+       31
+      ]
+     ],
+     "text": "big”. In fact, copula verb deletion is not a unique feature of Black",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 2324,
+     "y1": 2370,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English;",
+       552,
+       2387,
+       145,
+       41
+      ],
+      [
+       "it",
+       727,
+       2389,
+       23,
+       30
+      ],
+      [
+       "is",
+       778,
+       2389,
+       24,
+       30
+      ],
+      [
+       "also",
+       831,
+       2388,
+       62,
+       31
+      ],
+      [
+       "found",
+       923,
+       2388,
+       103,
+       31
+      ],
+      [
+       "in",
+       1056,
+       2390,
+       32,
+       29
+      ],
+      [
+       "some",
+       1118,
+       2400,
+       89,
+       20
+      ],
+      [
+       "other",
+       1237,
+       2389,
+       93,
+       31
+      ],
+      [
+       "dialects",
+       1359,
+       2389,
+       125,
+       32
+      ],
+      [
+       "of",
+       1514,
+       2390,
+       40,
+       31
+      ],
+      [
+       "English",
+       1576,
+       2390,
+       128,
+       41
+      ],
+      [
+       "and",
+       1735,
+       2391,
+       61,
+       31
+      ],
+      [
+       "in",
+       1825,
+       2392,
+       34,
+       30
+      ]
+     ],
+     "text": "English; it is also found in some other dialects of English and in",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 2387,
+     "y1": 2431,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "languages",
+       552,
+       2447,
+       166,
+       40
+      ],
+      [
+       "like",
+       736,
+       2448,
+       62,
+       30
+      ],
+      [
+       "Russian",
+       816,
+       2449,
+       136,
+       29
+      ],
+      [
+       "and",
+       971,
+       2448,
+       61,
+       30
+      ],
+      [
+       "Chinese.",
+       1051,
+       2448,
+       150,
+       30
+      ]
+     ],
+     "text": "languages like Russian and Chinese.",
+     "x0": 552,
+     "x1": 1201,
+     "y0": 2447,
+     "y1": 2487,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 644,
+   "x1": 1859,
+   "y0": 2087,
+   "y1": 2487,
+   "kind": "body",
+   "cells": [
+    [
+     644
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     555
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "A syntactic feature of Black English that has often been cited to show its illogicality is the deletion of the link verb “be”. In Black English we frequently come across sentences without the copula verb: “They mine”, “You crazy”, “Her hands cold”, and “That house big”. In fact, copula verb deletion is not a unique feature of Black English; it is also found in some other dialects of English and in languages like Russian and Chinese.",
+   "size": 12.64,
+   "text": "A syntactic feature of Black English that has often been cited to show its illogicality is the deletion of the link verb “be”. In Black English we frequently come across sentences without the copula verb: “They mine”, “You crazy”, “Her hands cold”, and “That house big”. In fact, copula verb deletion is not a unique feature of Black English; it is also found in some other dialects of English and in languages like Russian and Chinese.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Another",
+       644,
+       2507,
+       148,
+       30
+      ],
+      [
+       "syntactic",
+       808,
+       2509,
+       149,
+       39
+      ],
+      [
+       "feature",
+       975,
+       2507,
+       118,
+       31
+      ],
+      [
+       "of",
+       1113,
+       2507,
+       40,
+       31
+      ],
+      [
+       "Black",
+       1164,
+       2508,
+       96,
+       31
+      ],
+      [
+       "English",
+       1280,
+       2508,
+       128,
+       41
+      ],
+      [
+       "that",
+       1427,
+       2509,
+       66,
+       30
+      ],
+      [
+       "has",
+       1512,
+       2509,
+       52,
+       31
+      ],
+      [
+       "been",
+       1583,
+       2509,
+       83,
+       31
+      ],
+      [
+       "the",
+       1687,
+       2509,
+       53,
+       32
+      ],
+      [
+       "target",
+       1761,
+       2519,
+       98,
+       32
+      ]
+     ],
+     "text": "Another syntactic feature of Black English that has been the target",
+     "x0": 644,
+     "x1": 1859,
+     "y0": 2507,
+     "y1": 2551,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       553,
+       2566,
+       40,
+       31
+      ],
+      [
+       "attack",
+       604,
+       2567,
+       101,
+       31
+      ],
+      [
+       "is",
+       723,
+       2568,
+       23,
+       30
+      ],
+      [
+       "the",
+       765,
+       2567,
+       53,
+       31
+      ],
+      [
+       "use",
+       837,
+       2579,
+       53,
+       19
+      ],
+      [
+       "of",
+       909,
+       2567,
+       41,
+       31
+      ],
+      [
+       "double",
+       961,
+       2568,
+       118,
+       31
+      ],
+      [
+       "negation",
+       1098,
+       2570,
+       150,
+       39
+      ],
+      [
+       "constructions,",
+       1267,
+       2571,
+       248,
+       36
+      ],
+      [
+       "e.g.",
+       1540,
+       2581,
+       61,
+       29
+      ]
+     ],
+     "text": "of attack is the use of double negation constructions, e.g.",
+     "x0": 553,
+     "x1": 1601,
+     "y0": 2566,
+     "y1": 2610,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 644,
+   "x1": 1859,
+   "y0": 2507,
+   "y1": 2610,
+   "kind": "body",
+   "cells": [
+    [
+     644
+    ],
+    [
+     553
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Another syntactic feature of Black English that has been the target of attack is the use of double negation constructions, e.g.",
+   "size": 13.1,
+   "text": "Another syntactic feature of Black English that has been the target of attack is the use of double negation constructions, e.g.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(8-2)",
+       648,
+       2648,
+       125,
+       40
+      ],
+      [
+       "He",
+       806,
+       2652,
+       52,
+       29
+      ],
+      [
+       "don’t",
+       877,
+       2650,
+       91,
+       31
+      ],
+      [
+       "know",
+       986,
+       2651,
+       101,
+       31
+      ],
+      [
+       "nothing.",
+       1105,
+       2651,
+       147,
+       41
+      ],
+      [
+       "(He",
+       1286,
+       2649,
+       76,
+       40
+      ],
+      [
+       "doesn’t",
+       1381,
+       2652,
+       125,
+       31
+      ],
+      [
+       "know",
+       1523,
+       2652,
+       101,
+       31
+      ],
+      [
+       "anything.",
+       1643,
+       2653,
+       162,
+       41
+      ],
+      [
+       ")",
+       1825,
+       2651,
+       12,
+       41
+      ]
+     ],
+     "text": "(8-2) He don’t know nothing. (He doesn’t know anything. )",
+     "x0": 648,
+     "x1": 1837,
+     "y0": 2648,
+     "y1": 2694,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 1837,
+   "y0": 2648,
+   "y1": 2694,
+   "kind": "example",
+   "cells": [
+    [
+     648,
+     773
+    ]
+   ],
+   "style": "example",
+   "num": "8-2",
+   "title": "He don’t know nothing. (He doesn’t know anything. )",
+   "size": 12.74,
+   "text": "(8-2) He don’t know nothing. (He doesn’t know anything. )",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(8-3)",
+       649,
+       2708,
+       129,
+       41
+      ],
+      [
+       "I",
+       802,
+       2704,
+       19,
+       54
+      ],
+      [
+       "ain’t",
+       851,
+       2711,
+       75,
+       30
+      ],
+      [
+       "afraid",
+       947,
+       2710,
+       95,
+       32
+      ],
+      [
+       "of",
+       1064,
+       2711,
+       41,
+       31
+      ],
+      [
+       "no",
+       1120,
+       2723,
+       44,
+       19
+      ],
+      [
+       "ghosts.",
+       1187,
+       2711,
+       115,
+       41
+      ],
+      [
+       "(I’m",
+       1341,
+       2709,
+       85,
+       41
+      ],
+      [
+       "not",
+       1449,
+       2721,
+       58,
+       22
+      ],
+      [
+       "afraid",
+       1529,
+       2712,
+       95,
+       32
+      ],
+      [
+       "of",
+       1647,
+       2713,
+       40,
+       31
+      ],
+      [
+       "ghosts.",
+       1703,
+       2713,
+       116,
+       41
+      ],
+      [
+       ")",
+       1839,
+       2712,
+       12,
+       40
+      ]
+     ],
+     "text": "(8-3) I ain’t afraid of no ghosts. (I’m not afraid of ghosts. )",
+     "x0": 649,
+     "x1": 1851,
+     "y0": 2704,
+     "y1": 2758,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1851,
+   "y0": 2704,
+   "y1": 2758,
+   "kind": "example",
+   "cells": [
+    [
+     649,
+     778
+    ]
+   ],
+   "style": "example",
+   "num": "8-3",
+   "title": "I ain’t afraid of no ghosts. (I’m not afraid of ghosts. )",
+   "size": 12.74,
+   "text": "(8-3) I ain’t afraid of no ghosts. (I’m not afraid of ghosts. )",
+   "nlines": 1
+  }
+ ]
+}

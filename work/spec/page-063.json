@@ -1,0 +1,3593 @@
+{
+ "page": 63,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1926,
+ "body_size": 12.66,
+ "leading": 61.0,
+ "gap_med": 19,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 12 Language and the Brain",
+   "x0": 1353,
+   "x1": 1904,
+   "y0": 2890,
+   "y1": 2924
+  },
+  {
+   "text": "177",
+   "x0": 1960,
+   "x1": 2023,
+   "y0": 2898,
+   "y1": 2925
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "speak",
+       612,
+       270,
+       93,
+       41
+      ],
+      [
+       "or",
+       723,
+       282,
+       37,
+       19
+      ],
+      [
+       "comprehend",
+       774,
+       271,
+       221,
+       40
+      ],
+      [
+       "language.",
+       1010,
+       270,
+       163,
+       40
+      ],
+      [
+       "They",
+       1200,
+       271,
+       93,
+       39
+      ],
+      [
+       "may",
+       1308,
+       281,
+       73,
+       29
+      ],
+      [
+       "be",
+       1396,
+       270,
+       40,
+       30
+      ],
+      [
+       "completely",
+       1452,
+       270,
+       193,
+       40
+      ],
+      [
+       "mute",
+       1661,
+       278,
+       89,
+       22
+      ],
+      [
+       "and",
+       1766,
+       270,
+       61,
+       30
+      ],
+      [
+       "only",
+       1843,
+       270,
+       76,
+       39
+      ]
+     ],
+     "text": "speak or comprehend language. They may be completely mute and only",
+     "x0": 612,
+     "x1": 1919,
+     "y0": 270,
+     "y1": 311,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "use",
+       613,
+       343,
+       53,
+       20
+      ],
+      [
+       "facial",
+       685,
+       331,
+       86,
+       32
+      ],
+      [
+       "expressions",
+       795,
+       333,
+       194,
+       40
+      ],
+      [
+       "and",
+       1012,
+       331,
+       62,
+       32
+      ],
+      [
+       "gestures",
+       1097,
+       340,
+       136,
+       32
+      ],
+      [
+       "to",
+       1257,
+       339,
+       33,
+       23
+      ],
+      [
+       "communicate.",
+       1314,
+       332,
+       249,
+       30
+      ],
+      [
+       "One",
+       1600,
+       331,
+       76,
+       31
+      ],
+      [
+       "of",
+       1701,
+       330,
+       41,
+       31
+      ],
+      [
+       "the",
+       1759,
+       330,
+       52,
+       31
+      ],
+      [
+       "most",
+       1836,
+       338,
+       83,
+       23
+      ]
+     ],
+     "text": "use facial expressions and gestures to communicate. One of the most",
+     "x0": 613,
+     "x1": 1919,
+     "y0": 330,
+     "y1": 373,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "important",
+       612,
+       394,
+       173,
+       39
+      ],
+      [
+       "but",
+       811,
+       392,
+       56,
+       32
+      ],
+      [
+       "less",
+       896,
+       393,
+       56,
+       31
+      ],
+      [
+       "severe",
+       981,
+       404,
+       107,
+       20
+      ],
+      [
+       "forms",
+       1118,
+       392,
+       97,
+       31
+      ],
+      [
+       "is",
+       1245,
+       393,
+       23,
+       30
+      ],
+      [
+       "Broca’s",
+       1298,
+       393,
+       147,
+       30
+      ],
+      [
+       "aphasia",
+       1475,
+       392,
+       144,
+       40
+      ],
+      [
+       "which",
+       1649,
+       391,
+       109,
+       31
+      ],
+      [
+       "displays",
+       1789,
+       391,
+       131,
+       41
+      ]
+     ],
+     "text": "important but less severe forms is Broca’s aphasia which displays",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 391,
+     "y1": 433,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "several",
+       612,
+       454,
+       116,
+       31
+      ],
+      [
+       "characteristics.",
+       747,
+       454,
+       250,
+       30
+      ],
+      [
+       "Phonologically,",
+       1029,
+       453,
+       277,
+       41
+      ],
+      [
+       "the",
+       1332,
+       453,
+       53,
+       31
+      ],
+      [
+       "speech",
+       1405,
+       453,
+       116,
+       41
+      ],
+      [
+       "of",
+       1541,
+       452,
+       41,
+       31
+      ],
+      [
+       "Broca’s",
+       1594,
+       453,
+       127,
+       30
+      ],
+      [
+       "aphasics",
+       1741,
+       452,
+       136,
+       41
+      ],
+      [
+       "is",
+       1897,
+       454,
+       23,
+       29
+      ]
+     ],
+     "text": "several characteristics. Phonologically, the speech of Broca’s aphasics is",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 452,
+     "y1": 494,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "very",
+       612,
+       526,
+       76,
+       29
+      ],
+      [
+       "halting",
+       707,
+       514,
+       119,
+       41
+      ],
+      [
+       "and",
+       849,
+       515,
+       63,
+       30
+      ],
+      [
+       "lack",
+       934,
+       514,
+       68,
+       31
+      ],
+      [
+       "of",
+       1027,
+       514,
+       39,
+       31
+      ],
+      [
+       "normal",
+       1084,
+       514,
+       122,
+       30
+      ],
+      [
+       "sentence",
+       1231,
+       522,
+       149,
+       22
+      ],
+      [
+       "intonation.",
+       1405,
+       515,
+       191,
+       29
+      ],
+      [
+       "That",
+       1633,
+       513,
+       83,
+       31
+      ],
+      [
+       "is",
+       1740,
+       514,
+       23,
+       30
+      ],
+      [
+       "to",
+       1789,
+       522,
+       33,
+       22
+      ],
+      [
+       "say,",
+       1847,
+       524,
+       67,
+       29
+      ]
+     ],
+     "text": "very halting and lack of normal sentence intonation. That is to say,",
+     "x0": 612,
+     "x1": 1914,
+     "y0": 513,
+     "y1": 555,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "patients",
+       612,
+       577,
+       132,
+       39
+      ],
+      [
+       "have",
+       777,
+       575,
+       80,
+       30
+      ],
+      [
+       "great",
+       894,
+       584,
+       85,
+       31
+      ],
+      [
+       "difficulty",
+       1015,
+       575,
+       154,
+       40
+      ],
+      [
+       "in",
+       1206,
+       576,
+       32,
+       29
+      ],
+      [
+       "accurately",
+       1276,
+       574,
+       174,
+       41
+      ],
+      [
+       "producing",
+       1486,
+       575,
+       181,
+       40
+      ],
+      [
+       "the",
+       1704,
+       574,
+       54,
+       31
+      ],
+      [
+       "needed",
+       1796,
+       574,
+       124,
+       30
+      ]
+     ],
+     "text": "patients have great difficulty in accurately producing the needed",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 574,
+     "y1": 616,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "phonemes",
+       612,
+       636,
+       178,
+       40
+      ],
+      [
+       "to",
+       810,
+       644,
+       33,
+       22
+      ],
+      [
+       "say",
+       858,
+       647,
+       51,
+       29
+      ],
+      [
+       "a",
+       924,
+       647,
+       15,
+       19
+      ],
+      [
+       "word.",
+       954,
+       635,
+       104,
+       31
+      ],
+      [
+       "When",
+       1085,
+       635,
+       109,
+       31
+      ],
+      [
+       "they",
+       1210,
+       635,
+       75,
+       41
+      ],
+      [
+       "say,",
+       1300,
+       647,
+       68,
+       29
+      ],
+      [
+       "they",
+       1389,
+       635,
+       75,
+       40
+      ],
+      [
+       "say",
+       1479,
+       647,
+       51,
+       29
+      ],
+      [
+       "very",
+       1545,
+       646,
+       76,
+       29
+      ],
+      [
+       "slowly",
+       1636,
+       635,
+       112,
+       40
+      ],
+      [
+       "and",
+       1763,
+       635,
+       61,
+       30
+      ],
+      [
+       "have",
+       1840,
+       635,
+       79,
+       30
+      ]
+     ],
+     "text": "phonemes to say a word. When they say, they say very slowly and have",
+     "x0": 612,
+     "x1": 1919,
+     "y0": 635,
+     "y1": 676,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       613,
+       708,
+       15,
+       20
+      ],
+      [
+       "lot",
+       646,
+       697,
+       46,
+       31
+      ],
+      [
+       "of",
+       710,
+       697,
+       40,
+       31
+      ],
+      [
+       "hesitations.",
+       761,
+       697,
+       191,
+       31
+      ],
+      [
+       "Syntactically",
+       983,
+       697,
+       233,
+       40
+      ],
+      [
+       ",",
+       1217,
+       692,
+       13,
+       50
+      ],
+      [
+       "Broca’s",
+       1240,
+       697,
+       126,
+       30
+      ],
+      [
+       "aphasics",
+       1384,
+       696,
+       137,
+       41
+      ],
+      [
+       "produce",
+       1539,
+       697,
+       143,
+       40
+      ],
+      [
+       "telegraphic",
+       1701,
+       696,
+       219,
+       41
+      ]
+     ],
+     "text": "a lot of hesitations. Syntactically , Broca’s aphasics produce telegraphic",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 692,
+     "y1": 742,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech,",
+       613,
+       757,
+       131,
+       41
+      ],
+      [
+       "i.e.",
+       786,
+       759,
+       52,
+       29
+      ],
+      [
+       "they",
+       868,
+       757,
+       75,
+       41
+      ],
+      [
+       "omit",
+       959,
+       759,
+       81,
+       29
+      ],
+      [
+       "the",
+       1057,
+       757,
+       53,
+       31
+      ],
+      [
+       "functional",
+       1126,
+       757,
+       175,
+       31
+      ],
+      [
+       "words",
+       1318,
+       757,
+       106,
+       31
+      ],
+      [
+       "that",
+       1441,
+       757,
+       65,
+       31
+      ],
+      [
+       "we",
+       1523,
+       769,
+       50,
+       19
+      ],
+      [
+       "would",
+       1590,
+       757,
+       112,
+       31
+      ],
+      [
+       "be",
+       1718,
+       757,
+       40,
+       31
+      ],
+      [
+       "likely",
+       1775,
+       757,
+       94,
+       40
+      ],
+      [
+       "to",
+       1887,
+       766,
+       33,
+       21
+      ]
+     ],
+     "text": "speech, i.e. they omit the functional words that we would be likely to",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 757,
+     "y1": 798,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "omit",
+       614,
+       820,
+       81,
+       29
+      ],
+      [
+       "when",
+       722,
+       819,
+       95,
+       30
+      ],
+      [
+       "we",
+       851,
+       830,
+       51,
+       19
+      ],
+      [
+       "write",
+       934,
+       820,
+       90,
+       29
+      ],
+      [
+       "a",
+       1057,
+       830,
+       15,
+       19
+      ],
+      [
+       "telegram",
+       1105,
+       819,
+       150,
+       40
+      ],
+      [
+       "and",
+       1287,
+       819,
+       62,
+       30
+      ],
+      [
+       "besides,",
+       1380,
+       819,
+       137,
+       37
+      ],
+      [
+       "they",
+       1556,
+       819,
+       75,
+       39
+      ],
+      [
+       "tend",
+       1664,
+       819,
+       75,
+       30
+      ],
+      [
+       "to",
+       1773,
+       827,
+       33,
+       21
+      ],
+      [
+       "omit",
+       1840,
+       820,
+       81,
+       28
+      ]
+     ],
+     "text": "omit when we write a telegram and besides, they tend to omit",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 819,
+     "y1": 859,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "inflectional",
+       613,
+       878,
+       193,
+       31
+      ],
+      [
+       "affixes",
+       825,
+       878,
+       106,
+       31
+      ],
+      [
+       "such",
+       952,
+       878,
+       76,
+       31
+      ],
+      [
+       "as",
+       1052,
+       890,
+       29,
+       19
+      ],
+      [
+       "-ing,",
+       1105,
+       881,
+       77,
+       38
+      ],
+      [
+       "and",
+       1211,
+       879,
+       61,
+       30
+      ],
+      [
+       "-ed",
+       1297,
+       879,
+       48,
+       30
+      ],
+      [
+       "in",
+       1366,
+       880,
+       31,
+       28
+      ],
+      [
+       "words",
+       1422,
+       879,
+       105,
+       30
+      ],
+      [
+       "such",
+       1550,
+       879,
+       76,
+       30
+      ],
+      [
+       "as",
+       1650,
+       889,
+       29,
+       20
+      ],
+      [
+       "reading.",
+       1704,
+       878,
+       121,
+       40
+      ],
+      [
+       "For",
+       1862,
+       880,
+       60,
+       28
+      ]
+     ],
+     "text": "inflectional affixes such as -ing, and -ed in words such as reading. For",
+     "x0": 613,
+     "x1": 1922,
+     "y0": 878,
+     "y1": 919,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "example,",
+       614,
+       939,
+       162,
+       40
+      ],
+      [
+       "a",
+       798,
+       951,
+       16,
+       18
+      ],
+      [
+       "person",
+       830,
+       950,
+       114,
+       29
+      ],
+      [
+       "with",
+       962,
+       939,
+       78,
+       30
+      ],
+      [
+       "Broca’s",
+       1057,
+       939,
+       127,
+       31
+      ],
+      [
+       "aphasia",
+       1201,
+       939,
+       120,
+       40
+      ],
+      [
+       "may",
+       1339,
+       950,
+       72,
+       29
+      ],
+      [
+       "say,",
+       1427,
+       950,
+       68,
+       29
+      ],
+      [
+       "“",
+       1519,
+       937,
+       16,
+       11
+      ],
+      [
+       "Walk",
+       1551,
+       939,
+       85,
+       30
+      ],
+      [
+       "dog”",
+       1653,
+       936,
+       72,
+       43
+      ],
+      [
+       "meaning,",
+       1748,
+       940,
+       167,
+       39
+      ]
+     ],
+     "text": "example, a person with Broca’s aphasia may say, “ Walk dog” meaning,",
+     "x0": 614,
+     "x1": 1915,
+     "y0": 936,
+     "y1": 979,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“T",
+       615,
+       998,
+       41,
+       32
+      ],
+      [
+       "will",
+       678,
+       1000,
+       56,
+       30
+      ],
+      [
+       "take",
+       758,
+       1000,
+       63,
+       30
+      ],
+      [
+       "the",
+       845,
+       1000,
+       45,
+       30
+      ],
+      [
+       "dog",
+       914,
+       1000,
+       52,
+       40
+      ],
+      [
+       "for",
+       979,
+       999,
+       51,
+       41
+      ],
+      [
+       "a",
+       1051,
+       1011,
+       16,
+       18
+      ],
+      [
+       "walk”",
+       1092,
+       997,
+       97,
+       33
+      ],
+      [
+       "or",
+       1219,
+       1011,
+       37,
+       19
+      ],
+      [
+       "“",
+       1281,
+       998,
+       16,
+       10
+      ],
+      [
+       "The",
+       1313,
+       1000,
+       61,
+       30
+      ],
+      [
+       "dog",
+       1398,
+       999,
+       52,
+       40
+      ],
+      [
+       "walked",
+       1475,
+       999,
+       109,
+       30
+      ],
+      [
+       "out",
+       1607,
+       1007,
+       49,
+       22
+      ],
+      [
+       "of",
+       1680,
+       999,
+       35,
+       40
+      ],
+      [
+       "the",
+       1731,
+       1000,
+       45,
+       29
+      ],
+      [
+       "yard”",
+       1801,
+       996,
+       91,
+       43
+      ],
+      [
+       ",",
+       1908,
+       1025,
+       7,
+       11
+      ]
+     ],
+     "text": "“T will take the dog for a walk” or “ The dog walked out of the yard” ,",
+     "x0": 615,
+     "x1": 1915,
+     "y0": 996,
+     "y1": 1040,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "depending",
+       614,
+       1060,
+       184,
+       41
+      ],
+      [
+       "on",
+       815,
+       1072,
+       43,
+       19
+      ],
+      [
+       "the",
+       875,
+       1060,
+       53,
+       31
+      ],
+      [
+       "circumstances.",
+       945,
+       1061,
+       251,
+       30
+      ],
+      [
+       "They",
+       1224,
+       1060,
+       94,
+       40
+      ],
+      [
+       "often",
+       1334,
+       1060,
+       87,
+       31
+      ],
+      [
+       "show",
+       1439,
+       1060,
+       91,
+       31
+      ],
+      [
+       "difficulty",
+       1547,
+       1059,
+       156,
+       41
+      ],
+      [
+       "judging",
+       1712,
+       1060,
+       140,
+       40
+      ],
+      [
+       "the",
+       1868,
+       1060,
+       52,
+       30
+      ]
+     ],
+     "text": "depending on the circumstances. They often show difficulty judging the",
+     "x0": 614,
+     "x1": 1920,
+     "y0": 1059,
+     "y1": 1101,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "grammaticality",
+       614,
+       1121,
+       257,
+       40
+      ],
+      [
+       "of",
+       890,
+       1121,
+       40,
+       31
+      ],
+      [
+       "sentences.",
+       941,
+       1130,
+       173,
+       22
+      ]
+     ],
+     "text": "grammaticality of sentences.",
+     "x0": 614,
+     "x1": 1114,
+     "y0": 1121,
+     "y1": 1161,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 612,
+   "x1": 1922,
+   "y0": 270,
+   "y1": 1161,
+   "kind": "body",
+   "cells": [
+    [
+     612
+    ],
+    [
+     613
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "speak or comprehend language. They may be completely mute and only use facial expressions and gestures to communicate. One of the most important but less severe forms is Broca’s aphasia which displays several characteristics. Phonologically, the speech of Broca’s aphasics is very halting and lack of normal sentence intonation. That is to say, patients have great difficulty in accurately producing the needed phonemes to say a word. When they say, they say very slowly and have a lot of hesitations. Syntactically , Broca’s aphasics produce telegraphic speech, i.e. they omit the functional words that we would be likely to omit when we write a telegram and besides, they tend to omit inflectional affixes such as -ing, and -ed in words such as reading. For example, a person with Broca’s aphasia may say, “ Walk dog” meaning, “T will take the dog for a walk” or “ The dog walked out of the yard” , depending on the circumstances. They often show difficulty judging the grammaticality of sentences.",
+   "size": 12.38,
+   "text": "speak or comprehend language. They may be completely mute and only use facial expressions and gestures to communicate. One of the most important but less severe forms is Broca’s aphasia which displays several characteristics. Phonologically, the speech of Broca’s aphasics is very halting and lack of normal sentence intonation. That is to say, patients have great difficulty in accurately producing the needed phonemes to say a word. When they say, they say very slowly and have a lot of hesitations. Syntactically , Broca’s aphasics produce telegraphic speech, i.e. they omit the functional words that we would be likely to omit when we write a telegram and besides, they tend to omit inflectional affixes such as -ing, and -ed in words such as reading. For example, a person with Broca’s aphasia may say, “ Walk dog” meaning, “T will take the dog for a walk” or “ The dog walked out of the yard” , depending on the circumstances. They often show difficulty judging the grammaticality of sentences.",
+   "nlines": 15
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Most",
+       706,
+       1184,
+       89,
+       29
+      ],
+      [
+       "Broca’s",
+       836,
+       1183,
+       127,
+       30
+      ],
+      [
+       "aphasics",
+       1009,
+       1182,
+       136,
+       41
+      ],
+      [
+       "show",
+       1190,
+       1182,
+       92,
+       31
+      ],
+      [
+       "writing",
+       1328,
+       1184,
+       128,
+       39
+      ],
+      [
+       "disturbances",
+       1501,
+       1182,
+       212,
+       31
+      ],
+      [
+       "that",
+       1760,
+       1182,
+       65,
+       31
+      ],
+      [
+       "are",
+       1871,
+       1194,
+       49,
+       19
+      ]
+     ],
+     "text": "Most Broca’s aphasics show writing disturbances that are",
+     "x0": 706,
+     "x1": 1920,
+     "y0": 1182,
+     "y1": 1223,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "comparable",
+       614,
+       1243,
+       200,
+       40
+      ],
+      [
+       "to",
+       835,
+       1251,
+       33,
+       23
+      ],
+      [
+       "their",
+       892,
+       1243,
+       81,
+       31
+      ],
+      [
+       "speaking",
+       994,
+       1243,
+       151,
+       41
+      ],
+      [
+       "deficits.",
+       1167,
+       1243,
+       131,
+       31
+      ],
+      [
+       "In",
+       1335,
+       1245,
+       35,
+       29
+      ],
+      [
+       "other",
+       1394,
+       1243,
+       92,
+       31
+      ],
+      [
+       "words,",
+       1508,
+       1243,
+       124,
+       37
+      ],
+      [
+       "a",
+       1662,
+       1255,
+       15,
+       19
+      ],
+      [
+       "patient",
+       1701,
+       1245,
+       119,
+       39
+      ],
+      [
+       "who",
+       1843,
+       1243,
+       78,
+       30
+      ]
+     ],
+     "text": "comparable to their speaking deficits. In other words, a patient who",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 1243,
+     "y1": 1284,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cannot",
+       615,
+       1313,
+       117,
+       22
+      ],
+      [
+       "pronounce",
+       753,
+       1315,
+       191,
+       30
+      ],
+      [
+       "the",
+       972,
+       1305,
+       52,
+       30
+      ],
+      [
+       "word",
+       1052,
+       1305,
+       92,
+       30
+      ],
+      [
+       "spoon",
+       1171,
+       1316,
+       87,
+       30
+      ],
+      [
+       "will",
+       1286,
+       1304,
+       65,
+       31
+      ],
+      [
+       "also",
+       1378,
+       1304,
+       62,
+       31
+      ],
+      [
+       "not",
+       1469,
+       1313,
+       58,
+       22
+      ],
+      [
+       "be",
+       1554,
+       1304,
+       40,
+       31
+      ],
+      [
+       "able",
+       1622,
+       1304,
+       68,
+       31
+      ],
+      [
+       "to",
+       1719,
+       1313,
+       33,
+       22
+      ],
+      [
+       "write",
+       1781,
+       1306,
+       89,
+       29
+      ],
+      [
+       "it",
+       1899,
+       1306,
+       23,
+       29
+      ]
+     ],
+     "text": "cannot pronounce the word spoon will also not be able to write it",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 1304,
+     "y1": 1346,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "correctly.",
+       615,
+       1365,
+       163,
+       40
+      ],
+      [
+       "In",
+       813,
+       1367,
+       34,
+       29
+      ],
+      [
+       "spontaneous",
+       871,
+       1374,
+       213,
+       32
+      ],
+      [
+       "writing,",
+       1108,
+       1367,
+       144,
+       39
+      ],
+      [
+       "Broca’s",
+       1282,
+       1366,
+       127,
+       30
+      ],
+      [
+       "aphasics",
+       1433,
+       1366,
+       136,
+       40
+      ],
+      [
+       "also",
+       1593,
+       1366,
+       63,
+       30
+      ],
+      [
+       "tend",
+       1681,
+       1366,
+       77,
+       30
+      ],
+      [
+       "to",
+       1782,
+       1374,
+       33,
+       22
+      ],
+      [
+       "omit",
+       1841,
+       1367,
+       81,
+       29
+      ]
+     ],
+     "text": "correctly. In spontaneous writing, Broca’s aphasics also tend to omit",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 1365,
+     "y1": 1406,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "function",
+       614,
+       1426,
+       146,
+       31
+      ],
+      [
+       "words",
+       781,
+       1427,
+       106,
+       30
+      ],
+      [
+       "and",
+       910,
+       1426,
+       62,
+       31
+      ],
+      [
+       "inflectional",
+       994,
+       1426,
+       193,
+       31
+      ],
+      [
+       "affixes.",
+       1211,
+       1426,
+       117,
+       31
+      ],
+      [
+       "The",
+       1363,
+       1427,
+       71,
+       30
+      ],
+      [
+       "syndromes",
+       1458,
+       1427,
+       186,
+       40
+      ],
+      [
+       "accompanying",
+       1668,
+       1428,
+       255,
+       39
+      ]
+     ],
+     "text": "function words and inflectional affixes. The syndromes accompanying",
+     "x0": 614,
+     "x1": 1923,
+     "y0": 1426,
+     "y1": 1467,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Broca’s",
+       613,
+       1487,
+       128,
+       30
+      ],
+      [
+       "aphasia",
+       759,
+       1487,
+       121,
+       41
+      ],
+      [
+       "are",
+       898,
+       1498,
+       50,
+       20
+      ],
+      [
+       "called",
+       969,
+       1487,
+       98,
+       31
+      ],
+      [
+       "acquired",
+       1086,
+       1487,
+       171,
+       41
+      ],
+      [
+       "dyslexia.",
+       1278,
+       1487,
+       165,
+       40
+      ],
+      [
+       "The",
+       1476,
+       1487,
+       71,
+       31
+      ],
+      [
+       "term",
+       1569,
+       1496,
+       81,
+       22
+      ],
+      [
+       "acquired",
+       1671,
+       1487,
+       128,
+       41
+      ],
+      [
+       "(here",
+       1821,
+       1485,
+       100,
+       40
+      ]
+     ],
+     "text": "Broca’s aphasia are called acquired dyslexia. The term acquired (here",
+     "x0": 613,
+     "x1": 1921,
+     "y0": 1485,
+     "y1": 1528,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       614,
+       1548,
+       62,
+       30
+      ],
+      [
+       "also",
+       695,
+       1548,
+       62,
+       30
+      ],
+      [
+       "in",
+       779,
+       1549,
+       32,
+       29
+      ],
+      [
+       "acquired",
+       833,
+       1548,
+       171,
+       40
+      ],
+      [
+       "dysgraphia",
+       1026,
+       1547,
+       233,
+       42
+      ],
+      [
+       ")",
+       1247,
+       1543,
+       18,
+       50
+      ],
+      [
+       "indicates",
+       1288,
+       1549,
+       150,
+       30
+      ],
+      [
+       "that",
+       1460,
+       1548,
+       65,
+       31
+      ],
+      [
+       "the",
+       1547,
+       1548,
+       53,
+       31
+      ],
+      [
+       "patient",
+       1622,
+       1550,
+       119,
+       39
+      ],
+      [
+       "possessed",
+       1763,
+       1548,
+       159,
+       41
+      ]
+     ],
+     "text": "and also in acquired dysgraphia ) indicates that the patient possessed",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1543,
+     "y1": 1593,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "normal",
+       615,
+       1608,
+       123,
+       31
+      ],
+      [
+       "reading",
+       775,
+       1609,
+       129,
+       40
+      ],
+      [
+       "and",
+       943,
+       1609,
+       61,
+       30
+      ],
+      [
+       "writing",
+       1044,
+       1610,
+       128,
+       39
+      ],
+      [
+       "ability",
+       1211,
+       1609,
+       106,
+       40
+      ],
+      [
+       "prior",
+       1357,
+       1610,
+       87,
+       39
+      ],
+      [
+       "to",
+       1484,
+       1617,
+       33,
+       22
+      ],
+      [
+       "brain",
+       1559,
+       1609,
+       87,
+       30
+      ],
+      [
+       "damage",
+       1688,
+       1609,
+       131,
+       40
+      ],
+      [
+       "and",
+       1861,
+       1609,
+       61,
+       31
+      ]
+     ],
+     "text": "normal reading and writing ability prior to brain damage and",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 1608,
+     "y1": 1649,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "distinguishes",
+       615,
+       1669,
+       218,
+       41
+      ],
+      [
+       "the",
+       856,
+       1669,
+       53,
+       31
+      ],
+      [
+       "syndromes",
+       934,
+       1670,
+       185,
+       39
+      ],
+      [
+       "from",
+       1144,
+       1670,
+       83,
+       30
+      ],
+      [
+       "developmental",
+       1253,
+       1670,
+       256,
+       40
+      ],
+      [
+       "dyslexia,",
+       1535,
+       1670,
+       153,
+       40
+      ],
+      [
+       "which",
+       1720,
+       1670,
+       107,
+       30
+      ],
+      [
+       "deal",
+       1854,
+       1670,
+       67,
+       30
+      ]
+     ],
+     "text": "distinguishes the syndromes from developmental dyslexia, which deal",
+     "x0": 615,
+     "x1": 1921,
+     "y0": 1669,
+     "y1": 1710,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "with",
+       614,
+       1730,
+       80,
+       30
+      ],
+      [
+       "disturbances",
+       713,
+       1730,
+       211,
+       31
+      ],
+      [
+       "of",
+       943,
+       1730,
+       40,
+       31
+      ],
+      [
+       "reading",
+       994,
+       1730,
+       129,
+       41
+      ],
+      [
+       "and",
+       1141,
+       1730,
+       61,
+       31
+      ],
+      [
+       "writing",
+       1220,
+       1732,
+       128,
+       39
+      ],
+      [
+       "development",
+       1365,
+       1731,
+       229,
+       40
+      ],
+      [
+       "in",
+       1613,
+       1732,
+       32,
+       29
+      ],
+      [
+       "children.",
+       1664,
+       1730,
+       153,
+       31
+      ]
+     ],
+     "text": "with disturbances of reading and writing development in children.",
+     "x0": 614,
+     "x1": 1817,
+     "y0": 1730,
+     "y1": 1771,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 706,
+   "x1": 1923,
+   "y0": 1182,
+   "y1": 1771,
+   "kind": "body",
+   "cells": [
+    [
+     706
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     614
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Most Broca’s aphasics show writing disturbances that are comparable to their speaking deficits. In other words, a patient who cannot pronounce the word spoon will also not be able to write it correctly. In spontaneous writing, Broca’s aphasics also tend to omit function words and inflectional affixes. The syndromes accompanying Broca’s aphasia are called acquired dyslexia. The term acquired (here and also in acquired dysgraphia ) indicates that the patient possessed normal reading and writing ability prior to brain damage and distinguishes the syndromes from developmental dyslexia, which deal with disturbances of reading and writing development in children.",
+   "size": 12.94,
+   "text": "Most Broca’s aphasics show writing disturbances that are comparable to their speaking deficits. In other words, a patient who cannot pronounce the word spoon will also not be able to write it correctly. In spontaneous writing, Broca’s aphasics also tend to omit function words and inflectional affixes. The syndromes accompanying Broca’s aphasia are called acquired dyslexia. The term acquired (here and also in acquired dysgraphia ) indicates that the patient possessed normal reading and writing ability prior to brain damage and distinguishes the syndromes from developmental dyslexia, which deal with disturbances of reading and writing development in children.",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2)",
+       612,
+       1852,
+       37,
+       39
+      ],
+      [
+       "Wernicke’s",
+       682,
+       1852,
+       220,
+       31
+      ],
+      [
+       "aphasia",
+       921,
+       1852,
+       143,
+       40
+      ]
+     ],
+     "text": "2) Wernicke’s aphasia",
+     "x0": 612,
+     "x1": 1064,
+     "y0": 1852,
+     "y1": 1892,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 612,
+   "x1": 1064,
+   "y0": 1852,
+   "y1": 1892,
+   "kind": "heading",
+   "cells": [
+    [
+     612
+    ]
+   ],
+   "style": "heading",
+   "num": "2)",
+   "title": "Wernicke’s aphasia",
+   "size": 13.51,
+   "text": "2) Wernicke’s aphasia",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Damage",
+       708,
+       1914,
+       142,
+       39
+      ],
+      [
+       "to",
+       869,
+       1922,
+       33,
+       21
+      ],
+      [
+       "parts",
+       921,
+       1921,
+       79,
+       32
+      ],
+      [
+       "of",
+       1019,
+       1912,
+       40,
+       32
+      ],
+      [
+       "the",
+       1071,
+       1913,
+       52,
+       31
+      ],
+      [
+       "left",
+       1141,
+       1913,
+       55,
+       31
+      ],
+      [
+       "cortex",
+       1216,
+       1921,
+       110,
+       23
+      ],
+      [
+       "behind",
+       1344,
+       1912,
+       122,
+       32
+      ],
+      [
+       "the",
+       1486,
+       1913,
+       52,
+       31
+      ],
+      [
+       "central",
+       1559,
+       1913,
+       116,
+       31
+      ],
+      [
+       "sulcus",
+       1694,
+       1913,
+       102,
+       31
+      ],
+      [
+       "results",
+       1816,
+       1913,
+       106,
+       31
+      ]
+     ],
+     "text": "Damage to parts of the left cortex behind the central sulcus results",
+     "x0": 708,
+     "x1": 1922,
+     "y0": 1912,
+     "y1": 1953,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       616,
+       1975,
+       31,
+       29
+      ],
+      [
+       "a",
+       667,
+       1985,
+       15,
+       19
+      ],
+      [
+       "type",
+       700,
+       1982,
+       73,
+       32
+      ],
+      [
+       "of",
+       791,
+       1973,
+       40,
+       31
+      ],
+      [
+       "aphasia",
+       840,
+       1974,
+       122,
+       40
+      ],
+      [
+       "called",
+       979,
+       1974,
+       97,
+       30
+      ],
+      [
+       "fluent",
+       1092,
+       1974,
+       114,
+       31
+      ],
+      [
+       "aphasia.",
+       1222,
+       1974,
+       154,
+       40
+      ],
+      [
+       "In",
+       1406,
+       1976,
+       34,
+       28
+      ],
+      [
+       "sharp",
+       1458,
+       1974,
+       89,
+       40
+      ],
+      [
+       "contrast",
+       1566,
+       1982,
+       135,
+       23
+      ],
+      [
+       "to",
+       1719,
+       1983,
+       32,
+       21
+      ],
+      [
+       "the",
+       1769,
+       1974,
+       53,
+       30
+      ],
+      [
+       "non-",
+       1840,
+       1985,
+       86,
+       19
+      ]
+     ],
+     "text": "in a type of aphasia called fluent aphasia. In sharp contrast to the non-",
+     "x0": 616,
+     "x1": 1926,
+     "y0": 1973,
+     "y1": 2014,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "fluent",
+       616,
+       2033,
+       100,
+       31
+      ],
+      [
+       "aphasics,",
+       741,
+       2034,
+       153,
+       40
+      ],
+      [
+       "fluent",
+       930,
+       2034,
+       100,
+       31
+      ],
+      [
+       "aphasics",
+       1059,
+       2034,
+       136,
+       41
+      ],
+      [
+       "have",
+       1226,
+       2035,
+       79,
+       30
+      ],
+      [
+       "no",
+       1336,
+       2046,
+       44,
+       19
+      ],
+      [
+       "difficulty",
+       1411,
+       2034,
+       155,
+       41
+      ],
+      [
+       "in",
+       1596,
+       2036,
+       32,
+       29
+      ],
+      [
+       "producing",
+       1659,
+       2035,
+       181,
+       40
+      ],
+      [
+       "the",
+       1869,
+       2035,
+       53,
+       30
+      ]
+     ],
+     "text": "fluent aphasics, fluent aphasics have no difficulty in producing the",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 2033,
+     "y1": 2075,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language.",
+       615,
+       2095,
+       163,
+       40
+      ],
+      [
+       "They",
+       808,
+       2095,
+       93,
+       40
+      ],
+      [
+       "can",
+       920,
+       2106,
+       56,
+       20
+      ],
+      [
+       "speak",
+       995,
+       2095,
+       93,
+       41
+      ],
+      [
+       "very",
+       1107,
+       2107,
+       75,
+       28
+      ],
+      [
+       "fluently",
+       1201,
+       2095,
+       132,
+       40
+      ],
+      [
+       "with",
+       1352,
+       2095,
+       78,
+       31
+      ],
+      [
+       "normal",
+       1451,
+       2096,
+       123,
+       30
+      ],
+      [
+       "pronunciation",
+       1594,
+       2097,
+       246,
+       39
+      ],
+      [
+       "and",
+       1862,
+       2096,
+       61,
+       30
+      ]
+     ],
+     "text": "language. They can speak very fluently with normal pronunciation and",
+     "x0": 615,
+     "x1": 1923,
+     "y0": 2095,
+     "y1": 2136,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "intonation",
+       616,
+       2156,
+       180,
+       30
+      ],
+      [
+       "and",
+       827,
+       2156,
+       60,
+       30
+      ],
+      [
+       "correct",
+       923,
+       2164,
+       121,
+       22
+      ],
+      [
+       "word",
+       1078,
+       2156,
+       93,
+       30
+      ],
+      [
+       "order",
+       1205,
+       2156,
+       94,
+       30
+      ],
+      [
+       "but",
+       1332,
+       2156,
+       57,
+       31
+      ],
+      [
+       "often",
+       1424,
+       2156,
+       88,
+       31
+      ],
+      [
+       "with",
+       1547,
+       2156,
+       79,
+       31
+      ],
+      [
+       "little",
+       1660,
+       2156,
+       76,
+       31
+      ],
+      [
+       "semantic",
+       1772,
+       2157,
+       150,
+       29
+      ]
+     ],
+     "text": "intonation and correct word order but often with little semantic",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 2156,
+     "y1": 2187,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 708,
+   "x1": 1926,
+   "y0": 1912,
+   "y1": 2187,
+   "kind": "body",
+   "cells": [
+    [
+     708
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     615
+    ],
+    [
+     616
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Damage to parts of the left cortex behind the central sulcus results in a type of aphasia called fluent aphasia. In sharp contrast to the non- fluent aphasics, fluent aphasics have no difficulty in producing the language. They can speak very fluently with normal pronunciation and intonation and correct word order but often with little semantic",
+   "size": 12.66,
+   "text": "Damage to parts of the left cortex behind the central sulcus results in a type of aphasia called fluent aphasia. In sharp contrast to the non- fluent aphasics, fluent aphasics have no difficulty in producing the language. They can speak very fluently with normal pronunciation and intonation and correct word order but often with little semantic",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "meaning.",
+       616,
+       2217,
+       159,
+       39
+      ],
+      [
+       "They",
+       805,
+       2216,
+       92,
+       40
+      ],
+      [
+       "often",
+       915,
+       2216,
+       89,
+       31
+      ],
+      [
+       "have",
+       1022,
+       2217,
+       79,
+       30
+      ],
+      [
+       "great",
+       1118,
+       2226,
+       85,
+       31
+      ],
+      [
+       "difficulty",
+       1220,
+       2217,
+       155,
+       40
+      ],
+      [
+       "in",
+       1392,
+       2219,
+       30,
+       28
+      ],
+      [
+       "comprehending",
+       1442,
+       2217,
+       278,
+       41
+      ],
+      [
+       "the",
+       1737,
+       2217,
+       53,
+       31
+      ],
+      [
+       "speech",
+       1807,
+       2217,
+       116,
+       41
+      ]
+     ],
+     "text": "meaning. They often have great difficulty in comprehending the speech",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 2216,
+     "y1": 2258,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       616,
+       2276,
+       40,
+       31
+      ],
+      [
+       "both",
+       672,
+       2276,
+       81,
+       31
+      ],
+      [
+       "themselves",
+       783,
+       2277,
+       186,
+       31
+      ],
+      [
+       "and",
+       998,
+       2278,
+       61,
+       30
+      ],
+      [
+       "others.",
+       1088,
+       2277,
+       115,
+       31
+      ],
+      [
+       "The",
+       1244,
+       2278,
+       71,
+       30
+      ],
+      [
+       "most",
+       1345,
+       2286,
+       83,
+       23
+      ],
+      [
+       "important",
+       1456,
+       2279,
+       173,
+       40
+      ],
+      [
+       "type",
+       1658,
+       2286,
+       74,
+       32
+      ],
+      [
+       "of",
+       1761,
+       2278,
+       40,
+       30
+      ],
+      [
+       "fluent",
+       1824,
+       2278,
+       100,
+       30
+      ]
+     ],
+     "text": "of both themselves and others. The most important type of fluent",
+     "x0": 616,
+     "x1": 1924,
+     "y0": 2276,
+     "y1": 2319,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "aphasia",
+       616,
+       2337,
+       120,
+       42
+      ],
+      [
+       "is",
+       754,
+       2339,
+       22,
+       30
+      ],
+      [
+       "called",
+       793,
+       2338,
+       97,
+       31
+      ],
+      [
+       "Wernicke’s",
+       905,
+       2339,
+       220,
+       31
+      ],
+      [
+       "aphasia,",
+       1141,
+       2339,
+       161,
+       40
+      ],
+      [
+       "which",
+       1323,
+       2339,
+       108,
+       31
+      ],
+      [
+       "is",
+       1448,
+       2341,
+       23,
+       29
+      ],
+      [
+       "named",
+       1487,
+       2339,
+       116,
+       31
+      ],
+      [
+       "after",
+       1619,
+       2339,
+       77,
+       31
+      ],
+      [
+       "the",
+       1711,
+       2339,
+       53,
+       31
+      ],
+      [
+       "German",
+       1782,
+       2340,
+       142,
+       30
+      ]
+     ],
+     "text": "aphasia is called Wernicke’s aphasia, which is named after the German",
+     "x0": 616,
+     "x1": 1924,
+     "y0": 2337,
+     "y1": 2379,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "physiologist,",
+       616,
+       2399,
+       223,
+       41
+      ],
+      [
+       "Carl",
+       872,
+       2400,
+       73,
+       30
+      ],
+      [
+       "Wernicke,",
+       976,
+       2400,
+       191,
+       37
+      ],
+      [
+       "who",
+       1204,
+       2400,
+       77,
+       31
+      ],
+      [
+       "discovered",
+       1313,
+       2401,
+       187,
+       30
+      ],
+      [
+       "that",
+       1531,
+       2400,
+       65,
+       31
+      ],
+      [
+       "a",
+       1627,
+       2412,
+       15,
+       19
+      ],
+      [
+       "lesion",
+       1674,
+       2400,
+       99,
+       31
+      ],
+      [
+       "in",
+       1806,
+       2402,
+       31,
+       29
+      ],
+      [
+       "the",
+       1870,
+       2400,
+       53,
+       31
+      ]
+     ],
+     "text": "physiologist, Carl Wernicke, who discovered that a lesion in the",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 2399,
+     "y1": 2440,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "temporal-parietal",
+       616,
+       2460,
+       298,
+       42
+      ],
+      [
+       "area",
+       938,
+       2473,
+       68,
+       19
+      ],
+      [
+       "of",
+       1034,
+       2461,
+       40,
+       31
+      ],
+      [
+       "the",
+       1095,
+       2461,
+       53,
+       31
+      ],
+      [
+       "brain",
+       1176,
+       2462,
+       88,
+       30
+      ],
+      [
+       "resulted",
+       1292,
+       2462,
+       135,
+       31
+      ],
+      [
+       "in",
+       1455,
+       2463,
+       33,
+       29
+      ],
+      [
+       "the",
+       1515,
+       2462,
+       53,
+       31
+      ],
+      [
+       "disorders.",
+       1598,
+       2462,
+       164,
+       31
+      ],
+      [
+       "Unlike",
+       1803,
+       2462,
+       121,
+       31
+      ]
+     ],
+     "text": "temporal-parietal area of the brain resulted in the disorders. Unlike",
+     "x0": 616,
+     "x1": 1924,
+     "y0": 2460,
+     "y1": 2502,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Broca’s",
+       616,
+       2522,
+       126,
+       30
+      ],
+      [
+       "aphasics,",
+       770,
+       2522,
+       153,
+       40
+      ],
+      [
+       "Wernicke’s",
+       955,
+       2523,
+       200,
+       30
+      ],
+      [
+       "aphasics",
+       1182,
+       2523,
+       136,
+       40
+      ],
+      [
+       "are",
+       1345,
+       2535,
+       50,
+       19
+      ],
+      [
+       "generally",
+       1423,
+       2523,
+       157,
+       40
+      ],
+      [
+       "unaware",
+       1608,
+       2535,
+       146,
+       18
+      ],
+      [
+       "of",
+       1783,
+       2523,
+       40,
+       30
+      ],
+      [
+       "their",
+       1844,
+       2523,
+       81,
+       30
+      ]
+     ],
+     "text": "Broca’s aphasics, Wernicke’s aphasics are generally unaware of their",
+     "x0": 616,
+     "x1": 1925,
+     "y0": 2522,
+     "y1": 2563,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "deficits.",
+       616,
+       2582,
+       131,
+       31
+      ],
+      [
+       "Patients",
+       779,
+       2584,
+       134,
+       29
+      ],
+      [
+       "may",
+       936,
+       2595,
+       72,
+       29
+      ],
+      [
+       "speak",
+       1032,
+       2584,
+       93,
+       40
+      ],
+      [
+       "in",
+       1148,
+       2585,
+       32,
+       29
+      ],
+      [
+       "long",
+       1205,
+       2584,
+       77,
+       40
+      ],
+      [
+       "sentences",
+       1304,
+       2592,
+       163,
+       23
+      ],
+      [
+       "that",
+       1491,
+       2584,
+       65,
+       30
+      ],
+      [
+       "have",
+       1580,
+       2584,
+       79,
+       31
+      ],
+      [
+       "no",
+       1684,
+       2596,
+       43,
+       18
+      ],
+      [
+       "meaning,",
+       1752,
+       2585,
+       167,
+       39
+      ]
+     ],
+     "text": "deficits. Patients may speak in long sentences that have no meaning,",
+     "x0": 616,
+     "x1": 1919,
+     "y0": 2582,
+     "y1": 2624,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "add",
+       616,
+       2647,
+       60,
+       30
+      ],
+      [
+       "unnecessary",
+       695,
+       2658,
+       207,
+       30
+      ],
+      [
+       "words,",
+       920,
+       2648,
+       123,
+       37
+      ],
+      [
+       "and",
+       1069,
+       2648,
+       61,
+       31
+      ],
+      [
+       "even",
+       1150,
+       2659,
+       82,
+       20
+      ],
+      [
+       "create",
+       1252,
+       2656,
+       101,
+       23
+      ],
+      [
+       "new",
+       1375,
+       2660,
+       73,
+       19
+      ],
+      [
+       "“words”.",
+       1471,
+       2646,
+       171,
+       33
+      ],
+      [
+       "For",
+       1677,
+       2650,
+       59,
+       29
+      ],
+      [
+       "example,",
+       1757,
+       2648,
+       162,
+       41
+      ]
+     ],
+     "text": "add unnecessary words, and even create new “words”. For example,",
+     "x0": 616,
+     "x1": 1919,
+     "y0": 2646,
+     "y1": 2689,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "someone",
+       616,
+       2723,
+       155,
+       20
+      ],
+      [
+       "with",
+       795,
+       2712,
+       80,
+       31
+      ],
+      [
+       "Wernicke’s",
+       902,
+       2713,
+       198,
+       31
+      ],
+      [
+       "aphasia",
+       1128,
+       2713,
+       120,
+       41
+      ],
+      [
+       "may",
+       1277,
+       2725,
+       71,
+       29
+      ],
+      [
+       "say,",
+       1376,
+       2725,
+       68,
+       29
+      ],
+      [
+       "“",
+       1479,
+       2712,
+       16,
+       10
+      ],
+      [
+       "You",
+       1514,
+       2715,
+       60,
+       29
+      ],
+      [
+       "know",
+       1603,
+       2714,
+       86,
+       30
+      ],
+      [
+       "that",
+       1716,
+       2714,
+       60,
+       30
+      ],
+      [
+       "smoodle",
+       1801,
+       2714,
+       125,
+       30
+      ]
+     ],
+     "text": "someone with Wernicke’s aphasia may say, “ You know that smoodle",
+     "x0": 616,
+     "x1": 1926,
+     "y0": 2712,
+     "y1": 2754,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 616,
+   "x1": 1926,
+   "y0": 2216,
+   "y1": 2754,
+   "kind": "body",
+   "cells": [
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "meaning. They often have great difficulty in comprehending the speech of both themselves and others. The most important type of fluent aphasia is called Wernicke’s aphasia, which is named after the German physiologist, Carl Wernicke, who discovered that a lesion in the temporal-parietal area of the brain resulted in the disorders. Unlike Broca’s aphasics, Wernicke’s aphasics are generally unaware of their deficits. Patients may speak in long sentences that have no meaning, add unnecessary words, and even create new “words”. For example, someone with Wernicke’s aphasia may say, “ You know that smoodle",
+   "size": 12.66,
+   "text": "meaning. They often have great difficulty in comprehending the speech of both themselves and others. The most important type of fluent aphasia is called Wernicke’s aphasia, which is named after the German physiologist, Carl Wernicke, who discovered that a lesion in the temporal-parietal area of the brain resulted in the disorders. Unlike Broca’s aphasics, Wernicke’s aphasics are generally unaware of their deficits. Patients may speak in long sentences that have no meaning, add unnecessary words, and even create new “words”. For example, someone with Wernicke’s aphasia may say, “ You know that smoodle",
+   "nlines": 9
+  }
+ ]
+}

@@ -1,0 +1,2911 @@
+{
+ "page": 57,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 600,
+ "right_margin": 1923,
+ "body_size": 13.16,
+ "leading": 67,
+ "gap_med": 26.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 12 Language and the Brain",
+   "x0": 1345,
+   "x1": 1895,
+   "y0": 2900,
+   "y1": 2934
+  },
+  {
+   "text": "171",
+   "x0": 1950,
+   "x1": 2012,
+   "y0": 2904,
+   "y1": 2931
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "brain",
+       603,
+       280,
+       88,
+       30
+      ],
+      [
+       "language",
+       708,
+       280,
+       152,
+       40
+      ],
+      [
+       "is",
+       878,
+       281,
+       23,
+       29
+      ],
+      [
+       "stored,",
+       917,
+       280,
+       123,
+       37
+      ],
+      [
+       "and",
+       1063,
+       280,
+       61,
+       30
+      ],
+      [
+       "how",
+       1142,
+       279,
+       77,
+       31
+      ],
+      [
+       "damage",
+       1236,
+       279,
+       131,
+       41
+      ],
+      [
+       "to",
+       1385,
+       288,
+       34,
+       22
+      ],
+      [
+       "the",
+       1436,
+       278,
+       54,
+       32
+      ],
+      [
+       "brain",
+       1506,
+       279,
+       88,
+       31
+      ],
+      [
+       "affects",
+       1612,
+       278,
+       105,
+       32
+      ],
+      [
+       "the",
+       1735,
+       279,
+       53,
+       31
+      ],
+      [
+       "ability",
+       1806,
+       278,
+       105,
+       41
+      ]
+     ],
+     "text": "brain language is stored, and how damage to the brain affects the ability",
+     "x0": 603,
+     "x1": 1911,
+     "y0": 278,
+     "y1": 320,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       604,
+       357,
+       33,
+       21
+      ],
+      [
+       "use",
+       658,
+       359,
+       53,
+       19
+      ],
+      [
+       "language.",
+       727,
+       348,
+       163,
+       40
+      ],
+      [
+       "Though",
+       918,
+       348,
+       144,
+       39
+      ],
+      [
+       "neurolinguistics",
+       1078,
+       347,
+       273,
+       40
+      ],
+      [
+       "is",
+       1367,
+       348,
+       23,
+       29
+      ],
+      [
+       "still",
+       1405,
+       347,
+       57,
+       30
+      ],
+      [
+       "in",
+       1479,
+       348,
+       33,
+       29
+      ],
+      [
+       "its",
+       1528,
+       349,
+       35,
+       28
+      ],
+      [
+       "infancy,",
+       1580,
+       347,
+       143,
+       40
+      ],
+      [
+       "much",
+       1744,
+       347,
+       100,
+       30
+      ],
+      [
+       "has",
+       1859,
+       347,
+       53,
+       30
+      ]
+     ],
+     "text": "to use language. Though neurolinguistics is still in its infancy, much has",
+     "x0": 604,
+     "x1": 1912,
+     "y0": 347,
+     "y1": 388,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "already",
+       604,
+       415,
+       122,
+       39
+      ],
+      [
+       "been",
+       757,
+       414,
+       83,
+       31
+      ],
+      [
+       "discovered",
+       875,
+       414,
+       186,
+       31
+      ],
+      [
+       "about",
+       1096,
+       414,
+       97,
+       31
+      ],
+      [
+       "the",
+       1228,
+       414,
+       53,
+       30
+      ],
+      [
+       "above-mentioned",
+       1316,
+       414,
+       310,
+       30
+      ],
+      [
+       "aspects.",
+       1661,
+       422,
+       127,
+       32
+      ],
+      [
+       "This",
+       1835,
+       414,
+       77,
+       30
+      ]
+     ],
+     "text": "already been discovered about the above-mentioned aspects. This",
+     "x0": 604,
+     "x1": 1912,
+     "y0": 414,
+     "y1": 454,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "section",
+       604,
+       483,
+       122,
+       29
+      ],
+      [
+       "provides",
+       747,
+       481,
+       148,
+       41
+      ],
+      [
+       "a",
+       916,
+       493,
+       16,
+       19
+      ],
+      [
+       "brief",
+       952,
+       481,
+       87,
+       31
+      ],
+      [
+       "survey",
+       1053,
+       492,
+       114,
+       29
+      ],
+      [
+       "of",
+       1188,
+       480,
+       40,
+       32
+      ],
+      [
+       "the",
+       1243,
+       480,
+       52,
+       32
+      ],
+      [
+       "brain",
+       1318,
+       480,
+       87,
+       32
+      ],
+      [
+       "structure",
+       1427,
+       489,
+       153,
+       23
+      ],
+      [
+       "and",
+       1602,
+       481,
+       61,
+       31
+      ],
+      [
+       "its",
+       1685,
+       482,
+       35,
+       30
+      ],
+      [
+       "function,",
+       1742,
+       481,
+       164,
+       38
+      ]
+     ],
+     "text": "section provides a brief survey of the brain structure and its function,",
+     "x0": 604,
+     "x1": 1906,
+     "y0": 480,
+     "y1": 522,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       605,
+       549,
+       53,
+       30
+      ],
+      [
+       "methods",
+       677,
+       548,
+       148,
+       31
+      ],
+      [
+       "used",
+       848,
+       548,
+       78,
+       31
+      ],
+      [
+       "in",
+       947,
+       550,
+       34,
+       29
+      ],
+      [
+       "the",
+       1004,
+       549,
+       53,
+       30
+      ],
+      [
+       "study",
+       1081,
+       548,
+       92,
+       40
+      ],
+      [
+       "of",
+       1196,
+       548,
+       41,
+       31
+      ],
+      [
+       "the",
+       1253,
+       548,
+       53,
+       31
+      ],
+      [
+       "brain",
+       1329,
+       548,
+       87,
+       31
+      ],
+      [
+       "in",
+       1440,
+       550,
+       32,
+       28
+      ],
+      [
+       "terms",
+       1497,
+       557,
+       94,
+       22
+      ],
+      [
+       "of",
+       1615,
+       548,
+       41,
+       31
+      ],
+      [
+       "evidences",
+       1672,
+       549,
+       168,
+       30
+      ],
+      [
+       "for",
+       1864,
+       548,
+       49,
+       31
+      ]
+     ],
+     "text": "the methods used in the study of the brain in terms of evidences for",
+     "x0": 605,
+     "x1": 1913,
+     "y0": 548,
+     "y1": 588,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lateralization",
+       603,
+       616,
+       260,
+       31
+      ],
+      [
+       "(referring",
+       885,
+       613,
+       176,
+       43
+      ],
+      [
+       "to",
+       1077,
+       624,
+       34,
+       22
+      ],
+      [
+       "cognitive",
+       1129,
+       617,
+       161,
+       39
+      ],
+      [
+       "functions",
+       1308,
+       615,
+       160,
+       31
+      ],
+      [
+       "controlled",
+       1487,
+       616,
+       177,
+       30
+      ],
+      [
+       "either",
+       1682,
+       616,
+       101,
+       30
+      ],
+      [
+       "by",
+       1799,
+       616,
+       43,
+       40
+      ],
+      [
+       "the",
+       1859,
+       616,
+       53,
+       31
+      ]
+     ],
+     "text": "lateralization (referring to cognitive functions controlled either by the",
+     "x0": 603,
+     "x1": 1912,
+     "y0": 613,
+     "y1": 656,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "left",
+       604,
+       683,
+       54,
+       31
+      ],
+      [
+       "or",
+       677,
+       694,
+       36,
+       19
+      ],
+      [
+       "the",
+       734,
+       682,
+       53,
+       32
+      ],
+      [
+       "right",
+       809,
+       683,
+       83,
+       41
+      ],
+      [
+       "side",
+       913,
+       683,
+       64,
+       31
+      ],
+      [
+       "of",
+       1000,
+       683,
+       40,
+       31
+      ],
+      [
+       "the",
+       1055,
+       683,
+       53,
+       31
+      ],
+      [
+       "brain)",
+       1130,
+       682,
+       109,
+       39
+      ],
+      [
+       "and",
+       1268,
+       683,
+       62,
+       31
+      ],
+      [
+       "the",
+       1351,
+       683,
+       53,
+       31
+      ],
+      [
+       "different",
+       1427,
+       683,
+       147,
+       31
+      ],
+      [
+       "types",
+       1596,
+       692,
+       87,
+       32
+      ],
+      [
+       "of",
+       1705,
+       683,
+       40,
+       31
+      ],
+      [
+       "language",
+       1760,
+       683,
+       152,
+       41
+      ]
+     ],
+     "text": "left or the right side of the brain) and the different types of language",
+     "x0": 604,
+     "x1": 1912,
+     "y0": 682,
+     "y1": 724,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "disturbance",
+       605,
+       750,
+       198,
+       31
+      ],
+      [
+       "that",
+       822,
+       750,
+       66,
+       31
+      ],
+      [
+       "result",
+       905,
+       750,
+       93,
+       31
+      ],
+      [
+       "from",
+       1016,
+       750,
+       85,
+       31
+      ],
+      [
+       "the",
+       1120,
+       750,
+       53,
+       31
+      ],
+      [
+       "brain",
+       1191,
+       750,
+       87,
+       31
+      ],
+      [
+       "damage.",
+       1298,
+       751,
+       141,
+       40
+      ]
+     ],
+     "text": "disturbance that result from the brain damage.",
+     "x0": 605,
+     "x1": 1439,
+     "y0": 750,
+     "y1": 791,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 603,
+   "x1": 1913,
+   "y0": 278,
+   "y1": 791,
+   "kind": "body",
+   "cells": [
+    [
+     603
+    ],
+    [
+     604
+    ],
+    [
+     604
+    ],
+    [
+     604
+    ],
+    [
+     605
+    ],
+    [
+     603
+    ],
+    [
+     604
+    ],
+    [
+     605
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "brain language is stored, and how damage to the brain affects the ability to use language. Though neurolinguistics is still in its infancy, much has already been discovered about the above-mentioned aspects. This section provides a brief survey of the brain structure and its function, the methods used in the study of the brain in terms of evidences for lateralization (referring to cognitive functions controlled either by the left or the right side of the brain) and the different types of language disturbance that result from the brain damage.",
+   "size": 12.87,
+   "text": "brain language is stored, and how damage to the brain affects the ability to use language. Though neurolinguistics is still in its infancy, much has already been discovered about the above-mentioned aspects. This section provides a brief survey of the brain structure and its function, the methods used in the study of the brain in terms of evidences for lateralization (referring to cognitive functions controlled either by the left or the right side of the brain) and the different types of language disturbance that result from the brain damage.",
+   "nlines": 8
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.2.2",
+       419,
+       942,
+       147,
+       32
+      ]
+     ],
+     "text": "12.2.2",
+     "x0": 419,
+     "x1": 566,
+     "y0": 942,
+     "y1": 974,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "The",
+       608,
+       938,
+       76,
+       36
+      ],
+      [
+       "structure",
+       705,
+       941,
+       181,
+       34
+      ],
+      [
+       "and",
+       907,
+       938,
+       78,
+       36
+      ],
+      [
+       "function",
+       1003,
+       938,
+       160,
+       37
+      ],
+      [
+       "of",
+       1183,
+       938,
+       40,
+       37
+      ],
+      [
+       "the",
+       1237,
+       938,
+       65,
+       37
+      ],
+      [
+       "human",
+       1324,
+       939,
+       145,
+       36
+      ],
+      [
+       "brain",
+       1488,
+       939,
+       104,
+       36
+      ]
+     ],
+     "text": "The structure and function of the human brain",
+     "x0": 608,
+     "x1": 1592,
+     "y0": 938,
+     "y1": 975,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 419,
+   "x1": 1592,
+   "y0": 942,
+   "y1": 975,
+   "kind": "heading",
+   "num_x0": 419,
+   "title_x0": 608,
+   "merged_num": true,
+   "cells": [
+    [
+     419
+    ],
+    [
+     608
+    ]
+   ],
+   "style": "heading",
+   "num": "12.2.2",
+   "title": "The structure and function of the human brain",
+   "size": 13.95,
+   "text": "12.2.2 The structure and function of the human brain",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       605,
+       1077,
+       72,
+       31
+      ],
+      [
+       "brain,",
+       695,
+       1077,
+       105,
+       38
+      ],
+      [
+       "weighing",
+       824,
+       1077,
+       165,
+       41
+      ],
+      [
+       "about",
+       1008,
+       1077,
+       99,
+       31
+      ],
+      [
+       "1,400",
+       1128,
+       1079,
+       108,
+       36
+      ],
+      [
+       "grams,",
+       1259,
+       1089,
+       118,
+       29
+      ],
+      [
+       "consists",
+       1405,
+       1079,
+       128,
+       29
+      ],
+      [
+       "of",
+       1555,
+       1078,
+       40,
+       31
+      ],
+      [
+       "about",
+       1608,
+       1078,
+       98,
+       30
+      ],
+      [
+       "ten",
+       1728,
+       1086,
+       53,
+       22
+      ],
+      [
+       "billion",
+       1802,
+       1078,
+       111,
+       31
+      ]
+     ],
+     "text": "The brain, weighing about 1,400 grams, consists of about ten billion",
+     "x0": 605,
+     "x1": 1913,
+     "y0": 1077,
+     "y1": 1118,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "nerve",
+       606,
+       1155,
+       97,
+       20
+      ],
+      [
+       "cells",
+       721,
+       1144,
+       71,
+       31
+      ],
+      [
+       "called",
+       809,
+       1144,
+       98,
+       31
+      ],
+      [
+       "neurons,",
+       923,
+       1155,
+       174,
+       26
+      ],
+      [
+       "the",
+       1120,
+       1144,
+       53,
+       31
+      ],
+      [
+       "basic",
+       1190,
+       1144,
+       82,
+       31
+      ],
+      [
+       "information",
+       1288,
+       1145,
+       208,
+       30
+      ],
+      [
+       "processing",
+       1512,
+       1146,
+       183,
+       39
+      ],
+      [
+       "units",
+       1710,
+       1147,
+       83,
+       29
+      ],
+      [
+       "of",
+       1810,
+       1145,
+       40,
+       30
+      ],
+      [
+       "the",
+       1861,
+       1145,
+       52,
+       31
+      ]
+     ],
+     "text": "nerve cells called neurons, the basic information processing units of the",
+     "x0": 606,
+     "x1": 1913,
+     "y0": 1144,
+     "y1": 1185,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "nervous",
+       606,
+       1223,
+       137,
+       19
+      ],
+      [
+       "system,",
+       761,
+       1220,
+       132,
+       32
+      ],
+      [
+       "and",
+       920,
+       1212,
+       60,
+       30
+      ],
+      [
+       "the",
+       1003,
+       1212,
+       53,
+       30
+      ],
+      [
+       "billions",
+       1078,
+       1212,
+       125,
+       31
+      ],
+      [
+       "of",
+       1226,
+       1212,
+       40,
+       31
+      ],
+      [
+       "fibers",
+       1280,
+       1212,
+       93,
+       31
+      ],
+      [
+       "that",
+       1395,
+       1212,
+       65,
+       31
+      ],
+      [
+       "connect",
+       1483,
+       1221,
+       138,
+       22
+      ],
+      [
+       "these",
+       1643,
+       1212,
+       86,
+       31
+      ],
+      [
+       "neurons.",
+       1752,
+       1224,
+       149,
+       19
+      ]
+     ],
+     "text": "nervous system, and the billions of fibers that connect these neurons.",
+     "x0": 606,
+     "x1": 1901,
+     "y0": 1212,
+     "y1": 1252,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "The",
+       606,
+       1279,
+       71,
+       31
+      ],
+      [
+       "brain",
+       697,
+       1279,
+       88,
+       31
+      ],
+      [
+       "is",
+       811,
+       1280,
+       23,
+       30
+      ],
+      [
+       "divided",
+       860,
+       1279,
+       129,
+       31
+      ],
+      [
+       "into",
+       1014,
+       1281,
+       69,
+       29
+      ],
+      [
+       "two",
+       1109,
+       1288,
+       67,
+       22
+      ],
+      [
+       "sections:",
+       1201,
+       1281,
+       151,
+       34
+      ],
+      [
+       "the",
+       1384,
+       1280,
+       53,
+       31
+      ],
+      [
+       "lower",
+       1463,
+       1280,
+       102,
+       31
+      ],
+      [
+       "section",
+       1589,
+       1281,
+       121,
+       30
+      ],
+      [
+       "called",
+       1737,
+       1280,
+       98,
+       31
+      ],
+      [
+       "the",
+       1861,
+       1280,
+       53,
+       31
+      ]
+     ],
+     "text": "The brain is divided into two sections: the lower section called the",
+     "x0": 606,
+     "x1": 1914,
+     "y0": 1279,
+     "y1": 1315,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brain",
+       606,
+       1347,
+       102,
+       30
+      ],
+      [
+       "stem",
+       726,
+       1353,
+       94,
+       24
+      ],
+      [
+       "and",
+       838,
+       1347,
+       62,
+       30
+      ],
+      [
+       "the",
+       918,
+       1347,
+       53,
+       30
+      ],
+      [
+       "higher",
+       990,
+       1347,
+       113,
+       40
+      ],
+      [
+       "section",
+       1121,
+       1348,
+       121,
+       30
+      ],
+      [
+       "called",
+       1263,
+       1347,
+       97,
+       31
+      ],
+      [
+       "cerebrum.",
+       1380,
+       1347,
+       201,
+       31
+      ],
+      [
+       "The",
+       1613,
+       1347,
+       71,
+       31
+      ],
+      [
+       "brain",
+       1704,
+       1347,
+       88,
+       31
+      ],
+      [
+       "stem,",
+       1812,
+       1356,
+       96,
+       29
+      ]
+     ],
+     "text": "brain stem and the higher section called cerebrum. The brain stem,",
+     "x0": 606,
+     "x1": 1908,
+     "y0": 1347,
+     "y1": 1387,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "connecting",
+       606,
+       1415,
+       196,
+       39
+      ],
+      [
+       "to",
+       819,
+       1423,
+       34,
+       22
+      ],
+      [
+       "the",
+       872,
+       1414,
+       54,
+       31
+      ],
+      [
+       "spinal",
+       944,
+       1414,
+       97,
+       41
+      ],
+      [
+       "cord",
+       1060,
+       1415,
+       77,
+       30
+      ],
+      [
+       "and",
+       1156,
+       1415,
+       60,
+       30
+      ],
+      [
+       "shared",
+       1234,
+       1415,
+       110,
+       30
+      ],
+      [
+       "by",
+       1360,
+       1415,
+       43,
+       40
+      ],
+      [
+       "all",
+       1420,
+       1414,
+       37,
+       31
+      ],
+      [
+       "animals,",
+       1474,
+       1415,
+       145,
+       38
+      ],
+      [
+       "keeps",
+       1642,
+       1415,
+       96,
+       41
+      ],
+      [
+       "the",
+       1756,
+       1415,
+       53,
+       31
+      ],
+      [
+       "body",
+       1827,
+       1415,
+       88,
+       41
+      ]
+     ],
+     "text": "connecting to the spinal cord and shared by all animals, keeps the body",
+     "x0": 606,
+     "x1": 1915,
+     "y0": 1414,
+     "y1": 1456,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "alive",
+       606,
+       1481,
+       78,
+       30
+      ],
+      [
+       "by",
+       706,
+       1481,
+       43,
+       40
+      ],
+      [
+       "maintaining",
+       774,
+       1483,
+       208,
+       39
+      ],
+      [
+       "the",
+       1007,
+       1482,
+       53,
+       30
+      ],
+      [
+       "essential",
+       1087,
+       1482,
+       139,
+       30
+      ],
+      [
+       "functions",
+       1252,
+       1481,
+       160,
+       31
+      ],
+      [
+       "such",
+       1438,
+       1482,
+       77,
+       30
+      ],
+      [
+       "as",
+       1541,
+       1493,
+       29,
+       19
+      ],
+      [
+       "respiration,",
+       1596,
+       1484,
+       200,
+       38
+      ],
+      [
+       "heart",
+       1828,
+       1483,
+       87,
+       30
+      ]
+     ],
+     "text": "alive by maintaining the essential functions such as respiration, heart",
+     "x0": 606,
+     "x1": 1915,
+     "y0": 1481,
+     "y1": 1522,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "rate,",
+       606,
+       1556,
+       80,
+       28
+      ],
+      [
+       "and",
+       711,
+       1548,
+       61,
+       30
+      ],
+      [
+       "muscle",
+       790,
+       1548,
+       120,
+       30
+      ],
+      [
+       "co-ordination.",
+       929,
+       1548,
+       251,
+       30
+      ],
+      [
+       "The",
+       1211,
+       1548,
+       70,
+       30
+      ],
+      [
+       "higher",
+       1301,
+       1548,
+       112,
+       41
+      ],
+      [
+       "section,",
+       1429,
+       1550,
+       139,
+       35
+      ],
+      [
+       "the",
+       1593,
+       1549,
+       53,
+       30
+      ],
+      [
+       "cerebrum",
+       1665,
+       1549,
+       167,
+       30
+      ],
+      [
+       "that",
+       1850,
+       1549,
+       65,
+       30
+      ]
+     ],
+     "text": "rate, and muscle co-ordination. The higher section, the cerebrum that",
+     "x0": 606,
+     "x1": 1915,
+     "y0": 1548,
+     "y1": 1589,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "differs",
+       606,
+       1614,
+       105,
+       31
+      ],
+      [
+       "in",
+       729,
+       1616,
+       33,
+       29
+      ],
+      [
+       "different",
+       787,
+       1614,
+       148,
+       31
+      ],
+      [
+       "species",
+       958,
+       1616,
+       118,
+       39
+      ],
+      [
+       "is",
+       1101,
+       1616,
+       22,
+       30
+      ],
+      [
+       "not",
+       1148,
+       1623,
+       58,
+       23
+      ],
+      [
+       "essential",
+       1230,
+       1615,
+       140,
+       31
+      ],
+      [
+       "for",
+       1394,
+       1615,
+       49,
+       31
+      ],
+      [
+       "life.",
+       1467,
+       1615,
+       62,
+       31
+      ],
+      [
+       "At",
+       1567,
+       1617,
+       42,
+       29
+      ],
+      [
+       "the",
+       1634,
+       1615,
+       53,
+       31
+      ],
+      [
+       "rear",
+       1712,
+       1627,
+       67,
+       19
+      ],
+      [
+       "of",
+       1803,
+       1616,
+       40,
+       30
+      ],
+      [
+       "the",
+       1861,
+       1616,
+       53,
+       30
+      ]
+     ],
+     "text": "differs in different species is not essential for life. At the rear of the",
+     "x0": 606,
+     "x1": 1914,
+     "y0": 1614,
+     "y1": 1655,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brain,",
+       606,
+       1682,
+       105,
+       38
+      ],
+      [
+       "beneath",
+       746,
+       1682,
+       138,
+       31
+      ],
+      [
+       "the",
+       918,
+       1682,
+       53,
+       31
+      ],
+      [
+       "cerebrum",
+       1006,
+       1682,
+       168,
+       31
+      ],
+      [
+       "and",
+       1207,
+       1682,
+       62,
+       31
+      ],
+      [
+       "behind",
+       1302,
+       1682,
+       121,
+       31
+      ],
+      [
+       "the",
+       1457,
+       1683,
+       53,
+       30
+      ],
+      [
+       "brain",
+       1544,
+       1683,
+       88,
+       30
+      ],
+      [
+       "stem,",
+       1667,
+       1691,
+       96,
+       29
+      ],
+      [
+       "is",
+       1804,
+       1685,
+       22,
+       28
+      ],
+      [
+       "the",
+       1861,
+       1683,
+       54,
+       31
+      ]
+     ],
+     "text": "brain, beneath the cerebrum and behind the brain stem, is the",
+     "x0": 606,
+     "x1": 1915,
+     "y0": 1682,
+     "y1": 1720,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cerebellum.",
+       607,
+       1749,
+       230,
+       31
+      ],
+      [
+       "The",
+       866,
+       1750,
+       70,
+       30
+      ],
+      [
+       "neurons",
+       953,
+       1761,
+       139,
+       19
+      ],
+      [
+       "form",
+       1107,
+       1749,
+       85,
+       31
+      ],
+      [
+       "the",
+       1207,
+       1750,
+       53,
+       30
+      ],
+      [
+       "surface",
+       1276,
+       1750,
+       118,
+       30
+      ],
+      [
+       "of",
+       1410,
+       1750,
+       40,
+       31
+      ],
+      [
+       "the",
+       1459,
+       1750,
+       53,
+       31
+      ],
+      [
+       "brain,",
+       1528,
+       1750,
+       105,
+       38
+      ],
+      [
+       "which",
+       1654,
+       1750,
+       109,
+       31
+      ],
+      [
+       "is",
+       1779,
+       1752,
+       22,
+       29
+      ],
+      [
+       "called",
+       1817,
+       1750,
+       98,
+       31
+      ]
+     ],
+     "text": "cerebellum. The neurons form the surface of the brain, which is called",
+     "x0": 607,
+     "x1": 1915,
+     "y0": 1749,
+     "y1": 1788,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       606,
+       1816,
+       54,
+       31
+      ],
+      [
+       "cortex.",
+       682,
+       1822,
+       134,
+       26
+      ],
+      [
+       "The",
+       854,
+       1817,
+       71,
+       31
+      ],
+      [
+       "cortex",
+       951,
+       1826,
+       110,
+       22
+      ],
+      [
+       "has",
+       1087,
+       1817,
+       51,
+       31
+      ],
+      [
+       "many",
+       1164,
+       1828,
+       95,
+       29
+      ],
+      [
+       "wrinkles:",
+       1284,
+       1817,
+       164,
+       36
+      ],
+      [
+       "a",
+       1480,
+       1829,
+       16,
+       19
+      ],
+      [
+       "ridge",
+       1522,
+       1818,
+       86,
+       40
+      ],
+      [
+       "(hills)",
+       1639,
+       1816,
+       118,
+       40
+      ],
+      [
+       "on",
+       1791,
+       1829,
+       44,
+       20
+      ],
+      [
+       "the",
+       1861,
+       1818,
+       54,
+       31
+      ]
+     ],
+     "text": "the cortex. The cortex has many wrinkles: a ridge (hills) on the",
+     "x0": 606,
+     "x1": 1915,
+     "y0": 1816,
+     "y1": 1858,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cortex",
+       607,
+       1893,
+       110,
+       22
+      ],
+      [
+       "is",
+       734,
+       1886,
+       24,
+       29
+      ],
+      [
+       "called",
+       777,
+       1884,
+       98,
+       31
+      ],
+      [
+       "gyrus",
+       893,
+       1895,
+       106,
+       30
+      ],
+      [
+       "(pl.",
+       1021,
+       1882,
+       66,
+       43
+      ],
+      [
+       "gyri)",
+       1119,
+       1882,
+       87,
+       43
+      ],
+      [
+       ";",
+       1224,
+       1899,
+       7,
+       23
+      ],
+      [
+       "a",
+       1257,
+       1896,
+       15,
+       19
+      ],
+      [
+       "groove",
+       1292,
+       1896,
+       121,
+       29
+      ],
+      [
+       "(valleys)",
+       1437,
+       1883,
+       159,
+       42
+      ],
+      [
+       "on",
+       1624,
+       1897,
+       43,
+       19
+      ],
+      [
+       "the",
+       1688,
+       1885,
+       53,
+       31
+      ],
+      [
+       "cortex",
+       1762,
+       1894,
+       110,
+       22
+      ],
+      [
+       "is",
+       1893,
+       1887,
+       22,
+       29
+      ]
+     ],
+     "text": "cortex is called gyrus (pl. gyri) ; a groove (valleys) on the cortex is",
+     "x0": 607,
+     "x1": 1915,
+     "y0": 1882,
+     "y1": 1925,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "called",
+       607,
+       1952,
+       99,
+       30
+      ],
+      [
+       "sulcus",
+       726,
+       1952,
+       117,
+       30
+      ],
+      [
+       "(pl.",
+       872,
+       1950,
+       69,
+       42
+      ],
+      [
+       "sulci)",
+       979,
+       1949,
+       99,
+       41
+      ],
+      [
+       "and",
+       1111,
+       1952,
+       62,
+       31
+      ],
+      [
+       "a",
+       1198,
+       1963,
+       15,
+       20
+      ],
+      [
+       "deep",
+       1239,
+       1952,
+       80,
+       41
+      ],
+      [
+       "and",
+       1346,
+       1952,
+       62,
+       31
+      ],
+      [
+       "prominent",
+       1432,
+       1954,
+       186,
+       39
+      ],
+      [
+       "sulcus",
+       1642,
+       1952,
+       102,
+       32
+      ],
+      [
+       "is",
+       1769,
+       1954,
+       23,
+       30
+      ],
+      [
+       "called",
+       1818,
+       1953,
+       98,
+       31
+      ]
+     ],
+     "text": "called sulcus (pl. sulci) and a deep and prominent sulcus is called",
+     "x0": 607,
+     "x1": 1916,
+     "y0": 1949,
+     "y1": 1993,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "fissure",
+       606,
+       2019,
+       124,
+       32
+      ],
+      [
+       ",",
+       741,
+       2046,
+       7,
+       12
+      ],
+      [
+       "as",
+       773,
+       2031,
+       28,
+       20
+      ],
+      [
+       "shown",
+       819,
+       2020,
+       115,
+       31
+      ],
+      [
+       "in",
+       951,
+       2021,
+       33,
+       30
+      ],
+      [
+       "Figure",
+       1002,
+       2021,
+       111,
+       40
+      ],
+      [
+       "12—1.",
+       1132,
+       2021,
+       113,
+       30
+      ],
+      [
+       "The",
+       1275,
+       2020,
+       71,
+       31
+      ],
+      [
+       "cerebral",
+       1364,
+       2020,
+       137,
+       32
+      ],
+      [
+       "cortex",
+       1519,
+       2029,
+       110,
+       23
+      ],
+      [
+       "is",
+       1647,
+       2022,
+       22,
+       30
+      ],
+      [
+       "the",
+       1687,
+       2021,
+       53,
+       31
+      ],
+      [
+       "decision-",
+       1759,
+       2021,
+       159,
+       31
+      ]
+     ],
+     "text": "fissure , as shown in Figure 12—1. The cerebral cortex is the decision-",
+     "x0": 606,
+     "x1": 1918,
+     "y0": 2019,
+     "y1": 2061,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "making",
+       607,
+       2088,
+       130,
+       40
+      ],
+      [
+       "organ",
+       755,
+       2099,
+       99,
+       29
+      ],
+      [
+       "of",
+       877,
+       2088,
+       40,
+       31
+      ],
+      [
+       "the",
+       934,
+       2088,
+       53,
+       31
+      ],
+      [
+       "body",
+       1010,
+       2088,
+       89,
+       40
+      ],
+      [
+       "and",
+       1122,
+       2088,
+       62,
+       31
+      ],
+      [
+       "storehouse",
+       1207,
+       2088,
+       185,
+       31
+      ],
+      [
+       "of",
+       1416,
+       2088,
+       40,
+       31
+      ],
+      [
+       "“memory”.",
+       1475,
+       2086,
+       217,
+       43
+      ],
+      [
+       "It",
+       1729,
+       2091,
+       25,
+       29
+      ],
+      [
+       "receives",
+       1778,
+       2091,
+       137,
+       29
+      ]
+     ],
+     "text": "making organ of the body and storehouse of “memory”. It receives",
+     "x0": 607,
+     "x1": 1915,
+     "y0": 2086,
+     "y1": 2129,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "messages",
+       607,
+       2167,
+       152,
+       29
+      ],
+      [
+       "from",
+       777,
+       2155,
+       84,
+       31
+      ],
+      [
+       "all",
+       877,
+       2155,
+       37,
+       31
+      ],
+      [
+       "the",
+       931,
+       2156,
+       52,
+       30
+      ],
+      [
+       "sensory",
+       999,
+       2167,
+       128,
+       29
+      ],
+      [
+       "organs",
+       1144,
+       2167,
+       110,
+       29
+      ],
+      [
+       "and",
+       1271,
+       2156,
+       61,
+       31
+      ],
+      [
+       "initiates",
+       1348,
+       2158,
+       132,
+       29
+      ],
+      [
+       "all",
+       1496,
+       2156,
+       37,
+       31
+      ],
+      [
+       "voluntary",
+       1548,
+       2157,
+       167,
+       40
+      ],
+      [
+       "actions.",
+       1732,
+       2158,
+       129,
+       30
+      ],
+      [
+       "It",
+       1891,
+       2159,
+       25,
+       29
+      ]
+     ],
+     "text": "messages from all the sensory organs and initiates all voluntary actions. It",
+     "x0": 607,
+     "x1": 1916,
+     "y0": 2155,
+     "y1": 2197,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       607,
+       2224,
+       23,
+       29
+      ],
+      [
+       "the",
+       650,
+       2223,
+       54,
+       30
+      ],
+      [
+       "cerebral",
+       728,
+       2223,
+       136,
+       31
+      ],
+      [
+       "cortex",
+       890,
+       2232,
+       110,
+       22
+      ],
+      [
+       "that",
+       1025,
+       2223,
+       64,
+       31
+      ],
+      [
+       "accounts",
+       1114,
+       2232,
+       150,
+       22
+      ],
+      [
+       "for",
+       1288,
+       2223,
+       50,
+       31
+      ],
+      [
+       "the",
+       1362,
+       2224,
+       53,
+       30
+      ],
+      [
+       "human",
+       1440,
+       2224,
+       120,
+       31
+      ],
+      [
+       "distinctness",
+       1586,
+       2224,
+       194,
+       31
+      ],
+      [
+       "in",
+       1804,
+       2226,
+       34,
+       29
+      ],
+      [
+       "the",
+       1863,
+       2224,
+       52,
+       31
+      ]
+     ],
+     "text": "is the cerebral cortex that accounts for the human distinctness in the",
+     "x0": 607,
+     "x1": 1915,
+     "y0": 2223,
+     "y1": 2255,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "animal",
+       607,
+       2290,
+       114,
+       31
+      ],
+      [
+       "world",
+       743,
+       2290,
+       103,
+       31
+      ],
+      [
+       "and",
+       873,
+       2291,
+       62,
+       30
+      ],
+      [
+       "it",
+       961,
+       2292,
+       24,
+       29
+      ],
+      [
+       "is",
+       1011,
+       2292,
+       23,
+       29
+      ],
+      [
+       "within",
+       1061,
+       2290,
+       115,
+       31
+      ],
+      [
+       "the",
+       1204,
+       2291,
+       53,
+       31
+      ],
+      [
+       "human",
+       1284,
+       2291,
+       121,
+       31
+      ],
+      [
+       "cortex",
+       1433,
+       2299,
+       111,
+       23
+      ],
+      [
+       "that",
+       1571,
+       2292,
+       65,
+       30
+      ],
+      [
+       "the",
+       1663,
+       2292,
+       53,
+       30
+      ],
+      [
+       "secrets",
+       1743,
+       2300,
+       112,
+       22
+      ],
+      [
+       "of",
+       1883,
+       2292,
+       40,
+       31
+      ]
+     ],
+     "text": "animal world and it is within the human cortex that the secrets of",
+     "x0": 607,
+     "x1": 1923,
+     "y0": 2290,
+     "y1": 2323,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       607,
+       2357,
+       152,
+       41
+      ],
+      [
+       "representation",
+       788,
+       2359,
+       247,
+       39
+      ],
+      [
+       "and",
+       1068,
+       2358,
+       62,
+       30
+      ],
+      [
+       "processing",
+       1160,
+       2360,
+       183,
+       39
+      ],
+      [
+       "are",
+       1374,
+       2370,
+       50,
+       19
+      ],
+      [
+       "to",
+       1456,
+       2367,
+       34,
+       22
+      ],
+      [
+       "be",
+       1522,
+       2359,
+       41,
+       30
+      ],
+      [
+       "found.",
+       1596,
+       2359,
+       112,
+       31
+      ],
+      [
+       "Animals,",
+       1752,
+       2360,
+       158,
+       37
+      ]
+     ],
+     "text": "language representation and processing are to be found. Animals,",
+     "x0": 607,
+     "x1": 1910,
+     "y0": 2357,
+     "y1": 2399,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reptiles",
+       608,
+       2425,
+       123,
+       40
+      ],
+      [
+       "and",
+       749,
+       2425,
+       61,
+       30
+      ],
+      [
+       "amphibians,",
+       829,
+       2425,
+       213,
+       40
+      ],
+      [
+       "for",
+       1067,
+       2425,
+       49,
+       31
+      ],
+      [
+       "example,",
+       1134,
+       2425,
+       162,
+       41
+      ],
+      [
+       "have",
+       1320,
+       2425,
+       80,
+       31
+      ],
+      [
+       "no",
+       1418,
+       2437,
+       44,
+       19
+      ],
+      [
+       "cortex",
+       1482,
+       2434,
+       110,
+       22
+      ],
+      [
+       "at",
+       1610,
+       2435,
+       29,
+       22
+      ],
+      [
+       "all.",
+       1657,
+       2426,
+       47,
+       31
+      ]
+     ],
+     "text": "reptiles and amphibians, for example, have no cortex at all.",
+     "x0": 608,
+     "x1": 1704,
+     "y0": 2425,
+     "y1": 2466,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 605,
+   "x1": 1923,
+   "y0": 1077,
+   "y1": 2466,
+   "kind": "body",
+   "cells": [
+    [
+     605
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     607
+    ],
+    [
+     606
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     606
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     608
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The brain, weighing about 1,400 grams, consists of about ten billion nerve cells called neurons, the basic information processing units of the nervous system, and the billions of fibers that connect these neurons. The brain is divided into two sections: the lower section called the brain stem and the higher section called cerebrum. The brain stem, connecting to the spinal cord and shared by all animals, keeps the body alive by maintaining the essential functions such as respiration, heart rate, and muscle co-ordination. The higher section, the cerebrum that differs in different species is not essential for life. At the rear of the brain, beneath the cerebrum and behind the brain stem, is the cerebellum. The neurons form the surface of the brain, which is called the cortex. The cortex has many wrinkles: a ridge (hills) on the cortex is called gyrus (pl. gyri) ; a groove (valleys) on the cortex is called sulcus (pl. sulci) and a deep and prominent sulcus is called fissure , as shown in Figure 12—1. The cerebral cortex is the decision- making organ of the body and storehouse of “memory”. It receives messages from all the sensory organs and initiates all voluntary actions. It is the cerebral cortex that accounts for the human distinctness in the animal world and it is within the human cortex that the secrets of language representation and processing are to be found. Animals, reptiles and amphibians, for example, have no cortex at all.",
+   "size": 13.16,
+   "text": "The brain, weighing about 1,400 grams, consists of about ten billion nerve cells called neurons, the basic information processing units of the nervous system, and the billions of fibers that connect these neurons. The brain is divided into two sections: the lower section called the brain stem and the higher section called cerebrum. The brain stem, connecting to the spinal cord and shared by all animals, keeps the body alive by maintaining the essential functions such as respiration, heart rate, and muscle co-ordination. The higher section, the cerebrum that differs in different species is not essential for life. At the rear of the brain, beneath the cerebrum and behind the brain stem, is the cerebellum. The neurons form the surface of the brain, which is called the cortex. The cortex has many wrinkles: a ridge (hills) on the cortex is called gyrus (pl. gyri) ; a groove (valleys) on the cortex is called sulcus (pl. sulci) and a deep and prominent sulcus is called fissure , as shown in Figure 12—1. The cerebral cortex is the decision- making organ of the body and storehouse of “memory”. It receives messages from all the sensory organs and initiates all voluntary actions. It is the cerebral cortex that accounts for the human distinctness in the animal world and it is within the human cortex that the secrets of language representation and processing are to be found. Animals, reptiles and amphibians, for example, have no cortex at all.",
+   "nlines": 21
+  }
+ ]
+}

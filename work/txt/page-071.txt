@@ -1,0 +1,61 @@
+188
+
+12.3.4
+
+were activated. Results show that in processing a sentence, we create all
+representations possible and then discard the ones that are either
+
+incorrect or unnecessary.
+
+Psycholinguistic modeling
+
+So far we have discussed how words and sentences are represented in the
+brain and accessed in language processing. Now we are going to
+introduce how speech is produced by presenting one of the most cited
+and influential psycholinguistic models of speech production proposed by
+Levelt (1989) , as shown in the Figure below.
+
+CONCEPTUALIZER
+MESSAGE |e esownw sa winle ves wmnseseeseenes
+
+generation| 7
+
+—p>| Monitoring) ¢
+
+Preverbal message
+r
+
+Discourse model,
+
+situation knowledge,
+encyclopedia,
+etc.
+
+Parsed speech
+
+FORMULATOR
+Grammatical | LEXICON SPEECH-
+gucogigg as i Lemmas _|-{COMPREHENSION
+Surface structure A Kom.” 4 SYSTEM
+Grammatical | | ,-*° °
+encoding
+Phonetic plan ——
+(internal speech) Phonetic string
+[_ARTICULATOR _ | [AUDITION]
+
+be '*s Overt speech ____ ft
+Figure 12-2 Levelt’s model of speech production
+
+Levelt, conceiving speech production as a staged process, developed a
+model of human speech production, which consists of three main
+components, namely, the conceptualizer, the formulator, and the
+articulator, as shown in Figure 12—2. The boxes in the model stand for
+different groups of activities which may take place simultaneously. The
+arrows connecting the boxes indicate the sequence of the activity in
+speech generation. Those in the ovals are what is stored in our mind
+and may be drawn up in speech production. The model states that
+speech production begins from the conceptualizer, in which our
+
+intention is conceived, creating the preverbal message. The preverbal
+
+A New Concise Course in Linguistics for Students of English

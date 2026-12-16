@@ -1,0 +1,3518 @@
+{
+ "page": 26,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1865,
+ "body_size": 12.8,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 221,
+   "x1": 912,
+   "y0": 2891,
+   "y1": 2926
+  },
+  {
+   "text": "132",
+   "x0": 94,
+   "x1": 158,
+   "y0": 2896,
+   "y1": 2924
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "9.5.3",
+       360,
+       276,
+       129,
+       32
+      ]
+     ],
+     "text": "9.5.3",
+     "x0": 360,
+     "x1": 489,
+     "y0": 276,
+     "y1": 308,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Colour",
+       545,
+       272,
+       131,
+       36
+      ],
+      [
+       "words",
+       691,
+       272,
+       122,
+       36
+      ]
+     ],
+     "text": "Colour words",
+     "x0": 545,
+     "x1": 813,
+     "y0": 272,
+     "y1": 308,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 360,
+   "x1": 813,
+   "y0": 276,
+   "y1": 308,
+   "kind": "heading",
+   "num_x0": 360,
+   "title_x0": 545,
+   "merged_num": true,
+   "cells": [
+    [
+     360
+    ],
+    [
+     545
+    ]
+   ],
+   "style": "heading",
+   "num": "9.5.3",
+   "title": "Colour words",
+   "size": 12.99,
+   "text": "9.5.3 Colour words",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "For",
+       550,
+       409,
+       61,
+       29
+      ],
+      [
+       "people",
+       627,
+       407,
+       115,
+       41
+      ],
+      [
+       "all",
+       760,
+       407,
+       38,
+       31
+      ],
+      [
+       "over",
+       816,
+       418,
+       79,
+       19
+      ],
+      [
+       "the",
+       912,
+       407,
+       53,
+       30
+      ],
+      [
+       "world",
+       984,
+       407,
+       103,
+       30
+      ],
+      [
+       "the",
+       1105,
+       407,
+       53,
+       30
+      ],
+      [
+       "colours",
+       1177,
+       406,
+       125,
+       31
+      ],
+      [
+       "of",
+       1321,
+       406,
+       40,
+       31
+      ],
+      [
+       "the",
+       1373,
+       406,
+       53,
+       31
+      ],
+      [
+       "rainbow",
+       1445,
+       406,
+       144,
+       31
+      ],
+      [
+       "are",
+       1608,
+       417,
+       49,
+       19
+      ],
+      [
+       "the",
+       1677,
+       406,
+       53,
+       30
+      ],
+      [
+       "same,",
+       1749,
+       417,
+       101,
+       26
+      ]
+     ],
+     "text": "For people all over the world the colours of the rainbow are the same,",
+     "x0": 550,
+     "x1": 1850,
+     "y0": 406,
+     "y1": 448,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "but",
+       549,
+       467,
+       58,
+       31
+      ],
+      [
+       "this",
+       641,
+       467,
+       58,
+       30
+      ],
+      [
+       "does",
+       732,
+       467,
+       76,
+       30
+      ],
+      [
+       "not",
+       843,
+       475,
+       57,
+       22
+      ],
+      [
+       "necessarily",
+       934,
+       466,
+       182,
+       41
+      ],
+      [
+       "entail",
+       1150,
+       466,
+       93,
+       31
+      ],
+      [
+       "that",
+       1277,
+       466,
+       65,
+       31
+      ],
+      [
+       "people",
+       1375,
+       466,
+       116,
+       40
+      ],
+      [
+       "speaking",
+       1525,
+       466,
+       151,
+       40
+      ],
+      [
+       "different",
+       1709,
+       465,
+       147,
+       31
+      ]
+     ],
+     "text": "but this does not necessarily entail that people speaking different",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 465,
+     "y1": 507,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "languages",
+       549,
+       527,
+       165,
+       40
+      ],
+      [
+       "divide",
+       739,
+       527,
+       106,
+       30
+      ],
+      [
+       "the",
+       869,
+       526,
+       54,
+       31
+      ],
+      [
+       "colour",
+       947,
+       526,
+       114,
+       31
+      ],
+      [
+       "spectrum",
+       1083,
+       535,
+       159,
+       32
+      ],
+      [
+       "in",
+       1267,
+       527,
+       31,
+       29
+      ],
+      [
+       "the",
+       1324,
+       526,
+       52,
+       31
+      ],
+      [
+       "same",
+       1401,
+       537,
+       84,
+       20
+      ],
+      [
+       "way",
+       1509,
+       537,
+       70,
+       29
+      ],
+      [
+       "or",
+       1604,
+       537,
+       36,
+       19
+      ],
+      [
+       "use",
+       1664,
+       537,
+       54,
+       19
+      ],
+      [
+       "similar",
+       1743,
+       526,
+       113,
+       30
+      ]
+     ],
+     "text": "languages divide the colour spectrum in the same way or use similar",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 526,
+     "y1": 567,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "terms",
+       550,
+       596,
+       94,
+       21
+      ],
+      [
+       "that",
+       663,
+       586,
+       65,
+       31
+      ],
+      [
+       "designate",
+       745,
+       587,
+       159,
+       40
+      ],
+      [
+       "the",
+       924,
+       586,
+       53,
+       31
+      ],
+      [
+       "same",
+       998,
+       598,
+       84,
+       19
+      ],
+      [
+       "range",
+       1102,
+       598,
+       94,
+       29
+      ],
+      [
+       "of",
+       1217,
+       585,
+       41,
+       32
+      ],
+      [
+       "hue.",
+       1271,
+       586,
+       74,
+       31
+      ],
+      [
+       "Some",
+       1378,
+       587,
+       98,
+       30
+      ],
+      [
+       "languages",
+       1496,
+       586,
+       166,
+       40
+      ],
+      [
+       "may",
+       1683,
+       597,
+       72,
+       29
+      ],
+      [
+       "have",
+       1776,
+       585,
+       79,
+       31
+      ]
+     ],
+     "text": "terms that designate the same range of hue. Some languages may have",
+     "x0": 550,
+     "x1": 1855,
+     "y0": 585,
+     "y1": 627,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "only",
+       551,
+       647,
+       75,
+       40
+      ],
+      [
+       "two",
+       646,
+       655,
+       66,
+       22
+      ],
+      [
+       "colour",
+       729,
+       647,
+       113,
+       31
+      ],
+      [
+       "terms;",
+       856,
+       655,
+       111,
+       27
+      ],
+      [
+       "black",
+       990,
+       646,
+       77,
+       31
+      ],
+      [
+       "and",
+       1081,
+       646,
+       61,
+       31
+      ],
+      [
+       "white.",
+       1158,
+       646,
+       93,
+       31
+      ],
+      [
+       "The",
+       1279,
+       646,
+       71,
+       31
+      ],
+      [
+       "semantic",
+       1366,
+       647,
+       150,
+       30
+      ],
+      [
+       "range",
+       1533,
+       657,
+       94,
+       29
+      ],
+      [
+       "of",
+       1643,
+       645,
+       41,
+       31
+      ],
+      [
+       "the",
+       1693,
+       645,
+       52,
+       31
+      ],
+      [
+       "terms",
+       1762,
+       654,
+       94,
+       22
+      ]
+     ],
+     "text": "only two colour terms; black and white. The semantic range of the terms",
+     "x0": 551,
+     "x1": 1856,
+     "y0": 645,
+     "y1": 687,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       550,
+       708,
+       23,
+       29
+      ],
+      [
+       "something",
+       594,
+       706,
+       182,
+       41
+      ],
+      [
+       "like",
+       798,
+       706,
+       62,
+       31
+      ],
+      [
+       "“dark”",
+       885,
+       703,
+       120,
+       33
+      ],
+      [
+       "and",
+       1035,
+       706,
+       61,
+       31
+      ],
+      [
+       "“light”.",
+       1121,
+       703,
+       134,
+       43
+      ],
+      [
+       "If",
+       1292,
+       705,
+       31,
+       31
+      ],
+      [
+       "a",
+       1340,
+       717,
+       15,
+       19
+      ],
+      [
+       "language",
+       1379,
+       706,
+       152,
+       40
+      ],
+      [
+       "has",
+       1556,
+       705,
+       51,
+       31
+      ],
+      [
+       "three",
+       1632,
+       705,
+       88,
+       31
+      ],
+      [
+       "colour",
+       1744,
+       705,
+       113,
+       31
+      ]
+     ],
+     "text": "is something like “dark” and “light”. If a language has three colour",
+     "x0": 550,
+     "x1": 1857,
+     "y0": 703,
+     "y1": 747,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "terms,",
+       551,
+       775,
+       111,
+       29
+      ],
+      [
+       "this",
+       686,
+       766,
+       59,
+       31
+      ],
+      [
+       "third",
+       764,
+       766,
+       82,
+       31
+      ],
+      [
+       "term",
+       865,
+       774,
+       81,
+       23
+      ],
+      [
+       "is",
+       963,
+       767,
+       23,
+       29
+      ],
+      [
+       "invariably",
+       1005,
+       765,
+       170,
+       41
+      ],
+      [
+       "red,",
+       1194,
+       765,
+       61,
+       38
+      ],
+      [
+       "a",
+       1280,
+       777,
+       15,
+       19
+      ],
+      [
+       "term",
+       1315,
+       774,
+       82,
+       22
+      ],
+      [
+       "that",
+       1416,
+       765,
+       64,
+       31
+      ],
+      [
+       "may",
+       1500,
+       777,
+       73,
+       29
+      ],
+      [
+       "include",
+       1592,
+       765,
+       127,
+       31
+      ],
+      [
+       "yellow",
+       1738,
+       765,
+       118,
+       41
+      ]
+     ],
+     "text": "terms, this third term is invariably red, a term that may include yellow",
+     "x0": 551,
+     "x1": 1856,
+     "y0": 765,
+     "y1": 806,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       551,
+       826,
+       61,
+       30
+      ],
+      [
+       "orange",
+       630,
+       837,
+       116,
+       29
+      ],
+      [
+       "but",
+       761,
+       826,
+       58,
+       30
+      ],
+      [
+       "has",
+       834,
+       825,
+       52,
+       31
+      ],
+      [
+       "a",
+       902,
+       837,
+       15,
+       19
+      ],
+      [
+       "focal",
+       933,
+       825,
+       80,
+       31
+      ],
+      [
+       "point",
+       1028,
+       827,
+       92,
+       39
+      ],
+      [
+       "very",
+       1134,
+       836,
+       77,
+       29
+      ],
+      [
+       "close",
+       1227,
+       825,
+       83,
+       31
+      ],
+      [
+       "to",
+       1326,
+       834,
+       33,
+       22
+      ],
+      [
+       "the",
+       1376,
+       825,
+       53,
+       31
+      ],
+      [
+       "“red”",
+       1447,
+       822,
+       101,
+       34
+      ],
+      [
+       "of",
+       1570,
+       825,
+       40,
+       31
+      ],
+      [
+       "English.",
+       1619,
+       825,
+       138,
+       40
+      ],
+      [
+       "The",
+       1785,
+       825,
+       71,
+       31
+      ]
+     ],
+     "text": "and orange but has a focal point very close to the “red” of English. The",
+     "x0": 551,
+     "x1": 1856,
+     "y0": 822,
+     "y1": 866,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "other",
+       551,
+       885,
+       92,
+       31
+      ],
+      [
+       "colours",
+       667,
+       885,
+       125,
+       31
+      ],
+      [
+       "most",
+       820,
+       894,
+       83,
+       21
+      ],
+      [
+       "commonly",
+       931,
+       885,
+       189,
+       40
+      ],
+      [
+       "entering",
+       1147,
+       886,
+       145,
+       39
+      ],
+      [
+       "linguistic",
+       1318,
+       885,
+       155,
+       40
+      ],
+      [
+       "systems",
+       1501,
+       893,
+       128,
+       32
+      ],
+      [
+       "are",
+       1658,
+       896,
+       49,
+       19
+      ],
+      [
+       "yellow,",
+       1736,
+       885,
+       115,
+       40
+      ]
+     ],
+     "text": "other colours most commonly entering linguistic systems are yellow,",
+     "x0": 551,
+     "x1": 1851,
+     "y0": 885,
+     "y1": 925,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "green,",
+       546,
+       956,
+       101,
+       29
+      ],
+      [
+       "blue",
+       672,
+       944,
+       64,
+       31
+      ],
+      [
+       "and",
+       752,
+       945,
+       61,
+       30
+      ],
+      [
+       "brown,",
+       833,
+       944,
+       110,
+       38
+      ],
+      [
+       "making",
+       967,
+       945,
+       130,
+       40
+      ],
+      [
+       "a",
+       1114,
+       956,
+       15,
+       19
+      ],
+      [
+       "total",
+       1147,
+       944,
+       75,
+       31
+      ],
+      [
+       "of",
+       1241,
+       944,
+       40,
+       31
+      ],
+      [
+       "seven.",
+       1291,
+       955,
+       106,
+       20
+      ],
+      [
+       "Languages",
+       1428,
+       946,
+       179,
+       39
+      ],
+      [
+       "ordinarily",
+       1626,
+       944,
+       169,
+       40
+      ],
+      [
+       "do",
+       1813,
+       944,
+       43,
+       31
+      ]
+     ],
+     "text": "green, blue and brown, making a total of seven. Languages ordinarily do",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 944,
+     "y1": 985,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "not",
+       552,
+       1013,
+       56,
+       22
+      ],
+      [
+       "have",
+       627,
+       1004,
+       79,
+       31
+      ],
+      [
+       "terms",
+       728,
+       1013,
+       94,
+       22
+      ],
+      [
+       "for",
+       845,
+       1004,
+       49,
+       31
+      ],
+      [
+       "pink,",
+       913,
+       1004,
+       89,
+       41
+      ],
+      [
+       "green,",
+       1025,
+       1016,
+       101,
+       29
+      ],
+      [
+       "orange",
+       1155,
+       1016,
+       101,
+       29
+      ],
+      [
+       "or",
+       1278,
+       1016,
+       36,
+       19
+      ],
+      [
+       "purple",
+       1333,
+       1004,
+       101,
+       41
+      ],
+      [
+       "unless",
+       1456,
+       1004,
+       100,
+       31
+      ],
+      [
+       "the",
+       1580,
+       1004,
+       53,
+       31
+      ],
+      [
+       "seven",
+       1656,
+       1016,
+       96,
+       19
+      ],
+      [
+       "basic",
+       1774,
+       1005,
+       82,
+       30
+      ]
+     ],
+     "text": "not have terms for pink, green, orange or purple unless the seven basic",
+     "x0": 552,
+     "x1": 1856,
+     "y0": 1004,
+     "y1": 1045,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "colours",
+       552,
+       1065,
+       125,
+       30
+      ],
+      [
+       "have",
+       698,
+       1064,
+       78,
+       32
+      ],
+      [
+       "already",
+       801,
+       1064,
+       122,
+       41
+      ],
+      [
+       "been",
+       947,
+       1064,
+       82,
+       31
+      ],
+      [
+       "differentiated.",
+       1054,
+       1064,
+       240,
+       31
+      ],
+      [
+       "Even",
+       1330,
+       1066,
+       90,
+       29
+      ],
+      [
+       "though",
+       1444,
+       1064,
+       124,
+       41
+      ],
+      [
+       "languages",
+       1592,
+       1064,
+       167,
+       41
+      ],
+      [
+       "vary",
+       1783,
+       1076,
+       73,
+       29
+      ]
+     ],
+     "text": "colours have already been differentiated. Even though languages vary",
+     "x0": 552,
+     "x1": 1856,
+     "y0": 1064,
+     "y1": 1105,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "somewhat",
+       551,
+       1124,
+       177,
+       31
+      ],
+      [
+       "in",
+       746,
+       1126,
+       32,
+       28
+      ],
+      [
+       "their",
+       802,
+       1124,
+       81,
+       31
+      ],
+      [
+       "colour",
+       905,
+       1124,
+       112,
+       31
+      ],
+      [
+       "terminology,",
+       1039,
+       1124,
+       232,
+       40
+      ],
+      [
+       "the",
+       1299,
+       1124,
+       53,
+       31
+      ],
+      [
+       "variation",
+       1374,
+       1125,
+       153,
+       30
+      ],
+      [
+       "is",
+       1550,
+       1125,
+       23,
+       29
+      ],
+      [
+       "apparently",
+       1596,
+       1124,
+       181,
+       41
+      ],
+      [
+       "not",
+       1800,
+       1132,
+       57,
+       23
+      ]
+     ],
+     "text": "somewhat in their colour terminology, the variation is apparently not",
+     "x0": 551,
+     "x1": 1857,
+     "y0": 1124,
+     "y1": 1165,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "random.",
+       552,
+       1184,
+       145,
+       30
+      ],
+      [
+       "It",
+       728,
+       1186,
+       24,
+       28
+      ],
+      [
+       "appears",
+       769,
+       1195,
+       125,
+       29
+      ],
+      [
+       "to",
+       912,
+       1192,
+       33,
+       22
+      ],
+      [
+       "follow",
+       963,
+       1183,
+       110,
+       31
+      ],
+      [
+       "a",
+       1090,
+       1195,
+       14,
+       19
+      ],
+      [
+       "pattern",
+       1122,
+       1192,
+       121,
+       32
+      ],
+      [
+       "related",
+       1261,
+       1184,
+       115,
+       30
+      ],
+      [
+       "to",
+       1394,
+       1192,
+       33,
+       22
+      ],
+      [
+       "the",
+       1445,
+       1184,
+       52,
+       30
+      ],
+      [
+       "human",
+       1515,
+       1183,
+       120,
+       31
+      ],
+      [
+       "capacity",
+       1653,
+       1185,
+       139,
+       39
+      ],
+      [
+       "for",
+       1809,
+       1183,
+       49,
+       31
+      ]
+     ],
+     "text": "random. It appears to follow a pattern related to the human capacity for",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 1183,
+     "y1": 1224,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "perceiving",
+       551,
+       1245,
+       183,
+       39
+      ],
+      [
+       "colours.",
+       750,
+       1243,
+       136,
+       31
+      ],
+      [
+       "If",
+       915,
+       1243,
+       32,
+       31
+      ],
+      [
+       "this",
+       955,
+       1243,
+       59,
+       31
+      ],
+      [
+       "is",
+       1030,
+       1245,
+       22,
+       29
+      ],
+      [
+       "true,",
+       1069,
+       1251,
+       85,
+       30
+      ],
+      [
+       "we",
+       1176,
+       1254,
+       51,
+       20
+      ],
+      [
+       "might",
+       1243,
+       1243,
+       102,
+       40
+      ],
+      [
+       "expect",
+       1362,
+       1252,
+       113,
+       31
+      ],
+      [
+       "to",
+       1491,
+       1251,
+       33,
+       23
+      ],
+      [
+       "find",
+       1541,
+       1243,
+       67,
+       31
+      ],
+      [
+       "that",
+       1624,
+       1243,
+       66,
+       31
+      ],
+      [
+       "variation",
+       1704,
+       1245,
+       154,
+       29
+      ]
+     ],
+     "text": "perceiving colours. If this is true, we might expect to find that variation",
+     "x0": 551,
+     "x1": 1858,
+     "y0": 1243,
+     "y1": 1284,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       552,
+       1304,
+       32,
+       29
+      ],
+      [
+       "other",
+       603,
+       1303,
+       92,
+       30
+      ],
+      [
+       "semantic",
+       712,
+       1304,
+       151,
+       29
+      ],
+      [
+       "and",
+       882,
+       1303,
+       61,
+       30
+      ],
+      [
+       "cognitive",
+       961,
+       1304,
+       161,
+       39
+      ],
+      [
+       "domains",
+       1141,
+       1303,
+       144,
+       30
+      ],
+      [
+       "is",
+       1304,
+       1304,
+       22,
+       29
+      ],
+      [
+       "limited",
+       1345,
+       1303,
+       123,
+       30
+      ],
+      [
+       "in",
+       1485,
+       1304,
+       32,
+       29
+      ],
+      [
+       "a",
+       1536,
+       1314,
+       16,
+       19
+      ],
+      [
+       "similar",
+       1570,
+       1303,
+       114,
+       30
+      ],
+      [
+       "way.",
+       1701,
+       1314,
+       81,
+       29
+      ]
+     ],
+     "text": "in other semantic and cognitive domains is limited in a similar way.",
+     "x0": 552,
+     "x1": 1782,
+     "y0": 1303,
+     "y1": 1343,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 550,
+   "x1": 1858,
+   "y0": 406,
+   "y1": 1343,
+   "kind": "body",
+   "cells": [
+    [
+     550
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     550
+    ],
+    [
+     551
+    ],
+    [
+     550
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ],
+    [
+     546
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     551
+    ],
+    [
+     552
+    ],
+    [
+     551
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "For people all over the world the colours of the rainbow are the same, but this does not necessarily entail that people speaking different languages divide the colour spectrum in the same way or use similar terms that designate the same range of hue. Some languages may have only two colour terms; black and white. The semantic range of the terms is something like “dark” and “light”. If a language has three colour terms, this third term is invariably red, a term that may include yellow and orange but has a focal point very close to the “red” of English. The other colours most commonly entering linguistic systems are yellow, green, blue and brown, making a total of seven. Languages ordinarily do not have terms for pink, green, orange or purple unless the seven basic colours have already been differentiated. Even though languages vary somewhat in their colour terminology, the variation is apparently not random. It appears to follow a pattern related to the human capacity for perceiving colours. If this is true, we might expect to find that variation in other semantic and cognitive domains is limited in a similar way.",
+   "size": 12.89,
+   "text": "For people all over the world the colours of the rainbow are the same, but this does not necessarily entail that people speaking different languages divide the colour spectrum in the same way or use similar terms that designate the same range of hue. Some languages may have only two colour terms; black and white. The semantic range of the terms is something like “dark” and “light”. If a language has three colour terms, this third term is invariably red, a term that may include yellow and orange but has a focal point very close to the “red” of English. The other colours most commonly entering linguistic systems are yellow, green, blue and brown, making a total of seven. Languages ordinarily do not have terms for pink, green, orange or purple unless the seven basic colours have already been differentiated. Even though languages vary somewhat in their colour terminology, the variation is apparently not random. It appears to follow a pattern related to the human capacity for perceiving colours. If this is true, we might expect to find that variation in other semantic and cognitive domains is limited in a similar way.",
+   "nlines": 16
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       645,
+       1364,
+       35,
+       29
+      ],
+      [
+       "addition",
+       698,
+       1363,
+       142,
+       31
+      ],
+      [
+       "to",
+       861,
+       1371,
+       34,
+       22
+      ],
+      [
+       "the",
+       917,
+       1362,
+       53,
+       32
+      ],
+      [
+       "fact",
+       992,
+       1362,
+       60,
+       32
+      ],
+      [
+       "that",
+       1073,
+       1363,
+       65,
+       31
+      ],
+      [
+       "different",
+       1160,
+       1362,
+       147,
+       32
+      ],
+      [
+       "languages",
+       1328,
+       1363,
+       165,
+       41
+      ],
+      [
+       "may",
+       1515,
+       1374,
+       72,
+       30
+      ],
+      [
+       "have",
+       1609,
+       1363,
+       79,
+       31
+      ],
+      [
+       "different",
+       1711,
+       1362,
+       147,
+       32
+      ]
+     ],
+     "text": "In addition to the fact that different languages may have different",
+     "x0": 645,
+     "x1": 1858,
+     "y0": 1362,
+     "y1": 1404,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "divisions",
+       552,
+       1423,
+       149,
+       31
+      ],
+      [
+       "of",
+       719,
+       1423,
+       40,
+       31
+      ],
+      [
+       "colour,",
+       774,
+       1423,
+       129,
+       38
+      ],
+      [
+       "different",
+       930,
+       1423,
+       147,
+       31
+      ],
+      [
+       "languages",
+       1097,
+       1423,
+       166,
+       41
+      ],
+      [
+       "provide",
+       1284,
+       1424,
+       133,
+       40
+      ],
+      [
+       "different",
+       1439,
+       1423,
+       147,
+       31
+      ],
+      [
+       "colour",
+       1608,
+       1424,
+       114,
+       30
+      ],
+      [
+       "related",
+       1742,
+       1424,
+       116,
+       30
+      ]
+     ],
+     "text": "divisions of colour, different languages provide different colour related",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 1423,
+     "y1": 1464,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "associations.",
+       552,
+       1485,
+       208,
+       29
+      ],
+      [
+       "For",
+       790,
+       1485,
+       60,
+       29
+      ],
+      [
+       "example,",
+       864,
+       1483,
+       162,
+       41
+      ],
+      [
+       "in",
+       1047,
+       1484,
+       33,
+       30
+      ],
+      [
+       "English",
+       1094,
+       1483,
+       128,
+       41
+      ],
+      [
+       "“green”",
+       1240,
+       1481,
+       143,
+       43
+      ],
+      [
+       "is",
+       1404,
+       1485,
+       24,
+       29
+      ],
+      [
+       "associated",
+       1443,
+       1484,
+       170,
+       30
+      ],
+      [
+       "with",
+       1627,
+       1484,
+       79,
+       30
+      ],
+      [
+       "envy",
+       1723,
+       1495,
+       83,
+       29
+      ],
+      [
+       "or",
+       1822,
+       1495,
+       37,
+       19
+      ]
+     ],
+     "text": "associations. For example, in English “green” is associated with envy or",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 1481,
+     "y1": 1524,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "jealousy",
+       545,
+       1543,
+       144,
+       40
+      ],
+      [
+       "like",
+       708,
+       1543,
+       62,
+       31
+      ],
+      [
+       "“green",
+       789,
+       1541,
+       104,
+       42
+      ],
+      [
+       "with",
+       910,
+       1543,
+       66,
+       31
+      ],
+      [
+       "envy”",
+       994,
+       1540,
+       93,
+       43
+      ],
+      [
+       "or",
+       1110,
+       1554,
+       36,
+       20
+      ],
+      [
+       "“",
+       1164,
+       1541,
+       16,
+       11
+      ],
+      [
+       "green-eyes”",
+       1184,
+       1540,
+       186,
+       44
+      ],
+      [
+       ",",
+       1386,
+       1569,
+       7,
+       12
+      ],
+      [
+       "and",
+       1415,
+       1544,
+       61,
+       30
+      ],
+      [
+       "“greenhomn”",
+       1495,
+       1541,
+       197,
+       43
+      ],
+      [
+       "refers",
+       1715,
+       1543,
+       92,
+       31
+      ],
+      [
+       "to",
+       1824,
+       1552,
+       33,
+       22
+      ]
+     ],
+     "text": "jealousy like “green with envy” or “ green-eyes” , and “greenhomn” refers to",
+     "x0": 545,
+     "x1": 1857,
+     "y0": 1540,
+     "y1": 1584,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       552,
+       1615,
+       16,
+       18
+      ],
+      [
+       "person",
+       582,
+       1614,
+       115,
+       29
+      ],
+      [
+       "without",
+       713,
+       1603,
+       140,
+       30
+      ],
+      [
+       "training",
+       868,
+       1604,
+       135,
+       39
+      ],
+      [
+       "or",
+       1018,
+       1614,
+       37,
+       20
+      ],
+      [
+       "experiences.",
+       1071,
+       1604,
+       212,
+       39
+      ],
+      [
+       "“",
+       1314,
+       1601,
+       15,
+       11
+      ],
+      [
+       "Blue”",
+       1340,
+       1601,
+       92,
+       33
+      ],
+      [
+       "suggests",
+       1454,
+       1612,
+       137,
+       32
+      ],
+      [
+       "sentimental",
+       1607,
+       1604,
+       199,
+       30
+      ],
+      [
+       "or",
+       1822,
+       1615,
+       37,
+       19
+      ]
+     ],
+     "text": "a person without training or experiences. “ Blue” suggests sentimental or",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 1601,
+     "y1": 1644,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "unhappy",
+       552,
+       1663,
+       151,
+       40
+      ],
+      [
+       "feelings",
+       720,
+       1662,
+       129,
+       41
+      ],
+      [
+       "as",
+       866,
+       1674,
+       29,
+       19
+      ],
+      [
+       "in",
+       912,
+       1664,
+       32,
+       29
+      ],
+      [
+       "“blue,",
+       962,
+       1661,
+       105,
+       38
+      ],
+      [
+       "blue",
+       1091,
+       1663,
+       63,
+       30
+      ],
+      [
+       "is",
+       1170,
+       1665,
+       22,
+       28
+      ],
+      [
+       "my",
+       1208,
+       1674,
+       49,
+       29
+      ],
+      [
+       "love”",
+       1273,
+       1660,
+       79,
+       33
+      ],
+      [
+       ",",
+       1368,
+       1689,
+       7,
+       11
+      ],
+      [
+       "or",
+       1398,
+       1675,
+       37,
+       19
+      ],
+      [
+       "“he",
+       1452,
+       1661,
+       61,
+       32
+      ],
+      [
+       "is",
+       1529,
+       1665,
+       21,
+       29
+      ],
+      [
+       "in",
+       1568,
+       1666,
+       27,
+       27
+      ],
+      [
+       "a",
+       1613,
+       1675,
+       16,
+       19
+      ],
+      [
+       "blue",
+       1646,
+       1664,
+       64,
+       30
+      ],
+      [
+       "mood”",
+       1726,
+       1661,
+       119,
+       33
+      ],
+      [
+       ".",
+       1834,
+       1656,
+       14,
+       52
+      ]
+     ],
+     "text": "unhappy feelings as in “blue, blue is my love” , or “he is in a blue mood” .",
+     "x0": 552,
+     "x1": 1848,
+     "y0": 1656,
+     "y1": 1708,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Meanwhile",
+       552,
+       1722,
+       197,
+       31
+      ],
+      [
+       "“blue”",
+       769,
+       1720,
+       110,
+       33
+      ],
+      [
+       "is",
+       907,
+       1724,
+       22,
+       29
+      ],
+      [
+       "also",
+       951,
+       1722,
+       62,
+       31
+      ],
+      [
+       "associated",
+       1035,
+       1723,
+       170,
+       30
+      ],
+      [
+       "with",
+       1226,
+       1723,
+       78,
+       30
+      ],
+      [
+       "high",
+       1328,
+       1723,
+       77,
+       40
+      ],
+      [
+       "social",
+       1426,
+       1723,
+       94,
+       30
+      ],
+      [
+       "position",
+       1542,
+       1724,
+       139,
+       39
+      ],
+      [
+       "or",
+       1704,
+       1735,
+       37,
+       19
+      ],
+      [
+       "being",
+       1762,
+       1723,
+       97,
+       41
+      ]
+     ],
+     "text": "Meanwhile “blue” is also associated with high social position or being",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 1720,
+     "y1": 1764,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "aristocratic",
+       552,
+       1784,
+       186,
+       29
+      ],
+      [
+       "as",
+       756,
+       1793,
+       29,
+       20
+      ],
+      [
+       "in",
+       801,
+       1784,
+       33,
+       28
+      ],
+      [
+       "“",
+       852,
+       1781,
+       16,
+       10
+      ],
+      [
+       "He’s",
+       877,
+       1784,
+       75,
+       29
+      ],
+      [
+       "a",
+       968,
+       1794,
+       16,
+       19
+      ],
+      [
+       "real",
+       1002,
+       1782,
+       55,
+       31
+      ],
+      [
+       "blue",
+       1072,
+       1782,
+       64,
+       31
+      ],
+      [
+       "blood.”",
+       1151,
+       1780,
+       124,
+       33
+      ],
+      [
+       "Another",
+       1297,
+       1782,
+       148,
+       31
+      ],
+      [
+       "example",
+       1461,
+       1783,
+       144,
+       40
+      ],
+      [
+       "is",
+       1622,
+       1784,
+       22,
+       30
+      ],
+      [
+       "that",
+       1662,
+       1783,
+       64,
+       31
+      ],
+      [
+       "people",
+       1742,
+       1784,
+       116,
+       40
+      ]
+     ],
+     "text": "aristocratic as in “ He’s a real blue blood.” Another example is that people",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 1780,
+     "y1": 1824,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "call",
+       553,
+       1842,
+       55,
+       31
+      ],
+      [
+       "a",
+       626,
+       1853,
+       16,
+       20
+      ],
+      [
+       "book",
+       659,
+       1842,
+       90,
+       31
+      ],
+      [
+       "with",
+       766,
+       1842,
+       80,
+       31
+      ],
+      [
+       "well-known",
+       864,
+       1842,
+       214,
+       31
+      ],
+      [
+       "names",
+       1096,
+       1854,
+       107,
+       19
+      ],
+      [
+       "blue",
+       1223,
+       1842,
+       63,
+       31
+      ],
+      [
+       "book",
+       1305,
+       1842,
+       71,
+       32
+      ],
+      [
+       "in",
+       1393,
+       1844,
+       33,
+       29
+      ],
+      [
+       "America.",
+       1444,
+       1844,
+       158,
+       30
+      ]
+     ],
+     "text": "call a book with well-known names blue book in America.",
+     "x0": 553,
+     "x1": 1602,
+     "y0": 1842,
+     "y1": 1874,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 645,
+   "x1": 1859,
+   "y0": 1362,
+   "y1": 1874,
+   "kind": "body",
+   "cells": [
+    [
+     645
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     545
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     553
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In addition to the fact that different languages may have different divisions of colour, different languages provide different colour related associations. For example, in English “green” is associated with envy or jealousy like “green with envy” or “ green-eyes” , and “greenhomn” refers to a person without training or experiences. “ Blue” suggests sentimental or unhappy feelings as in “blue, blue is my love” , or “he is in a blue mood” . Meanwhile “blue” is also associated with high social position or being aristocratic as in “ He’s a real blue blood.” Another example is that people call a book with well-known names blue book in America.",
+   "size": 12.71,
+   "text": "In addition to the fact that different languages may have different divisions of colour, different languages provide different colour related associations. For example, in English “green” is associated with envy or jealousy like “green with envy” or “ green-eyes” , and “greenhomn” refers to a person without training or experiences. “ Blue” suggests sentimental or unhappy feelings as in “blue, blue is my love” , or “he is in a blue mood” . Meanwhile “blue” is also associated with high social position or being aristocratic as in “ He’s a real blue blood.” Another example is that people call a book with well-known names blue book in America.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "9.5.4",
+       361,
+       2021,
+       130,
+       31
+      ]
+     ],
+     "text": "9.5.4",
+     "x0": 361,
+     "x1": 491,
+     "y0": 2021,
+     "y1": 2052,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Privacy",
+       547,
+       2016,
+       141,
+       45
+      ],
+      [
+       "and",
+       705,
+       2017,
+       79,
+       36
+      ],
+      [
+       "taboos",
+       802,
+       2017,
+       140,
+       37
+      ]
+     ],
+     "text": "Privacy and taboos",
+     "x0": 547,
+     "x1": 942,
+     "y0": 2016,
+     "y1": 2061,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 361,
+   "x1": 942,
+   "y0": 2021,
+   "y1": 2061,
+   "kind": "heading",
+   "num_x0": 361,
+   "title_x0": 547,
+   "merged_num": true,
+   "cells": [
+    [
+     361
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "heading",
+   "num": "9.5.4",
+   "title": "Privacy and taboos",
+   "size": 13.74,
+   "text": "9.5.4 Privacy and taboos",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Although",
+       552,
+       2153,
+       165,
+       41
+      ],
+      [
+       "people",
+       741,
+       2153,
+       115,
+       41
+      ],
+      [
+       "of",
+       881,
+       2153,
+       40,
+       31
+      ],
+      [
+       "different",
+       937,
+       2153,
+       147,
+       31
+      ],
+      [
+       "cultures",
+       1107,
+       2154,
+       135,
+       30
+      ],
+      [
+       "have",
+       1265,
+       2154,
+       80,
+       30
+      ],
+      [
+       "many",
+       1368,
+       2165,
+       96,
+       29
+      ],
+      [
+       "common",
+       1488,
+       2165,
+       157,
+       20
+      ],
+      [
+       "subjects",
+       1668,
+       2155,
+       134,
+       40
+      ],
+      [
+       "of",
+       1826,
+       2155,
+       39,
+       30
+      ]
+     ],
+     "text": "Although people of different cultures have many common subjects of",
+     "x0": 552,
+     "x1": 1865,
+     "y0": 2153,
+     "y1": 2195,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "privacy",
+       552,
+       2214,
+       126,
+       40
+      ],
+      [
+       "or",
+       699,
+       2225,
+       37,
+       19
+      ],
+      [
+       "taboos,",
+       751,
+       2213,
+       111,
+       31
+      ],
+      [
+       "there",
+       901,
+       2213,
+       87,
+       31
+      ],
+      [
+       "are",
+       1005,
+       2225,
+       49,
+       19
+      ],
+      [
+       "also",
+       1071,
+       2214,
+       62,
+       31
+      ],
+      [
+       "areas",
+       1149,
+       2225,
+       81,
+       20
+      ],
+      [
+       "where",
+       1246,
+       2214,
+       109,
+       31
+      ],
+      [
+       "our",
+       1371,
+       2226,
+       61,
+       19
+      ],
+      [
+       "culture",
+       1447,
+       2214,
+       121,
+       31
+      ],
+      [
+       "differs",
+       1584,
+       2214,
+       105,
+       31
+      ],
+      [
+       "from",
+       1705,
+       2215,
+       84,
+       31
+      ],
+      [
+       "the",
+       1805,
+       2215,
+       53,
+       31
+      ]
+     ],
+     "text": "privacy or taboos, there are also areas where our culture differs from the",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 2213,
+     "y1": 2254,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Western",
+       552,
+       2275,
+       147,
+       29
+      ],
+      [
+       "culture.",
+       721,
+       2273,
+       132,
+       31
+      ],
+      [
+       "As",
+       892,
+       2274,
+       42,
+       30
+      ],
+      [
+       "the",
+       962,
+       2273,
+       53,
+       31
+      ],
+      [
+       "saying",
+       1043,
+       2275,
+       108,
+       39
+      ],
+      [
+       "goes",
+       1177,
+       2285,
+       75,
+       29
+      ],
+      [
+       "“A",
+       1282,
+       2273,
+       58,
+       32
+      ],
+      [
+       "man’s",
+       1372,
+       2276,
+       94,
+       29
+      ],
+      [
+       "home",
+       1494,
+       2275,
+       82,
+       30
+      ],
+      [
+       "is",
+       1605,
+       2277,
+       21,
+       28
+      ],
+      [
+       "his",
+       1654,
+       2275,
+       43,
+       31
+      ],
+      [
+       "castle”",
+       1724,
+       2275,
+       80,
+       31
+      ],
+      [
+       ",",
+       1846,
+       2302,
+       7,
+       9
+      ]
+     ],
+     "text": "Western culture. As the saying goes “A man’s home is his castle” ,",
+     "x0": 552,
+     "x1": 1853,
+     "y0": 2273,
+     "y1": 2314,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "western",
+       552,
+       2341,
+       135,
+       23
+      ],
+      [
+       "people",
+       704,
+       2333,
+       115,
+       41
+      ],
+      [
+       "place",
+       834,
+       2333,
+       87,
+       41
+      ],
+      [
+       "a",
+       937,
+       2345,
+       15,
+       19
+      ],
+      [
+       "high",
+       968,
+       2333,
+       77,
+       41
+      ],
+      [
+       "value",
+       1060,
+       2333,
+       91,
+       31
+      ],
+      [
+       "on",
+       1167,
+       2345,
+       43,
+       19
+      ],
+      [
+       "privacy.",
+       1226,
+       2335,
+       137,
+       40
+      ],
+      [
+       "It",
+       1392,
+       2336,
+       26,
+       29
+      ],
+      [
+       "is",
+       1432,
+       2336,
+       23,
+       29
+      ],
+      [
+       "not",
+       1471,
+       2342,
+       57,
+       23
+      ],
+      [
+       "appropriate",
+       1544,
+       2336,
+       198,
+       40
+      ],
+      [
+       "to",
+       1758,
+       2344,
+       33,
+       22
+      ],
+      [
+       "ask",
+       1807,
+       2335,
+       51,
+       31
+      ]
+     ],
+     "text": "western people place a high value on privacy. It is not appropriate to ask",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 2333,
+     "y1": 2376,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "questions",
+       553,
+       2394,
+       160,
+       39
+      ],
+      [
+       "about",
+       732,
+       2392,
+       97,
+       32
+      ],
+      [
+       "personal",
+       846,
+       2393,
+       144,
+       40
+      ],
+      [
+       "information",
+       1009,
+       2393,
+       207,
+       31
+      ],
+      [
+       "like",
+       1235,
+       2393,
+       63,
+       32
+      ],
+      [
+       "age,",
+       1319,
+       2405,
+       65,
+       29
+      ],
+      [
+       "family",
+       1400,
+       2394,
+       108,
+       40
+      ],
+      [
+       "background,",
+       1528,
+       2394,
+       192,
+       41
+      ],
+      [
+       "salary,",
+       1745,
+       2395,
+       108,
+       40
+      ]
+     ],
+     "text": "questions about personal information like age, family background, salary,",
+     "x0": 553,
+     "x1": 1853,
+     "y0": 2392,
+     "y1": 2435,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "or",
+       553,
+       2464,
+       37,
+       18
+      ],
+      [
+       "questions",
+       613,
+       2453,
+       160,
+       39
+      ],
+      [
+       "on",
+       802,
+       2464,
+       44,
+       19
+      ],
+      [
+       "personal",
+       874,
+       2453,
+       143,
+       40
+      ],
+      [
+       "activities",
+       1045,
+       2454,
+       150,
+       30
+      ],
+      [
+       "when",
+       1222,
+       2453,
+       98,
+       31
+      ],
+      [
+       "we",
+       1348,
+       2465,
+       51,
+       19
+      ],
+      [
+       "converse",
+       1428,
+       2465,
+       152,
+       20
+      ],
+      [
+       "with",
+       1608,
+       2454,
+       80,
+       31
+      ],
+      [
+       "English-",
+       1716,
+       2454,
+       146,
+       41
+      ]
+     ],
+     "text": "or questions on personal activities when we converse with English-",
+     "x0": 553,
+     "x1": 1862,
+     "y0": 2453,
+     "y1": 2495,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speaking",
+       553,
+       2512,
+       150,
+       41
+      ],
+      [
+       "people",
+       720,
+       2512,
+       115,
+       41
+      ],
+      [
+       "unless",
+       859,
+       2512,
+       101,
+       32
+      ],
+      [
+       "they",
+       983,
+       2512,
+       75,
+       42
+      ],
+      [
+       "indicate",
+       1081,
+       2513,
+       135,
+       31
+      ],
+      [
+       "clearly",
+       1240,
+       2513,
+       112,
+       41
+      ],
+      [
+       "that",
+       1375,
+       2513,
+       65,
+       32
+      ],
+      [
+       "they",
+       1463,
+       2514,
+       75,
+       41
+      ],
+      [
+       "do",
+       1561,
+       2514,
+       43,
+       31
+      ],
+      [
+       "not",
+       1628,
+       2523,
+       58,
+       22
+      ],
+      [
+       "mind",
+       1709,
+       2515,
+       91,
+       31
+      ],
+      [
+       "or",
+       1823,
+       2527,
+       37,
+       19
+      ]
+     ],
+     "text": "speaking people unless they indicate clearly that they do not mind or",
+     "x0": 553,
+     "x1": 1860,
+     "y0": 2512,
+     "y1": 2555,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "they",
+       553,
+       2572,
+       75,
+       40
+      ],
+      [
+       "talk",
+       647,
+       2573,
+       61,
+       30
+      ],
+      [
+       "about",
+       726,
+       2573,
+       98,
+       30
+      ],
+      [
+       "them",
+       842,
+       2573,
+       88,
+       30
+      ],
+      [
+       "first",
+       947,
+       2573,
+       64,
+       31
+      ],
+      [
+       "themselves.",
+       1028,
+       2573,
+       197,
+       31
+      ],
+      [
+       "Some",
+       1255,
+       2575,
+       97,
+       30
+      ],
+      [
+       "of",
+       1371,
+       2574,
+       40,
+       31
+      ],
+      [
+       "these",
+       1421,
+       2575,
+       86,
+       30
+      ],
+      [
+       "questions",
+       1525,
+       2576,
+       161,
+       39
+      ],
+      [
+       "are",
+       1703,
+       2587,
+       50,
+       19
+      ],
+      [
+       "listed",
+       1770,
+       2575,
+       89,
+       31
+      ]
+     ],
+     "text": "they talk about them first themselves. Some of these questions are listed",
+     "x0": 553,
+     "x1": 1859,
+     "y0": 2572,
+     "y1": 2615,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "below:",
+       552,
+       2632,
+       124,
+       35
+      ]
+     ],
+     "text": "below:",
+     "x0": 552,
+     "x1": 676,
+     "y0": 2632,
+     "y1": 2667,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 552,
+   "x1": 1865,
+   "y0": 2153,
+   "y1": 2667,
+   "kind": "body",
+   "cells": [
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     553
+    ],
+    [
+     553
+    ],
+    [
+     553
+    ],
+    [
+     553
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Although people of different cultures have many common subjects of privacy or taboos, there are also areas where our culture differs from the Western culture. As the saying goes “A man’s home is his castle” , western people place a high value on privacy. It is not appropriate to ask questions about personal information like age, family background, salary, or questions on personal activities when we converse with English- speaking people unless they indicate clearly that they do not mind or they talk about them first themselves. Some of these questions are listed below:",
+   "size": 12.8,
+   "text": "Although people of different cultures have many common subjects of privacy or taboos, there are also areas where our culture differs from the Western culture. As the saying goes “A man’s home is his castle” , western people place a high value on privacy. It is not appropriate to ask questions about personal information like age, family background, salary, or questions on personal activities when we converse with English- speaking people unless they indicate clearly that they do not mind or they talk about them first themselves. Some of these questions are listed below:",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "How",
+       645,
+       2716,
+       79,
+       29
+      ],
+      [
+       "old",
+       741,
+       2715,
+       46,
+       30
+      ],
+      [
+       "are",
+       804,
+       2727,
+       45,
+       19
+      ],
+      [
+       "you?",
+       867,
+       2717,
+       75,
+       38
+      ]
+     ],
+     "text": "How old are you?",
+     "x0": 645,
+     "x1": 942,
+     "y0": 2715,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 645,
+   "x1": 942,
+   "y0": 2715,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     645
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "How old are you?",
+   "size": 11.82,
+   "text": "How old are you?",
+   "nlines": 1
+  }
+ ]
+}

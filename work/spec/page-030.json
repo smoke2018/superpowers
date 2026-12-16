@@ -1,0 +1,3002 @@
+{
+ "page": 30,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 630,
+ "right_margin": 1947,
+ "body_size": 13.03,
+ "leading": 60.0,
+ "gap_med": 19.0,
+ "banners": [
+  {
+   "text": "The significance of cultural teaching and learning |",
+   "x0": 645,
+   "x1": 1966,
+   "y0": 1860,
+   "y1": 1960,
+   "bar": [
+    28,
+    1851,
+    1944,
+    1947
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 9 Language and Culture",
+   "x0": 1424,
+   "x1": 1923,
+   "y0": 2888,
+   "y1": 2921
+  },
+  {
+   "text": "137",
+   "x0": 1976,
+   "x1": 2041,
+   "y0": 2891,
+   "y1": 2918
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "English",
+       628,
+       264,
+       128,
+       41
+      ],
+      [
+       "is",
+       774,
+       266,
+       23,
+       30
+      ],
+      [
+       "a",
+       815,
+       276,
+       15,
+       19
+      ],
+      [
+       "case",
+       849,
+       276,
+       67,
+       19
+      ],
+      [
+       "in",
+       934,
+       266,
+       32,
+       29
+      ],
+      [
+       "point.",
+       985,
+       266,
+       103,
+       39
+      ],
+      [
+       "Look",
+       1118,
+       264,
+       92,
+       31
+      ],
+      [
+       "at",
+       1228,
+       274,
+       28,
+       21
+      ],
+      [
+       "the",
+       1275,
+       264,
+       53,
+       31
+      ],
+      [
+       "following",
+       1346,
+       264,
+       169,
+       41
+      ],
+      [
+       "sentence;",
+       1532,
+       273,
+       166,
+       27
+      ]
+     ],
+     "text": "English is a case in point. Look at the following sentence;",
+     "x0": 628,
+     "x1": 1698,
+     "y0": 264,
+     "y1": 305,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 628,
+   "x1": 1698,
+   "y0": 264,
+   "y1": 305,
+   "kind": "body",
+   "cells": [
+    [
+     628
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "English is a case in point. Look at the following sentence;",
+   "size": 13.14,
+   "text": "English is a case in point. Look at the following sentence;",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(9-4)",
+       724,
+       345,
+       123,
+       41
+      ],
+      [
+       "The",
+       881,
+       348,
+       71,
+       31
+      ],
+      [
+       "official’s",
+       971,
+       348,
+       140,
+       31
+      ],
+      [
+       "automobile",
+       1130,
+       348,
+       197,
+       31
+      ],
+      [
+       "functioned",
+       1345,
+       348,
+       189,
+       31
+      ],
+      [
+       "erratically.",
+       1553,
+       348,
+       179,
+       40
+      ]
+     ],
+     "text": "(9-4) The official’s automobile functioned erratically.",
+     "x0": 724,
+     "x1": 1732,
+     "y0": 345,
+     "y1": 388,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 724,
+   "x1": 1732,
+   "y0": 345,
+   "y1": 388,
+   "kind": "example",
+   "cells": [
+    [
+     724,
+     847
+    ]
+   ],
+   "style": "example",
+   "num": "9-4",
+   "title": "The official’s automobile functioned erratically.",
+   "size": 13.32,
+   "text": "(9-4) The official’s automobile functioned erratically.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       628,
+       432,
+       71,
+       31
+      ],
+      [
+       "sentence",
+       724,
+       441,
+       149,
+       22
+      ],
+      [
+       "consists",
+       903,
+       434,
+       128,
+       29
+      ],
+      [
+       "of",
+       1061,
+       432,
+       40,
+       31
+      ],
+      [
+       "borrowed",
+       1123,
+       432,
+       173,
+       31
+      ],
+      [
+       "words",
+       1325,
+       432,
+       106,
+       31
+      ],
+      [
+       "except",
+       1461,
+       441,
+       114,
+       32
+      ],
+      [
+       "“the”,",
+       1606,
+       429,
+       136,
+       41
+      ],
+      [
+       "yet",
+       1776,
+       441,
+       54,
+       31
+      ],
+      [
+       "it",
+       1859,
+       433,
+       23,
+       30
+      ],
+      [
+       "is",
+       1912,
+       433,
+       22,
+       30
+      ]
+     ],
+     "text": "The sentence consists of borrowed words except “the”, yet it is",
+     "x0": 628,
+     "x1": 1934,
+     "y0": 429,
+     "y1": 473,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "uniquely",
+       629,
+       493,
+       152,
+       41
+      ],
+      [
+       "an",
+       800,
+       505,
+       39,
+       19
+      ],
+      [
+       "English",
+       856,
+       493,
+       128,
+       41
+      ],
+      [
+       "sentence.",
+       1002,
+       502,
+       159,
+       22
+      ]
+     ],
+     "text": "uniquely an English sentence.",
+     "x0": 629,
+     "x1": 1161,
+     "y0": 493,
+     "y1": 534,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 628,
+   "x1": 1934,
+   "y0": 429,
+   "y1": 534,
+   "kind": "body",
+   "cells": [
+    [
+     628
+    ],
+    [
+     629
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The sentence consists of borrowed words except “the”, yet it is uniquely an English sentence.",
+   "size": 12.65,
+   "text": "The sentence consists of borrowed words except “the”, yet it is uniquely an English sentence.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       722,
+       555,
+       35,
+       29
+      ],
+      [
+       "addition",
+       776,
+       554,
+       141,
+       30
+      ],
+      [
+       "to",
+       934,
+       562,
+       33,
+       22
+      ],
+      [
+       "linguistic",
+       984,
+       554,
+       155,
+       40
+      ],
+      [
+       "expression,",
+       1156,
+       555,
+       197,
+       40
+      ],
+      [
+       "people",
+       1375,
+       554,
+       116,
+       41
+      ],
+      [
+       "may",
+       1507,
+       565,
+       72,
+       29
+      ],
+      [
+       "observe",
+       1596,
+       554,
+       132,
+       30
+      ],
+      [
+       "holidays",
+       1744,
+       553,
+       141,
+       41
+      ],
+      [
+       "of",
+       1902,
+       553,
+       40,
+       31
+      ]
+     ],
+     "text": "In addition to linguistic expression, people may observe holidays of",
+     "x0": 722,
+     "x1": 1942,
+     "y0": 553,
+     "y1": 595,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "foreign",
+       629,
+       614,
+       123,
+       41
+      ],
+      [
+       "origins",
+       771,
+       616,
+       117,
+       39
+      ],
+      [
+       "and",
+       906,
+       614,
+       62,
+       31
+      ],
+      [
+       "accept",
+       988,
+       623,
+       108,
+       32
+      ],
+      [
+       "concepts",
+       1118,
+       623,
+       150,
+       32
+      ],
+      [
+       "from",
+       1289,
+       614,
+       84,
+       31
+      ],
+      [
+       "other",
+       1394,
+       614,
+       93,
+       31
+      ],
+      [
+       "cultures.",
+       1507,
+       614,
+       145,
+       31
+      ],
+      [
+       "For",
+       1687,
+       616,
+       60,
+       29
+      ],
+      [
+       "example,",
+       1767,
+       614,
+       162,
+       41
+      ]
+     ],
+     "text": "foreign origins and accept concepts from other cultures. For example,",
+     "x0": 629,
+     "x1": 1929,
+     "y0": 614,
+     "y1": 655,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Christmas,",
+       629,
+       674,
+       190,
+       38
+      ],
+      [
+       "Mother’s",
+       848,
+       674,
+       158,
+       31
+      ],
+      [
+       "Day",
+       1032,
+       676,
+       72,
+       39
+      ],
+      [
+       "and",
+       1131,
+       675,
+       62,
+       30
+      ],
+      [
+       "St.",
+       1220,
+       675,
+       43,
+       30
+      ],
+      [
+       "Valentine’s",
+       1302,
+       674,
+       193,
+       31
+      ],
+      [
+       "Day",
+       1521,
+       676,
+       73,
+       39
+      ],
+      [
+       "are",
+       1620,
+       685,
+       50,
+       20
+      ],
+      [
+       "celebrated",
+       1697,
+       674,
+       179,
+       31
+      ],
+      [
+       "in",
+       1902,
+       676,
+       34,
+       29
+      ]
+     ],
+     "text": "Christmas, Mother’s Day and St. Valentine’s Day are celebrated in",
+     "x0": 629,
+     "x1": 1936,
+     "y0": 674,
+     "y1": 715,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "many",
+       629,
+       746,
+       95,
+       29
+      ],
+      [
+       "non-English",
+       743,
+       734,
+       213,
+       41
+      ],
+      [
+       "speaking",
+       976,
+       735,
+       151,
+       40
+      ],
+      [
+       "countries",
+       1147,
+       736,
+       159,
+       30
+      ],
+      [
+       "including",
+       1326,
+       734,
+       166,
+       41
+      ],
+      [
+       "China.",
+       1513,
+       735,
+       116,
+       31
+      ],
+      [
+       "Also",
+       1662,
+       734,
+       76,
+       32
+      ],
+      [
+       "more",
+       1761,
+       746,
+       91,
+       20
+      ],
+      [
+       "and",
+       1874,
+       735,
+       62,
+       31
+      ]
+     ],
+     "text": "many non-English speaking countries including China. Also more and",
+     "x0": 629,
+     "x1": 1936,
+     "y0": 734,
+     "y1": 775,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "more",
+       629,
+       806,
+       91,
+       19
+      ],
+      [
+       "young",
+       740,
+       806,
+       113,
+       29
+      ],
+      [
+       "ladies",
+       877,
+       795,
+       93,
+       30
+      ],
+      [
+       "in",
+       996,
+       796,
+       33,
+       29
+      ],
+      [
+       "China",
+       1056,
+       795,
+       104,
+       30
+      ],
+      [
+       "prefer",
+       1187,
+       794,
+       103,
+       41
+      ],
+      [
+       "not",
+       1316,
+       803,
+       57,
+       22
+      ],
+      [
+       "to",
+       1400,
+       803,
+       33,
+       22
+      ],
+      [
+       "tell",
+       1461,
+       795,
+       51,
+       30
+      ],
+      [
+       "others",
+       1539,
+       795,
+       104,
+       30
+      ],
+      [
+       "their",
+       1672,
+       795,
+       80,
+       30
+      ],
+      [
+       "ages",
+       1778,
+       806,
+       69,
+       29
+      ],
+      [
+       "and",
+       1874,
+       795,
+       61,
+       30
+      ]
+     ],
+     "text": "more young ladies in China prefer not to tell others their ages and",
+     "x0": 629,
+     "x1": 1935,
+     "y0": 794,
+     "y1": 835,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "weight",
+       629,
+       854,
+       120,
+       41
+      ],
+      [
+       "and",
+       767,
+       855,
+       61,
+       30
+      ],
+      [
+       "other",
+       847,
+       854,
+       93,
+       31
+      ],
+      [
+       "private",
+       956,
+       856,
+       119,
+       39
+      ],
+      [
+       "information.",
+       1094,
+       854,
+       216,
+       31
+      ]
+     ],
+     "text": "weight and other private information.",
+     "x0": 629,
+     "x1": 1310,
+     "y0": 854,
+     "y1": 895,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 722,
+   "x1": 1942,
+   "y0": 553,
+   "y1": 895,
+   "kind": "body",
+   "cells": [
+    [
+     722
+    ],
+    [
+     629
+    ],
+    [
+     629
+    ],
+    [
+     629
+    ],
+    [
+     629
+    ],
+    [
+     629
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In addition to linguistic expression, people may observe holidays of foreign origins and accept concepts from other cultures. For example, Christmas, Mother’s Day and St. Valentine’s Day are celebrated in many non-English speaking countries including China. Also more and more young ladies in China prefer not to tell others their ages and weight and other private information.",
+   "size": 12.92,
+   "text": "In addition to linguistic expression, people may observe holidays of foreign origins and accept concepts from other cultures. For example, Christmas, Mother’s Day and St. Valentine’s Day are celebrated in many non-English speaking countries including China. Also more and more young ladies in China prefer not to tell others their ages and weight and other private information.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Recently",
+       722,
+       915,
+       160,
+       41
+      ],
+      [
+       "with",
+       910,
+       915,
+       80,
+       31
+      ],
+      [
+       "the",
+       1023,
+       915,
+       52,
+       31
+      ],
+      [
+       "increasing",
+       1108,
+       916,
+       175,
+       40
+      ],
+      [
+       "cultural",
+       1315,
+       915,
+       129,
+       31
+      ],
+      [
+       "diffusion",
+       1478,
+       915,
+       150,
+       32
+      ],
+      [
+       "a",
+       1661,
+       927,
+       15,
+       19
+      ],
+      [
+       "tendency",
+       1710,
+       916,
+       159,
+       40
+      ],
+      [
+       "of",
+       1903,
+       915,
+       40,
+       31
+      ]
+     ],
+     "text": "Recently with the increasing cultural diffusion a tendency of",
+     "x0": 722,
+     "x1": 1943,
+     "y0": 915,
+     "y1": 956,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cultural",
+       630,
+       976,
+       149,
+       30
+      ],
+      [
+       "imperialism,",
+       805,
+       976,
+       252,
+       40
+      ],
+      [
+       "owing",
+       1090,
+       977,
+       110,
+       40
+      ],
+      [
+       "to",
+       1225,
+       984,
+       33,
+       22
+      ],
+      [
+       "linguistic",
+       1284,
+       976,
+       180,
+       40
+      ],
+      [
+       "imperialism,",
+       1489,
+       976,
+       254,
+       40
+      ],
+      [
+       "has",
+       1776,
+       976,
+       51,
+       31
+      ],
+      [
+       "been",
+       1852,
+       976,
+       83,
+       31
+      ]
+     ],
+     "text": "cultural imperialism, owing to linguistic imperialism, has been",
+     "x0": 630,
+     "x1": 1935,
+     "y0": 976,
+     "y1": 1017,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "recognized.",
+       630,
+       1036,
+       201,
+       40
+      ],
+      [
+       "Linguistic",
+       860,
+       1037,
+       168,
+       39
+      ],
+      [
+       "imperialism",
+       1045,
+       1036,
+       201,
+       40
+      ],
+      [
+       "is",
+       1262,
+       1037,
+       23,
+       29
+      ],
+      [
+       "a",
+       1301,
+       1048,
+       16,
+       18
+      ],
+      [
+       "kind",
+       1332,
+       1036,
+       78,
+       30
+      ],
+      [
+       "of",
+       1426,
+       1036,
+       40,
+       30
+      ],
+      [
+       "linguicism",
+       1474,
+       1036,
+       207,
+       40
+      ],
+      [
+       "which",
+       1697,
+       1036,
+       108,
+       30
+      ],
+      [
+       "can",
+       1822,
+       1047,
+       57,
+       19
+      ],
+      [
+       "be",
+       1895,
+       1036,
+       40,
+       30
+      ]
+     ],
+     "text": "recognized. Linguistic imperialism is a kind of linguicism which can be",
+     "x0": 630,
+     "x1": 1935,
+     "y0": 1036,
+     "y1": 1076,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "defined",
+       630,
+       1095,
+       129,
+       31
+      ],
+      [
+       "as",
+       777,
+       1107,
+       28,
+       19
+      ],
+      [
+       "the",
+       825,
+       1095,
+       52,
+       31
+      ],
+      [
+       "promulgation",
+       896,
+       1096,
+       237,
+       40
+      ],
+      [
+       "of",
+       1152,
+       1096,
+       40,
+       30
+      ],
+      [
+       "global",
+       1203,
+       1096,
+       103,
+       40
+      ],
+      [
+       "ideologies",
+       1323,
+       1096,
+       175,
+       40
+      ],
+      [
+       "through",
+       1516,
+       1096,
+       140,
+       40
+      ],
+      [
+       "the",
+       1675,
+       1096,
+       53,
+       30
+      ],
+      [
+       "worldwide",
+       1746,
+       1096,
+       189,
+       30
+      ]
+     ],
+     "text": "defined as the promulgation of global ideologies through the worldwide",
+     "x0": 630,
+     "x1": 1935,
+     "y0": 1095,
+     "y1": 1136,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "expansion",
+       630,
+       1157,
+       173,
+       39
+      ],
+      [
+       "of",
+       825,
+       1156,
+       40,
+       30
+      ],
+      [
+       "one",
+       879,
+       1167,
+       63,
+       19
+      ],
+      [
+       "language.",
+       963,
+       1156,
+       162,
+       41
+      ],
+      [
+       "With",
+       1157,
+       1156,
+       91,
+       31
+      ],
+      [
+       "the",
+       1271,
+       1156,
+       52,
+       31
+      ],
+      [
+       "monopoly",
+       1345,
+       1156,
+       180,
+       41
+      ],
+      [
+       "of",
+       1547,
+       1156,
+       39,
+       31
+      ],
+      [
+       "one",
+       1601,
+       1168,
+       63,
+       19
+      ],
+      [
+       "language",
+       1685,
+       1156,
+       152,
+       41
+      ],
+      [
+       "over",
+       1859,
+       1168,
+       77,
+       19
+      ]
+     ],
+     "text": "expansion of one language. With the monopoly of one language over",
+     "x0": 630,
+     "x1": 1936,
+     "y0": 1156,
+     "y1": 1197,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "others,",
+       630,
+       1216,
+       122,
+       38
+      ],
+      [
+       "its",
+       779,
+       1217,
+       36,
+       29
+      ],
+      [
+       "accompanied",
+       840,
+       1216,
+       228,
+       40
+      ],
+      [
+       "ideologies,",
+       1093,
+       1216,
+       191,
+       40
+      ],
+      [
+       "structures",
+       1315,
+       1224,
+       166,
+       23
+      ],
+      [
+       "and",
+       1506,
+       1216,
+       61,
+       31
+      ],
+      [
+       "practices",
+       1592,
+       1218,
+       149,
+       38
+      ],
+      [
+       "will",
+       1766,
+       1216,
+       63,
+       30
+      ],
+      [
+       "be",
+       1855,
+       1216,
+       39,
+       31
+      ],
+      [
+       "a",
+       1920,
+       1228,
+       16,
+       18
+      ]
+     ],
+     "text": "others, its accompanied ideologies, structures and practices will be a",
+     "x0": 630,
+     "x1": 1936,
+     "y0": 1216,
+     "y1": 1256,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "potential",
+       630,
+       1276,
+       152,
+       40
+      ],
+      [
+       "threat",
+       801,
+       1276,
+       99,
+       30
+      ],
+      [
+       "to",
+       919,
+       1284,
+       33,
+       22
+      ],
+      [
+       "the",
+       971,
+       1276,
+       53,
+       30
+      ],
+      [
+       "individual",
+       1043,
+       1276,
+       172,
+       31
+      ],
+      [
+       "cultural",
+       1234,
+       1276,
+       129,
+       31
+      ],
+      [
+       "identity",
+       1383,
+       1276,
+       133,
+       40
+      ],
+      [
+       "and",
+       1534,
+       1276,
+       62,
+       31
+      ],
+      [
+       "cultural",
+       1614,
+       1276,
+       130,
+       31
+      ],
+      [
+       "integrity.",
+       1763,
+       1277,
+       157,
+       40
+      ]
+     ],
+     "text": "potential threat to the individual cultural identity and cultural integrity.",
+     "x0": 630,
+     "x1": 1920,
+     "y0": 1276,
+     "y1": 1317,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "As",
+       722,
+       1337,
+       42,
+       30
+      ],
+      [
+       "English",
+       781,
+       1336,
+       127,
+       40
+      ],
+      [
+       "is",
+       926,
+       1337,
+       23,
+       29
+      ],
+      [
+       "spreading",
+       965,
+       1336,
+       165,
+       41
+      ],
+      [
+       "rapidly",
+       1146,
+       1336,
+       118,
+       41
+      ],
+      [
+       "as",
+       1281,
+       1348,
+       29,
+       19
+      ],
+      [
+       "a",
+       1327,
+       1348,
+       15,
+       19
+      ],
+      [
+       "world",
+       1358,
+       1336,
+       104,
+       31
+      ],
+      [
+       "language,",
+       1478,
+       1336,
+       169,
+       41
+      ],
+      [
+       "some",
+       1670,
+       1348,
+       89,
+       19
+      ],
+      [
+       "countries",
+       1777,
+       1337,
+       159,
+       30
+      ]
+     ],
+     "text": "As English is spreading rapidly as a world language, some countries",
+     "x0": 722,
+     "x1": 1936,
+     "y0": 1336,
+     "y1": 1377,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "have",
+       630,
+       1396,
+       79,
+       31
+      ],
+      [
+       "adopted",
+       735,
+       1397,
+       139,
+       40
+      ],
+      [
+       "special",
+       902,
+       1396,
+       112,
+       41
+      ],
+      [
+       "language",
+       1042,
+       1397,
+       153,
+       40
+      ],
+      [
+       "policy",
+       1224,
+       1397,
+       106,
+       41
+      ],
+      [
+       "to",
+       1360,
+       1405,
+       33,
+       23
+      ],
+      [
+       "protect",
+       1423,
+       1405,
+       124,
+       32
+      ],
+      [
+       "the",
+       1576,
+       1397,
+       54,
+       31
+      ],
+      [
+       "purity",
+       1659,
+       1398,
+       105,
+       40
+      ],
+      [
+       "of",
+       1794,
+       1397,
+       40,
+       30
+      ],
+      [
+       "their",
+       1857,
+       1397,
+       81,
+       31
+      ]
+     ],
+     "text": "have adopted special language policy to protect the purity of their",
+     "x0": 630,
+     "x1": 1938,
+     "y0": 1396,
+     "y1": 1438,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "languages.",
+       630,
+       1457,
+       176,
+       40
+      ],
+      [
+       "For",
+       838,
+       1459,
+       60,
+       29
+      ],
+      [
+       "example,",
+       919,
+       1457,
+       161,
+       40
+      ],
+      [
+       "France",
+       1109,
+       1459,
+       115,
+       29
+      ],
+      [
+       "has",
+       1246,
+       1457,
+       52,
+       31
+      ],
+      [
+       "made",
+       1320,
+       1457,
+       92,
+       31
+      ],
+      [
+       "special",
+       1435,
+       1457,
+       112,
+       41
+      ],
+      [
+       "efforts",
+       1570,
+       1457,
+       106,
+       31
+      ],
+      [
+       "to",
+       1699,
+       1466,
+       33,
+       22
+      ],
+      [
+       "protect",
+       1754,
+       1466,
+       125,
+       32
+      ],
+      [
+       "its",
+       1901,
+       1459,
+       36,
+       29
+      ]
+     ],
+     "text": "languages. For example, France has made special efforts to protect its",
+     "x0": 630,
+     "x1": 1937,
+     "y0": 1457,
+     "y1": 1498,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       630,
+       1517,
+       152,
+       41
+      ],
+      [
+       "from",
+       801,
+       1516,
+       83,
+       32
+      ],
+      [
+       "being",
+       902,
+       1517,
+       97,
+       41
+      ],
+      [
+       "corrupted",
+       1017,
+       1517,
+       171,
+       41
+      ],
+      [
+       "by",
+       1205,
+       1517,
+       43,
+       41
+      ],
+      [
+       "other",
+       1266,
+       1517,
+       92,
+       32
+      ],
+      [
+       "languages,",
+       1376,
+       1518,
+       182,
+       41
+      ],
+      [
+       "especially",
+       1584,
+       1518,
+       163,
+       40
+      ],
+      [
+       "American",
+       1768,
+       1519,
+       168,
+       30
+      ]
+     ],
+     "text": "language from being corrupted by other languages, especially American",
+     "x0": 630,
+     "x1": 1936,
+     "y0": 1516,
+     "y1": 1559,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English.",
+       632,
+       1578,
+       136,
+       40
+      ],
+      [
+       "This",
+       799,
+       1578,
+       76,
+       30
+      ],
+      [
+       "is",
+       894,
+       1580,
+       23,
+       29
+      ],
+      [
+       "a",
+       935,
+       1590,
+       15,
+       19
+      ],
+      [
+       "kind",
+       970,
+       1578,
+       78,
+       31
+      ],
+      [
+       "of",
+       1068,
+       1578,
+       40,
+       31
+      ],
+      [
+       "linguistic",
+       1120,
+       1578,
+       180,
+       41
+      ],
+      [
+       "nationalism",
+       1320,
+       1579,
+       231,
+       30
+      ],
+      [
+       "against",
+       1571,
+       1580,
+       116,
+       39
+      ],
+      [
+       "the",
+       1707,
+       1579,
+       53,
+       30
+      ],
+      [
+       "linguistic",
+       1779,
+       1579,
+       157,
+       40
+      ]
+     ],
+     "text": "English. This is a kind of linguistic nationalism against the linguistic",
+     "x0": 632,
+     "x1": 1936,
+     "y0": 1578,
+     "y1": 1619,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "imperialism.",
+       631,
+       1638,
+       211,
+       41
+      ]
+     ],
+     "text": "imperialism.",
+     "x0": 631,
+     "x1": 842,
+     "y0": 1638,
+     "y1": 1679,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 722,
+   "x1": 1943,
+   "y0": 915,
+   "y1": 1679,
+   "kind": "body",
+   "cells": [
+    [
+     722
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     722
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     632
+    ],
+    [
+     631
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Recently with the increasing cultural diffusion a tendency of cultural imperialism, owing to linguistic imperialism, has been recognized. Linguistic imperialism is a kind of linguicism which can be defined as the promulgation of global ideologies through the worldwide expansion of one language. With the monopoly of one language over others, its accompanied ideologies, structures and practices will be a potential threat to the individual cultural identity and cultural integrity. As English is spreading rapidly as a world language, some countries have adopted special language policy to protect the purity of their languages. For example, France has made special efforts to protect its language from being corrupted by other languages, especially American English. This is a kind of linguistic nationalism against the linguistic imperialism.",
+   "size": 13.03,
+   "text": "Recently with the increasing cultural diffusion a tendency of cultural imperialism, owing to linguistic imperialism, has been recognized. Linguistic imperialism is a kind of linguicism which can be defined as the promulgation of global ideologies through the worldwide expansion of one language. With the monopoly of one language over others, its accompanied ideologies, structures and practices will be a potential threat to the individual cultural identity and cultural integrity. As English is spreading rapidly as a world language, some countries have adopted special language policy to protect the purity of their languages. For example, France has made special efforts to protect its language from being corrupted by other languages, especially American English. This is a kind of linguistic nationalism against the linguistic imperialism.",
+   "nlines": 13
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Language",
+       632,
+       2104,
+       165,
+       39
+      ],
+      [
+       "as",
+       817,
+       2114,
+       28,
+       19
+      ],
+      [
+       "the",
+       865,
+       2102,
+       52,
+       31
+      ],
+      [
+       "keystone",
+       936,
+       2103,
+       152,
+       40
+      ],
+      [
+       "of",
+       1108,
+       2102,
+       40,
+       31
+      ],
+      [
+       "culture",
+       1160,
+       2103,
+       120,
+       30
+      ],
+      [
+       "is",
+       1300,
+       2104,
+       22,
+       29
+      ],
+      [
+       "tightly",
+       1343,
+       2102,
+       110,
+       41
+      ],
+      [
+       "intertwined",
+       1472,
+       2103,
+       205,
+       30
+      ],
+      [
+       "with",
+       1695,
+       2103,
+       79,
+       30
+      ],
+      [
+       "culture.",
+       1794,
+       2102,
+       132,
+       31
+      ]
+     ],
+     "text": "Language as the keystone of culture is tightly intertwined with culture.",
+     "x0": 632,
+     "x1": 1926,
+     "y0": 2102,
+     "y1": 2143,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Learning",
+       632,
+       2165,
+       155,
+       39
+      ],
+      [
+       "a",
+       811,
+       2175,
+       16,
+       19
+      ],
+      [
+       "language",
+       855,
+       2163,
+       152,
+       41
+      ],
+      [
+       "is",
+       1037,
+       2165,
+       22,
+       29
+      ],
+      [
+       "inseparable",
+       1089,
+       2163,
+       190,
+       41
+      ],
+      [
+       "from",
+       1308,
+       2163,
+       84,
+       31
+      ],
+      [
+       "learning",
+       1421,
+       2164,
+       141,
+       40
+      ],
+      [
+       "its",
+       1590,
+       2165,
+       36,
+       29
+      ],
+      [
+       "culture.",
+       1656,
+       2164,
+       132,
+       30
+      ],
+      [
+       "When",
+       1830,
+       2163,
+       108,
+       31
+      ]
+     ],
+     "text": "Learning a language is inseparable from learning its culture. When",
+     "x0": 632,
+     "x1": 1938,
+     "y0": 2163,
+     "y1": 2204,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning",
+       632,
+       2223,
+       141,
+       41
+      ],
+      [
+       "a",
+       792,
+       2235,
+       15,
+       19
+      ],
+      [
+       "foreign",
+       831,
+       2223,
+       124,
+       41
+      ],
+      [
+       "or",
+       980,
+       2235,
+       36,
+       19
+      ],
+      [
+       "second",
+       1039,
+       2224,
+       120,
+       30
+      ],
+      [
+       "language,",
+       1182,
+       2224,
+       169,
+       40
+      ],
+      [
+       "we",
+       1381,
+       2235,
+       51,
+       19
+      ],
+      [
+       "should",
+       1456,
+       2224,
+       115,
+       30
+      ],
+      [
+       "not",
+       1595,
+       2232,
+       57,
+       22
+      ],
+      [
+       "only",
+       1677,
+       2224,
+       75,
+       40
+      ],
+      [
+       "learn",
+       1776,
+       2224,
+       85,
+       30
+      ],
+      [
+       "the",
+       1886,
+       2224,
+       53,
+       30
+      ]
+     ],
+     "text": "learning a foreign or second language, we should not only learn the",
+     "x0": 632,
+     "x1": 1939,
+     "y0": 2223,
+     "y1": 2264,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "pronunciation,",
+       632,
+       2285,
+       265,
+       39
+      ],
+      [
+       "grammar,",
+       921,
+       2295,
+       172,
+       29
+      ],
+      [
+       "words",
+       1119,
+       2284,
+       105,
+       30
+      ],
+      [
+       "and",
+       1246,
+       2284,
+       62,
+       31
+      ],
+      [
+       "idioms,",
+       1328,
+       2284,
+       133,
+       37
+      ],
+      [
+       "but",
+       1488,
+       2284,
+       58,
+       31
+      ],
+      [
+       "also",
+       1567,
+       2284,
+       62,
+       31
+      ],
+      [
+       "learn",
+       1651,
+       2284,
+       85,
+       31
+      ],
+      [
+       "to",
+       1758,
+       2292,
+       33,
+       23
+      ],
+      [
+       "see",
+       1813,
+       2295,
+       50,
+       20
+      ],
+      [
+       "the",
+       1886,
+       2284,
+       53,
+       30
+      ]
+     ],
+     "text": "pronunciation, grammar, words and idioms, but also learn to see the",
+     "x0": 632,
+     "x1": 1939,
+     "y0": 2284,
+     "y1": 2324,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "world",
+       632,
+       2344,
+       104,
+       31
+      ],
+      [
+       "as",
+       753,
+       2356,
+       29,
+       19
+      ],
+      [
+       "native",
+       801,
+       2345,
+       104,
+       30
+      ],
+      [
+       "speakers",
+       923,
+       2344,
+       141,
+       41
+      ],
+      [
+       "do;",
+       1084,
+       2344,
+       60,
+       38
+      ],
+      [
+       "that",
+       1168,
+       2344,
+       64,
+       31
+      ],
+      [
+       "is",
+       1250,
+       2346,
+       22,
+       29
+      ],
+      [
+       "to",
+       1290,
+       2353,
+       34,
+       22
+      ],
+      [
+       "say,",
+       1341,
+       2356,
+       68,
+       29
+      ],
+      [
+       "we",
+       1432,
+       2356,
+       51,
+       19
+      ],
+      [
+       "should",
+       1500,
+       2344,
+       116,
+       31
+      ],
+      [
+       "learn",
+       1632,
+       2345,
+       85,
+       30
+      ],
+      [
+       "the",
+       1735,
+       2344,
+       53,
+       31
+      ],
+      [
+       "ways",
+       1806,
+       2356,
+       83,
+       29
+      ],
+      [
+       "in",
+       1908,
+       2346,
+       31,
+       29
+      ]
+     ],
+     "text": "world as native speakers do; that is to say, we should learn the ways in",
+     "x0": 632,
+     "x1": 1939,
+     "y0": 2344,
+     "y1": 2385,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       632,
+       2405,
+       109,
+       30
+      ],
+      [
+       "the",
+       760,
+       2405,
+       53,
+       30
+      ],
+      [
+       "foreign",
+       832,
+       2405,
+       122,
+       40
+      ],
+      [
+       "language",
+       973,
+       2405,
+       152,
+       40
+      ],
+      [
+       "reflects",
+       1144,
+       2405,
+       120,
+       31
+      ],
+      [
+       "the",
+       1283,
+       2405,
+       52,
+       31
+      ],
+      [
+       "ideas,",
+       1354,
+       2405,
+       99,
+       38
+      ],
+      [
+       "customs,",
+       1478,
+       2414,
+       155,
+       29
+      ],
+      [
+       "and",
+       1657,
+       2406,
+       62,
+       30
+      ],
+      [
+       "behavior",
+       1736,
+       2405,
+       154,
+       31
+      ],
+      [
+       "of",
+       1907,
+       2405,
+       40,
+       30
+      ]
+     ],
+     "text": "which the foreign language reflects the ideas, customs, and behavior of",
+     "x0": 632,
+     "x1": 1947,
+     "y0": 2405,
+     "y1": 2445,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       633,
+       2464,
+       65,
+       31
+      ],
+      [
+       "society,",
+       716,
+       2466,
+       136,
+       39
+      ],
+      [
+       "and",
+       883,
+       2465,
+       61,
+       30
+      ],
+      [
+       "learn",
+       968,
+       2465,
+       83,
+       30
+      ],
+      [
+       "to",
+       1076,
+       2473,
+       33,
+       23
+      ],
+      [
+       "understand",
+       1134,
+       2465,
+       192,
+       31
+      ],
+      [
+       "their",
+       1349,
+       2465,
+       81,
+       31
+      ],
+      [
+       "“language",
+       1455,
+       2464,
+       181,
+       42
+      ],
+      [
+       "of",
+       1661,
+       2465,
+       40,
+       31
+      ],
+      [
+       "the",
+       1719,
+       2465,
+       53,
+       31
+      ],
+      [
+       "mind”",
+       1796,
+       2462,
+       115,
+       33
+      ],
+      [
+       ",",
+       1928,
+       2491,
+       6,
+       12
+      ]
+     ],
+     "text": "that society, and learn to understand their “language of the mind” ,",
+     "x0": 633,
+     "x1": 1934,
+     "y0": 2462,
+     "y1": 2506,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "culture.",
+       633,
+       2525,
+       132,
+       30
+      ],
+      [
+       "We",
+       795,
+       2527,
+       63,
+       28
+      ],
+      [
+       "need",
+       878,
+       2525,
+       82,
+       30
+      ],
+      [
+       "to",
+       979,
+       2533,
+       33,
+       22
+      ],
+      [
+       "learn",
+       1032,
+       2525,
+       84,
+       31
+      ],
+      [
+       "enough",
+       1137,
+       2525,
+       131,
+       41
+      ],
+      [
+       "about",
+       1288,
+       2526,
+       98,
+       30
+      ],
+      [
+       "the",
+       1407,
+       2525,
+       52,
+       31
+      ],
+      [
+       "language’s",
+       1480,
+       2525,
+       177,
+       41
+      ],
+      [
+       "culture",
+       1679,
+       2525,
+       121,
+       31
+      ],
+      [
+       "so",
+       1820,
+       2536,
+       35,
+       20
+      ],
+      [
+       "that",
+       1876,
+       2525,
+       65,
+       30
+      ]
+     ],
+     "text": "culture. We need to learn enough about the language’s culture so that",
+     "x0": 633,
+     "x1": 1941,
+     "y0": 2525,
+     "y1": 2566,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "we",
+       632,
+       2597,
+       52,
+       18
+      ],
+      [
+       "can",
+       704,
+       2597,
+       58,
+       19
+      ],
+      [
+       "communicate",
+       777,
+       2587,
+       237,
+       29
+      ],
+      [
+       "in",
+       1031,
+       2587,
+       32,
+       29
+      ],
+      [
+       "the",
+       1080,
+       2586,
+       53,
+       30
+      ],
+      [
+       "target",
+       1149,
+       2594,
+       98,
+       32
+      ],
+      [
+       "language",
+       1262,
+       2586,
+       152,
+       40
+      ],
+      [
+       "properly",
+       1430,
+       2586,
+       149,
+       40
+      ],
+      [
+       "to",
+       1595,
+       2595,
+       33,
+       21
+      ],
+      [
+       "achieve",
+       1645,
+       2586,
+       129,
+       30
+      ],
+      [
+       "not",
+       1792,
+       2595,
+       57,
+       21
+      ],
+      [
+       "only",
+       1865,
+       2586,
+       76,
+       40
+      ]
+     ],
+     "text": "we can communicate in the target language properly to achieve not only",
+     "x0": 632,
+     "x1": 1941,
+     "y0": 2586,
+     "y1": 2626,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       634,
+       2645,
+       53,
+       31
+      ],
+      [
+       "linguistic",
+       713,
+       2645,
+       156,
+       41
+      ],
+      [
+       "competence",
+       900,
+       2654,
+       211,
+       32
+      ],
+      [
+       "but",
+       1140,
+       2646,
+       58,
+       31
+      ],
+      [
+       "also",
+       1227,
+       2646,
+       62,
+       31
+      ],
+      [
+       "the",
+       1320,
+       2646,
+       52,
+       31
+      ],
+      [
+       "pragmatic",
+       1402,
+       2648,
+       171,
+       39
+      ],
+      [
+       "or",
+       1604,
+       2658,
+       36,
+       19
+      ],
+      [
+       "communicative",
+       1670,
+       2647,
+       271,
+       30
+      ]
+     ],
+     "text": "the linguistic competence but also the pragmatic or communicative",
+     "x0": 634,
+     "x1": 1941,
+     "y0": 2645,
+     "y1": 2687,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "competence",
+       634,
+       2714,
+       211,
+       33
+      ],
+      [
+       "as",
+       865,
+       2718,
+       28,
+       19
+      ],
+      [
+       "well.",
+       912,
+       2706,
+       82,
+       31
+      ],
+      [
+       "This",
+       1023,
+       2706,
+       77,
+       31
+      ],
+      [
+       "is",
+       1117,
+       2708,
+       22,
+       29
+      ],
+      [
+       "of",
+       1157,
+       2706,
+       40,
+       31
+      ],
+      [
+       "great",
+       1207,
+       2715,
+       84,
+       32
+      ],
+      [
+       "significance",
+       1308,
+       2706,
+       200,
+       41
+      ],
+      [
+       "in",
+       1525,
+       2708,
+       33,
+       29
+      ],
+      [
+       "learning",
+       1575,
+       2707,
+       142,
+       40
+      ],
+      [
+       "a",
+       1732,
+       2719,
+       16,
+       18
+      ],
+      [
+       "foreign",
+       1765,
+       2706,
+       123,
+       41
+      ],
+      [
+       "or",
+       1906,
+       2718,
+       37,
+       19
+      ]
+     ],
+     "text": "competence as well. This is of great significance in learning a foreign or",
+     "x0": 634,
+     "x1": 1943,
+     "y0": 2706,
+     "y1": 2747,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 632,
+   "x1": 1947,
+   "y0": 2102,
+   "y1": 2747,
+   "kind": "body",
+   "cells": [
+    [
+     632
+    ],
+    [
+     632
+    ],
+    [
+     632
+    ],
+    [
+     632
+    ],
+    [
+     632
+    ],
+    [
+     632
+    ],
+    [
+     633
+    ],
+    [
+     633
+    ],
+    [
+     632
+    ],
+    [
+     634
+    ],
+    [
+     634
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Language as the keystone of culture is tightly intertwined with culture. Learning a language is inseparable from learning its culture. When learning a foreign or second language, we should not only learn the pronunciation, grammar, words and idioms, but also learn to see the world as native speakers do; that is to say, we should learn the ways in which the foreign language reflects the ideas, customs, and behavior of that society, and learn to understand their “language of the mind” , culture. We need to learn enough about the language’s culture so that we can communicate in the target language properly to achieve not only the linguistic competence but also the pragmatic or communicative competence as well. This is of great significance in learning a foreign or",
+   "size": 13.03,
+   "text": "Language as the keystone of culture is tightly intertwined with culture. Learning a language is inseparable from learning its culture. When learning a foreign or second language, we should not only learn the pronunciation, grammar, words and idioms, but also learn to see the world as native speakers do; that is to say, we should learn the ways in which the foreign language reflects the ideas, customs, and behavior of that society, and learn to understand their “language of the mind” , culture. We need to learn enough about the language’s culture so that we can communicate in the target language properly to achieve not only the linguistic competence but also the pragmatic or communicative competence as well. This is of great significance in learning a foreign or",
+   "nlines": 11
+  }
+ ]
+}

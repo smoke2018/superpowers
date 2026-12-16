@@ -1,0 +1,3382 @@
+{
+ "page": 39,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1925,
+ "body_size": 13.16,
+ "leading": 57.0,
+ "gap_med": 16,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 10 Language Acquisition",
+   "x0": 1404,
+   "x1": 1899,
+   "y0": 2895,
+   "y1": 2928
+  },
+  {
+   "text": "149",
+   "x0": 1952,
+   "x1": 2017,
+   "y0": 2900,
+   "y1": 2928
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Phonological",
+       610,
+       277,
+       260,
+       46
+      ],
+      [
+       "development",
+       888,
+       277,
+       269,
+       45
+      ]
+     ],
+     "text": "Phonological development",
+     "x0": 610,
+     "x1": 1157,
+     "y0": 277,
+     "y1": 323,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 610,
+   "x1": 1157,
+   "y0": 277,
+   "y1": 323,
+   "kind": "body",
+   "cells": [
+    [
+     610
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Phonological development",
+   "size": 14.53,
+   "text": "Phonological development",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "10.5.",
+       420,
+       282,
+       142,
+       32
+      ],
+      [
+       "1",
+       543,
+       278,
+       22,
+       51
+      ]
+     ],
+     "text": "10.5. 1",
+     "x0": 420,
+     "x1": 565,
+     "y0": 278,
+     "y1": 329,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 420,
+   "x1": 565,
+   "y0": 278,
+   "y1": 329,
+   "kind": "heading",
+   "cells": [
+    [
+     420
+    ]
+   ],
+   "style": "heading",
+   "num": "10.5.",
+   "title": "1",
+   "size": 14.97,
+   "text": "10.5. 1",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Children",
+       603,
+       411,
+       155,
+       31
+      ],
+      [
+       "are",
+       777,
+       422,
+       49,
+       19
+      ],
+      [
+       "born",
+       844,
+       411,
+       84,
+       30
+      ],
+      [
+       "with",
+       948,
+       410,
+       80,
+       31
+      ],
+      [
+       "an",
+       1048,
+       421,
+       40,
+       19
+      ],
+      [
+       "ability",
+       1108,
+       409,
+       105,
+       41
+      ],
+      [
+       "to",
+       1234,
+       417,
+       34,
+       23
+      ],
+      [
+       "discriminate",
+       1290,
+       409,
+       210,
+       31
+      ],
+      [
+       "and",
+       1522,
+       409,
+       62,
+       31
+      ],
+      [
+       "produce",
+       1604,
+       408,
+       144,
+       41
+      ],
+      [
+       "sounds,",
+       1769,
+       408,
+       135,
+       38
+      ]
+     ],
+     "text": "Children are born with an ability to discriminate and produce sounds,",
+     "x0": 603,
+     "x1": 1904,
+     "y0": 408,
+     "y1": 450,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       603,
+       468,
+       61,
+       31
+      ],
+      [
+       "their",
+       692,
+       468,
+       80,
+       31
+      ],
+      [
+       "acquisition",
+       804,
+       468,
+       188,
+       40
+      ],
+      [
+       "of",
+       1024,
+       466,
+       40,
+       31
+      ],
+      [
+       "sounds",
+       1088,
+       466,
+       118,
+       31
+      ],
+      [
+       "is",
+       1238,
+       468,
+       23,
+       29
+      ],
+      [
+       "universal",
+       1293,
+       466,
+       154,
+       31
+      ],
+      [
+       "across",
+       1479,
+       477,
+       100,
+       19
+      ],
+      [
+       "all",
+       1611,
+       465,
+       37,
+       31
+      ],
+      [
+       "cultures",
+       1681,
+       465,
+       135,
+       31
+      ],
+      [
+       "and",
+       1848,
+       465,
+       62,
+       31
+      ]
+     ],
+     "text": "and their acquisition of sounds is universal across all cultures and",
+     "x0": 603,
+     "x1": 1910,
+     "y0": 465,
+     "y1": 508,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "languages.",
+       602,
+       525,
+       177,
+       40
+      ],
+      [
+       "The",
+       809,
+       524,
+       71,
+       31
+      ],
+      [
+       "sequence",
+       899,
+       535,
+       158,
+       29
+      ],
+      [
+       "in",
+       1075,
+       525,
+       33,
+       29
+      ],
+      [
+       "which",
+       1125,
+       523,
+       109,
+       31
+      ],
+      [
+       "the",
+       1251,
+       523,
+       53,
+       31
+      ],
+      [
+       "sounds",
+       1322,
+       523,
+       117,
+       31
+      ],
+      [
+       "are",
+       1457,
+       534,
+       49,
+       19
+      ],
+      [
+       "acquired",
+       1525,
+       522,
+       149,
+       41
+      ],
+      [
+       "works",
+       1691,
+       522,
+       106,
+       30
+      ],
+      [
+       "like",
+       1814,
+       521,
+       62,
+       31
+      ],
+      [
+       "a",
+       1894,
+       533,
+       16,
+       19
+      ]
+     ],
+     "text": "languages. The sequence in which the sounds are acquired works like a",
+     "x0": 602,
+     "x1": 1910,
+     "y0": 521,
+     "y1": 565,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "system",
+       603,
+       590,
+       115,
+       32
+      ],
+      [
+       "of",
+       736,
+       581,
+       40,
+       31
+      ],
+      [
+       "pre-requisites,",
+       789,
+       582,
+       251,
+       40
+      ],
+      [
+       "that",
+       1069,
+       580,
+       65,
+       31
+      ],
+      [
+       "is",
+       1155,
+       581,
+       23,
+       30
+      ],
+      [
+       "to",
+       1200,
+       588,
+       34,
+       23
+      ],
+      [
+       "say,",
+       1256,
+       591,
+       67,
+       29
+      ],
+      [
+       "the",
+       1351,
+       579,
+       53,
+       31
+      ],
+      [
+       "child",
+       1427,
+       579,
+       85,
+       31
+      ],
+      [
+       "must",
+       1534,
+       588,
+       84,
+       22
+      ],
+      [
+       "pass",
+       1640,
+       590,
+       64,
+       30
+      ],
+      [
+       "each",
+       1728,
+       578,
+       77,
+       32
+      ],
+      [
+       "stage",
+       1827,
+       587,
+       83,
+       32
+      ]
+     ],
+     "text": "system of pre-requisites, that is to say, the child must pass each stage",
+     "x0": 603,
+     "x1": 1910,
+     "y0": 578,
+     "y1": 622,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "before",
+       603,
+       638,
+       109,
+       32
+      ],
+      [
+       "he",
+       731,
+       638,
+       41,
+       31
+      ],
+      [
+       "can",
+       791,
+       649,
+       57,
+       20
+      ],
+      [
+       "proceed",
+       868,
+       638,
+       140,
+       41
+      ],
+      [
+       "to",
+       1028,
+       646,
+       33,
+       22
+      ],
+      [
+       "the",
+       1082,
+       637,
+       54,
+       31
+      ],
+      [
+       "next",
+       1157,
+       646,
+       76,
+       22
+      ],
+      [
+       "one.",
+       1254,
+       648,
+       74,
+       20
+      ],
+      [
+       "For",
+       1361,
+       638,
+       61,
+       30
+      ],
+      [
+       "example,",
+       1442,
+       636,
+       162,
+       41
+      ],
+      [
+       "the",
+       1631,
+       636,
+       53,
+       31
+      ],
+      [
+       "presence",
+       1706,
+       647,
+       150,
+       30
+      ],
+      [
+       "of",
+       1878,
+       636,
+       40,
+       31
+      ]
+     ],
+     "text": "before he can proceed to the next one. For example, the presence of",
+     "x0": 603,
+     "x1": 1918,
+     "y0": 636,
+     "y1": 679,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "palatal",
+       603,
+       696,
+       107,
+       41
+      ],
+      [
+       "and",
+       729,
+       696,
+       62,
+       31
+      ],
+      [
+       "velar",
+       808,
+       695,
+       84,
+       31
+      ],
+      [
+       "sounds",
+       909,
+       695,
+       117,
+       31
+      ],
+      [
+       "presupposes",
+       1045,
+       705,
+       206,
+       31
+      ],
+      [
+       "the",
+       1271,
+       694,
+       53,
+       31
+      ],
+      [
+       "presence",
+       1344,
+       705,
+       150,
+       30
+      ],
+      [
+       "of",
+       1514,
+       694,
+       41,
+       31
+      ],
+      [
+       "labials",
+       1566,
+       694,
+       103,
+       31
+      ],
+      [
+       "and",
+       1689,
+       693,
+       61,
+       31
+      ],
+      [
+       "dentals.",
+       1770,
+       693,
+       128,
+       31
+      ]
+     ],
+     "text": "palatal and velar sounds presupposes the presence of labials and dentals.",
+     "x0": 603,
+     "x1": 1898,
+     "y0": 693,
+     "y1": 737,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "But",
+       603,
+       754,
+       63,
+       29
+      ],
+      [
+       "the",
+       685,
+       753,
+       53,
+       30
+      ],
+      [
+       "presence",
+       758,
+       763,
+       150,
+       30
+      ],
+      [
+       "of",
+       930,
+       752,
+       40,
+       30
+      ],
+      [
+       "labials",
+       984,
+       752,
+       103,
+       30
+      ],
+      [
+       "and",
+       1108,
+       752,
+       62,
+       30
+      ],
+      [
+       "dentals",
+       1191,
+       751,
+       117,
+       31
+      ],
+      [
+       "does",
+       1330,
+       751,
+       76,
+       31
+      ],
+      [
+       "not",
+       1428,
+       759,
+       58,
+       23
+      ],
+      [
+       "imply",
+       1507,
+       751,
+       100,
+       40
+      ],
+      [
+       "the",
+       1629,
+       751,
+       53,
+       30
+      ],
+      [
+       "presence",
+       1704,
+       761,
+       151,
+       30
+      ],
+      [
+       "of",
+       1878,
+       750,
+       40,
+       31
+      ]
+     ],
+     "text": "But the presence of labials and dentals does not imply the presence of",
+     "x0": 603,
+     "x1": 1918,
+     "y0": 750,
+     "y1": 793,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "palatal",
+       603,
+       809,
+       108,
+       41
+      ],
+      [
+       "and",
+       729,
+       809,
+       62,
+       31
+      ],
+      [
+       "velar",
+       812,
+       808,
+       84,
+       41
+      ],
+      [
+       "sounds.",
+       919,
+       808,
+       127,
+       31
+      ],
+      [
+       "Similarly",
+       1083,
+       808,
+       153,
+       40
+      ],
+      [
+       "the",
+       1260,
+       808,
+       53,
+       31
+      ],
+      [
+       "three",
+       1338,
+       808,
+       88,
+       30
+      ],
+      [
+       "basic",
+       1449,
+       808,
+       83,
+       30
+      ],
+      [
+       "vowels",
+       1556,
+       807,
+       120,
+       31
+      ],
+      [
+       "[",
+       1705,
+       803,
+       8,
+       43
+      ],
+      [
+       "i:",
+       1731,
+       804,
+       24,
+       36
+      ],
+      [
+       "]",
+       1768,
+       803,
+       11,
+       42
+      ],
+      [
+       "[",
+       1816,
+       803,
+       7,
+       42
+      ],
+      [
+       "ur",
+       1843,
+       799,
+       31,
+       55
+      ],
+      [
+       "]",
+       1886,
+       803,
+       17,
+       42
+      ]
+     ],
+     "text": "palatal and velar sounds. Similarly the three basic vowels [ i: ] [ ur ]",
+     "x0": 603,
+     "x1": 1903,
+     "y0": 799,
+     "y1": 854,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "La:",
+       608,
+       862,
+       86,
+       43
+      ],
+      [
+       "]",
+       684,
+       858,
+       18,
+       51
+      ],
+      [
+       "(",
+       735,
+       864,
+       10,
+       40
+      ],
+      [
+       "front-central-back",
+       763,
+       864,
+       342,
+       40
+      ],
+      [
+       ")",
+       1101,
+       858,
+       18,
+       51
+      ],
+      [
+       "form",
+       1142,
+       865,
+       84,
+       31
+      ],
+      [
+       "a",
+       1254,
+       876,
+       15,
+       19
+      ],
+      [
+       "minimum",
+       1298,
+       866,
+       174,
+       29
+      ],
+      [
+       "vowel",
+       1500,
+       865,
+       107,
+       30
+      ],
+      [
+       "system",
+       1636,
+       872,
+       116,
+       32
+      ],
+      [
+       "for",
+       1780,
+       864,
+       49,
+       30
+      ],
+      [
+       "the",
+       1858,
+       864,
+       53,
+       31
+      ]
+     ],
+     "text": "La: ] ( front-central-back ) form a minimum vowel system for the",
+     "x0": 608,
+     "x1": 1911,
+     "y0": 858,
+     "y1": 909,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "languages",
+       604,
+       923,
+       166,
+       40
+      ],
+      [
+       "of",
+       788,
+       922,
+       41,
+       31
+      ],
+      [
+       "the",
+       840,
+       922,
+       53,
+       31
+      ],
+      [
+       "world.",
+       912,
+       922,
+       113,
+       31
+      ]
+     ],
+     "text": "languages of the world.",
+     "x0": 604,
+     "x1": 1025,
+     "y0": 922,
+     "y1": 963,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 603,
+   "x1": 1918,
+   "y0": 408,
+   "y1": 963,
+   "kind": "body",
+   "cells": [
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     602
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     608
+    ],
+    [
+     604
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Children are born with an ability to discriminate and produce sounds, and their acquisition of sounds is universal across all cultures and languages. The sequence in which the sounds are acquired works like a system of pre-requisites, that is to say, the child must pass each stage before he can proceed to the next one. For example, the presence of palatal and velar sounds presupposes the presence of labials and dentals. But the presence of labials and dentals does not imply the presence of palatal and velar sounds. Similarly the three basic vowels [ i: ] [ ur ] La: ] ( front-central-back ) form a minimum vowel system for the languages of the world.",
+   "size": 12.74,
+   "text": "Children are born with an ability to discriminate and produce sounds, and their acquisition of sounds is universal across all cultures and languages. The sequence in which the sounds are acquired works like a system of pre-requisites, that is to say, the child must pass each stage before he can proceed to the next one. For example, the presence of palatal and velar sounds presupposes the presence of labials and dentals. But the presence of labials and dentals does not imply the presence of palatal and velar sounds. Similarly the three basic vowels [ i: ] [ ur ] La: ] ( front-central-back ) form a minimum vowel system for the languages of the world.",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       696,
+       979,
+       72,
+       31
+      ],
+      [
+       "following",
+       786,
+       979,
+       169,
+       41
+      ],
+      [
+       "table",
+       972,
+       979,
+       80,
+       30
+      ],
+      [
+       "shows",
+       1071,
+       978,
+       105,
+       31
+      ],
+      [
+       "the",
+       1197,
+       978,
+       52,
+       31
+      ],
+      [
+       "appearance",
+       1270,
+       989,
+       192,
+       30
+      ],
+      [
+       "of",
+       1482,
+       978,
+       41,
+       30
+      ],
+      [
+       "consonant",
+       1536,
+       986,
+       178,
+       23
+      ],
+      [
+       "phonemes",
+       1733,
+       978,
+       179,
+       40
+      ]
+     ],
+     "text": "The following table shows the appearance of consonant phonemes",
+     "x0": 696,
+     "x1": 1912,
+     "y0": 978,
+     "y1": 1020,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       605,
+       1038,
+       32,
+       29
+      ],
+      [
+       "English,",
+       656,
+       1036,
+       144,
+       41
+      ],
+      [
+       "with",
+       824,
+       1036,
+       80,
+       31
+      ],
+      [
+       "respect",
+       922,
+       1044,
+       120,
+       33
+      ],
+      [
+       "to",
+       1061,
+       1044,
+       33,
+       23
+      ],
+      [
+       "chronological",
+       1113,
+       1036,
+       239,
+       40
+      ],
+      [
+       "age:",
+       1370,
+       1047,
+       73,
+       29
+      ]
+     ],
+     "text": "in English, with respect to chronological age:",
+     "x0": 605,
+     "x1": 1443,
+     "y0": 1036,
+     "y1": 1077,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 696,
+   "x1": 1912,
+   "y0": 978,
+   "y1": 1077,
+   "kind": "body",
+   "cells": [
+    [
+     696
+    ],
+    [
+     605
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The following table shows the appearance of consonant phonemes in English, with respect to chronological age:",
+   "size": 13.12,
+   "text": "The following table shows the appearance of consonant phonemes in English, with respect to chronological age:",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "By",
+       740,
+       1106,
+       49,
+       39
+      ],
+      [
+       "2",
+       879,
+       1105,
+       19,
+       30
+      ],
+      [
+       "p",
+       994,
+       1112,
+       23,
+       31
+      ],
+      [
+       "b",
+       1109,
+       1102,
+       23,
+       33
+      ],
+      [
+       "om",
+       1218,
+       1112,
+       35,
+       23
+      ],
+      [
+       "n",
+       1340,
+       1112,
+       22,
+       22
+      ],
+      [
+       "w",
+       1449,
+       1112,
+       34,
+       22
+      ]
+     ],
+     "text": "By 2 p b om n w",
+     "x0": 740,
+     "x1": 1483,
+     "y0": 1102,
+     "y1": 1145,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 740,
+   "x1": 1483,
+   "y0": 1102,
+   "y1": 1145,
+   "kind": "body",
+   "cells": [
+    [
+     740,
+     879,
+     994,
+     1109,
+     1218,
+     1340,
+     1449
+    ]
+   ],
+   "col2_x": 994,
+   "style": "table",
+   "num": null,
+   "title": "By 2 p b om n w",
+   "size": 31.65,
+   "text": "By 2 p b om n w",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "24%/|",
+       856,
+       1167,
+       67,
+       41
+      ],
+      [
+       "t",
+       998,
+       1175,
+       13,
+       27
+      ],
+      [
+       "d",
+       1110,
+       1169,
+       24,
+       33
+      ],
+      [
+       "k",
+       1224,
+       1169,
+       23,
+       33
+      ],
+      [
+       "g",
+       1340,
+       1179,
+       21,
+       31
+      ],
+      [
+       "n",
+       1456,
+       1179,
+       22,
+       23
+      ],
+      [
+       "h",
+       1570,
+       1169,
+       23,
+       33
+      ]
+     ],
+     "text": "24%/| t d k g n h",
+     "x0": 856,
+     "x1": 1593,
+     "y0": 1167,
+     "y1": 1210,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 856,
+   "x1": 1593,
+   "y0": 1167,
+   "y1": 1210,
+   "kind": "body",
+   "cells": [
+    [
+     856,
+     1110,
+     1224,
+     1340,
+     1456,
+     1570
+    ]
+   ],
+   "col2_x": 1110,
+   "style": "table",
+   "num": null,
+   "title": "24%/| t d k g n h",
+   "size": 31.77,
+   "text": "24%/| t d k g n h",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "f",
+       998,
+       1237,
+       17,
+       34
+      ],
+      [
+       "S",
+       1114,
+       1248,
+       15,
+       23
+      ],
+      [
+       "l",
+       1232,
+       1237,
+       10,
+       34
+      ],
+      [
+       "j",
+       1343,
+       1248,
+       13,
+       31
+      ]
+     ],
+     "text": "f S l j",
+     "x0": 998,
+     "x1": 1356,
+     "y0": 1237,
+     "y1": 1279,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 998,
+   "x1": 1356,
+   "y0": 1237,
+   "y1": 1279,
+   "kind": "body",
+   "cells": [
+    [
+     998,
+     1114,
+     1232,
+     1343
+    ]
+   ],
+   "col2_x": 1232,
+   "style": "table",
+   "num": null,
+   "title": "f S l j",
+   "size": 13.16,
+   "text": "f S l j",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "f",
+       996,
+       1308,
+       20,
+       41
+      ],
+      [
+       "Vv",
+       1108,
+       1300,
+       25,
+       52
+      ],
+      [
+       "z",
+       1227,
+       1316,
+       20,
+       22
+      ],
+      [
+       "tf",
+       1334,
+       1308,
+       37,
+       40
+      ],
+      [
+       "dz",
+       1444,
+       1304,
+       45,
+       45
+      ]
+     ],
+     "text": "f Vv z tf dz",
+     "x0": 996,
+     "x1": 1489,
+     "y0": 1300,
+     "y1": 1352,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 996,
+   "x1": 1489,
+   "y0": 1300,
+   "y1": 1352,
+   "kind": "body",
+   "cells": [
+    [
+     996,
+     1108,
+     1227,
+     1334
+    ]
+   ],
+   "col2_x": 1227,
+   "style": "table",
+   "num": null,
+   "title": "f Vv z tf dz",
+   "size": 13.16,
+   "text": "f Vv z tf dz",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "10.5.",
+       423,
+       1503,
+       147,
+       32
+      ],
+      [
+       "2",
+       546,
+       1499,
+       26,
+       51
+      ]
+     ],
+     "text": "10.5. 2",
+     "x0": 423,
+     "x1": 572,
+     "y0": 1499,
+     "y1": 1550,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 423,
+   "x1": 572,
+   "y0": 1499,
+   "y1": 1550,
+   "kind": "heading",
+   "cells": [
+    [
+     423
+    ]
+   ],
+   "style": "heading",
+   "num": "10.5.",
+   "title": "2",
+   "size": 15.39,
+   "text": "10.5. 2",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Vocabulary",
+       612,
+       1499,
+       227,
+       44
+      ],
+      [
+       "development",
+       856,
+       1499,
+       268,
+       45
+      ]
+     ],
+     "text": "Vocabulary development",
+     "x0": 612,
+     "x1": 1124,
+     "y0": 1499,
+     "y1": 1544,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 612,
+   "x1": 1124,
+   "y0": 1499,
+   "y1": 1544,
+   "kind": "body",
+   "cells": [
+    [
+     612
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Vocabulary development",
+   "size": 14.43,
+   "text": "Vocabulary development",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "There",
+       607,
+       1632,
+       105,
+       30
+      ],
+      [
+       "is",
+       734,
+       1633,
+       23,
+       29
+      ],
+      [
+       "no",
+       783,
+       1643,
+       43,
+       19
+      ],
+      [
+       "clear",
+       853,
+       1631,
+       80,
+       31
+      ],
+      [
+       "line",
+       958,
+       1631,
+       62,
+       31
+      ],
+      [
+       "between",
+       1046,
+       1631,
+       148,
+       31
+      ],
+      [
+       "a",
+       1221,
+       1643,
+       15,
+       18
+      ],
+      [
+       "child’s",
+       1262,
+       1630,
+       109,
+       32
+      ],
+      [
+       "babbling",
+       1397,
+       1631,
+       151,
+       40
+      ],
+      [
+       "and",
+       1573,
+       1631,
+       61,
+       30
+      ],
+      [
+       "speech.",
+       1660,
+       1631,
+       126,
+       40
+      ],
+      [
+       "Most",
+       1825,
+       1633,
+       89,
+       29
+      ]
+     ],
+     "text": "There is no clear line between a child’s babbling and speech. Most",
+     "x0": 607,
+     "x1": 1914,
+     "y0": 1630,
+     "y1": 1671,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "children",
+       607,
+       1688,
+       143,
+       31
+      ],
+      [
+       "produce",
+       767,
+       1688,
+       143,
+       40
+      ],
+      [
+       "their",
+       930,
+       1688,
+       81,
+       31
+      ],
+      [
+       "first",
+       1028,
+       1688,
+       64,
+       30
+      ],
+      [
+       "words",
+       1109,
+       1688,
+       106,
+       30
+      ],
+      [
+       "such",
+       1233,
+       1688,
+       77,
+       30
+      ],
+      [
+       "as",
+       1328,
+       1699,
+       29,
+       19
+      ],
+      [
+       "“papa”,",
+       1378,
+       1685,
+       148,
+       43
+      ],
+      [
+       "“dada”",
+       1552,
+       1685,
+       124,
+       33
+      ],
+      [
+       "and",
+       1701,
+       1688,
+       62,
+       30
+      ],
+      [
+       "“nana”",
+       1783,
+       1685,
+       126,
+       33
+      ]
+     ],
+     "text": "children produce their first words such as “papa”, “dada” and “nana”",
+     "x0": 607,
+     "x1": 1909,
+     "y0": 1685,
+     "y1": 1728,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "typically",
+       608,
+       1745,
+       144,
+       40
+      ],
+      [
+       "between",
+       770,
+       1745,
+       150,
+       30
+      ],
+      [
+       "the",
+       937,
+       1745,
+       53,
+       30
+      ],
+      [
+       "age",
+       1008,
+       1756,
+       56,
+       29
+      ],
+      [
+       "of",
+       1083,
+       1744,
+       40,
+       31
+      ],
+      [
+       "nine",
+       1134,
+       1746,
+       74,
+       29
+      ],
+      [
+       "and",
+       1226,
+       1744,
+       61,
+       31
+      ],
+      [
+       "twelve",
+       1305,
+       1744,
+       115,
+       31
+      ],
+      [
+       "months.",
+       1438,
+       1744,
+       140,
+       31
+      ],
+      [
+       "At",
+       1608,
+       1745,
+       42,
+       30
+      ],
+      [
+       "first,",
+       1668,
+       1744,
+       80,
+       38
+      ],
+      [
+       "children",
+       1772,
+       1744,
+       142,
+       31
+      ]
+     ],
+     "text": "typically between the age of nine and twelve months. At first, children",
+     "x0": 608,
+     "x1": 1914,
+     "y0": 1744,
+     "y1": 1785,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "simply",
+       607,
+       1802,
+       113,
+       41
+      ],
+      [
+       "utter",
+       742,
+       1810,
+       82,
+       23
+      ],
+      [
+       "these",
+       849,
+       1802,
+       86,
+       31
+      ],
+      [
+       "words",
+       960,
+       1802,
+       106,
+       30
+      ],
+      [
+       "without",
+       1091,
+       1802,
+       139,
+       30
+      ],
+      [
+       "reference",
+       1256,
+       1801,
+       160,
+       32
+      ],
+      [
+       "to",
+       1442,
+       1810,
+       33,
+       22
+      ],
+      [
+       "any",
+       1502,
+       1813,
+       60,
+       29
+      ],
+      [
+       "particular",
+       1587,
+       1802,
+       165,
+       40
+      ],
+      [
+       "person;",
+       1776,
+       1813,
+       133,
+       29
+      ]
+     ],
+     "text": "simply utter these words without reference to any particular person;",
+     "x0": 607,
+     "x1": 1909,
+     "y0": 1801,
+     "y1": 1843,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "most",
+       608,
+       1867,
+       83,
+       23
+      ],
+      [
+       "parents",
+       715,
+       1868,
+       122,
+       32
+      ],
+      [
+       "may",
+       866,
+       1870,
+       73,
+       29
+      ],
+      [
+       "mistake",
+       968,
+       1859,
+       130,
+       31
+      ],
+      [
+       "the",
+       1128,
+       1858,
+       53,
+       31
+      ],
+      [
+       "sounds",
+       1210,
+       1859,
+       117,
+       31
+      ],
+      [
+       "as",
+       1357,
+       1870,
+       28,
+       19
+      ],
+      [
+       "the",
+       1415,
+       1859,
+       53,
+       30
+      ],
+      [
+       "recognition",
+       1499,
+       1860,
+       201,
+       39
+      ],
+      [
+       "of",
+       1730,
+       1858,
+       41,
+       31
+      ],
+      [
+       "father,",
+       1793,
+       1859,
+       116,
+       37
+      ]
+     ],
+     "text": "most parents may mistake the sounds as the recognition of father,",
+     "x0": 608,
+     "x1": 1909,
+     "y0": 1858,
+     "y1": 1900,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "mother",
+       608,
+       1916,
+       128,
+       31
+      ],
+      [
+       "etc.",
+       754,
+       1925,
+       60,
+       22
+      ],
+      [
+       "It",
+       845,
+       1918,
+       26,
+       28
+      ],
+      [
+       "used",
+       889,
+       1916,
+       76,
+       30
+      ],
+      [
+       "to",
+       984,
+       1924,
+       33,
+       23
+      ],
+      [
+       "be",
+       1035,
+       1916,
+       41,
+       31
+      ],
+      [
+       "thought",
+       1095,
+       1915,
+       139,
+       41
+      ],
+      [
+       "that",
+       1252,
+       1915,
+       65,
+       31
+      ],
+      [
+       "adults",
+       1336,
+       1915,
+       98,
+       31
+      ],
+      [
+       "determined",
+       1454,
+       1916,
+       201,
+       30
+      ],
+      [
+       "sounds",
+       1672,
+       1916,
+       118,
+       30
+      ],
+      [
+       "babies",
+       1809,
+       1915,
+       106,
+       31
+      ]
+     ],
+     "text": "mother etc. It used to be thought that adults determined sounds babies",
+     "x0": 608,
+     "x1": 1915,
+     "y0": 1915,
+     "y1": 1956,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "made.",
+       608,
+       1973,
+       103,
+       31
+      ],
+      [
+       "Now",
+       742,
+       1974,
+       91,
+       29
+      ],
+      [
+       "it",
+       855,
+       1974,
+       23,
+       29
+      ],
+      [
+       "is",
+       901,
+       1974,
+       23,
+       29
+      ],
+      [
+       "believed",
+       947,
+       1972,
+       146,
+       31
+      ],
+      [
+       "adults",
+       1116,
+       1972,
+       97,
+       31
+      ],
+      [
+       "can",
+       1237,
+       1984,
+       58,
+       19
+      ],
+      [
+       "increase",
+       1318,
+       1974,
+       137,
+       29
+      ],
+      [
+       "the",
+       1479,
+       1972,
+       53,
+       31
+      ],
+      [
+       "amount",
+       1555,
+       1981,
+       135,
+       22
+      ],
+      [
+       "of",
+       1713,
+       1972,
+       41,
+       31
+      ],
+      [
+       "a",
+       1770,
+       1984,
+       15,
+       19
+      ],
+      [
+       "baby’s",
+       1808,
+       1972,
+       107,
+       41
+      ]
+     ],
+     "text": "made. Now it is believed adults can increase the amount of a baby’s",
+     "x0": 608,
+     "x1": 1915,
+     "y0": 1972,
+     "y1": 2013,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "babbling",
+       608,
+       2030,
+       150,
+       40
+      ],
+      [
+       "by",
+       781,
+       2029,
+       43,
+       41
+      ],
+      [
+       "paying",
+       851,
+       2031,
+       117,
+       39
+      ],
+      [
+       "attention",
+       996,
+       2030,
+       156,
+       30
+      ],
+      [
+       "to",
+       1180,
+       2038,
+       33,
+       22
+      ],
+      [
+       "the",
+       1243,
+       2029,
+       53,
+       31
+      ],
+      [
+       "sounds,",
+       1325,
+       2029,
+       134,
+       38
+      ],
+      [
+       "they",
+       1495,
+       2029,
+       75,
+       41
+      ],
+      [
+       "can’t",
+       1599,
+       2030,
+       82,
+       30
+      ],
+      [
+       "change",
+       1711,
+       2029,
+       121,
+       41
+      ],
+      [
+       "the",
+       1862,
+       2029,
+       53,
+       31
+      ]
+     ],
+     "text": "babbling by paying attention to the sounds, they can’t change the",
+     "x0": 608,
+     "x1": 1915,
+     "y0": 2029,
+     "y1": 2070,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sounds",
+       608,
+       2087,
+       117,
+       30
+      ],
+      [
+       "he",
+       744,
+       2087,
+       40,
+       30
+      ],
+      [
+       "or",
+       803,
+       2098,
+       37,
+       19
+      ],
+      [
+       "she",
+       857,
+       2086,
+       54,
+       31
+      ],
+      [
+       "makes.",
+       930,
+       2086,
+       116,
+       31
+      ]
+     ],
+     "text": "sounds he or she makes.",
+     "x0": 608,
+     "x1": 1046,
+     "y0": 2086,
+     "y1": 2117,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 607,
+   "x1": 1915,
+   "y0": 1630,
+   "y1": 2117,
+   "kind": "body",
+   "cells": [
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     608
+    ],
+    [
+     607
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "There is no clear line between a child’s babbling and speech. Most children produce their first words such as “papa”, “dada” and “nana” typically between the age of nine and twelve months. At first, children simply utter these words without reference to any particular person; most parents may mistake the sounds as the recognition of father, mother etc. It used to be thought that adults determined sounds babies made. Now it is believed adults can increase the amount of a baby’s babbling by paying attention to the sounds, they can’t change the sounds he or she makes.",
+   "size": 12.83,
+   "text": "There is no clear line between a child’s babbling and speech. Most children produce their first words such as “papa”, “dada” and “nana” typically between the age of nine and twelve months. At first, children simply utter these words without reference to any particular person; most parents may mistake the sounds as the recognition of father, mother etc. It used to be thought that adults determined sounds babies made. Now it is believed adults can increase the amount of a baby’s babbling by paying attention to the sounds, they can’t change the sounds he or she makes.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       701,
+       2144,
+       70,
+       31
+      ],
+      [
+       "most",
+       791,
+       2152,
+       84,
+       23
+      ],
+      [
+       "obvious",
+       890,
+       2144,
+       137,
+       31
+      ],
+      [
+       "fact",
+       1042,
+       2143,
+       61,
+       32
+      ],
+      [
+       "about",
+       1118,
+       2144,
+       98,
+       31
+      ],
+      [
+       "vocabulary",
+       1231,
+       2144,
+       190,
+       40
+      ],
+      [
+       "development",
+       1437,
+       2144,
+       229,
+       40
+      ],
+      [
+       "is",
+       1682,
+       2145,
+       23,
+       29
+      ],
+      [
+       "that",
+       1721,
+       2144,
+       65,
+       30
+      ],
+      [
+       "it",
+       1801,
+       2145,
+       24,
+       30
+      ],
+      [
+       "goes",
+       1840,
+       2155,
+       76,
+       29
+      ]
+     ],
+     "text": "The most obvious fact about vocabulary development is that it goes",
+     "x0": 701,
+     "x1": 1916,
+     "y0": 2143,
+     "y1": 2184,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "hand-in-hand",
+       609,
+       2200,
+       238,
+       32
+      ],
+      [
+       "with",
+       871,
+       2201,
+       79,
+       30
+      ],
+      [
+       "the",
+       978,
+       2200,
+       54,
+       31
+      ],
+      [
+       "child’s",
+       1060,
+       2200,
+       109,
+       31
+      ],
+      [
+       "knowledge",
+       1197,
+       2200,
+       194,
+       41
+      ],
+      [
+       "of",
+       1419,
+       2200,
+       41,
+       31
+      ],
+      [
+       "the",
+       1481,
+       2200,
+       53,
+       31
+      ],
+      [
+       "environment.",
+       1563,
+       2202,
+       237,
+       30
+      ],
+      [
+       "First",
+       1842,
+       2202,
+       74,
+       30
+      ]
+     ],
+     "text": "hand-in-hand with the child’s knowledge of the environment. First",
+     "x0": 609,
+     "x1": 1916,
+     "y0": 2200,
+     "y1": 2241,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "words",
+       609,
+       2258,
+       105,
+       31
+      ],
+      [
+       "are",
+       733,
+       2269,
+       49,
+       20
+      ],
+      [
+       "usually",
+       801,
+       2257,
+       118,
+       41
+      ],
+      [
+       "labels",
+       936,
+       2258,
+       93,
+       31
+      ],
+      [
+       "for",
+       1048,
+       2257,
+       49,
+       31
+      ],
+      [
+       "things",
+       1115,
+       2258,
+       103,
+       41
+      ],
+      [
+       "in",
+       1236,
+       2259,
+       33,
+       29
+      ],
+      [
+       "the",
+       1288,
+       2257,
+       52,
+       31
+      ],
+      [
+       "environment.",
+       1361,
+       2259,
+       237,
+       30
+      ],
+      [
+       "When",
+       1628,
+       2258,
+       111,
+       31
+      ],
+      [
+       "the",
+       1758,
+       2258,
+       54,
+       31
+      ],
+      [
+       "child",
+       1831,
+       2258,
+       86,
+       31
+      ]
+     ],
+     "text": "words are usually labels for things in the environment. When the child",
+     "x0": 609,
+     "x1": 1917,
+     "y0": 2257,
+     "y1": 2299,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learns",
+       608,
+       2315,
+       98,
+       31
+      ],
+      [
+       "a",
+       724,
+       2327,
+       16,
+       19
+      ],
+      [
+       "word,",
+       758,
+       2315,
+       109,
+       38
+      ],
+      [
+       "he",
+       891,
+       2315,
+       40,
+       31
+      ],
+      [
+       "learns",
+       950,
+       2315,
+       98,
+       31
+      ],
+      [
+       "not",
+       1066,
+       2324,
+       58,
+       22
+      ],
+      [
+       "only",
+       1143,
+       2315,
+       75,
+       40
+      ],
+      [
+       "how",
+       1236,
+       2315,
+       79,
+       31
+      ],
+      [
+       "to",
+       1333,
+       2323,
+       33,
+       23
+      ],
+      [
+       "pronounce",
+       1384,
+       2326,
+       191,
+       30
+      ],
+      [
+       "the",
+       1595,
+       2315,
+       53,
+       31
+      ],
+      [
+       "word",
+       1666,
+       2315,
+       93,
+       31
+      ],
+      [
+       "but",
+       1776,
+       2315,
+       59,
+       31
+      ],
+      [
+       "also",
+       1853,
+       2315,
+       63,
+       31
+      ]
+     ],
+     "text": "learns a word, he learns not only how to pronounce the word but also",
+     "x0": 608,
+     "x1": 1916,
+     "y0": 2315,
+     "y1": 2356,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       610,
+       2373,
+       53,
+       30
+      ],
+      [
+       "meaning",
+       682,
+       2374,
+       150,
+       39
+      ],
+      [
+       "of",
+       851,
+       2372,
+       40,
+       31
+      ],
+      [
+       "each",
+       906,
+       2373,
+       77,
+       30
+      ],
+      [
+       "form",
+       1005,
+       2372,
+       85,
+       31
+      ],
+      [
+       "and",
+       1110,
+       2372,
+       62,
+       31
+      ],
+      [
+       "how",
+       1194,
+       2372,
+       77,
+       31
+      ],
+      [
+       "each",
+       1293,
+       2372,
+       77,
+       31
+      ],
+      [
+       "form",
+       1391,
+       2372,
+       85,
+       31
+      ],
+      [
+       "is",
+       1497,
+       2374,
+       23,
+       29
+      ],
+      [
+       "different",
+       1543,
+       2372,
+       147,
+       32
+      ],
+      [
+       "in",
+       1712,
+       2374,
+       32,
+       30
+      ],
+      [
+       "meaning",
+       1766,
+       2374,
+       152,
+       40
+      ]
+     ],
+     "text": "the meaning of each form and how each form is different in meaning",
+     "x0": 610,
+     "x1": 1918,
+     "y0": 2372,
+     "y1": 2414,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "from",
+       609,
+       2430,
+       85,
+       31
+      ],
+      [
+       "every",
+       712,
+       2441,
+       95,
+       29
+      ],
+      [
+       "other",
+       825,
+       2430,
+       93,
+       31
+      ],
+      [
+       "form.",
+       936,
+       2430,
+       93,
+       31
+      ],
+      [
+       "In",
+       1061,
+       2432,
+       35,
+       28
+      ],
+      [
+       "other",
+       1116,
+       2430,
+       92,
+       31
+      ],
+      [
+       "words,",
+       1225,
+       2430,
+       123,
+       38
+      ],
+      [
+       "he",
+       1372,
+       2430,
+       40,
+       31
+      ],
+      [
+       "must",
+       1431,
+       2438,
+       84,
+       23
+      ],
+      [
+       "learn",
+       1532,
+       2430,
+       85,
+       31
+      ],
+      [
+       "the",
+       1636,
+       2430,
+       52,
+       31
+      ],
+      [
+       "features",
+       1707,
+       2430,
+       153,
+       32
+      ],
+      [
+       "of",
+       1879,
+       2431,
+       46,
+       31
+      ]
+     ],
+     "text": "from every other form. In other words, he must learn the features of",
+     "x0": 609,
+     "x1": 1925,
+     "y0": 2430,
+     "y1": 2470,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meaning",
+       609,
+       2488,
+       173,
+       40
+      ],
+      [
+       "associated",
+       800,
+       2487,
+       168,
+       31
+      ],
+      [
+       "with",
+       986,
+       2487,
+       79,
+       31
+      ],
+      [
+       "each",
+       1085,
+       2487,
+       76,
+       31
+      ],
+      [
+       "word.",
+       1179,
+       2487,
+       103,
+       31
+      ]
+     ],
+     "text": "meaning associated with each word.",
+     "x0": 609,
+     "x1": 1282,
+     "y0": 2487,
+     "y1": 2528,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 701,
+   "x1": 1925,
+   "y0": 2143,
+   "y1": 2528,
+   "kind": "body",
+   "cells": [
+    [
+     701
+    ],
+    [
+     609
+    ],
+    [
+     609
+    ],
+    [
+     608
+    ],
+    [
+     610
+    ],
+    [
+     609
+    ],
+    [
+     609
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The most obvious fact about vocabulary development is that it goes hand-in-hand with the child’s knowledge of the environment. First words are usually labels for things in the environment. When the child learns a word, he learns not only how to pronounce the word but also the meaning of each form and how each form is different in meaning from every other form. In other words, he must learn the features of meaning associated with each word.",
+   "size": 13.21,
+   "text": "The most obvious fact about vocabulary development is that it goes hand-in-hand with the child’s knowledge of the environment. First words are usually labels for things in the environment. When the child learns a word, he learns not only how to pronounce the word but also the meaning of each form and how each form is different in meaning from every other form. In other words, he must learn the features of meaning associated with each word.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "1)",
+       610,
+       2602,
+       35,
+       38
+      ],
+      [
+       "Under-extension",
+       677,
+       2601,
+       329,
+       31
+      ]
+     ],
+     "text": "1) Under-extension",
+     "x0": 610,
+     "x1": 1006,
+     "y0": 2601,
+     "y1": 2640,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 610,
+   "x1": 1006,
+   "y0": 2601,
+   "y1": 2640,
+   "kind": "heading",
+   "cells": [
+    [
+     610
+    ]
+   ],
+   "style": "heading",
+   "num": "1)",
+   "title": "Under-extension",
+   "size": 13.82,
+   "text": "1) Under-extension",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Children",
+       703,
+       2658,
+       155,
+       31
+      ],
+      [
+       "do",
+       877,
+       2658,
+       43,
+       31
+      ],
+      [
+       "not",
+       936,
+       2667,
+       59,
+       22
+      ],
+      [
+       "learn",
+       1009,
+       2658,
+       85,
+       31
+      ],
+      [
+       "the",
+       1110,
+       2658,
+       53,
+       31
+      ],
+      [
+       "meaning",
+       1179,
+       2660,
+       151,
+       39
+      ],
+      [
+       "of",
+       1345,
+       2658,
+       40,
+       31
+      ],
+      [
+       "a",
+       1394,
+       2670,
+       15,
+       19
+      ],
+      [
+       "word",
+       1425,
+       2659,
+       94,
+       30
+      ],
+      [
+       "“all",
+       1536,
+       2656,
+       62,
+       34
+      ],
+      [
+       "at",
+       1614,
+       2667,
+       29,
+       23
+      ],
+      [
+       "once”.",
+       1659,
+       2656,
+       120,
+       34
+      ],
+      [
+       "When",
+       1807,
+       2659,
+       110,
+       31
+      ]
+     ],
+     "text": "Children do not learn the meaning of a word “all at once”. When",
+     "x0": 703,
+     "x1": 1917,
+     "y0": 2656,
+     "y1": 2699,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       611,
+       2727,
+       15,
+       20
+      ],
+      [
+       "child",
+       645,
+       2716,
+       85,
+       30
+      ],
+      [
+       "learns",
+       747,
+       2716,
+       98,
+       31
+      ],
+      [
+       "a",
+       873,
+       2727,
+       6,
+       19
+      ],
+      [
+       "new",
+       897,
+       2727,
+       75,
+       19
+      ],
+      [
+       "word,",
+       988,
+       2716,
+       110,
+       38
+      ],
+      [
+       "he",
+       1123,
+       2715,
+       40,
+       31
+      ],
+      [
+       "may",
+       1183,
+       2727,
+       72,
+       29
+      ],
+      [
+       "well",
+       1274,
+       2716,
+       72,
+       30
+      ],
+      [
+       "under-extend",
+       1365,
+       2716,
+       238,
+       31
+      ],
+      [
+       "it",
+       1622,
+       2717,
+       23,
+       30
+      ],
+      [
+       "or",
+       1664,
+       2728,
+       37,
+       19
+      ],
+      [
+       "overextend",
+       1720,
+       2717,
+       198,
+       30
+      ]
+     ],
+     "text": "a child learns a new word, he may well under-extend it or overextend",
+     "x0": 611,
+     "x1": 1918,
+     "y0": 2715,
+     "y1": 2756,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 703,
+   "x1": 1918,
+   "y0": 2656,
+   "y1": 2756,
+   "kind": "body",
+   "cells": [
+    [
+     703
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Children do not learn the meaning of a word “all at once”. When a child learns a new word, he may well under-extend it or overextend",
+   "size": 13.16,
+   "text": "Children do not learn the meaning of a word “all at once”. When a child learns a new word, he may well under-extend it or overextend",
+   "nlines": 2
+  }
+ ]
+}

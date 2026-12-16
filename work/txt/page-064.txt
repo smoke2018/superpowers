@@ -1,0 +1,50 @@
+180
+
+12.3.2.2
+
+Victoria Fromkin and others studied such errors and_ other
+spontaneous slips of the tongue and found that these types of errors
+occur with a number of linguistic units. In some cases, phonological
+segments or features are involved as in 12-1, 12—2 and 12-3, but at
+other times it may involve whole words or even phrases as in 12 —4 and
+12-5. The interesting findings about such errors are as follows.
+Phonological errors primarily occur in content words, and not in
+grammatical morphemes (such as -s or -ed which expresses
+grammatical function of plurality and past tense); words and lexical
+morphemes (used for the construction of new words, such as black in
+the compound blackbird and -ship in friendship) may be interchanged, but
+grammatical morphemes may not be; the intonation contour remains
+unchanged as in the intended utterances, even when the words are
+disordered.
+
+As a general rule, errors tend to occur at only one linguistic level
+per utterance. That is, when a person clearly says the wrong word, the
+sentence is syntactically, prosodically, and phonologically intact. All
+these slips of the tongue provide evidence that a sentence must be
+planned before it is produced. They also provide evidence that the
+morpheme, rather than the word, is the fundamental building block of
+English sentence production. The most common explanation for these is
+that we produce speech through a series of separate stages, each devoted
+to a single level of linguistic analysis.
+
+Experimental methods
+
+Though slips of the tongue provide rich information about speech
+production, they are naturally occurring events. Researchers have no
+control over when and where they will occur and have simply to wait
+for them. Thus, researchers have to devise special experimental
+methods by which they can control the circumstances in which language
+is processed. These methods include lexical decision and priming that
+are used to study how words are organized, assessed and represented in
+the mind, and timed-reading experiment and eye movement
+experiment that are used to study how sentences are processed.
+Lexical Decision. Lexical decision task is a procedure often used
+in psycholinguistics to measure how quickly participants classify stimuli
+as words or non-words. In this task, a participant is presented with a
+string of letters or sounds and is required to decide whether the string is
+a word or not. The stimuli in this kind of task are presented one at a
+time. When the stimulus is presented, the participants must judge as
+
+quickly as possible whether it is a word or nonword either by saying
+
+A New Concise Course in Linguistics for Students of English

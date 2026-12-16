@@ -1,0 +1,1800 @@
+{
+ "page": 19,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 660,
+ "right_margin": 1970,
+ "body_size": 13.32,
+ "leading": 61,
+ "gap_med": 19,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 9 Language and Culture | 125",
+   "x0": 1434,
+   "x1": 2071,
+   "y0": 2937,
+   "y1": 2979
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "9",
+       337,
+       378,
+       201,
+       252
+      ],
+      [
+       "LANGUAGE",
+       688,
+       527,
+       528,
+       97
+      ],
+      [
+       "AND",
+       1256,
+       542,
+       203,
+       79
+      ],
+      [
+       "CULTURE",
+       1500,
+       520,
+       453,
+       102
+      ]
+     ],
+     "text": "9 LANGUAGE AND CULTURE",
+     "x0": 337,
+     "x1": 1953,
+     "y0": 378,
+     "y1": 630,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 337,
+   "x1": 1953,
+   "y0": 378,
+   "y1": 630,
+   "kind": "heading",
+   "cells": [
+    [
+     337,
+     688
+    ]
+   ],
+   "style": "heading",
+   "num": "9",
+   "title": "LANGUAGE AND CULTURE",
+   "size": 32.59,
+   "text": "9 LANGUAGE AND CULTURE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Introduction",
+       1052,
+       1030,
+       304,
+       50
+      ]
+     ],
+     "text": "Introduction",
+     "x0": 1052,
+     "x1": 1356,
+     "y0": 1030,
+     "y1": 1080,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1052,
+   "x1": 1356,
+   "y0": 1030,
+   "y1": 1080,
+   "kind": "body",
+   "cells": [
+    [
+     1052
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Introduction",
+   "size": 13.32,
+   "text": "Introduction",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Language",
+       654,
+       1256,
+       172,
+       40
+      ],
+      [
+       "and",
+       854,
+       1254,
+       64,
+       31
+      ],
+      [
+       "culture,",
+       946,
+       1253,
+       143,
+       39
+      ],
+      [
+       "intrinsically",
+       1123,
+       1252,
+       206,
+       42
+      ],
+      [
+       "interdependent",
+       1356,
+       1252,
+       276,
+       42
+      ],
+      [
+       "on",
+       1660,
+       1263,
+       46,
+       20
+      ],
+      [
+       "each",
+       1734,
+       1251,
+       81,
+       32
+      ],
+      [
+       "other,",
+       1843,
+       1251,
+       112,
+       38
+      ]
+     ],
+     "text": "Language and culture, intrinsically interdependent on each other,",
+     "x0": 654,
+     "x1": 1955,
+     "y0": 1251,
+     "y1": 1296,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "have",
+       655,
+       1315,
+       82,
+       32
+      ],
+      [
+       "evolved",
+       756,
+       1315,
+       142,
+       32
+      ],
+      [
+       "together",
+       913,
+       1314,
+       151,
+       42
+      ],
+      [
+       "through",
+       1080,
+       1314,
+       144,
+       41
+      ],
+      [
+       "history.",
+       1240,
+       1314,
+       133,
+       40
+      ],
+      [
+       "Their",
+       1402,
+       1313,
+       102,
+       31
+      ],
+      [
+       "mutual",
+       1519,
+       1312,
+       126,
+       32
+      ],
+      [
+       "interdependence",
+       1660,
+       1312,
+       301,
+       42
+      ]
+     ],
+     "text": "have evolved together through history. Their mutual interdependence",
+     "x0": 655,
+     "x1": 1961,
+     "y0": 1312,
+     "y1": 1356,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "can",
+       656,
+       1388,
+       59,
+       20
+      ],
+      [
+       "find",
+       734,
+       1376,
+       70,
+       31
+      ],
+      [
+       "proof",
+       822,
+       1375,
+       105,
+       43
+      ],
+      [
+       "in",
+       939,
+       1377,
+       34,
+       29
+      ],
+      [
+       "the",
+       994,
+       1375,
+       54,
+       31
+      ],
+      [
+       "course",
+       1070,
+       1386,
+       115,
+       20
+      ],
+      [
+       "of",
+       1207,
+       1374,
+       41,
+       32
+      ],
+      [
+       "human",
+       1262,
+       1374,
+       124,
+       31
+      ],
+      [
+       "civilization,",
+       1408,
+       1374,
+       214,
+       39
+      ],
+      [
+       "the",
+       1649,
+       1373,
+       55,
+       32
+      ],
+      [
+       "development",
+       1726,
+       1373,
+       237,
+       42
+      ]
+     ],
+     "text": "can find proof in the course of human civilization, the development",
+     "x0": 656,
+     "x1": 1963,
+     "y0": 1373,
+     "y1": 1418,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       656,
+       1437,
+       42,
+       32
+      ],
+      [
+       "writing",
+       709,
+       1438,
+       132,
+       40
+      ],
+      [
+       "and",
+       859,
+       1437,
+       63,
+       31
+      ],
+      [
+       "human",
+       941,
+       1436,
+       124,
+       32
+      ],
+      [
+       "communication.",
+       1085,
+       1437,
+       295,
+       30
+      ]
+     ],
+     "text": "of writing and human communication.",
+     "x0": 656,
+     "x1": 1380,
+     "y0": 1436,
+     "y1": 1478,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 654,
+   "x1": 1963,
+   "y0": 1251,
+   "y1": 1478,
+   "kind": "body",
+   "cells": [
+    [
+     654
+    ],
+    [
+     655
+    ],
+    [
+     656
+    ],
+    [
+     656
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Language and culture, intrinsically interdependent on each other, have evolved together through history. Their mutual interdependence can find proof in the course of human civilization, the development of writing and human communication.",
+   "size": 13.39,
+   "text": "Language and culture, intrinsically interdependent on each other, have evolved together through history. Their mutual interdependence can find proof in the course of human civilization, the development of writing and human communication.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Much",
+       751,
+       1498,
+       107,
+       31
+      ],
+      [
+       "of",
+       885,
+       1498,
+       41,
+       31
+      ],
+      [
+       "the",
+       949,
+       1498,
+       54,
+       31
+      ],
+      [
+       "recent",
+       1033,
+       1506,
+       111,
+       22
+      ],
+      [
+       "work",
+       1173,
+       1497,
+       96,
+       31
+      ],
+      [
+       "has",
+       1299,
+       1497,
+       53,
+       31
+      ],
+      [
+       "revealed",
+       1382,
+       1496,
+       149,
+       32
+      ],
+      [
+       "that",
+       1561,
+       1496,
+       67,
+       32
+      ],
+      [
+       "language",
+       1656,
+       1496,
+       158,
+       41
+      ],
+      [
+       "is",
+       1845,
+       1497,
+       23,
+       30
+      ],
+      [
+       "also",
+       1898,
+       1496,
+       64,
+       31
+      ]
+     ],
+     "text": "Much of the recent work has revealed that language is also",
+     "x0": 751,
+     "x1": 1962,
+     "y0": 1496,
+     "y1": 1537,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "related",
+       656,
+       1559,
+       120,
+       32
+      ],
+      [
+       "to",
+       795,
+       1568,
+       34,
+       23
+      ],
+      [
+       "cognition,",
+       851,
+       1560,
+       190,
+       40
+      ],
+      [
+       "and",
+       1069,
+       1558,
+       64,
+       32
+      ],
+      [
+       "cognition",
+       1155,
+       1559,
+       172,
+       41
+      ],
+      [
+       "in",
+       1349,
+       1559,
+       34,
+       30
+      ],
+      [
+       "turn",
+       1406,
+       1566,
+       74,
+       23
+      ],
+      [
+       "is",
+       1503,
+       1559,
+       23,
+       30
+      ],
+      [
+       "related",
+       1549,
+       1557,
+       120,
+       32
+      ],
+      [
+       "to",
+       1692,
+       1566,
+       34,
+       22
+      ],
+      [
+       "the",
+       1751,
+       1557,
+       54,
+       31
+      ],
+      [
+       "cultural",
+       1829,
+       1557,
+       134,
+       31
+      ]
+     ],
+     "text": "related to cognition, and cognition in turn is related to the cultural",
+     "x0": 656,
+     "x1": 1963,
+     "y0": 1557,
+     "y1": 1600,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "setting",
+       656,
+       1622,
+       118,
+       40
+      ],
+      [
+       "that",
+       792,
+       1621,
+       67,
+       31
+      ],
+      [
+       "is",
+       878,
+       1622,
+       23,
+       30
+      ],
+      [
+       "particular",
+       920,
+       1620,
+       169,
+       42
+      ],
+      [
+       "to",
+       1108,
+       1629,
+       34,
+       22
+      ],
+      [
+       "the",
+       1162,
+       1620,
+       54,
+       31
+      ],
+      [
+       "language.",
+       1236,
+       1620,
+       168,
+       41
+      ]
+     ],
+     "text": "setting that is particular to the language.",
+     "x0": 656,
+     "x1": 1404,
+     "y0": 1620,
+     "y1": 1662,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 751,
+   "x1": 1963,
+   "y0": 1496,
+   "y1": 1662,
+   "kind": "body",
+   "cells": [
+    [
+     751
+    ],
+    [
+     656
+    ],
+    [
+     656
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Much of the recent work has revealed that language is also related to cognition, and cognition in turn is related to the cultural setting that is particular to the language.",
+   "size": 13.26,
+   "text": "Much of the recent work has revealed that language is also related to cognition, and cognition in turn is related to the cultural setting that is particular to the language.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "MS»",
+       625,
+       1831,
+       178,
+       104
+      ],
+      [
+       "9.2",
+       888,
+       1858,
+       96,
+       50
+      ],
+      [
+       "What",
+       1062,
+       1857,
+       124,
+       50
+      ],
+      [
+       "is",
+       1215,
+       1857,
+       41,
+       50
+      ],
+      [
+       "culture?",
+       1289,
+       1856,
+       212,
+       82
+      ]
+     ],
+     "text": "MS» 9.2 What is culture?",
+     "x0": 625,
+     "x1": 1501,
+     "y0": 1831,
+     "y1": 1938,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 625,
+   "x1": 1501,
+   "y0": 1831,
+   "y1": 1938,
+   "kind": "body",
+   "cells": [
+    [
+     625,
+     888
+    ]
+   ],
+   "col2_x": 888,
+   "style": "table",
+   "num": null,
+   "title": "MS» 9.2 What is culture?",
+   "size": 24.28,
+   "text": "MS» 9.2 What is culture?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Culture,",
+       659,
+       2082,
+       157,
+       39
+      ],
+      [
+       "in",
+       852,
+       2083,
+       33,
+       30
+      ],
+      [
+       "a",
+       920,
+       2093,
+       16,
+       20
+      ],
+      [
+       "broad",
+       969,
+       2081,
+       103,
+       32
+      ],
+      [
+       "sense,",
+       1105,
+       2093,
+       108,
+       27
+      ],
+      [
+       "means",
+       1254,
+       2092,
+       110,
+       20
+      ],
+      [
+       "integrated",
+       1398,
+       2080,
+       180,
+       42
+      ],
+      [
+       "pattern",
+       1612,
+       2089,
+       126,
+       33
+      ],
+      [
+       "of",
+       1773,
+       2080,
+       42,
+       32
+      ],
+      [
+       "human",
+       1841,
+       2080,
+       125,
+       32
+      ]
+     ],
+     "text": "Culture, in a broad sense, means integrated pattern of human",
+     "x0": 659,
+     "x1": 1966,
+     "y0": 2080,
+     "y1": 2122,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "knowledge,",
+       659,
+       2143,
+       218,
+       42
+      ],
+      [
+       "belief,",
+       900,
+       2143,
+       116,
+       38
+      ],
+      [
+       "and",
+       1041,
+       2143,
+       63,
+       31
+      ],
+      [
+       "behavior",
+       1123,
+       2142,
+       159,
+       32
+      ],
+      [
+       "that",
+       1302,
+       2142,
+       67,
+       32
+      ],
+      [
+       "is",
+       1390,
+       2144,
+       23,
+       30
+      ],
+      [
+       "both",
+       1434,
+       2142,
+       84,
+       32
+      ],
+      [
+       "a",
+       1539,
+       2154,
+       15,
+       20
+      ],
+      [
+       "result",
+       1576,
+       2142,
+       96,
+       32
+      ],
+      [
+       "of",
+       1693,
+       2142,
+       41,
+       32
+      ],
+      [
+       "and",
+       1748,
+       2142,
+       64,
+       31
+      ],
+      [
+       "integral",
+       1832,
+       2142,
+       135,
+       41
+      ]
+     ],
+     "text": "knowledge, belief, and behavior that is both a result of and integral",
+     "x0": 659,
+     "x1": 1967,
+     "y0": 2142,
+     "y1": 2185,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       660,
+       2214,
+       35,
+       22
+      ],
+      [
+       "the",
+       718,
+       2204,
+       55,
+       32
+      ],
+      [
+       "human",
+       800,
+       2204,
+       125,
+       32
+      ],
+      [
+       "capacity",
+       952,
+       2205,
+       144,
+       41
+      ],
+      [
+       "for",
+       1122,
+       2204,
+       52,
+       31
+      ],
+      [
+       "learning",
+       1199,
+       2204,
+       146,
+       41
+      ],
+      [
+       "and",
+       1371,
+       2204,
+       64,
+       31
+      ],
+      [
+       "transmitting",
+       1462,
+       2205,
+       216,
+       40
+      ],
+      [
+       "knowledge",
+       1704,
+       2203,
+       200,
+       42
+      ],
+      [
+       "to",
+       1932,
+       2212,
+       34,
+       22
+      ]
+     ],
+     "text": "to the human capacity for learning and transmitting knowledge to",
+     "x0": 660,
+     "x1": 1966,
+     "y0": 2203,
+     "y1": 2246,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "succeeding",
+       660,
+       2266,
+       198,
+       41
+      ],
+      [
+       "generations.",
+       887,
+       2267,
+       215,
+       40
+      ],
+      [
+       "Culture",
+       1146,
+       2265,
+       139,
+       32
+      ],
+      [
+       "thus",
+       1316,
+       2265,
+       73,
+       31
+      ],
+      [
+       "consists",
+       1420,
+       2266,
+       132,
+       30
+      ],
+      [
+       "of",
+       1583,
+       2264,
+       41,
+       32
+      ],
+      [
+       "language,",
+       1647,
+       2265,
+       175,
+       41
+      ],
+      [
+       "ideas,",
+       1858,
+       2264,
+       103,
+       39
+      ]
+     ],
+     "text": "succeeding generations. Culture thus consists of language, ideas,",
+     "x0": 660,
+     "x1": 1961,
+     "y0": 2264,
+     "y1": 2307,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "beliefs,",
+       659,
+       2327,
+       129,
+       39
+      ],
+      [
+       "customs,",
+       814,
+       2336,
+       161,
+       30
+      ],
+      [
+       "taboos,",
+       1000,
+       2326,
+       131,
+       40
+      ],
+      [
+       "codes,",
+       1157,
+       2326,
+       116,
+       39
+      ],
+      [
+       "institutions,",
+       1298,
+       2328,
+       215,
+       37
+      ],
+      [
+       "tools,",
+       1540,
+       2326,
+       101,
+       39
+      ],
+      [
+       "techniques,",
+       1668,
+       2326,
+       210,
+       42
+      ],
+      [
+       "and",
+       1904,
+       2326,
+       64,
+       32
+      ]
+     ],
+     "text": "beliefs, customs, taboos, codes, institutions, tools, techniques, and",
+     "x0": 659,
+     "x1": 1968,
+     "y0": 2326,
+     "y1": 2368,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "works",
+       660,
+       2389,
+       110,
+       31
+      ],
+      [
+       "of",
+       790,
+       2388,
+       42,
+       32
+      ],
+      [
+       "art,",
+       849,
+       2397,
+       63,
+       30
+      ],
+      [
+       "rituals,",
+       942,
+       2388,
+       123,
+       39
+      ],
+      [
+       "ceremonies,",
+       1096,
+       2389,
+       221,
+       38
+      ],
+      [
+       "symbols,",
+       1347,
+       2388,
+       161,
+       41
+      ],
+      [
+       "etc.",
+       1539,
+       2396,
+       61,
+       23
+      ],
+      [
+       "Culture",
+       1638,
+       2388,
+       139,
+       31
+      ],
+      [
+       "reflects",
+       1802,
+       2387,
+       125,
+       32
+      ],
+      [
+       "a",
+       1952,
+       2400,
+       16,
+       19
+      ]
+     ],
+     "text": "works of art, rituals, ceremonies, symbols, etc. Culture reflects a",
+     "x0": 660,
+     "x1": 1968,
+     "y0": 2387,
+     "y1": 2429,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "total",
+       661,
+       2450,
+       77,
+       31
+      ],
+      [
+       "way",
+       755,
+       2462,
+       73,
+       29
+      ],
+      [
+       "of",
+       844,
+       2450,
+       41,
+       31
+      ],
+      [
+       "life",
+       894,
+       2450,
+       53,
+       31
+      ],
+      [
+       "of",
+       964,
+       2449,
+       41,
+       32
+      ],
+      [
+       "a",
+       1014,
+       2461,
+       15,
+       20
+      ],
+      [
+       "people",
+       1045,
+       2450,
+       120,
+       41
+      ],
+      [
+       "in",
+       1181,
+       2451,
+       34,
+       29
+      ],
+      [
+       "a",
+       1240,
+       2461,
+       7,
+       19
+      ],
+      [
+       "community.",
+       1264,
+       2451,
+       220,
+       39
+      ],
+      [
+       "Every",
+       1512,
+       2451,
+       106,
+       39
+      ],
+      [
+       "human",
+       1635,
+       2449,
+       124,
+       31
+      ],
+      [
+       "society",
+       1775,
+       2451,
+       123,
+       39
+      ],
+      [
+       "has",
+       1914,
+       2449,
+       54,
+       31
+      ]
+     ],
+     "text": "total way of life of a people in a community. Every human society has",
+     "x0": 661,
+     "x1": 1968,
+     "y0": 2449,
+     "y1": 2491,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "its",
+       661,
+       2512,
+       37,
+       30
+      ],
+      [
+       "own",
+       717,
+       2522,
+       80,
+       20
+      ],
+      [
+       "particular",
+       815,
+       2511,
+       170,
+       41
+      ],
+      [
+       "culture,",
+       1003,
+       2510,
+       143,
+       39
+      ],
+      [
+       "or",
+       1171,
+       2522,
+       38,
+       20
+      ],
+      [
+       "socio-cultural",
+       1226,
+       2510,
+       246,
+       32
+      ],
+      [
+       "systems,",
+       1490,
+       2519,
+       149,
+       33
+      ],
+      [
+       "and",
+       1664,
+       2510,
+       64,
+       32
+      ],
+      [
+       "culture",
+       1746,
+       2510,
+       126,
+       32
+      ],
+      [
+       "is",
+       1891,
+       2512,
+       23,
+       30
+      ],
+      [
+       "so",
+       1932,
+       2521,
+       36,
+       21
+      ]
+     ],
+     "text": "its own particular culture, or socio-cultural systems, and culture is so",
+     "x0": 661,
+     "x1": 1968,
+     "y0": 2510,
+     "y1": 2552,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "inclusive",
+       661,
+       2572,
+       157,
+       32
+      ],
+      [
+       "that",
+       840,
+       2572,
+       67,
+       32
+      ],
+      [
+       "it",
+       932,
+       2573,
+       24,
+       30
+      ],
+      [
+       "permeates",
+       980,
+       2580,
+       180,
+       33
+      ],
+      [
+       "virtually",
+       1185,
+       2571,
+       148,
+       42
+      ],
+      [
+       "every",
+       1359,
+       2583,
+       98,
+       30
+      ],
+      [
+       "aspect",
+       1483,
+       2580,
+       106,
+       33
+      ],
+      [
+       "of",
+       1615,
+       2571,
+       41,
+       32
+      ],
+      [
+       "human",
+       1675,
+       2571,
+       125,
+       32
+      ],
+      [
+       "life",
+       1825,
+       2571,
+       54,
+       32
+      ],
+      [
+       "and",
+       1906,
+       2571,
+       63,
+       32
+      ]
+     ],
+     "text": "inclusive that it permeates virtually every aspect of human life and",
+     "x0": 661,
+     "x1": 1969,
+     "y0": 2571,
+     "y1": 2613,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "influences",
+       661,
+       2633,
+       180,
+       32
+      ],
+      [
+       "predominantly",
+       873,
+       2632,
+       265,
+       43
+      ],
+      [
+       "people’s",
+       1173,
+       2633,
+       145,
+       42
+      ],
+      [
+       "belief",
+       1353,
+       2632,
+       104,
+       32
+      ],
+      [
+       "and",
+       1485,
+       2633,
+       64,
+       31
+      ],
+      [
+       "behavior,",
+       1582,
+       2632,
+       176,
+       39
+      ],
+      [
+       "including",
+       1800,
+       2632,
+       170,
+       42
+      ]
+     ],
+     "text": "influences predominantly people’s belief and behavior, including",
+     "x0": 661,
+     "x1": 1970,
+     "y0": 2632,
+     "y1": 2675,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "linguistic",
+       661,
+       2695,
+       162,
+       41
+      ],
+      [
+       "behavior.",
+       841,
+       2694,
+       168,
+       32
+      ],
+      [
+       "An",
+       1038,
+       2695,
+       53,
+       30
+      ],
+      [
+       "individual’s",
+       1108,
+       2694,
+       204,
+       32
+      ],
+      [
+       "attitudes,",
+       1329,
+       2694,
+       167,
+       38
+      ],
+      [
+       "values,",
+       1518,
+       2694,
+       126,
+       38
+      ],
+      [
+       "ideals",
+       1666,
+       2694,
+       96,
+       31
+      ],
+      [
+       "and",
+       1779,
+       2694,
+       63,
+       31
+      ],
+      [
+       "beliefs",
+       1858,
+       2694,
+       112,
+       32
+      ]
+     ],
+     "text": "linguistic behavior. An individual’s attitudes, values, ideals and beliefs",
+     "x0": 661,
+     "x1": 1970,
+     "y0": 2694,
+     "y1": 2736,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       663,
+       2768,
+       51,
+       19
+      ],
+      [
+       "greatly",
+       734,
+       2756,
+       121,
+       41
+      ],
+      [
+       "influenced",
+       874,
+       2755,
+       189,
+       32
+      ],
+      [
+       "by",
+       1081,
+       2755,
+       44,
+       41
+      ],
+      [
+       "the",
+       1145,
+       2755,
+       55,
+       32
+      ],
+      [
+       "culture",
+       1221,
+       2755,
+       124,
+       32
+      ],
+      [
+       "in",
+       1365,
+       2756,
+       35,
+       30
+      ],
+      [
+       "which",
+       1419,
+       2755,
+       113,
+       32
+      ],
+      [
+       "he",
+       1552,
+       2755,
+       41,
+       32
+      ],
+      [
+       "lives.",
+       1613,
+       2755,
+       89,
+       32
+      ],
+      [
+       "In",
+       1736,
+       2757,
+       36,
+       29
+      ],
+      [
+       "a",
+       1792,
+       2767,
+       16,
+       20
+      ],
+      [
+       "narrow",
+       1829,
+       2767,
+       128,
+       20
+      ]
+     ],
+     "text": "are greatly influenced by the culture in which he lives. In a narrow",
+     "x0": 663,
+     "x1": 1957,
+     "y0": 2755,
+     "y1": 2797,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 659,
+   "x1": 1970,
+   "y0": 2080,
+   "y1": 2797,
+   "kind": "body",
+   "cells": [
+    [
+     659
+    ],
+    [
+     659
+    ],
+    [
+     660
+    ],
+    [
+     660
+    ],
+    [
+     659
+    ],
+    [
+     660
+    ],
+    [
+     661
+    ],
+    [
+     661
+    ],
+    [
+     661
+    ],
+    [
+     661
+    ],
+    [
+     661
+    ],
+    [
+     663
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Culture, in a broad sense, means integrated pattern of human knowledge, belief, and behavior that is both a result of and integral to the human capacity for learning and transmitting knowledge to succeeding generations. Culture thus consists of language, ideas, beliefs, customs, taboos, codes, institutions, tools, techniques, and works of art, rituals, ceremonies, symbols, etc. Culture reflects a total way of life of a people in a community. Every human society has its own particular culture, or socio-cultural systems, and culture is so inclusive that it permeates virtually every aspect of human life and influences predominantly people’s belief and behavior, including linguistic behavior. An individual’s attitudes, values, ideals and beliefs are greatly influenced by the culture in which he lives. In a narrow",
+   "size": 13.32,
+   "text": "Culture, in a broad sense, means integrated pattern of human knowledge, belief, and behavior that is both a result of and integral to the human capacity for learning and transmitting knowledge to succeeding generations. Culture thus consists of language, ideas, beliefs, customs, taboos, codes, institutions, tools, techniques, and works of art, rituals, ceremonies, symbols, etc. Culture reflects a total way of life of a people in a community. Every human society has its own particular culture, or socio-cultural systems, and culture is so inclusive that it permeates virtually every aspect of human life and influences predominantly people’s belief and behavior, including linguistic behavior. An individual’s attitudes, values, ideals and beliefs are greatly influenced by the culture in which he lives. In a narrow",
+   "nlines": 12
+  }
+ ]
+}

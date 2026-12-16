@@ -1,0 +1,2909 @@
+{
+ "page": 49,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1927,
+ "body_size": 12.71,
+ "leading": 60.0,
+ "gap_med": 19.0,
+ "banners": [
+  {
+   "text": "The role of the native language in",
+   "x0": 650,
+   "x1": 1536,
+   "y0": 1396,
+   "y1": 1448,
+   "bar": [
+    28,
+    1361,
+    1722,
+    1568
+   ]
+  },
+  {
+   "text": "second language learning",
+   "x0": 647,
+   "x1": 1316,
+   "y0": 1485,
+   "y1": 1557,
+   "bar": [
+    28,
+    1361,
+    1722,
+    1568
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 11 Second Language Acquisition",
+   "x0": 1300,
+   "x1": 1903,
+   "y0": 2889,
+   "y1": 2923
+  },
+  {
+   "text": "161",
+   "x0": 1960,
+   "x1": 2021,
+   "y0": 2893,
+   "y1": 2921
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "fossilized",
+       609,
+       270,
+       155,
+       32
+      ],
+      [
+       "phonetic",
+       792,
+       270,
+       153,
+       42
+      ],
+      [
+       "mistakes",
+       979,
+       270,
+       144,
+       32
+      ],
+      [
+       "of",
+       1156,
+       270,
+       41,
+       32
+      ],
+      [
+       "Chinese",
+       1223,
+       270,
+       140,
+       32
+      ],
+      [
+       "learners",
+       1396,
+       270,
+       133,
+       31
+      ],
+      [
+       "of",
+       1563,
+       270,
+       40,
+       31
+      ],
+      [
+       "English.",
+       1629,
+       269,
+       138,
+       42
+      ],
+      [
+       "These",
+       1813,
+       269,
+       104,
+       31
+      ]
+     ],
+     "text": "fossilized phonetic mistakes of Chinese learners of English. These",
+     "x0": 609,
+     "x1": 1917,
+     "y0": 269,
+     "y1": 312,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "fossilized",
+       610,
+       332,
+       154,
+       31
+      ],
+      [
+       "features",
+       786,
+       332,
+       131,
+       31
+      ],
+      [
+       "of",
+       944,
+       331,
+       40,
+       32
+      ],
+      [
+       "pronunciation",
+       1002,
+       332,
+       247,
+       41
+      ],
+      [
+       "contribute",
+       1276,
+       331,
+       181,
+       31
+      ],
+      [
+       "to",
+       1484,
+       339,
+       33,
+       23
+      ],
+      [
+       "the",
+       1544,
+       330,
+       53,
+       32
+      ],
+      [
+       "learner’s",
+       1623,
+       330,
+       144,
+       32
+      ],
+      [
+       "foreign",
+       1793,
+       330,
+       124,
+       41
+      ]
+     ],
+     "text": "fossilized features of pronunciation contribute to the learner’s foreign",
+     "x0": 610,
+     "x1": 1917,
+     "y0": 330,
+     "y1": 373,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "accent.",
+       610,
+       400,
+       120,
+       23
+      ],
+      [
+       "Other",
+       764,
+       392,
+       106,
+       31
+      ],
+      [
+       "typical",
+       890,
+       392,
+       113,
+       40
+      ],
+      [
+       "errors",
+       1024,
+       403,
+       99,
+       19
+      ],
+      [
+       "in",
+       1144,
+       393,
+       32,
+       29
+      ],
+      [
+       "grammar",
+       1198,
+       402,
+       156,
+       30
+      ],
+      [
+       "items",
+       1373,
+       392,
+       92,
+       30
+      ],
+      [
+       "and",
+       1486,
+       391,
+       62,
+       31
+      ],
+      [
+       "vocabulary",
+       1568,
+       390,
+       190,
+       40
+      ],
+      [
+       "uses",
+       1779,
+       401,
+       68,
+       20
+      ],
+      [
+       "are",
+       1867,
+       401,
+       50,
+       20
+      ]
+     ],
+     "text": "accent. Other typical errors in grammar items and vocabulary uses are",
+     "x0": 610,
+     "x1": 1917,
+     "y0": 390,
+     "y1": 432,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“he/she",
+       612,
+       450,
+       133,
+       32
+      ],
+      [
+       "has/have",
+       764,
+       451,
+       148,
+       31
+      ],
+      [
+       "...”",
+       935,
+       448,
+       67,
+       33
+      ],
+      [
+       "and",
+       1031,
+       451,
+       62,
+       30
+      ],
+      [
+       "“",
+       1116,
+       449,
+       16,
+       10
+      ],
+      [
+       "to",
+       1146,
+       458,
+       26,
+       23
+      ],
+      [
+       "touch",
+       1195,
+       451,
+       79,
+       30
+      ],
+      [
+       "the",
+       1298,
+       451,
+       46,
+       30
+      ],
+      [
+       "society”",
+       1364,
+       448,
+       123,
+       43
+      ],
+      [
+       "etc.",
+       1516,
+       458,
+       60,
+       23
+      ],
+      [
+       "Fossilization",
+       1612,
+       450,
+       210,
+       30
+      ],
+      [
+       "may",
+       1846,
+       461,
+       72,
+       29
+      ]
+     ],
+     "text": "“he/she has/have ...” and “ to touch the society” etc. Fossilization may",
+     "x0": 612,
+     "x1": 1918,
+     "y0": 448,
+     "y1": 491,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "occur",
+       611,
+       521,
+       98,
+       20
+      ],
+      [
+       "at",
+       727,
+       518,
+       29,
+       23
+      ],
+      [
+       "any",
+       771,
+       521,
+       60,
+       29
+      ],
+      [
+       "time",
+       847,
+       511,
+       77,
+       30
+      ],
+      [
+       "and",
+       940,
+       510,
+       62,
+       31
+      ],
+      [
+       "at",
+       1017,
+       518,
+       29,
+       23
+      ],
+      [
+       "any",
+       1062,
+       521,
+       60,
+       29
+      ],
+      [
+       "level.",
+       1137,
+       510,
+       91,
+       30
+      ],
+      [
+       "So",
+       1256,
+       511,
+       43,
+       29
+      ],
+      [
+       "far",
+       1315,
+       509,
+       44,
+       31
+      ],
+      [
+       "various",
+       1373,
+       511,
+       125,
+       29
+      ],
+      [
+       "causes",
+       1515,
+       521,
+       104,
+       19
+      ],
+      [
+       "have",
+       1635,
+       509,
+       79,
+       31
+      ],
+      [
+       "been",
+       1730,
+       509,
+       83,
+       31
+      ],
+      [
+       "listed",
+       1830,
+       509,
+       88,
+       30
+      ]
+     ],
+     "text": "occur at any time and at any level. So far various causes have been listed",
+     "x0": 611,
+     "x1": 1918,
+     "y0": 509,
+     "y1": 550,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       611,
+       578,
+       33,
+       22
+      ],
+      [
+       "account",
+       663,
+       578,
+       137,
+       22
+      ],
+      [
+       "for",
+       821,
+       569,
+       49,
+       31
+      ],
+      [
+       "this",
+       892,
+       569,
+       58,
+       31
+      ],
+      [
+       "phenomenon",
+       972,
+       569,
+       234,
+       40
+      ],
+      [
+       "such",
+       1228,
+       569,
+       77,
+       31
+      ],
+      [
+       "as",
+       1328,
+       580,
+       28,
+       19
+      ],
+      [
+       "lack",
+       1378,
+       569,
+       69,
+       30
+      ],
+      [
+       "of",
+       1469,
+       569,
+       41,
+       30
+      ],
+      [
+       "acculturation,",
+       1525,
+       569,
+       245,
+       36
+      ],
+      [
+       "will",
+       1797,
+       568,
+       65,
+       31
+      ],
+      [
+       "to",
+       1885,
+       576,
+       33,
+       23
+      ]
+     ],
+     "text": "to account for this phenomenon such as lack of acculturation, will to",
+     "x0": 611,
+     "x1": 1918,
+     "y0": 568,
+     "y1": 609,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "maintain",
+       611,
+       630,
+       150,
+       29
+      ],
+      [
+       "identity,",
+       816,
+       629,
+       150,
+       40
+      ],
+      [
+       "inappropriate",
+       1030,
+       630,
+       231,
+       39
+      ],
+      [
+       "extrinsic",
+       1319,
+       630,
+       145,
+       29
+      ],
+      [
+       "feedback,",
+       1522,
+       628,
+       171,
+       38
+      ],
+      [
+       "cognitive",
+       1757,
+       629,
+       161,
+       39
+      ]
+     ],
+     "text": "maintain identity, inappropriate extrinsic feedback, cognitive",
+     "x0": 611,
+     "x1": 1918,
+     "y0": 628,
+     "y1": 669,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "maturation,",
+       611,
+       689,
+       207,
+       36
+      ],
+      [
+       "satisfaction",
+       855,
+       688,
+       185,
+       30
+      ],
+      [
+       "of",
+       1075,
+       687,
+       40,
+       31
+      ],
+      [
+       "communicative",
+       1142,
+       689,
+       271,
+       30
+      ],
+      [
+       "needs,",
+       1448,
+       688,
+       113,
+       37
+      ],
+      [
+       "lack",
+       1600,
+       688,
+       69,
+       30
+      ],
+      [
+       "of",
+       1703,
+       687,
+       40,
+       31
+      ],
+      [
+       "control,",
+       1771,
+       688,
+       142,
+       37
+      ]
+     ],
+     "text": "maturation, satisfaction of communicative needs, lack of control,",
+     "x0": 611,
+     "x1": 1913,
+     "y0": 687,
+     "y1": 725,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "quality",
+       611,
+       747,
+       117,
+       41
+      ],
+      [
+       "of",
+       762,
+       747,
+       40,
+       31
+      ],
+      [
+       "input,",
+       833,
+       749,
+       108,
+       39
+      ],
+      [
+       "lack",
+       984,
+       747,
+       69,
+       31
+      ],
+      [
+       "of",
+       1090,
+       747,
+       40,
+       31
+      ],
+      [
+       "input,",
+       1160,
+       748,
+       109,
+       39
+      ],
+      [
+       "native",
+       1312,
+       748,
+       104,
+       29
+      ],
+      [
+       "language",
+       1454,
+       747,
+       153,
+       40
+      ],
+      [
+       "influences",
+       1645,
+       747,
+       174,
+       31
+      ],
+      [
+       "and",
+       1858,
+       747,
+       61,
+       30
+      ]
+     ],
+     "text": "quality of input, lack of input, native language influences and",
+     "x0": 611,
+     "x1": 1919,
+     "y0": 747,
+     "y1": 788,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "inappropriate",
+       611,
+       808,
+       232,
+       40
+      ],
+      [
+       "target",
+       863,
+       816,
+       96,
+       32
+      ],
+      [
+       "language",
+       977,
+       807,
+       152,
+       41
+      ],
+      [
+       "instruction",
+       1147,
+       808,
+       188,
+       30
+      ],
+      [
+       "etc.",
+       1354,
+       816,
+       60,
+       22
+      ]
+     ],
+     "text": "inappropriate target language instruction etc.",
+     "x0": 611,
+     "x1": 1414,
+     "y0": 807,
+     "y1": 848,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 609,
+   "x1": 1919,
+   "y0": 269,
+   "y1": 848,
+   "kind": "body",
+   "cells": [
+    [
+     609
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     612
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "fossilized phonetic mistakes of Chinese learners of English. These fossilized features of pronunciation contribute to the learner’s foreign accent. Other typical errors in grammar items and vocabulary uses are “he/she has/have ...” and “ to touch the society” etc. Fossilization may occur at any time and at any level. So far various causes have been listed to account for this phenomenon such as lack of acculturation, will to maintain identity, inappropriate extrinsic feedback, cognitive maturation, satisfaction of communicative needs, lack of control, quality of input, lack of input, native language influences and inappropriate target language instruction etc.",
+   "size": 12.73,
+   "text": "fossilized phonetic mistakes of Chinese learners of English. These fossilized features of pronunciation contribute to the learner’s foreign accent. Other typical errors in grammar items and vocabulary uses are “he/she has/have ...” and “ to touch the society” etc. Fossilization may occur at any time and at any level. So far various causes have been listed to account for this phenomenon such as lack of acculturation, will to maintain identity, inappropriate extrinsic feedback, cognitive maturation, satisfaction of communicative needs, lack of control, quality of input, lack of input, native language influences and inappropriate target language instruction etc.",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Fossilization",
+       704,
+       867,
+       211,
+       30
+      ],
+      [
+       "is",
+       936,
+       868,
+       24,
+       29
+      ],
+      [
+       "now",
+       985,
+       878,
+       78,
+       19
+      ],
+      [
+       "gaining",
+       1088,
+       868,
+       129,
+       39
+      ],
+      [
+       "increasing",
+       1241,
+       868,
+       175,
+       39
+      ],
+      [
+       "attention",
+       1441,
+       868,
+       155,
+       29
+      ],
+      [
+       "and",
+       1623,
+       867,
+       60,
+       30
+      ],
+      [
+       "scholars",
+       1709,
+       867,
+       134,
+       30
+      ],
+      [
+       "are",
+       1869,
+       878,
+       50,
+       19
+      ]
+     ],
+     "text": "Fossilization is now gaining increasing attention and scholars are",
+     "x0": 704,
+     "x1": 1919,
+     "y0": 867,
+     "y1": 907,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "doing",
+       612,
+       927,
+       100,
+       40
+      ],
+      [
+       "their",
+       730,
+       926,
+       80,
+       31
+      ],
+      [
+       "best",
+       827,
+       926,
+       67,
+       31
+      ],
+      [
+       "to",
+       915,
+       934,
+       33,
+       23
+      ],
+      [
+       "explain",
+       970,
+       926,
+       125,
+       41
+      ],
+      [
+       "why,",
+       1115,
+       926,
+       93,
+       41
+      ],
+      [
+       "to",
+       1235,
+       935,
+       33,
+       22
+      ],
+      [
+       "some",
+       1290,
+       937,
+       89,
+       20
+      ],
+      [
+       "extent,",
+       1401,
+       935,
+       126,
+       29
+      ],
+      [
+       "learners",
+       1553,
+       926,
+       133,
+       31
+      ],
+      [
+       "are",
+       1707,
+       938,
+       50,
+       19
+      ],
+      [
+       "short",
+       1779,
+       926,
+       86,
+       31
+      ],
+      [
+       "of",
+       1887,
+       926,
+       40,
+       31
+      ]
+     ],
+     "text": "doing their best to explain why, to some extent, learners are short of",
+     "x0": 612,
+     "x1": 1927,
+     "y0": 926,
+     "y1": 967,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "native-like",
+       612,
+       986,
+       184,
+       31
+      ],
+      [
+       "proficiency",
+       814,
+       986,
+       197,
+       41
+      ],
+      [
+       "in",
+       1028,
+       988,
+       33,
+       29
+      ],
+      [
+       "their",
+       1079,
+       986,
+       80,
+       31
+      ],
+      [
+       "second",
+       1176,
+       987,
+       119,
+       30
+      ],
+      [
+       "language",
+       1312,
+       986,
+       152,
+       41
+      ],
+      [
+       "learning.",
+       1482,
+       986,
+       151,
+       41
+      ],
+      [
+       "Yet",
+       1663,
+       988,
+       63,
+       29
+      ],
+      [
+       "as",
+       1743,
+       998,
+       29,
+       19
+      ],
+      [
+       "to",
+       1791,
+       995,
+       32,
+       22
+      ],
+      [
+       "how",
+       1842,
+       987,
+       78,
+       30
+      ]
+     ],
+     "text": "native-like proficiency in their second language learning. Yet as to how",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 986,
+     "y1": 1027,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       612,
+       1054,
+       33,
+       22
+      ],
+      [
+       "account",
+       664,
+       1054,
+       137,
+       23
+      ],
+      [
+       "for",
+       819,
+       1045,
+       49,
+       32
+      ],
+      [
+       "the",
+       887,
+       1046,
+       52,
+       30
+      ],
+      [
+       "backsliding",
+       957,
+       1046,
+       195,
+       40
+      ],
+      [
+       "in",
+       1170,
+       1047,
+       32,
+       29
+      ],
+      [
+       "learning",
+       1220,
+       1046,
+       142,
+       40
+      ],
+      [
+       "at",
+       1380,
+       1054,
+       28,
+       23
+      ],
+      [
+       "different",
+       1428,
+       1045,
+       147,
+       31
+      ],
+      [
+       "levels",
+       1594,
+       1046,
+       94,
+       31
+      ],
+      [
+       "and",
+       1707,
+       1046,
+       61,
+       31
+      ],
+      [
+       "how",
+       1789,
+       1046,
+       77,
+       31
+      ],
+      [
+       "to",
+       1886,
+       1055,
+       33,
+       22
+      ]
+     ],
+     "text": "to account for the backsliding in learning at different levels and how to",
+     "x0": 612,
+     "x1": 1919,
+     "y0": 1045,
+     "y1": 1086,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "destabilize",
+       612,
+       1105,
+       177,
+       31
+      ],
+      [
+       "or",
+       821,
+       1117,
+       36,
+       19
+      ],
+      [
+       "defossilize",
+       891,
+       1105,
+       173,
+       31
+      ],
+      [
+       "the",
+       1099,
+       1105,
+       53,
+       31
+      ],
+      [
+       "fossilized",
+       1187,
+       1105,
+       154,
+       31
+      ],
+      [
+       "items",
+       1375,
+       1107,
+       91,
+       29
+      ],
+      [
+       "remain",
+       1501,
+       1107,
+       120,
+       29
+      ],
+      [
+       "to",
+       1657,
+       1114,
+       33,
+       22
+      ],
+      [
+       "be",
+       1725,
+       1106,
+       40,
+       30
+      ],
+      [
+       "further",
+       1800,
+       1106,
+       121,
+       30
+      ]
+     ],
+     "text": "destabilize or defossilize the fossilized items remain to be further",
+     "x0": 612,
+     "x1": 1921,
+     "y0": 1105,
+     "y1": 1136,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 704,
+   "x1": 1927,
+   "y0": 867,
+   "y1": 1136,
+   "kind": "body",
+   "cells": [
+    [
+     704
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Fossilization is now gaining increasing attention and scholars are doing their best to explain why, to some extent, learners are short of native-like proficiency in their second language learning. Yet as to how to account for the backsliding in learning at different levels and how to destabilize or defossilize the fossilized items remain to be further",
+   "size": 12.71,
+   "text": "Fossilization is now gaining increasing attention and scholars are doing their best to explain why, to some extent, learners are short of native-like proficiency in their second language learning. Yet as to how to account for the backsliding in learning at different levels and how to destabilize or defossilize the fossilized items remain to be further",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "explored.",
+       613,
+       1165,
+       162,
+       41
+      ]
+     ],
+     "text": "explored.",
+     "x0": 613,
+     "x1": 775,
+     "y0": 1165,
+     "y1": 1206,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 613,
+   "x1": 775,
+   "y0": 1165,
+   "y1": 1206,
+   "kind": "body",
+   "cells": [
+    [
+     613
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "explored.",
+   "size": 12.71,
+   "text": "explored.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "From",
+       614,
+       1700,
+       96,
+       29
+      ],
+      [
+       "the",
+       729,
+       1698,
+       54,
+       31
+      ],
+      [
+       "above",
+       808,
+       1698,
+       102,
+       31
+      ],
+      [
+       "it",
+       936,
+       1700,
+       23,
+       29
+      ],
+      [
+       "can",
+       984,
+       1709,
+       58,
+       20
+      ],
+      [
+       "be",
+       1066,
+       1698,
+       40,
+       31
+      ],
+      [
+       "inferred",
+       1132,
+       1698,
+       137,
+       31
+      ],
+      [
+       "that",
+       1296,
+       1698,
+       64,
+       31
+      ],
+      [
+       "the",
+       1385,
+       1698,
+       54,
+       31
+      ],
+      [
+       "native",
+       1465,
+       1699,
+       104,
+       30
+      ],
+      [
+       "language",
+       1595,
+       1698,
+       153,
+       41
+      ],
+      [
+       "plays",
+       1773,
+       1698,
+       84,
+       41
+      ],
+      [
+       "an",
+       1883,
+       1710,
+       39,
+       19
+      ]
+     ],
+     "text": "From the above it can be inferred that the native language plays an",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1698,
+     "y1": 1739,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "inseparable",
+       614,
+       1758,
+       190,
+       40
+      ],
+      [
+       "role",
+       824,
+       1758,
+       65,
+       30
+      ],
+      [
+       "in",
+       910,
+       1759,
+       32,
+       29
+      ],
+      [
+       "second",
+       964,
+       1758,
+       120,
+       30
+      ],
+      [
+       "language",
+       1104,
+       1758,
+       152,
+       40
+      ],
+      [
+       "learning",
+       1277,
+       1757,
+       142,
+       41
+      ],
+      [
+       "and",
+       1440,
+       1758,
+       62,
+       30
+      ],
+      [
+       "people",
+       1523,
+       1757,
+       116,
+       41
+      ],
+      [
+       "can’t",
+       1662,
+       1758,
+       81,
+       30
+      ],
+      [
+       "afford",
+       1765,
+       1757,
+       101,
+       31
+      ],
+      [
+       "to",
+       1888,
+       1766,
+       33,
+       22
+      ]
+     ],
+     "text": "inseparable role in second language learning and people can’t afford to",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 1757,
+     "y1": 1798,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ignore",
+       614,
+       1818,
+       111,
+       39
+      ],
+      [
+       "it.",
+       752,
+       1818,
+       33,
+       29
+      ],
+      [
+       "Hence,",
+       830,
+       1819,
+       130,
+       35
+      ],
+      [
+       "the",
+       998,
+       1817,
+       52,
+       30
+      ],
+      [
+       "role",
+       1083,
+       1817,
+       65,
+       30
+      ],
+      [
+       "of",
+       1180,
+       1817,
+       40,
+       30
+      ],
+      [
+       "native",
+       1245,
+       1818,
+       103,
+       30
+      ],
+      [
+       "language",
+       1379,
+       1817,
+       153,
+       40
+      ],
+      [
+       "in",
+       1563,
+       1818,
+       33,
+       29
+      ],
+      [
+       "learners’",
+       1628,
+       1817,
+       142,
+       30
+      ],
+      [
+       "second",
+       1803,
+       1817,
+       119,
+       31
+      ]
+     ],
+     "text": "ignore it. Hence, the role of native language in learners’ second",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1817,
+     "y1": 1857,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       614,
+       1877,
+       152,
+       40
+      ],
+      [
+       "learning",
+       784,
+       1876,
+       141,
+       41
+      ],
+      [
+       "is",
+       942,
+       1878,
+       23,
+       29
+      ],
+      [
+       "worth",
+       984,
+       1876,
+       106,
+       31
+      ],
+      [
+       "careful",
+       1109,
+       1876,
+       115,
+       31
+      ],
+      [
+       "examination.",
+       1242,
+       1878,
+       226,
+       29
+      ]
+     ],
+     "text": "language learning is worth careful examination.",
+     "x0": 614,
+     "x1": 1468,
+     "y0": 1876,
+     "y1": 1917,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 614,
+   "x1": 1922,
+   "y0": 1698,
+   "y1": 1917,
+   "kind": "body",
+   "cells": [
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "From the above it can be inferred that the native language plays an inseparable role in second language learning and people can’t afford to ignore it. Hence, the role of native language in learners’ second language learning is worth careful examination.",
+   "size": 12.7,
+   "text": "From the above it can be inferred that the native language plays an inseparable role in second language learning and people can’t afford to ignore it. Hence, the role of native language in learners’ second language learning is worth careful examination.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       708,
+       1937,
+       36,
+       29
+      ],
+      [
+       "the",
+       761,
+       1936,
+       53,
+       30
+      ],
+      [
+       "heyday",
+       833,
+       1936,
+       123,
+       40
+      ],
+      [
+       "of",
+       973,
+       1936,
+       41,
+       30
+      ],
+      [
+       "behaviorism,",
+       1022,
+       1936,
+       231,
+       36
+      ],
+      [
+       "people",
+       1275,
+       1936,
+       116,
+       40
+      ],
+      [
+       "noticed",
+       1408,
+       1936,
+       131,
+       31
+      ],
+      [
+       "learners’",
+       1555,
+       1936,
+       142,
+       31
+      ],
+      [
+       "use",
+       1716,
+       1947,
+       54,
+       20
+      ],
+      [
+       "of",
+       1787,
+       1936,
+       40,
+       30
+      ],
+      [
+       "prior",
+       1837,
+       1938,
+       86,
+       39
+      ]
+     ],
+     "text": "In the heyday of behaviorism, people noticed learners’ use of prior",
+     "x0": 708,
+     "x1": 1923,
+     "y0": 1936,
+     "y1": 1977,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "linguistic",
+       614,
+       1995,
+       156,
+       41
+      ],
+      [
+       "information",
+       791,
+       1995,
+       208,
+       31
+      ],
+      [
+       "(chiefly",
+       1029,
+       1994,
+       144,
+       41
+      ],
+      [
+       "his",
+       1199,
+       1995,
+       45,
+       31
+      ],
+      [
+       "mother",
+       1271,
+       1995,
+       129,
+       31
+      ],
+      [
+       "tongue)",
+       1426,
+       1993,
+       145,
+       42
+      ],
+      [
+       "or",
+       1607,
+       2007,
+       36,
+       18
+      ],
+      [
+       "some",
+       1669,
+       2007,
+       89,
+       19
+      ],
+      [
+       "physical",
+       1785,
+       1995,
+       138,
+       41
+      ]
+     ],
+     "text": "linguistic information (chiefly his mother tongue) or some physical",
+     "x0": 614,
+     "x1": 1923,
+     "y0": 1993,
+     "y1": 2036,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "carryover",
+       615,
+       2066,
+       166,
+       30
+      ],
+      [
+       "of",
+       799,
+       2055,
+       40,
+       31
+      ],
+      [
+       "native",
+       850,
+       2057,
+       103,
+       29
+      ],
+      [
+       "language",
+       971,
+       2055,
+       152,
+       41
+      ],
+      [
+       "surface",
+       1142,
+       2055,
+       117,
+       31
+      ],
+      [
+       "to",
+       1278,
+       2064,
+       33,
+       22
+      ],
+      [
+       "a",
+       1330,
+       2067,
+       16,
+       19
+      ],
+      [
+       "second",
+       1363,
+       2055,
+       120,
+       31
+      ],
+      [
+       "language",
+       1500,
+       2055,
+       153,
+       41
+      ],
+      [
+       "context",
+       1672,
+       2064,
+       132,
+       22
+      ],
+      [
+       "(e.g.",
+       1825,
+       2055,
+       85,
+       41
+      ]
+     ],
+     "text": "carryover of native language surface to a second language context (e.g.",
+     "x0": 615,
+     "x1": 1910,
+     "y0": 2055,
+     "y1": 2096,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“to",
+       617,
+       2113,
+       64,
+       33
+      ],
+      [
+       "touch",
+       713,
+       2115,
+       99,
+       31
+      ],
+      [
+       "the",
+       843,
+       2115,
+       53,
+       31
+      ],
+      [
+       "society”",
+       927,
+       2112,
+       146,
+       43
+      ],
+      [
+       "—",
+       1109,
+       2130,
+       45,
+       3
+      ],
+      [
+       "an",
+       1183,
+       2126,
+       39,
+       20
+      ],
+      [
+       "expression",
+       1253,
+       2116,
+       182,
+       39
+      ],
+      [
+       "literally",
+       1464,
+       2115,
+       129,
+       40
+      ],
+      [
+       "transferred",
+       1624,
+       2115,
+       184,
+       30
+      ],
+      [
+       "from",
+       1840,
+       2115,
+       83,
+       31
+      ]
+     ],
+     "text": "“to touch the society” — an expression literally transferred from",
+     "x0": 617,
+     "x1": 1923,
+     "y0": 2112,
+     "y1": 2155,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Chinese",
+       616,
+       2175,
+       140,
+       31
+      ],
+      [
+       "collocation),",
+       783,
+       2173,
+       241,
+       39
+      ],
+      [
+       "namely",
+       1059,
+       2175,
+       125,
+       40
+      ],
+      [
+       "language",
+       1211,
+       2175,
+       177,
+       40
+      ],
+      [
+       "transfer.",
+       1416,
+       2174,
+       162,
+       31
+      ],
+      [
+       "They",
+       1617,
+       2175,
+       93,
+       40
+      ],
+      [
+       "found",
+       1738,
+       2175,
+       103,
+       31
+      ],
+      [
+       "the",
+       1870,
+       2175,
+       53,
+       31
+      ]
+     ],
+     "text": "Chinese collocation), namely language transfer. They found the",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 2173,
+     "y1": 2215,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "differences",
+       616,
+       2234,
+       185,
+       31
+      ],
+      [
+       "or",
+       825,
+       2246,
+       37,
+       19
+      ],
+      [
+       "similarities",
+       888,
+       2234,
+       182,
+       31
+      ],
+      [
+       "between",
+       1097,
+       2234,
+       149,
+       31
+      ],
+      [
+       "native",
+       1274,
+       2236,
+       104,
+       29
+      ],
+      [
+       "and",
+       1405,
+       2234,
+       62,
+       31
+      ],
+      [
+       "target",
+       1495,
+       2243,
+       97,
+       32
+      ],
+      [
+       "languages",
+       1619,
+       2234,
+       166,
+       41
+      ],
+      [
+       "would",
+       1812,
+       2235,
+       112,
+       30
+      ]
+     ],
+     "text": "differences or similarities between native and target languages would",
+     "x0": 616,
+     "x1": 1924,
+     "y0": 2234,
+     "y1": 2275,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "either",
+       616,
+       2294,
+       100,
+       31
+      ],
+      [
+       "lead",
+       740,
+       2294,
+       70,
+       31
+      ],
+      [
+       "to",
+       840,
+       2302,
+       33,
+       23
+      ],
+      [
+       "positive",
+       903,
+       2296,
+       134,
+       39
+      ],
+      [
+       "transfer",
+       1068,
+       2294,
+       127,
+       31
+      ],
+      [
+       "or",
+       1225,
+       2306,
+       37,
+       19
+      ],
+      [
+       "negative",
+       1291,
+       2296,
+       145,
+       39
+      ],
+      [
+       "transfer,",
+       1467,
+       2294,
+       144,
+       38
+      ],
+      [
+       "also",
+       1648,
+       2294,
+       62,
+       31
+      ],
+      [
+       "known",
+       1741,
+       2295,
+       123,
+       30
+      ],
+      [
+       "as",
+       1895,
+       2306,
+       29,
+       20
+      ]
+     ],
+     "text": "either lead to positive transfer or negative transfer, also known as",
+     "x0": 616,
+     "x1": 1924,
+     "y0": 2294,
+     "y1": 2335,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "interference.",
+       616,
+       2354,
+       246,
+       31
+      ],
+      [
+       "The",
+       890,
+       2355,
+       71,
+       30
+      ],
+      [
+       "behaviorists",
+       976,
+       2354,
+       204,
+       31
+      ],
+      [
+       "ascribed",
+       1196,
+       2354,
+       139,
+       31
+      ],
+      [
+       "errors",
+       1351,
+       2366,
+       99,
+       19
+      ],
+      [
+       "largely",
+       1465,
+       2355,
+       115,
+       40
+      ],
+      [
+       "to",
+       1596,
+       2363,
+       33,
+       22
+      ],
+      [
+       "the",
+       1646,
+       2355,
+       53,
+       30
+      ],
+      [
+       "interference",
+       1715,
+       2355,
+       209,
+       31
+      ]
+     ],
+     "text": "interference. The behaviorists ascribed errors largely to the interference",
+     "x0": 616,
+     "x1": 1924,
+     "y0": 2354,
+     "y1": 2395,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       617,
+       2414,
+       39,
+       30
+      ],
+      [
+       "learners’",
+       674,
+       2414,
+       142,
+       30
+      ],
+      [
+       "native",
+       846,
+       2415,
+       104,
+       29
+      ],
+      [
+       "language.",
+       978,
+       2414,
+       163,
+       40
+      ],
+      [
+       "Their",
+       1182,
+       2414,
+       98,
+       30
+      ],
+      [
+       "native",
+       1308,
+       2415,
+       104,
+       29
+      ],
+      [
+       "language",
+       1440,
+       2414,
+       152,
+       40
+      ],
+      [
+       "habits",
+       1622,
+       2414,
+       98,
+       30
+      ],
+      [
+       "prevented",
+       1749,
+       2415,
+       175,
+       39
+      ]
+     ],
+     "text": "of learners’ native language. Their native language habits prevented",
+     "x0": 617,
+     "x1": 1924,
+     "y0": 2414,
+     "y1": 2454,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "them",
+       617,
+       2473,
+       88,
+       30
+      ],
+      [
+       "from",
+       725,
+       2472,
+       85,
+       31
+      ],
+      [
+       "learning",
+       825,
+       2473,
+       141,
+       40
+      ],
+      [
+       "second",
+       981,
+       2473,
+       120,
+       31
+      ],
+      [
+       "language",
+       1117,
+       2473,
+       151,
+       40
+      ],
+      [
+       "habits.",
+       1286,
+       2473,
+       109,
+       31
+      ],
+      [
+       "Therefore,",
+       1424,
+       2473,
+       193,
+       37
+      ],
+      [
+       "while",
+       1639,
+       2473,
+       97,
+       31
+      ],
+      [
+       "learning",
+       1752,
+       2473,
+       141,
+       41
+      ],
+      [
+       "a",
+       1909,
+       2485,
+       15,
+       19
+      ]
+     ],
+     "text": "them from learning second language habits. Therefore, while learning a",
+     "x0": 617,
+     "x1": 1924,
+     "y0": 2472,
+     "y1": 2514,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "new",
+       617,
+       2544,
+       73,
+       19
+      ],
+      [
+       "language,",
+       715,
+       2533,
+       170,
+       40
+      ],
+      [
+       "the",
+       920,
+       2533,
+       53,
+       30
+      ],
+      [
+       "learner",
+       1003,
+       2532,
+       120,
+       31
+      ],
+      [
+       "should",
+       1152,
+       2532,
+       114,
+       31
+      ],
+      [
+       "try",
+       1296,
+       2542,
+       48,
+       31
+      ],
+      [
+       "to",
+       1373,
+       2541,
+       34,
+       22
+      ],
+      [
+       "forget",
+       1437,
+       2532,
+       103,
+       41
+      ],
+      [
+       "his",
+       1570,
+       2533,
+       45,
+       30
+      ],
+      [
+       "native",
+       1646,
+       2534,
+       103,
+       29
+      ],
+      [
+       "tongue.",
+       1781,
+       2541,
+       131,
+       32
+      ]
+     ],
+     "text": "new language, the learner should try to forget his native tongue.",
+     "x0": 617,
+     "x1": 1912,
+     "y0": 2532,
+     "y1": 2573,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Contrastive",
+       617,
+       2593,
+       201,
+       29
+      ],
+      [
+       "analysis",
+       839,
+       2592,
+       126,
+       40
+      ],
+      [
+       "between",
+       989,
+       2592,
+       150,
+       30
+      ],
+      [
+       "the",
+       1164,
+       2592,
+       53,
+       30
+      ],
+      [
+       "languages",
+       1241,
+       2592,
+       166,
+       40
+      ],
+      [
+       "was",
+       1432,
+       2603,
+       63,
+       19
+      ],
+      [
+       "carried",
+       1519,
+       2592,
+       119,
+       30
+      ],
+      [
+       "out",
+       1663,
+       2600,
+       57,
+       22
+      ],
+      [
+       "to",
+       1745,
+       2600,
+       33,
+       22
+      ],
+      [
+       "predict",
+       1803,
+       2592,
+       122,
+       40
+      ]
+     ],
+     "text": "Contrastive analysis between the languages was carried out to predict",
+     "x0": 617,
+     "x1": 1925,
+     "y0": 2592,
+     "y1": 2632,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning",
+       616,
+       2651,
+       142,
+       40
+      ],
+      [
+       "difficulties.",
+       775,
+       2651,
+       189,
+       30
+      ]
+     ],
+     "text": "learning difficulties.",
+     "x0": 616,
+     "x1": 964,
+     "y0": 2651,
+     "y1": 2691,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 708,
+   "x1": 1925,
+   "y0": 1936,
+   "y1": 2691,
+   "kind": "body",
+   "cells": [
+    [
+     708
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     617
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     617
+    ],
+    [
+     617
+    ],
+    [
+     617
+    ],
+    [
+     617
+    ],
+    [
+     616
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In the heyday of behaviorism, people noticed learners’ use of prior linguistic information (chiefly his mother tongue) or some physical carryover of native language surface to a second language context (e.g. “to touch the society” — an expression literally transferred from Chinese collocation), namely language transfer. They found the differences or similarities between native and target languages would either lead to positive transfer or negative transfer, also known as interference. The behaviorists ascribed errors largely to the interference of learners’ native language. Their native language habits prevented them from learning second language habits. Therefore, while learning a new language, the learner should try to forget his native tongue. Contrastive analysis between the languages was carried out to predict learning difficulties.",
+   "size": 12.19,
+   "text": "In the heyday of behaviorism, people noticed learners’ use of prior linguistic information (chiefly his mother tongue) or some physical carryover of native language surface to a second language context (e.g. “to touch the society” — an expression literally transferred from Chinese collocation), namely language transfer. They found the differences or similarities between native and target languages would either lead to positive transfer or negative transfer, also known as interference. The behaviorists ascribed errors largely to the interference of learners’ native language. Their native language habits prevented them from learning second language habits. Therefore, while learning a new language, the learner should try to forget his native tongue. Contrastive analysis between the languages was carried out to predict learning difficulties.",
+   "nlines": 13
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "With",
+       708,
+       2710,
+       92,
+       30
+      ],
+      [
+       "the",
+       819,
+       2710,
+       53,
+       30
+      ],
+      [
+       "fade-out",
+       893,
+       2710,
+       146,
+       31
+      ],
+      [
+       "of",
+       1060,
+       2710,
+       40,
+       30
+      ],
+      [
+       "behaviorism,",
+       1113,
+       2710,
+       231,
+       37
+      ],
+      [
+       "the",
+       1371,
+       2710,
+       53,
+       31
+      ],
+      [
+       "mentalists",
+       1445,
+       2710,
+       170,
+       31
+      ],
+      [
+       "argued",
+       1637,
+       2711,
+       116,
+       39
+      ],
+      [
+       "that",
+       1776,
+       2711,
+       65,
+       30
+      ],
+      [
+       "few",
+       1863,
+       2711,
+       62,
+       30
+      ]
+     ],
+     "text": "With the fade-out of behaviorism, the mentalists argued that few",
+     "x0": 708,
+     "x1": 1925,
+     "y0": 2710,
+     "y1": 2750,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 708,
+   "x1": 1925,
+   "y0": 2710,
+   "y1": 2750,
+   "kind": "body",
+   "cells": [
+    [
+     708
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "With the fade-out of behaviorism, the mentalists argued that few",
+   "size": 12.71,
+   "text": "With the fade-out of behaviorism, the mentalists argued that few",
+   "nlines": 1
+  }
+ ]
+}

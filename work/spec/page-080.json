@@ -1,0 +1,1199 @@
+{
+ "page": 80,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 255,
+ "right_margin": 1927,
+ "body_size": 10.69,
+ "leading": 56,
+ "gap_med": 22,
+ "banners": [],
+ "footers": [
+  {
+   "text": "References",
+   "x0": 1760,
+   "x1": 1910,
+   "y0": 2904,
+   "y1": 2931
+  },
+  {
+   "text": "199",
+   "x0": 1960,
+   "x1": 2025,
+   "y0": 2907,
+   "y1": 2935
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Thomas,",
+       258,
+       278,
+       131,
+       31
+      ],
+      [
+       "J.",
+       404,
+       279,
+       23,
+       32
+      ],
+      [
+       "Cross-cultural",
+       453,
+       277,
+       200,
+       26
+      ],
+      [
+       "Pragmatic",
+       669,
+       279,
+       142,
+       32
+      ],
+      [
+       "Failure.",
+       828,
+       277,
+       105,
+       26
+      ],
+      [
+       "Applied",
+       958,
+       277,
+       104,
+       34
+      ],
+      [
+       "Linguistics.",
+       1075,
+       279,
+       143,
+       32
+      ],
+      [
+       "4/2.",
+       1242,
+       278,
+       63,
+       25
+      ],
+      [
+       "1983.",
+       1332,
+       279,
+       78,
+       24
+      ]
+     ],
+     "text": "Thomas, J. Cross-cultural Pragmatic Failure. Applied Linguistics. 4/2. 1983.",
+     "x0": 258,
+     "x1": 1410,
+     "y0": 277,
+     "y1": 311,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 1410,
+   "y0": 277,
+   "y1": 311,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Thomas, J. Cross-cultural Pragmatic Failure. Applied Linguistics. 4/2. 1983.",
+   "size": 10.69,
+   "text": "Thomas, J. Cross-cultural Pragmatic Failure. Applied Linguistics. 4/2. 1983.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Tomasello,",
+       258,
+       333,
+       164,
+       32
+      ],
+      [
+       "M.",
+       455,
+       335,
+       41,
+       24
+      ],
+      [
+       "Constructing",
+       542,
+       334,
+       162,
+       34
+      ],
+      [
+       "a",
+       736,
+       343,
+       13,
+       16
+      ],
+      [
+       "Language:",
+       782,
+       335,
+       134,
+       33
+      ],
+      [
+       "A",
+       956,
+       334,
+       24,
+       25
+      ],
+      [
+       "Usage-Based",
+       1016,
+       333,
+       167,
+       34
+      ],
+      [
+       "Theory",
+       1217,
+       333,
+       90,
+       34
+      ],
+      [
+       "of",
+       1339,
+       333,
+       29,
+       34
+      ],
+      [
+       "Language",
+       1394,
+       335,
+       124,
+       33
+      ],
+      [
+       "Acquisition.",
+       1549,
+       334,
+       153,
+       33
+      ],
+      [
+       "Cambridge,",
+       1747,
+       333,
+       174,
+       34
+      ]
+     ],
+     "text": "Tomasello, M. Constructing a Language: A Usage-Based Theory of Language Acquisition. Cambridge,",
+     "x0": 258,
+     "x1": 1921,
+     "y0": 333,
+     "y1": 368,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 1921,
+   "y0": 333,
+   "y1": 368,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Tomasello, M. Constructing a Language: A Usage-Based Theory of Language Acquisition. Cambridge,",
+   "size": 10.69,
+   "text": "Tomasello, M. Constructing a Language: A Usage-Based Theory of Language Acquisition. Cambridge,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Massachusetts,",
+       334,
+       389,
+       211,
+       32
+      ],
+      [
+       "and",
+       565,
+       389,
+       51,
+       26
+      ],
+      [
+       "London;",
+       632,
+       389,
+       127,
+       29
+      ],
+      [
+       "Harvard",
+       780,
+       389,
+       117,
+       26
+      ],
+      [
+       "University",
+       912,
+       390,
+       151,
+       32
+      ],
+      [
+       "Press,",
+       1077,
+       390,
+       83,
+       31
+      ],
+      [
+       "2003.",
+       1178,
+       390,
+       82,
+       25
+      ]
+     ],
+     "text": "Massachusetts, and London; Harvard University Press, 2003.",
+     "x0": 334,
+     "x1": 1260,
+     "y0": 389,
+     "y1": 422,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 334,
+   "x1": 1260,
+   "y0": 389,
+   "y1": 422,
+   "kind": "body",
+   "cells": [
+    [
+     334
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Massachusetts, and London; Harvard University Press, 2003.",
+   "size": 10.75,
+   "text": "Massachusetts, and London; Harvard University Press, 2003.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Thomason,",
+       258,
+       445,
+       170,
+       31
+      ],
+      [
+       "S.",
+       448,
+       446,
+       24,
+       24
+      ],
+      [
+       "Language",
+       500,
+       446,
+       124,
+       32
+      ],
+      [
+       "Contact:",
+       640,
+       446,
+       109,
+       24
+      ],
+      [
+       "An",
+       771,
+       446,
+       42,
+       24
+      ],
+      [
+       "Introduction.",
+       830,
+       445,
+       160,
+       25
+      ],
+      [
+       "Baltimore;",
+       1016,
+       445,
+       155,
+       29
+      ],
+      [
+       "Georgetown",
+       1192,
+       446,
+       182,
+       32
+      ],
+      [
+       "University",
+       1389,
+       446,
+       151,
+       32
+      ],
+      [
+       "Press,",
+       1554,
+       446,
+       84,
+       30
+      ],
+      [
+       "2001.",
+       1656,
+       446,
+       81,
+       24
+      ]
+     ],
+     "text": "Thomason, S. Language Contact: An Introduction. Baltimore; Georgetown University Press, 2001.",
+     "x0": 258,
+     "x1": 1737,
+     "y0": 445,
+     "y1": 478,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 1737,
+   "y0": 445,
+   "y1": 478,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Thomason, S. Language Contact: An Introduction. Baltimore; Georgetown University Press, 2001.",
+   "size": 10.61,
+   "text": "Thomason, S. Language Contact: An Introduction. Baltimore; Georgetown University Press, 2001.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Trudgill,",
+       258,
+       500,
+       131,
+       34
+      ],
+      [
+       "P.",
+       410,
+       502,
+       27,
+       24
+      ],
+      [
+       "Sociolinguistics:",
+       464,
+       500,
+       199,
+       33
+      ],
+      [
+       "An",
+       685,
+       501,
+       42,
+       25
+      ],
+      [
+       "Introduction",
+       743,
+       501,
+       153,
+       25
+      ],
+      [
+       "to",
+       912,
+       506,
+       22,
+       19
+      ],
+      [
+       "Language",
+       950,
+       502,
+       125,
+       32
+      ],
+      [
+       "and",
+       1088,
+       500,
+       48,
+       26
+      ],
+      [
+       "Society.",
+       1150,
+       502,
+       96,
+       31
+      ],
+      [
+       "Penguin",
+       1272,
+       501,
+       119,
+       33
+      ],
+      [
+       "Books",
+       1406,
+       500,
+       90,
+       26
+      ],
+      [
+       "Ltd,",
+       1511,
+       501,
+       61,
+       30
+      ],
+      [
+       "1974.",
+       1593,
+       501,
+       79,
+       25
+      ]
+     ],
+     "text": "Trudgill, P. Sociolinguistics: An Introduction to Language and Society. Penguin Books Ltd, 1974.",
+     "x0": 258,
+     "x1": 1672,
+     "y0": 500,
+     "y1": 534,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 1672,
+   "y0": 500,
+   "y1": 534,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Trudgill, P. Sociolinguistics: An Introduction to Language and Society. Penguin Books Ltd, 1974.",
+   "size": 10.22,
+   "text": "Trudgill, P. Sociolinguistics: An Introduction to Language and Society. Penguin Books Ltd, 1974.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Valdes,",
+       259,
+       555,
+       106,
+       32
+      ],
+      [
+       "Joyce",
+       380,
+       557,
+       82,
+       32
+      ],
+      [
+       "Merrill.",
+       478,
+       556,
+       107,
+       25
+      ],
+      [
+       "Culture",
+       613,
+       556,
+       99,
+       25
+      ],
+      [
+       "Bound:",
+       726,
+       556,
+       96,
+       25
+      ],
+      [
+       "Bridging",
+       845,
+       556,
+       109,
+       33
+      ],
+      [
+       "the",
+       968,
+       556,
+       37,
+       25
+      ],
+      [
+       "Cultural",
+       1020,
+       556,
+       109,
+       25
+      ],
+      [
+       "Gap",
+       1144,
+       556,
+       56,
+       33
+      ],
+      [
+       "in",
+       1214,
+       558,
+       23,
+       23
+      ],
+      [
+       "Language.",
+       1252,
+       557,
+       131,
+       32
+      ],
+      [
+       "Cambridge;",
+       1408,
+       556,
+       174,
+       33
+      ],
+      [
+       "Cambridge",
+       1601,
+       556,
+       161,
+       34
+      ],
+      [
+       "University",
+       1776,
+       557,
+       151,
+       32
+      ]
+     ],
+     "text": "Valdes, Joyce Merrill. Culture Bound: Bridging the Cultural Gap in Language. Cambridge; Cambridge University",
+     "x0": 259,
+     "x1": 1927,
+     "y0": 555,
+     "y1": 590,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 1927,
+   "y0": 555,
+   "y1": 590,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Valdes, Joyce Merrill. Culture Bound: Bridging the Cultural Gap in Language. Cambridge; Cambridge University",
+   "size": 10.69,
+   "text": "Valdes, Joyce Merrill. Culture Bound: Bridging the Cultural Gap in Language. Cambridge; Cambridge University",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Press,",
+       334,
+       612,
+       84,
+       30
+      ],
+      [
+       "1987.",
+       440,
+       612,
+       77,
+       25
+      ]
+     ],
+     "text": "Press, 1987.",
+     "x0": 334,
+     "x1": 517,
+     "y0": 612,
+     "y1": 642,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 334,
+   "x1": 517,
+   "y0": 612,
+   "y1": 642,
+   "kind": "body",
+   "cells": [
+    [
+     334
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Press, 1987.",
+   "size": 10.69,
+   "text": "Press, 1987.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Wardhaugh,",
+       259,
+       667,
+       184,
+       34
+      ],
+      [
+       "R.",
+       464,
+       668,
+       36,
+       25
+      ],
+      [
+       "An",
+       524,
+       668,
+       43,
+       24
+      ],
+      [
+       "Introduction",
+       583,
+       668,
+       152,
+       25
+      ],
+      [
+       "to",
+       752,
+       673,
+       21,
+       20
+      ],
+      [
+       "Sociolinguistics",
+       789,
+       667,
+       189,
+       33
+      ],
+      [
+       "(3\"",
+       995,
+       660,
+       56,
+       39
+      ],
+      [
+       "edition).",
+       1066,
+       666,
+       130,
+       33
+      ],
+      [
+       "Blackwell",
+       1221,
+       667,
+       140,
+       26
+      ],
+      [
+       "Publishers",
+       1376,
+       667,
+       144,
+       26
+      ],
+      [
+       "Ltd,",
+       1536,
+       668,
+       61,
+       31
+      ],
+      [
+       "1998.",
+       1619,
+       668,
+       78,
+       25
+      ]
+     ],
+     "text": "Wardhaugh, R. An Introduction to Sociolinguistics (3\" edition). Blackwell Publishers Ltd, 1998.",
+     "x0": 259,
+     "x1": 1697,
+     "y0": 660,
+     "y1": 701,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 1697,
+   "y0": 660,
+   "y1": 701,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Wardhaugh, R. An Introduction to Sociolinguistics (3\" edition). Blackwell Publishers Ltd, 1998.",
+   "size": 10.57,
+   "text": "Wardhaugh, R. An Introduction to Sociolinguistics (3\" edition). Blackwell Publishers Ltd, 1998.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Widdowson,",
+       259,
+       723,
+       192,
+       31
+      ],
+      [
+       "H.",
+       472,
+       724,
+       35,
+       24
+      ],
+      [
+       "Linguistics.",
+       534,
+       724,
+       142,
+       32
+      ],
+      [
+       "Oxford;",
+       702,
+       723,
+       119,
+       30
+      ],
+      [
+       "Oxford",
+       842,
+       723,
+       107,
+       26
+      ],
+      [
+       "University",
+       963,
+       724,
+       151,
+       33
+      ],
+      [
+       "Press,",
+       1128,
+       724,
+       83,
+       31
+      ],
+      [
+       "1996.",
+       1233,
+       724,
+       78,
+       25
+      ]
+     ],
+     "text": "Widdowson, H. Linguistics. Oxford; Oxford University Press, 1996.",
+     "x0": 259,
+     "x1": 1311,
+     "y0": 723,
+     "y1": 757,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 1311,
+   "y0": 723,
+   "y1": 757,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Widdowson, H. Linguistics. Oxford; Oxford University Press, 1996.",
+   "size": 10.91,
+   "text": "Widdowson, H. Linguistics. Oxford; Oxford University Press, 1996.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "White,",
+       259,
+       779,
+       105,
+       31
+      ],
+      [
+       "Lydia.",
+       384,
+       779,
+       86,
+       33
+      ],
+      [
+       "Second",
+       502,
+       779,
+       89,
+       25
+      ],
+      [
+       "Language",
+       610,
+       780,
+       124,
+       32
+      ],
+      [
+       "Acquisition",
+       752,
+       780,
+       145,
+       33
+      ],
+      [
+       "and",
+       917,
+       779,
+       47,
+       25
+      ],
+      [
+       "Universal",
+       985,
+       779,
+       121,
+       26
+      ],
+      [
+       "Grammar.",
+       1127,
+       780,
+       131,
+       25
+      ],
+      [
+       "Cambridge;",
+       1288,
+       779,
+       175,
+       34
+      ],
+      [
+       "Cambridge",
+       1488,
+       780,
+       160,
+       33
+      ],
+      [
+       "University",
+       1669,
+       781,
+       150,
+       32
+      ],
+      [
+       "Press,",
+       1839,
+       781,
+       82,
+       30
+      ]
+     ],
+     "text": "White, Lydia. Second Language Acquisition and Universal Grammar. Cambridge; Cambridge University Press,",
+     "x0": 259,
+     "x1": 1921,
+     "y0": 779,
+     "y1": 813,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 1921,
+   "y0": 779,
+   "y1": 813,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "White, Lydia. Second Language Acquisition and Universal Grammar. Cambridge; Cambridge University Press,",
+   "size": 10.69,
+   "text": "White, Lydia. Second Language Acquisition and Universal Grammar. Cambridge; Cambridge University Press,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2003.",
+       333,
+       836,
+       82,
+       24
+      ]
+     ],
+     "text": "2003.",
+     "x0": 333,
+     "x1": 415,
+     "y0": 836,
+     "y1": 860,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 333,
+   "x1": 415,
+   "y0": 836,
+   "y1": 860,
+   "kind": "body",
+   "cells": [
+    [
+     333
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "2003.",
+   "size": 10.69,
+   "text": "2003.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Yule,",
+       259,
+       890,
+       82,
+       31
+      ],
+      [
+       "G.",
+       362,
+       891,
+       33,
+       25
+      ],
+      [
+       "The",
+       424,
+       891,
+       50,
+       25
+      ],
+      [
+       "Study",
+       489,
+       891,
+       77,
+       32
+      ],
+      [
+       "of",
+       580,
+       890,
+       29,
+       33
+      ],
+      [
+       "Language",
+       618,
+       892,
+       123,
+       32
+      ],
+      [
+       "(2",
+       758,
+       884,
+       58,
+       37
+      ],
+      [
+       "edition).",
+       831,
+       889,
+       115,
+       32
+      ],
+      [
+       "Cambridge;",
+       972,
+       891,
+       174,
+       33
+      ],
+      [
+       "Cambridge",
+       1167,
+       891,
+       160,
+       33
+      ],
+      [
+       "University",
+       1342,
+       892,
+       151,
+       32
+      ],
+      [
+       "Press,",
+       1508,
+       892,
+       83,
+       30
+      ],
+      [
+       "1996.",
+       1612,
+       892,
+       78,
+       24
+      ]
+     ],
+     "text": "Yule, G. The Study of Language (2 edition). Cambridge; Cambridge University Press, 1996.",
+     "x0": 259,
+     "x1": 1690,
+     "y0": 884,
+     "y1": 924,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 1690,
+   "y0": 884,
+   "y1": 924,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Yule, G. The Study of Language (2 edition). Cambridge; Cambridge University Press, 1996.",
+   "size": 10.98,
+   "text": "Yule, G. The Study of Language (2 edition). Cambridge; Cambridge University Press, 1996.",
+   "nlines": 1
+  }
+ ]
+}

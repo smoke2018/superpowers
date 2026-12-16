@@ -1,0 +1,3167 @@
+{
+ "page": 44,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 360,
+ "right_margin": 1797,
+ "body_size": 11.79,
+ "leading": 60.0,
+ "gap_med": 22.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 212,
+   "x1": 902,
+   "y0": 2889,
+   "y1": 2923
+  },
+  {
+   "text": "154",
+   "x0": 89,
+   "x1": 154,
+   "y0": 2890,
+   "y1": 2919
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "REVISION",
+       435,
+       399,
+       216,
+       43
+      ],
+      [
+       "EXERCIS",
+       676,
+       399,
+       183,
+       43
+      ]
+     ],
+     "text": "REVISION EXERCIS",
+     "x0": 435,
+     "x1": 859,
+     "y0": 399,
+     "y1": 442,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 435,
+   "x1": 859,
+   "y0": 399,
+   "y1": 442,
+   "kind": "body",
+   "cells": [
+    [
+     435
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "REVISION EXERCIS",
+   "size": 13.26,
+   "text": "REVISION EXERCIS",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "1.",
+       306,
+       534,
+       28,
+       27
+      ],
+      [
+       "Try",
+       354,
+       533,
+       53,
+       36
+      ],
+      [
+       "to",
+       422,
+       537,
+       32,
+       24
+      ],
+      [
+       "explain",
+       472,
+       532,
+       108,
+       36
+      ],
+      [
+       "the",
+       598,
+       532,
+       52,
+       29
+      ],
+      [
+       "following",
+       665,
+       531,
+       151,
+       37
+      ],
+      [
+       "terms:",
+       834,
+       537,
+       99,
+       23
+      ]
+     ],
+     "text": "1. Try to explain the following terms:",
+     "x0": 306,
+     "x1": 933,
+     "y0": 531,
+     "y1": 569,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 306,
+   "x1": 933,
+   "y0": 531,
+   "y1": 569,
+   "kind": "body",
+   "cells": [
+    [
+     306
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "1. Try to explain the following terms:",
+   "size": 11.85,
+   "text": "1. Try to explain the following terms:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Language",
+       357,
+       593,
+       153,
+       35
+      ],
+      [
+       "Acquisition",
+       524,
+       592,
+       178,
+       36
+      ]
+     ],
+     "text": "Language Acquisition",
+     "x0": 357,
+     "x1": 702,
+     "y0": 592,
+     "y1": 628,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 357,
+   "x1": 702,
+   "y0": 592,
+   "y1": 628,
+   "kind": "body",
+   "cells": [
+    [
+     357
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Language Acquisition",
+   "size": 11.06,
+   "text": "Language Acquisition",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Language",
+       357,
+       653,
+       154,
+       35
+      ],
+      [
+       "Acquisition",
+       524,
+       651,
+       178,
+       37
+      ],
+      [
+       "Device",
+       722,
+       651,
+       101,
+       29
+      ]
+     ],
+     "text": "Language Acquisition Device",
+     "x0": 357,
+     "x1": 823,
+     "y0": 651,
+     "y1": 688,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 357,
+   "x1": 823,
+   "y0": 651,
+   "y1": 688,
+   "kind": "body",
+   "cells": [
+    [
+     357
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Language Acquisition Device",
+   "size": 11.08,
+   "text": "Language Acquisition Device",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Critical",
+       356,
+       710,
+       105,
+       30
+      ],
+      [
+       "Period",
+       479,
+       710,
+       94,
+       30
+      ],
+      [
+       "Hypothesis",
+       593,
+       710,
+       175,
+       37
+      ]
+     ],
+     "text": "Critical Period Hypothesis",
+     "x0": 356,
+     "x1": 768,
+     "y0": 710,
+     "y1": 747,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 356,
+   "x1": 768,
+   "y0": 710,
+   "y1": 747,
+   "kind": "body",
+   "cells": [
+    [
+     356
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Critical Period Hypothesis",
+   "size": 11.03,
+   "text": "Critical Period Hypothesis",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2.",
+       304,
+       771,
+       30,
+       28
+      ],
+      [
+       "Among",
+       355,
+       772,
+       116,
+       35
+      ],
+      [
+       "the",
+       488,
+       770,
+       53,
+       29
+      ],
+      [
+       "language",
+       555,
+       770,
+       145,
+       37
+      ],
+      [
+       "acquisition",
+       714,
+       770,
+       171,
+       37
+      ],
+      [
+       "theories",
+       902,
+       770,
+       125,
+       29
+      ],
+      [
+       "mentioned",
+       1045,
+       770,
+       168,
+       29
+      ],
+      [
+       "in",
+       1231,
+       770,
+       25,
+       28
+      ],
+      [
+       "this",
+       1273,
+       769,
+       57,
+       29
+      ],
+      [
+       "chapter,",
+       1347,
+       769,
+       129,
+       37
+      ],
+      [
+       "which",
+       1488,
+       769,
+       96,
+       29
+      ],
+      [
+       "one",
+       1602,
+       778,
+       60,
+       21
+      ],
+      [
+       "do",
+       1676,
+       770,
+       40,
+       28
+      ],
+      [
+       "you",
+       1731,
+       779,
+       58,
+       27
+      ]
+     ],
+     "text": "2. Among the language acquisition theories mentioned in this chapter, which one do you",
+     "x0": 304,
+     "x1": 1789,
+     "y0": 769,
+     "y1": 807,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 304,
+   "x1": 1789,
+   "y0": 769,
+   "y1": 807,
+   "kind": "body",
+   "cells": [
+    [
+     304
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "2. Among the language acquisition theories mentioned in this chapter, which one do you",
+   "size": 11.79,
+   "text": "2. Among the language acquisition theories mentioned in this chapter, which one do you",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "think",
+       356,
+       829,
+       84,
+       30
+      ],
+      [
+       "is",
+       459,
+       830,
+       21,
+       29
+      ],
+      [
+       "more",
+       499,
+       839,
+       82,
+       20
+      ],
+      [
+       "reasonable",
+       597,
+       829,
+       170,
+       30
+      ],
+      [
+       "and",
+       783,
+       829,
+       57,
+       30
+      ],
+      [
+       "convincing?",
+       858,
+       829,
+       193,
+       37
+      ],
+      [
+       "Explain",
+       1067,
+       829,
+       110,
+       37
+      ],
+      [
+       "why.",
+       1194,
+       829,
+       80,
+       37
+      ]
+     ],
+     "text": "think is more reasonable and convincing? Explain why.",
+     "x0": 356,
+     "x1": 1274,
+     "y0": 829,
+     "y1": 866,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 356,
+   "x1": 1274,
+   "y0": 829,
+   "y1": 866,
+   "kind": "body",
+   "cells": [
+    [
+     356
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "think is more reasonable and convincing? Explain why.",
+   "size": 11.74,
+   "text": "think is more reasonable and convincing? Explain why.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "3.",
+       304,
+       891,
+       31,
+       28
+      ],
+      [
+       "Which",
+       356,
+       889,
+       100,
+       29
+      ],
+      [
+       "of",
+       475,
+       889,
+       36,
+       29
+      ],
+      [
+       "the",
+       524,
+       889,
+       52,
+       29
+      ],
+      [
+       "following",
+       591,
+       889,
+       152,
+       37
+      ],
+      [
+       "statements",
+       761,
+       894,
+       173,
+       24
+      ],
+      [
+       "are",
+       953,
+       898,
+       47,
+       20
+      ],
+      [
+       "TRUE",
+       1014,
+       891,
+       88,
+       27
+      ],
+      [
+       "and",
+       1120,
+       889,
+       57,
+       29
+      ],
+      [
+       "which",
+       1195,
+       889,
+       97,
+       29
+      ],
+      [
+       "are",
+       1310,
+       898,
+       48,
+       20
+      ],
+      [
+       "FALSE?",
+       1374,
+       890,
+       111,
+       28
+      ],
+      [
+       "Why?",
+       1499,
+       889,
+       91,
+       36
+      ]
+     ],
+     "text": "3. Which of the following statements are TRUE and which are FALSE? Why?",
+     "x0": 304,
+     "x1": 1590,
+     "y0": 889,
+     "y1": 926,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 304,
+   "x1": 1590,
+   "y0": 889,
+   "y1": 926,
+   "kind": "body",
+   "cells": [
+    [
+     304
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "3. Which of the following statements are TRUE and which are FALSE? Why?",
+   "size": 11.63,
+   "text": "3. Which of the following statements are TRUE and which are FALSE? Why?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "a.",
+       356,
+       958,
+       24,
+       20
+      ],
+      [
+       "All",
+       400,
+       948,
+       42,
+       29
+      ],
+      [
+       "normal",
+       457,
+       948,
+       112,
+       30
+      ],
+      [
+       "children",
+       583,
+       948,
+       124,
+       29
+      ],
+      [
+       "have",
+       727,
+       948,
+       70,
+       29
+      ],
+      [
+       "equal",
+       815,
+       948,
+       86,
+       37
+      ],
+      [
+       "ability",
+       916,
+       948,
+       91,
+       37
+      ],
+      [
+       "in",
+       1024,
+       949,
+       24,
+       28
+      ],
+      [
+       "learning",
+       1069,
+       948,
+       125,
+       37
+      ],
+      [
+       "their",
+       1213,
+       948,
+       72,
+       29
+      ],
+      [
+       "first",
+       1293,
+       948,
+       70,
+       37
+      ],
+      [
+       "language.",
+       1379,
+       948,
+       153,
+       37
+      ]
+     ],
+     "text": "a. All normal children have equal ability in learning their first language.",
+     "x0": 356,
+     "x1": 1532,
+     "y0": 948,
+     "y1": 985,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 356,
+   "x1": 1532,
+   "y0": 948,
+   "y1": 985,
+   "kind": "body",
+   "cells": [
+    [
+     356
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "a. All normal children have equal ability in learning their first language.",
+   "size": 11.6,
+   "text": "a. All normal children have equal ability in learning their first language.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "b.",
+       356,
+       1008,
+       29,
+       29
+      ],
+      [
+       "It",
+       408,
+       1010,
+       26,
+       27
+      ],
+      [
+       "is",
+       449,
+       1009,
+       21,
+       28
+      ],
+      [
+       "easy",
+       489,
+       1017,
+       68,
+       28
+      ],
+      [
+       "for",
+       566,
+       1008,
+       56,
+       37
+      ],
+      [
+       "parents",
+       634,
+       1013,
+       118,
+       32
+      ],
+      [
+       "to",
+       772,
+       1013,
+       29,
+       24
+      ],
+      [
+       "teach",
+       822,
+       1008,
+       80,
+       29
+      ],
+      [
+       "their",
+       923,
+       1008,
+       73,
+       29
+      ],
+      [
+       "children",
+       1010,
+       1008,
+       123,
+       29
+      ],
+      [
+       "grammar.",
+       1151,
+       1017,
+       153,
+       28
+      ]
+     ],
+     "text": "b. It is easy for parents to teach their children grammar.",
+     "x0": 356,
+     "x1": 1304,
+     "y0": 1008,
+     "y1": 1045,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 356,
+   "x1": 1304,
+   "y0": 1008,
+   "y1": 1045,
+   "kind": "body",
+   "cells": [
+    [
+     356
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "b. It is easy for parents to teach their children grammar.",
+   "size": 12.12,
+   "text": "b. It is easy for parents to teach their children grammar.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "c.",
+       356,
+       1077,
+       24,
+       20
+      ],
+      [
+       "The",
+       403,
+       1068,
+       57,
+       28
+      ],
+      [
+       "young",
+       473,
+       1077,
+       106,
+       27
+      ],
+      [
+       "child",
+       594,
+       1067,
+       74,
+       29
+      ],
+      [
+       "is",
+       685,
+       1068,
+       20,
+       29
+      ],
+      [
+       "not",
+       725,
+       1072,
+       55,
+       25
+      ],
+      [
+       "taught",
+       795,
+       1068,
+       107,
+       36
+      ],
+      [
+       "to",
+       917,
+       1072,
+       28,
+       25
+      ],
+      [
+       "speak,",
+       963,
+       1068,
+       102,
+       36
+      ],
+      [
+       "or",
+       1080,
+       1076,
+       36,
+       20
+      ],
+      [
+       "to",
+       1130,
+       1072,
+       28,
+       25
+      ],
+      [
+       "understand",
+       1178,
+       1068,
+       182,
+       29
+      ],
+      [
+       "his",
+       1377,
+       1067,
+       42,
+       30
+      ],
+      [
+       "language.",
+       1438,
+       1067,
+       153,
+       37
+      ],
+      [
+       "There",
+       1606,
+       1068,
+       87,
+       28
+      ],
+      [
+       "is",
+       1711,
+       1068,
+       20,
+       29
+      ],
+      [
+       "no",
+       1750,
+       1077,
+       37,
+       20
+      ]
+     ],
+     "text": "c. The young child is not taught to speak, or to understand his language. There is no",
+     "x0": 356,
+     "x1": 1787,
+     "y0": 1067,
+     "y1": 1104,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 356,
+   "x1": 1787,
+   "y0": 1067,
+   "y1": 1104,
+   "kind": "body",
+   "cells": [
+    [
+     356
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "c. The young child is not taught to speak, or to understand his language. There is no",
+   "size": 11.79,
+   "text": "c. The young child is not taught to speak, or to understand his language. There is no",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "formal",
+       397,
+       1127,
+       111,
+       37
+      ],
+      [
+       "learning",
+       523,
+       1127,
+       126,
+       37
+      ],
+      [
+       "of",
+       666,
+       1127,
+       38,
+       37
+      ],
+      [
+       "grammar",
+       713,
+       1136,
+       146,
+       28
+      ],
+      [
+       "or",
+       873,
+       1136,
+       36,
+       20
+      ],
+      [
+       "pronunciation",
+       921,
+       1128,
+       224,
+       36
+      ],
+      [
+       "practice.",
+       1163,
+       1128,
+       134,
+       36
+      ]
+     ],
+     "text": "formal learning of grammar or pronunciation practice.",
+     "x0": 397,
+     "x1": 1297,
+     "y0": 1127,
+     "y1": 1164,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 397,
+   "x1": 1297,
+   "y0": 1127,
+   "y1": 1164,
+   "kind": "body",
+   "cells": [
+    [
+     397
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "formal learning of grammar or pronunciation practice.",
+   "size": 11.79,
+   "text": "formal learning of grammar or pronunciation practice.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "d.",
+       356,
+       1187,
+       29,
+       29
+      ],
+      [
+       "At",
+       406,
+       1188,
+       36,
+       27
+      ],
+      [
+       "first",
+       451,
+       1186,
+       71,
+       37
+      ],
+      [
+       "children",
+       537,
+       1186,
+       124,
+       30
+      ],
+      [
+       "do",
+       681,
+       1187,
+       38,
+       29
+      ],
+      [
+       "not",
+       739,
+       1191,
+       56,
+       25
+      ],
+      [
+       "inflect",
+       811,
+       1186,
+       97,
+       38
+      ],
+      [
+       "nouns",
+       924,
+       1196,
+       98,
+       20
+      ],
+      [
+       "or",
+       1042,
+       1196,
+       35,
+       20
+      ],
+      [
+       "verbs.",
+       1093,
+       1187,
+       91,
+       29
+      ]
+     ],
+     "text": "d. At first children do not inflect nouns or verbs.",
+     "x0": 356,
+     "x1": 1184,
+     "y0": 1186,
+     "y1": 1224,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 356,
+   "x1": 1184,
+   "y0": 1186,
+   "y1": 1224,
+   "kind": "body",
+   "cells": [
+    [
+     356
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "d. At first children do not inflect nouns or verbs.",
+   "size": 12.15,
+   "text": "d. At first children do not inflect nouns or verbs.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "e.",
+       357,
+       1255,
+       23,
+       20
+      ],
+      [
+       "Children",
+       404,
+       1246,
+       128,
+       29
+      ],
+      [
+       "learn",
+       552,
+       1246,
+       72,
+       29
+      ],
+      [
+       "their",
+       645,
+       1246,
+       73,
+       29
+      ],
+      [
+       "native",
+       732,
+       1247,
+       90,
+       28
+      ],
+      [
+       "language",
+       840,
+       1246,
+       143,
+       37
+      ],
+      [
+       "well",
+       1001,
+       1246,
+       63,
+       29
+      ],
+      [
+       "whenever",
+       1078,
+       1246,
+       156,
+       29
+      ],
+      [
+       "they",
+       1248,
+       1246,
+       67,
+       37
+      ],
+      [
+       "start",
+       1330,
+       1251,
+       73,
+       25
+      ],
+      [
+       "and",
+       1418,
+       1246,
+       57,
+       29
+      ],
+      [
+       "whatever",
+       1494,
+       1246,
+       146,
+       29
+      ],
+      [
+       "kinds",
+       1654,
+       1246,
+       85,
+       30
+      ],
+      [
+       "of",
+       1758,
+       1246,
+       39,
+       38
+      ]
+     ],
+     "text": "e. Children learn their native language well whenever they start and whatever kinds of",
+     "x0": 357,
+     "x1": 1797,
+     "y0": 1246,
+     "y1": 1284,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 357,
+   "x1": 1797,
+   "y0": 1246,
+   "y1": 1284,
+   "kind": "body",
+   "cells": [
+    [
+     357
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "e. Children learn their native language well whenever they start and whatever kinds of",
+   "size": 11.79,
+   "text": "e. Children learn their native language well whenever they start and whatever kinds of",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "language",
+       404,
+       1306,
+       143,
+       37
+      ],
+      [
+       "samples",
+       565,
+       1306,
+       124,
+       37
+      ],
+      [
+       "they",
+       710,
+       1306,
+       66,
+       37
+      ],
+      [
+       "receive.",
+       793,
+       1306,
+       114,
+       30
+      ]
+     ],
+     "text": "language samples they receive.",
+     "x0": 404,
+     "x1": 907,
+     "y0": 1306,
+     "y1": 1343,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 404,
+   "x1": 907,
+   "y0": 1306,
+   "y1": 1343,
+   "kind": "body",
+   "cells": [
+    [
+     404
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "language samples they receive.",
+   "size": 11.48,
+   "text": "language samples they receive.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "f.",
+       350,
+       1365,
+       27,
+       38
+      ],
+      [
+       "For",
+       400,
+       1368,
+       53,
+       27
+      ],
+      [
+       "achild",
+       468,
+       1366,
+       103,
+       29
+      ],
+      [
+       "to",
+       588,
+       1371,
+       28,
+       24
+      ],
+      [
+       "acquire",
+       634,
+       1366,
+       113,
+       37
+      ],
+      [
+       "his",
+       763,
+       1366,
+       41,
+       29
+      ],
+      [
+       "mother",
+       822,
+       1366,
+       118,
+       29
+      ],
+      [
+       "tongue",
+       952,
+       1371,
+       113,
+       32
+      ],
+      [
+       "the",
+       1082,
+       1366,
+       47,
+       29
+      ],
+      [
+       "most",
+       1145,
+       1371,
+       82,
+       25
+      ],
+      [
+       "basic",
+       1240,
+       1366,
+       78,
+       30
+      ],
+      [
+       "requirement",
+       1334,
+       1366,
+       193,
+       37
+      ],
+      [
+       "is",
+       1541,
+       1367,
+       19,
+       29
+      ],
+      [
+       "that",
+       1579,
+       1366,
+       63,
+       29
+      ],
+      [
+       "he",
+       1656,
+       1367,
+       36,
+       29
+      ],
+      [
+       "hears",
+       1707,
+       1367,
+       81,
+       29
+      ]
+     ],
+     "text": "f. For achild to acquire his mother tongue the most basic requirement is that he hears",
+     "x0": 350,
+     "x1": 1788,
+     "y0": 1365,
+     "y1": 1403,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 350,
+   "x1": 1788,
+   "y0": 1365,
+   "y1": 1403,
+   "kind": "body",
+   "cells": [
+    [
+     350
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "f. For achild to acquire his mother tongue the most basic requirement is that he hears",
+   "size": 11.79,
+   "text": "f. For achild to acquire his mother tongue the most basic requirement is that he hears",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "people",
+       403,
+       1426,
+       106,
+       37
+      ],
+      [
+       "speaking",
+       526,
+       1426,
+       145,
+       37
+      ],
+      [
+       "this",
+       688,
+       1426,
+       55,
+       29
+      ],
+      [
+       "language.",
+       763,
+       1426,
+       153,
+       37
+      ],
+      [
+       "He",
+       932,
+       1428,
+       40,
+       27
+      ],
+      [
+       "will",
+       991,
+       1426,
+       54,
+       29
+      ],
+      [
+       "then",
+       1061,
+       1426,
+       67,
+       29
+      ],
+      [
+       "begin",
+       1148,
+       1426,
+       85,
+       37
+      ],
+      [
+       "to",
+       1254,
+       1431,
+       29,
+       25
+      ],
+      [
+       "learn",
+       1303,
+       1426,
+       72,
+       30
+      ],
+      [
+       "the",
+       1396,
+       1426,
+       48,
+       30
+      ],
+      [
+       "language.",
+       1462,
+       1427,
+       153,
+       37
+      ]
+     ],
+     "text": "people speaking this language. He will then begin to learn the language.",
+     "x0": 403,
+     "x1": 1615,
+     "y0": 1426,
+     "y1": 1464,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 403,
+   "x1": 1615,
+   "y0": 1426,
+   "y1": 1464,
+   "kind": "body",
+   "cells": [
+    [
+     403
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "people speaking this language. He will then begin to learn the language.",
+   "size": 11.95,
+   "text": "people speaking this language. He will then begin to learn the language.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "g.",
+       354,
+       1495,
+       32,
+       27
+      ],
+      [
+       "Phonology",
+       409,
+       1486,
+       171,
+       36
+      ],
+      [
+       "and",
+       596,
+       1486,
+       57,
+       29
+      ],
+      [
+       "grammar",
+       667,
+       1495,
+       146,
+       27
+      ],
+      [
+       "are",
+       825,
+       1495,
+       45,
+       20
+      ],
+      [
+       "finite,",
+       878,
+       1486,
+       95,
+       37
+      ],
+      [
+       "tightly",
+       989,
+       1486,
+       100,
+       37
+      ],
+      [
+       "structured",
+       1103,
+       1486,
+       165,
+       29
+      ],
+      [
+       "systems,",
+       1284,
+       1491,
+       136,
+       32
+      ],
+      [
+       "the",
+       1436,
+       1487,
+       48,
+       28
+      ],
+      [
+       "child",
+       1500,
+       1486,
+       73,
+       29
+      ],
+      [
+       "must",
+       1590,
+       1491,
+       82,
+       25
+      ],
+      [
+       "master",
+       1685,
+       1491,
+       109,
+       25
+      ]
+     ],
+     "text": "g. Phonology and grammar are finite, tightly structured systems, the child must master",
+     "x0": 354,
+     "x1": 1794,
+     "y0": 1486,
+     "y1": 1523,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 354,
+   "x1": 1794,
+   "y0": 1486,
+   "y1": 1523,
+   "kind": "body",
+   "cells": [
+    [
+     354
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "g. Phonology and grammar are finite, tightly structured systems, the child must master",
+   "size": 11.79,
+   "text": "g. Phonology and grammar are finite, tightly structured systems, the child must master",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "them",
+       405,
+       1545,
+       77,
+       29
+      ],
+      [
+       "before",
+       502,
+       1545,
+       101,
+       37
+      ],
+      [
+       "puberty",
+       619,
+       1545,
+       125,
+       37
+      ],
+      [
+       "in",
+       761,
+       1546,
+       24,
+       28
+      ],
+      [
+       "order",
+       805,
+       1545,
+       88,
+       30
+      ],
+      [
+       "to",
+       908,
+       1550,
+       28,
+       25
+      ],
+      [
+       "be",
+       956,
+       1545,
+       36,
+       30
+      ],
+      [
+       "a",
+       1010,
+       1555,
+       17,
+       19
+      ],
+      [
+       "native",
+       1042,
+       1545,
+       92,
+       30
+      ],
+      [
+       "speaker",
+       1151,
+       1545,
+       126,
+       38
+      ],
+      [
+       "of",
+       1291,
+       1545,
+       39,
+       38
+      ],
+      [
+       "the",
+       1342,
+       1545,
+       48,
+       30
+      ],
+      [
+       "language.",
+       1408,
+       1546,
+       153,
+       37
+      ]
+     ],
+     "text": "them before puberty in order to be a native speaker of the language.",
+     "x0": 405,
+     "x1": 1561,
+     "y0": 1545,
+     "y1": 1583,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 405,
+   "x1": 1561,
+   "y0": 1545,
+   "y1": 1583,
+   "kind": "body",
+   "cells": [
+    [
+     405
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "them before puberty in order to be a native speaker of the language.",
+   "size": 12.13,
+   "text": "them before puberty in order to be a native speaker of the language.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "4.",
+       304,
+       1607,
+       32,
+       27
+      ],
+      [
+       "Each",
+       359,
+       1605,
+       73,
+       29
+      ],
+      [
+       "of",
+       451,
+       1605,
+       36,
+       29
+      ],
+      [
+       "the",
+       499,
+       1605,
+       53,
+       29
+      ],
+      [
+       "following",
+       567,
+       1605,
+       151,
+       37
+      ],
+      [
+       "utterances",
+       738,
+       1610,
+       164,
+       25
+      ],
+      [
+       "comes",
+       922,
+       1614,
+       99,
+       21
+      ],
+      [
+       "from",
+       1041,
+       1605,
+       77,
+       30
+      ],
+      [
+       "the",
+       1136,
+       1605,
+       52,
+       30
+      ],
+      [
+       "speech",
+       1205,
+       1605,
+       108,
+       38
+      ],
+      [
+       "of",
+       1333,
+       1605,
+       37,
+       30
+      ],
+      [
+       "a",
+       1384,
+       1615,
+       16,
+       20
+      ],
+      [
+       "child",
+       1419,
+       1605,
+       73,
+       30
+      ],
+      [
+       "in",
+       1512,
+       1606,
+       26,
+       29
+      ],
+      [
+       "the",
+       1557,
+       1606,
+       53,
+       29
+      ],
+      [
+       "two-word",
+       1626,
+       1606,
+       165,
+       30
+      ]
+     ],
+     "text": "4. Each of the following utterances comes from the speech of a child in the two-word",
+     "x0": 304,
+     "x1": 1791,
+     "y0": 1605,
+     "y1": 1643,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 304,
+   "x1": 1791,
+   "y0": 1605,
+   "y1": 1643,
+   "kind": "body",
+   "cells": [
+    [
+     304
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "4. Each of the following utterances comes from the speech of a child in the two-word",
+   "size": 11.79,
+   "text": "4. Each of the following utterances comes from the speech of a child in the two-word",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "state.",
+       358,
+       1670,
+       86,
+       24
+      ],
+      [
+       "Identify",
+       460,
+       1664,
+       124,
+       38
+      ],
+      [
+       "the",
+       599,
+       1665,
+       51,
+       29
+      ],
+      [
+       "semantic",
+       666,
+       1666,
+       139,
+       28
+      ],
+      [
+       "relation",
+       823,
+       1665,
+       115,
+       30
+      ],
+      [
+       "expressed",
+       957,
+       1665,
+       155,
+       37
+      ],
+      [
+       "by",
+       1131,
+       1665,
+       38,
+       37
+      ],
+      [
+       "each",
+       1185,
+       1666,
+       69,
+       29
+      ],
+      [
+       "of",
+       1273,
+       1665,
+       36,
+       30
+      ],
+      [
+       "these",
+       1322,
+       1666,
+       86,
+       29
+      ],
+      [
+       "utterances.",
+       1424,
+       1671,
+       176,
+       24
+      ]
+     ],
+     "text": "state. Identify the semantic relation expressed by each of these utterances.",
+     "x0": 358,
+     "x1": 1600,
+     "y0": 1664,
+     "y1": 1702,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 358,
+   "x1": 1600,
+   "y0": 1664,
+   "y1": 1702,
+   "kind": "body",
+   "cells": [
+    [
+     358
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "state. Identify the semantic relation expressed by each of these utterances.",
+   "size": 11.94,
+   "text": "state. Identify the semantic relation expressed by each of these utterances.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Intended",
+       357,
+       1725,
+       145,
+       29
+      ],
+      [
+       "meaning",
+       520,
+       1725,
+       136,
+       37
+      ],
+      [
+       "Child’s",
+       1197,
+       1725,
+       105,
+       30
+      ],
+      [
+       "utterance",
+       1320,
+       1731,
+       150,
+       24
+      ]
+     ],
+     "text": "Intended meaning Child’s utterance",
+     "x0": 357,
+     "x1": 1470,
+     "y0": 1725,
+     "y1": 1762,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 357,
+   "x1": 1470,
+   "y0": 1725,
+   "y1": 1762,
+   "kind": "body",
+   "cells": [
+    [
+     357,
+     1197
+    ]
+   ],
+   "col2_x": 1197,
+   "style": "table",
+   "num": null,
+   "title": "Intended meaning Child’s utterance",
+   "size": 22.1,
+   "text": "Intended meaning Child’s utterance",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "a)",
+       370,
+       1786,
+       38,
+       35
+      ],
+      [
+       "Jimmy",
+       423,
+       1785,
+       105,
+       37
+      ],
+      [
+       "is",
+       544,
+       1785,
+       21,
+       29
+      ],
+      [
+       "swimming?",
+       584,
+       1785,
+       185,
+       37
+      ],
+      [
+       "Jimmy",
+       1192,
+       1786,
+       104,
+       36
+      ],
+      [
+       "swim.",
+       1312,
+       1786,
+       95,
+       29
+      ]
+     ],
+     "text": "a) Jimmy is swimming? Jimmy swim.",
+     "x0": 370,
+     "x1": 1407,
+     "y0": 1785,
+     "y1": 1822,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 370,
+   "x1": 1407,
+   "y0": 1785,
+   "y1": 1822,
+   "kind": "body",
+   "cells": [
+    [
+     370,
+     1192
+    ]
+   ],
+   "col2_x": 1192,
+   "style": "table",
+   "num": null,
+   "title": "a) Jimmy is swimming? Jimmy swim.",
+   "size": 19.35,
+   "text": "a) Jimmy is swimming? Jimmy swim.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "b",
+       368,
+       1844,
+       15,
+       29
+      ],
+      [
+       ")",
+       400,
+       1845,
+       8,
+       35
+      ],
+      [
+       "Ken’s",
+       430,
+       1844,
+       83,
+       30
+      ],
+      [
+       "book",
+       533,
+       1844,
+       82,
+       30
+      ],
+      [
+       "Ken",
+       1199,
+       1847,
+       56,
+       27
+      ],
+      [
+       "book.",
+       1273,
+       1845,
+       95,
+       30
+      ]
+     ],
+     "text": "b ) Ken’s book Ken book.",
+     "x0": 368,
+     "x1": 1368,
+     "y0": 1844,
+     "y1": 1880,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 368,
+   "x1": 1368,
+   "y0": 1844,
+   "y1": 1880,
+   "kind": "body",
+   "cells": [
+    [
+     368,
+     1199
+    ]
+   ],
+   "col2_x": 1199,
+   "style": "table",
+   "num": null,
+   "title": "b ) Ken’s book Ken book.",
+   "size": 27.34,
+   "text": "b ) Ken’s book Ken book.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "c)",
+       370,
+       1904,
+       38,
+       36
+      ],
+      [
+       "Daddy",
+       430,
+       1904,
+       102,
+       37
+      ],
+      [
+       "is",
+       549,
+       1904,
+       21,
+       29
+      ],
+      [
+       "at",
+       588,
+       1909,
+       29,
+       24
+      ],
+      [
+       "his",
+       634,
+       1904,
+       43,
+       29
+      ],
+      [
+       "office.",
+       695,
+       1904,
+       98,
+       29
+      ],
+      [
+       "Daddy",
+       1199,
+       1904,
+       102,
+       38
+      ],
+      [
+       "office.",
+       1316,
+       1904,
+       99,
+       30
+      ]
+     ],
+     "text": "c) Daddy is at his office. Daddy office.",
+     "x0": 370,
+     "x1": 1415,
+     "y0": 1904,
+     "y1": 1942,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 370,
+   "x1": 1415,
+   "y0": 1904,
+   "y1": 1942,
+   "kind": "body",
+   "cells": [
+    [
+     370,
+     1199
+    ]
+   ],
+   "col2_x": 1199,
+   "style": "table",
+   "num": null,
+   "title": "c) Daddy is at his office. Daddy office.",
+   "size": 19.05,
+   "text": "c) Daddy is at his office. Daddy office.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "d)",
+       368,
+       1964,
+       40,
+       36
+      ],
+      [
+       "You",
+       428,
+       1965,
+       61,
+       28
+      ],
+      [
+       "push",
+       510,
+       1964,
+       77,
+       36
+      ],
+      [
+       "the",
+       606,
+       1964,
+       52,
+       28
+      ],
+      [
+       "babies.",
+       673,
+       1964,
+       111,
+       29
+      ],
+      [
+       "Push",
+       1199,
+       1964,
+       73,
+       29
+      ],
+      [
+       "baby",
+       1291,
+       1964,
+       77,
+       37
+      ]
+     ],
+     "text": "d) You push the babies. Push baby",
+     "x0": 368,
+     "x1": 1368,
+     "y0": 1964,
+     "y1": 2001,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 368,
+   "x1": 1368,
+   "y0": 1964,
+   "y1": 2001,
+   "kind": "body",
+   "cells": [
+    [
+     368,
+     1199
+    ]
+   ],
+   "col2_x": 1199,
+   "style": "table",
+   "num": null,
+   "title": "d) You push the babies. Push baby",
+   "size": 20.49,
+   "text": "d) You push the babies. Push baby",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "e)",
+       370,
+       2024,
+       38,
+       35
+      ],
+      [
+       "Mommy",
+       430,
+       2024,
+       130,
+       36
+      ],
+      [
+       "is",
+       576,
+       2023,
+       20,
+       29
+      ],
+      [
+       "reading.",
+       616,
+       2023,
+       127,
+       37
+      ],
+      [
+       "Mommy",
+       1199,
+       2025,
+       129,
+       36
+      ],
+      [
+       "read.",
+       1344,
+       2024,
+       77,
+       29
+      ]
+     ],
+     "text": "e) Mommy is reading. Mommy read.",
+     "x0": 370,
+     "x1": 1421,
+     "y0": 2023,
+     "y1": 2061,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 370,
+   "x1": 1421,
+   "y0": 2023,
+   "y1": 2061,
+   "kind": "body",
+   "cells": [
+    [
+     370,
+     1199
+    ]
+   ],
+   "col2_x": 1199,
+   "style": "table",
+   "num": null,
+   "title": "e) Mommy is reading. Mommy read.",
+   "size": 20.16,
+   "text": "e) Mommy is reading. Mommy read.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "FOR",
+       439,
+       2248,
+       84,
+       43
+      ],
+      [
+       "FURTHER",
+       545,
+       2248,
+       199,
+       44
+      ],
+      [
+       "READING:",
+       766,
+       2248,
+       218,
+       43
+      ]
+     ],
+     "text": "FOR FURTHER READING:",
+     "x0": 439,
+     "x1": 984,
+     "y0": 2248,
+     "y1": 2292,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 439,
+   "x1": 984,
+   "y0": 2248,
+   "y1": 2292,
+   "kind": "body",
+   "cells": [
+    [
+     439
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "FOR FURTHER READING:",
+   "size": 13.14,
+   "text": "FOR FURTHER READING:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "White,",
+       308,
+       2379,
+       104,
+       34
+      ],
+      [
+       "Lydia.",
+       428,
+       2380,
+       89,
+       36
+      ],
+      [
+       "Chapter",
+       538,
+       2380,
+       125,
+       36
+      ],
+      [
+       "1",
+       691,
+       2382,
+       4,
+       26
+      ],
+      [
+       "&",
+       725,
+       2381,
+       24,
+       28
+      ],
+      [
+       "2,",
+       771,
+       2382,
+       31,
+       31
+      ],
+      [
+       "in",
+       824,
+       2380,
+       26,
+       29
+      ],
+      [
+       "Second",
+       874,
+       2380,
+       113,
+       29
+      ],
+      [
+       "Language",
+       1012,
+       2382,
+       152,
+       35
+      ],
+      [
+       "Acquisition",
+       1185,
+       2381,
+       178,
+       36
+      ],
+      [
+       "and",
+       1389,
+       2381,
+       57,
+       29
+      ],
+      [
+       "Universal",
+       1473,
+       2381,
+       144,
+       30
+      ],
+      [
+       "Grammar.",
+       1639,
+       2383,
+       156,
+       28
+      ]
+     ],
+     "text": "White, Lydia. Chapter 1 & 2, in Second Language Acquisition and Universal Grammar.",
+     "x0": 308,
+     "x1": 1795,
+     "y0": 2379,
+     "y1": 2417,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 308,
+   "x1": 1795,
+   "y0": 2379,
+   "y1": 2417,
+   "kind": "body",
+   "cells": [
+    [
+     308
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "White, Lydia. Chapter 1 & 2, in Second Language Acquisition and Universal Grammar.",
+   "size": 11.79,
+   "text": "White, Lydia. Chapter 1 & 2, in Second Language Acquisition and Universal Grammar.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Cambridge:",
+       392,
+       2439,
+       181,
+       37
+      ],
+      [
+       "Cambridge",
+       588,
+       2440,
+       172,
+       36
+      ],
+      [
+       "University",
+       776,
+       2440,
+       158,
+       37
+      ],
+      [
+       "Press,",
+       950,
+       2441,
+       89,
+       32
+      ],
+      [
+       "2003.",
+       1052,
+       2441,
+       95,
+       28
+      ]
+     ],
+     "text": "Cambridge: Cambridge University Press, 2003.",
+     "x0": 392,
+     "x1": 1147,
+     "y0": 2439,
+     "y1": 2477,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 392,
+   "x1": 1147,
+   "y0": 2439,
+   "y1": 2477,
+   "kind": "body",
+   "cells": [
+    [
+     392
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Cambridge: Cambridge University Press, 2003.",
+   "size": 11.29,
+   "text": "Cambridge: Cambridge University Press, 2003.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Goodluck,",
+       308,
+       2498,
+       168,
+       35
+      ],
+      [
+       "H.",
+       496,
+       2500,
+       33,
+       28
+      ],
+      [
+       "Language",
+       551,
+       2501,
+       152,
+       35
+      ],
+      [
+       "Acquisition:",
+       726,
+       2500,
+       192,
+       36
+      ],
+      [
+       "A",
+       937,
+       2501,
+       22,
+       27
+      ],
+      [
+       "Linguistic",
+       984,
+       2500,
+       151,
+       37
+      ],
+      [
+       "Introduction.",
+       1160,
+       2500,
+       214,
+       30
+      ],
+      [
+       "Oxford:",
+       1399,
+       2500,
+       120,
+       30
+      ],
+      [
+       "Basil",
+       1544,
+       2501,
+       69,
+       29
+      ],
+      [
+       "Blackwell,",
+       1638,
+       2501,
+       158,
+       34
+      ]
+     ],
+     "text": "Goodluck, H. Language Acquisition: A Linguistic Introduction. Oxford: Basil Blackwell,",
+     "x0": 308,
+     "x1": 1796,
+     "y0": 2498,
+     "y1": 2537,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 308,
+   "x1": 1796,
+   "y0": 2498,
+   "y1": 2537,
+   "kind": "body",
+   "cells": [
+    [
+     308
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Goodluck, H. Language Acquisition: A Linguistic Introduction. Oxford: Basil Blackwell,",
+   "size": 11.79,
+   "text": "Goodluck, H. Language Acquisition: A Linguistic Introduction. Oxford: Basil Blackwell,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "1991.",
+       394,
+       2560,
+       92,
+       28
+      ]
+     ],
+     "text": "1991.",
+     "x0": 394,
+     "x1": 486,
+     "y0": 2560,
+     "y1": 2588,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 394,
+   "x1": 486,
+   "y0": 2560,
+   "y1": 2588,
+   "kind": "body",
+   "cells": [
+    [
+     394
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "1991.",
+   "size": 11.79,
+   "text": "1991.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Tomasello,",
+       307,
+       2619,
+       173,
+       33
+      ],
+      [
+       "M.",
+       496,
+       2621,
+       38,
+       27
+      ],
+      [
+       "Constructing",
+       549,
+       2620,
+       208,
+       36
+      ],
+      [
+       "a",
+       775,
+       2629,
+       17,
+       19
+      ],
+      [
+       "Language:",
+       809,
+       2621,
+       164,
+       35
+      ],
+      [
+       "A",
+       1000,
+       2622,
+       8,
+       26
+      ],
+      [
+       "Usage-Based",
+       1029,
+       2620,
+       204,
+       37
+      ],
+      [
+       "Theory",
+       1255,
+       2620,
+       109,
+       37
+      ],
+      [
+       "of",
+       1383,
+       2620,
+       39,
+       38
+      ],
+      [
+       "Language",
+       1435,
+       2622,
+       152,
+       35
+      ],
+      [
+       "Acquisition.",
+       1604,
+       2622,
+       192,
+       36
+      ]
+     ],
+     "text": "Tomasello, M. Constructing a Language: A Usage-Based Theory of Language Acquisition.",
+     "x0": 307,
+     "x1": 1796,
+     "y0": 2619,
+     "y1": 2658,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 307,
+   "x1": 1796,
+   "y0": 2619,
+   "y1": 2658,
+   "kind": "body",
+   "cells": [
+    [
+     307
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Tomasello, M. Constructing a Language: A Usage-Based Theory of Language Acquisition.",
+   "size": 11.79,
+   "text": "Tomasello, M. Constructing a Language: A Usage-Based Theory of Language Acquisition.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Cambridge,",
+       393,
+       2679,
+       181,
+       37
+      ],
+      [
+       "Massachusetts,",
+       590,
+       2679,
+       244,
+       33
+      ],
+      [
+       "and",
+       849,
+       2679,
+       56,
+       30
+      ],
+      [
+       "London:",
+       925,
+       2680,
+       131,
+       29
+      ],
+      [
+       "Harvard",
+       1073,
+       2680,
+       121,
+       29
+      ],
+      [
+       "University",
+       1213,
+       2680,
+       157,
+       37
+      ],
+      [
+       "Press,",
+       1387,
+       2682,
+       89,
+       32
+      ],
+      [
+       "2003.",
+       1488,
+       2682,
+       96,
+       28
+      ]
+     ],
+     "text": "Cambridge, Massachusetts, and London: Harvard University Press, 2003.",
+     "x0": 393,
+     "x1": 1584,
+     "y0": 2679,
+     "y1": 2717,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 393,
+   "x1": 1584,
+   "y0": 2679,
+   "y1": 2717,
+   "kind": "body",
+   "cells": [
+    [
+     393
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Cambridge, Massachusetts, and London: Harvard University Press, 2003.",
+   "size": 11.5,
+   "text": "Cambridge, Massachusetts, and London: Harvard University Press, 2003.",
+   "nlines": 1
+  }
+ ]
+}

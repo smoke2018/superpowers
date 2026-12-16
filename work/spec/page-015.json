@@ -1,0 +1,3233 @@
+{
+ "page": 15,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 570,
+ "right_margin": 1879,
+ "body_size": 12.91,
+ "leading": 63.0,
+ "gap_med": 20.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "120 | A New Concise Course in Linguistics for Students of English",
+   "x0": 109,
+   "x1": 922,
+   "y0": 2906,
+   "y1": 2948
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Another",
+       654,
+       279,
+       148,
+       32
+      ],
+      [
+       "example",
+       819,
+       279,
+       144,
+       41
+      ],
+      [
+       "is",
+       982,
+       280,
+       23,
+       30
+      ],
+      [
+       "the",
+       1025,
+       279,
+       53,
+       31
+      ],
+      [
+       "study",
+       1099,
+       278,
+       91,
+       42
+      ],
+      [
+       "made",
+       1210,
+       279,
+       92,
+       31
+      ],
+      [
+       "by",
+       1322,
+       278,
+       43,
+       42
+      ],
+      [
+       "sociolinguists",
+       1384,
+       278,
+       230,
+       42
+      ],
+      [
+       "of",
+       1634,
+       278,
+       41,
+       32
+      ],
+      [
+       "the",
+       1688,
+       278,
+       53,
+       32
+      ],
+      [
+       "use",
+       1762,
+       290,
+       54,
+       20
+      ],
+      [
+       "of",
+       1836,
+       278,
+       40,
+       32
+      ]
+     ],
+     "text": "Another example is the study made by sociolinguists of the use of",
+     "x0": 654,
+     "x1": 1876,
+     "y0": 278,
+     "y1": 320,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "address",
+       563,
+       344,
+       121,
+       30
+      ],
+      [
+       "forms",
+       702,
+       343,
+       97,
+       31
+      ],
+      [
+       "in",
+       816,
+       345,
+       32,
+       29
+      ],
+      [
+       "English.",
+       864,
+       343,
+       138,
+       41
+      ],
+      [
+       "It",
+       1032,
+       344,
+       26,
+       30
+      ],
+      [
+       "shows",
+       1073,
+       343,
+       105,
+       31
+      ],
+      [
+       "the",
+       1195,
+       343,
+       53,
+       31
+      ],
+      [
+       "correlation",
+       1265,
+       342,
+       189,
+       31
+      ],
+      [
+       "between",
+       1469,
+       343,
+       150,
+       31
+      ],
+      [
+       "the",
+       1635,
+       342,
+       54,
+       31
+      ],
+      [
+       "choice",
+       1706,
+       343,
+       113,
+       31
+      ],
+      [
+       "of",
+       1837,
+       342,
+       39,
+       32
+      ]
+     ],
+     "text": "address forms in English. It shows the correlation between the choice of",
+     "x0": 563,
+     "x1": 1876,
+     "y0": 342,
+     "y1": 384,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       563,
+       417,
+       15,
+       20
+      ],
+      [
+       "certain",
+       600,
+       407,
+       117,
+       30
+      ],
+      [
+       "lexical",
+       738,
+       406,
+       110,
+       30
+      ],
+      [
+       "item",
+       868,
+       407,
+       79,
+       29
+      ],
+      [
+       "and",
+       968,
+       406,
+       61,
+       30
+      ],
+      [
+       "the",
+       1051,
+       405,
+       53,
+       31
+      ],
+      [
+       "social",
+       1126,
+       405,
+       93,
+       31
+      ],
+      [
+       "constraints.",
+       1241,
+       406,
+       194,
+       30
+      ],
+      [
+       "Like",
+       1469,
+       405,
+       76,
+       31
+      ],
+      [
+       "other",
+       1567,
+       405,
+       93,
+       31
+      ],
+      [
+       "languages,",
+       1680,
+       405,
+       183,
+       41
+      ]
+     ],
+     "text": "a certain lexical item and the social constraints. Like other languages,",
+     "x0": 563,
+     "x1": 1863,
+     "y0": 405,
+     "y1": 446,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English",
+       562,
+       467,
+       129,
+       41
+      ],
+      [
+       "provides",
+       709,
+       468,
+       147,
+       40
+      ],
+      [
+       "a",
+       872,
+       479,
+       16,
+       19
+      ],
+      [
+       "number",
+       902,
+       467,
+       138,
+       31
+      ],
+      [
+       "of",
+       1056,
+       467,
+       40,
+       30
+      ],
+      [
+       "ways",
+       1103,
+       478,
+       84,
+       29
+      ],
+      [
+       "to",
+       1203,
+       475,
+       34,
+       22
+      ],
+      [
+       "address",
+       1252,
+       467,
+       122,
+       30
+      ],
+      [
+       "the",
+       1390,
+       467,
+       53,
+       30
+      ],
+      [
+       "same",
+       1459,
+       478,
+       84,
+       19
+      ],
+      [
+       "person,",
+       1559,
+       478,
+       132,
+       30
+      ],
+      [
+       "e.g.",
+       1713,
+       478,
+       61,
+       30
+      ],
+      [
+       "Sir,",
+       1804,
+       469,
+       54,
+       35
+      ]
+     ],
+     "text": "English provides a number of ways to address the same person, e.g. Sir,",
+     "x0": 562,
+     "x1": 1858,
+     "y0": 467,
+     "y1": 508,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Mr.",
+       563,
+       532,
+       59,
+       29
+      ],
+      [
+       "Smith,",
+       656,
+       530,
+       103,
+       38
+      ],
+      [
+       "Professor",
+       795,
+       529,
+       137,
+       42
+      ],
+      [
+       "Smith,",
+       953,
+       530,
+       104,
+       38
+      ],
+      [
+       "Smith,",
+       1094,
+       530,
+       104,
+       38
+      ],
+      [
+       "Frederick,",
+       1233,
+       529,
+       151,
+       39
+      ],
+      [
+       "Fred,",
+       1420,
+       530,
+       81,
+       35
+      ],
+      [
+       "Mate,",
+       1535,
+       531,
+       93,
+       36
+      ],
+      [
+       "Uncle",
+       1667,
+       530,
+       87,
+       31
+      ],
+      [
+       "Fred,",
+       1777,
+       529,
+       81,
+       39
+      ]
+     ],
+     "text": "Mr. Smith, Professor Smith, Smith, Frederick, Fred, Mate, Uncle Fred,",
+     "x0": 563,
+     "x1": 1858,
+     "y0": 529,
+     "y1": 571,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Dad,",
+       564,
+       592,
+       86,
+       39
+      ],
+      [
+       "each",
+       675,
+       592,
+       77,
+       31
+      ],
+      [
+       "of",
+       771,
+       592,
+       40,
+       31
+      ],
+      [
+       "which",
+       821,
+       592,
+       109,
+       31
+      ],
+      [
+       "has",
+       949,
+       592,
+       52,
+       31
+      ],
+      [
+       "a",
+       1019,
+       604,
+       16,
+       19
+      ],
+      [
+       "different",
+       1053,
+       592,
+       147,
+       31
+      ],
+      [
+       "social",
+       1218,
+       592,
+       94,
+       31
+      ],
+      [
+       "implication.",
+       1328,
+       592,
+       208,
+       41
+      ]
+     ],
+     "text": "Dad, each of which has a different social implication.",
+     "x0": 564,
+     "x1": 1536,
+     "y0": 592,
+     "y1": 633,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 654,
+   "x1": 1876,
+   "y0": 278,
+   "y1": 633,
+   "kind": "body",
+   "cells": [
+    [
+     654
+    ],
+    [
+     563
+    ],
+    [
+     563
+    ],
+    [
+     562
+    ],
+    [
+     563
+    ],
+    [
+     564
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Another example is the study made by sociolinguists of the use of address forms in English. It shows the correlation between the choice of a certain lexical item and the social constraints. Like other languages, English provides a number of ways to address the same person, e.g. Sir, Mr. Smith, Professor Smith, Smith, Frederick, Fred, Mate, Uncle Fred, Dad, each of which has a different social implication.",
+   "size": 12.91,
+   "text": "Another example is the study made by sociolinguists of the use of address forms in English. It shows the correlation between the choice of a certain lexical item and the social constraints. Like other languages, English provides a number of ways to address the same person, e.g. Sir, Mr. Smith, Professor Smith, Smith, Frederick, Fred, Mate, Uncle Fred, Dad, each of which has a different social implication.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       565,
+       1038,
+       71,
+       31
+      ],
+      [
+       "standard",
+       654,
+       1038,
+       143,
+       31
+      ],
+      [
+       "variety",
+       814,
+       1040,
+       119,
+       39
+      ],
+      [
+       "is",
+       952,
+       1040,
+       24,
+       29
+      ],
+      [
+       "a",
+       997,
+       1050,
+       16,
+       19
+      ],
+      [
+       "superimposed,",
+       1032,
+       1039,
+       257,
+       40
+      ],
+      [
+       "socially",
+       1316,
+       1038,
+       125,
+       41
+      ],
+      [
+       "prestigious",
+       1461,
+       1040,
+       186,
+       40
+      ],
+      [
+       "dialect",
+       1669,
+       1039,
+       112,
+       31
+      ],
+      [
+       "of",
+       1802,
+       1039,
+       40,
+       31
+      ],
+      [
+       "a",
+       1855,
+       1051,
+       16,
+       19
+      ]
+     ],
+     "text": "The standard variety is a superimposed, socially prestigious dialect of a",
+     "x0": 565,
+     "x1": 1871,
+     "y0": 1038,
+     "y1": 1080,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language.",
+       564,
+       1100,
+       163,
+       41
+      ],
+      [
+       "It",
+       764,
+       1102,
+       26,
+       29
+      ],
+      [
+       "is",
+       818,
+       1102,
+       22,
+       30
+      ],
+      [
+       "the",
+       870,
+       1101,
+       53,
+       30
+      ],
+      [
+       "language",
+       951,
+       1101,
+       152,
+       41
+      ],
+      [
+       "employed",
+       1132,
+       1101,
+       173,
+       41
+      ],
+      [
+       "by",
+       1331,
+       1101,
+       44,
+       41
+      ],
+      [
+       "the",
+       1403,
+       1101,
+       53,
+       31
+      ],
+      [
+       "government",
+       1485,
+       1110,
+       214,
+       32
+      ],
+      [
+       "and",
+       1727,
+       1102,
+       62,
+       31
+      ],
+      [
+       "the",
+       1818,
+       1102,
+       53,
+       31
+      ]
+     ],
+     "text": "language. It is the language employed by the government and the",
+     "x0": 564,
+     "x1": 1871,
+     "y0": 1100,
+     "y1": 1142,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "judiciary",
+       558,
+       1163,
+       157,
+       41
+      ],
+      [
+       "system,",
+       735,
+       1172,
+       131,
+       32
+      ],
+      [
+       "used",
+       896,
+       1164,
+       78,
+       30
+      ],
+      [
+       "by",
+       997,
+       1164,
+       43,
+       40
+      ],
+      [
+       "the",
+       1063,
+       1164,
+       54,
+       30
+      ],
+      [
+       "mass",
+       1141,
+       1175,
+       78,
+       20
+      ],
+      [
+       "media,",
+       1244,
+       1164,
+       121,
+       38
+      ],
+      [
+       "and",
+       1395,
+       1164,
+       61,
+       31
+      ],
+      [
+       "taught",
+       1482,
+       1164,
+       109,
+       41
+      ],
+      [
+       "in",
+       1614,
+       1166,
+       34,
+       29
+      ],
+      [
+       "educational",
+       1672,
+       1165,
+       200,
+       30
+      ]
+     ],
+     "text": "judiciary system, used by the mass media, and taught in educational",
+     "x0": 558,
+     "x1": 1872,
+     "y0": 1163,
+     "y1": 1205,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "institutions,",
+       564,
+       1227,
+       209,
+       37
+      ],
+      [
+       "including",
+       797,
+       1225,
+       165,
+       41
+      ],
+      [
+       "school",
+       979,
+       1226,
+       111,
+       30
+      ],
+      [
+       "settings",
+       1110,
+       1227,
+       126,
+       39
+      ],
+      [
+       "where",
+       1256,
+       1226,
+       109,
+       30
+      ],
+      [
+       "the",
+       1386,
+       1226,
+       53,
+       31
+      ],
+      [
+       "language",
+       1459,
+       1226,
+       152,
+       41
+      ],
+      [
+       "is",
+       1632,
+       1228,
+       23,
+       29
+      ],
+      [
+       "taught",
+       1676,
+       1227,
+       110,
+       40
+      ],
+      [
+       "as",
+       1806,
+       1238,
+       29,
+       19
+      ],
+      [
+       "a",
+       1856,
+       1239,
+       16,
+       19
+      ]
+     ],
+     "text": "institutions, including school settings where the language is taught as a",
+     "x0": 564,
+     "x1": 1872,
+     "y0": 1225,
+     "y1": 1267,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "foreign",
+       565,
+       1288,
+       124,
+       41
+      ],
+      [
+       "or",
+       709,
+       1299,
+       37,
+       20
+      ],
+      [
+       "second",
+       760,
+       1289,
+       120,
+       30
+      ],
+      [
+       "language.",
+       894,
+       1288,
+       162,
+       41
+      ],
+      [
+       "The",
+       1084,
+       1288,
+       71,
+       31
+      ],
+      [
+       "standard",
+       1171,
+       1289,
+       143,
+       31
+      ],
+      [
+       "dialect",
+       1330,
+       1289,
+       111,
+       31
+      ],
+      [
+       "is",
+       1456,
+       1290,
+       23,
+       30
+      ],
+      [
+       "a",
+       1495,
+       1301,
+       15,
+       19
+      ],
+      [
+       "particular",
+       1525,
+       1289,
+       165,
+       41
+      ],
+      [
+       "variety",
+       1704,
+       1291,
+       118,
+       39
+      ],
+      [
+       "of",
+       1838,
+       1289,
+       40,
+       31
+      ]
+     ],
+     "text": "foreign or second language. The standard dialect is a particular variety of",
+     "x0": 565,
+     "x1": 1878,
+     "y0": 1288,
+     "y1": 1330,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       565,
+       1363,
+       16,
+       19
+      ],
+      [
+       "language",
+       599,
+       1351,
+       152,
+       41
+      ],
+      [
+       "in",
+       770,
+       1352,
+       33,
+       30
+      ],
+      [
+       "that",
+       825,
+       1351,
+       65,
+       31
+      ],
+      [
+       "it",
+       911,
+       1352,
+       23,
+       31
+      ],
+      [
+       "is",
+       954,
+       1352,
+       24,
+       31
+      ],
+      [
+       "not",
+       1000,
+       1360,
+       57,
+       22
+      ],
+      [
+       "related",
+       1078,
+       1351,
+       116,
+       31
+      ],
+      [
+       "to",
+       1216,
+       1360,
+       33,
+       23
+      ],
+      [
+       "any",
+       1271,
+       1363,
+       60,
+       29
+      ],
+      [
+       "particular",
+       1352,
+       1352,
+       165,
+       40
+      ],
+      [
+       "group",
+       1538,
+       1363,
+       102,
+       30
+      ],
+      [
+       "of",
+       1664,
+       1352,
+       40,
+       31
+      ],
+      [
+       "language",
+       1718,
+       1352,
+       153,
+       41
+      ]
+     ],
+     "text": "a language in that it is not related to any particular group of language",
+     "x0": 565,
+     "x1": 1871,
+     "y0": 1351,
+     "y1": 1393,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "users,",
+       565,
+       1425,
+       100,
+       27
+      ],
+      [
+       "but",
+       688,
+       1414,
+       58,
+       31
+      ],
+      [
+       "it",
+       763,
+       1416,
+       24,
+       29
+      ],
+      [
+       "is",
+       807,
+       1416,
+       23,
+       29
+      ],
+      [
+       "the",
+       851,
+       1414,
+       53,
+       31
+      ],
+      [
+       "variety",
+       924,
+       1416,
+       119,
+       39
+      ],
+      [
+       "which",
+       1063,
+       1415,
+       109,
+       30
+      ],
+      [
+       "any",
+       1192,
+       1426,
+       60,
+       29
+      ],
+      [
+       "member",
+       1272,
+       1415,
+       147,
+       31
+      ],
+      [
+       "of",
+       1440,
+       1415,
+       40,
+       31
+      ],
+      [
+       "a",
+       1494,
+       1426,
+       15,
+       20
+      ],
+      [
+       "speech",
+       1530,
+       1415,
+       117,
+       41
+      ],
+      [
+       "community",
+       1668,
+       1417,
+       204,
+       39
+      ]
+     ],
+     "text": "users, but it is the variety which any member of a speech community",
+     "x0": 565,
+     "x1": 1872,
+     "y0": 1414,
+     "y1": 1456,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "can",
+       566,
+       1488,
+       58,
+       19
+      ],
+      [
+       "possibly",
+       640,
+       1476,
+       137,
+       41
+      ],
+      [
+       "use",
+       799,
+       1488,
+       54,
+       19
+      ],
+      [
+       "regardless",
+       875,
+       1477,
+       166,
+       41
+      ],
+      [
+       "of",
+       1063,
+       1476,
+       41,
+       32
+      ],
+      [
+       "his",
+       1118,
+       1477,
+       46,
+       31
+      ],
+      [
+       "social",
+       1186,
+       1477,
+       94,
+       31
+      ],
+      [
+       "and",
+       1301,
+       1477,
+       62,
+       31
+      ],
+      [
+       "geographical",
+       1385,
+       1477,
+       220,
+       41
+      ],
+      [
+       "backgrounds",
+       1626,
+       1477,
+       239,
+       41
+      ],
+      [
+       ",",
+       1849,
+       1472,
+       18,
+       50
+      ]
+     ],
+     "text": "can possibly use regardless of his social and geographical backgrounds ,",
+     "x0": 566,
+     "x1": 1867,
+     "y0": 1472,
+     "y1": 1522,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "his",
+       566,
+       1539,
+       45,
+       31
+      ],
+      [
+       "gender",
+       630,
+       1539,
+       119,
+       40
+      ],
+      [
+       "and",
+       767,
+       1540,
+       62,
+       30
+      ],
+      [
+       "age.",
+       846,
+       1551,
+       66,
+       29
+      ]
+     ],
+     "text": "his gender and age.",
+     "x0": 566,
+     "x1": 912,
+     "y0": 1539,
+     "y1": 1580,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 565,
+   "x1": 1878,
+   "y0": 1038,
+   "y1": 1580,
+   "kind": "body",
+   "cells": [
+    [
+     565
+    ],
+    [
+     564
+    ],
+    [
+     558
+    ],
+    [
+     564
+    ],
+    [
+     565
+    ],
+    [
+     565
+    ],
+    [
+     565
+    ],
+    [
+     566
+    ],
+    [
+     566
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The standard variety is a superimposed, socially prestigious dialect of a language. It is the language employed by the government and the judiciary system, used by the mass media, and taught in educational institutions, including school settings where the language is taught as a foreign or second language. The standard dialect is a particular variety of a language in that it is not related to any particular group of language users, but it is the variety which any member of a speech community can possibly use regardless of his social and geographical backgrounds , his gender and age.",
+   "size": 12.73,
+   "text": "The standard variety is a superimposed, socially prestigious dialect of a language. It is the language employed by the government and the judiciary system, used by the mass media, and taught in educational institutions, including school settings where the language is taught as a foreign or second language. The standard dialect is a particular variety of a language in that it is not related to any particular group of language users, but it is the variety which any member of a speech community can possibly use regardless of his social and geographical backgrounds , his gender and age.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       657,
+       1601,
+       71,
+       31
+      ],
+      [
+       "standard",
+       753,
+       1602,
+       143,
+       30
+      ],
+      [
+       "variety",
+       920,
+       1603,
+       117,
+       39
+      ],
+      [
+       "has",
+       1062,
+       1602,
+       52,
+       31
+      ],
+      [
+       "a",
+       1138,
+       1613,
+       16,
+       19
+      ],
+      [
+       "number",
+       1178,
+       1602,
+       138,
+       30
+      ],
+      [
+       "of",
+       1340,
+       1602,
+       40,
+       31
+      ],
+      [
+       "features.",
+       1397,
+       1602,
+       142,
+       31
+      ],
+      [
+       "First",
+       1577,
+       1604,
+       74,
+       29
+      ],
+      [
+       "of",
+       1676,
+       1602,
+       40,
+       31
+      ],
+      [
+       "all,",
+       1734,
+       1603,
+       53,
+       38
+      ],
+      [
+       "the",
+       1818,
+       1603,
+       53,
+       31
+      ]
+     ],
+     "text": "The standard variety has a number of features. First of all, the",
+     "x0": 657,
+     "x1": 1871,
+     "y0": 1601,
+     "y1": 1642,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "standard",
+       565,
+       1664,
+       144,
+       31
+      ],
+      [
+       "dialect",
+       727,
+       1664,
+       111,
+       31
+      ],
+      [
+       "is",
+       856,
+       1666,
+       22,
+       30
+      ],
+      [
+       "based",
+       896,
+       1664,
+       96,
+       32
+      ],
+      [
+       "on",
+       1009,
+       1676,
+       44,
+       19
+      ],
+      [
+       "a",
+       1060,
+       1660,
+       18,
+       50
+      ],
+      [
+       "selected",
+       1105,
+       1664,
+       135,
+       32
+      ],
+      [
+       "variety",
+       1258,
+       1666,
+       118,
+       40
+      ],
+      [
+       "of",
+       1395,
+       1665,
+       40,
+       31
+      ],
+      [
+       "the",
+       1446,
+       1665,
+       53,
+       31
+      ],
+      [
+       "language,",
+       1518,
+       1665,
+       170,
+       41
+      ],
+      [
+       "usually",
+       1712,
+       1666,
+       119,
+       40
+      ],
+      [
+       "it",
+       1849,
+       1667,
+       23,
+       29
+      ]
+     ],
+     "text": "standard dialect is based on a selected variety of the language, usually it",
+     "x0": 565,
+     "x1": 1872,
+     "y0": 1660,
+     "y1": 1710,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       566,
+       1728,
+       22,
+       30
+      ],
+      [
+       "the",
+       608,
+       1726,
+       52,
+       32
+      ],
+      [
+       "local",
+       678,
+       1727,
+       81,
+       31
+      ],
+      [
+       "speech",
+       779,
+       1727,
+       116,
+       41
+      ],
+      [
+       "of",
+       916,
+       1727,
+       41,
+       31
+      ],
+      [
+       "an",
+       970,
+       1739,
+       39,
+       19
+      ],
+      [
+       "area",
+       1031,
+       1739,
+       67,
+       20
+      ],
+      [
+       "which",
+       1118,
+       1727,
+       110,
+       32
+      ],
+      [
+       "is",
+       1248,
+       1729,
+       23,
+       30
+      ],
+      [
+       "considered",
+       1293,
+       1728,
+       187,
+       31
+      ],
+      [
+       "the",
+       1502,
+       1728,
+       53,
+       31
+      ],
+      [
+       "nation’s",
+       1578,
+       1728,
+       134,
+       31
+      ],
+      [
+       "political",
+       1733,
+       1728,
+       139,
+       41
+      ]
+     ],
+     "text": "is the local speech of an area which is considered the nation’s political",
+     "x0": 566,
+     "x1": 1872,
+     "y0": 1726,
+     "y1": 1769,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       566,
+       1790,
+       62,
+       31
+      ],
+      [
+       "commercial",
+       645,
+       1790,
+       204,
+       31
+      ],
+      [
+       "center.",
+       865,
+       1799,
+       117,
+       23
+      ],
+      [
+       "For",
+       1011,
+       1792,
+       60,
+       30
+      ],
+      [
+       "example,",
+       1086,
+       1791,
+       161,
+       41
+      ],
+      [
+       "standard",
+       1268,
+       1791,
+       144,
+       31
+      ],
+      [
+       "English",
+       1426,
+       1791,
+       128,
+       41
+      ],
+      [
+       "developed",
+       1570,
+       1792,
+       180,
+       40
+      ],
+      [
+       "out",
+       1766,
+       1800,
+       57,
+       23
+      ],
+      [
+       "of",
+       1839,
+       1792,
+       40,
+       31
+      ]
+     ],
+     "text": "and commercial center. For example, standard English developed out of",
+     "x0": 566,
+     "x1": 1879,
+     "y0": 1790,
+     "y1": 1832,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       567,
+       1853,
+       52,
+       31
+      ],
+      [
+       "English",
+       637,
+       1853,
+       128,
+       40
+      ],
+      [
+       "dialects",
+       784,
+       1853,
+       124,
+       31
+      ],
+      [
+       "used",
+       928,
+       1853,
+       78,
+       31
+      ],
+      [
+       "in",
+       1025,
+       1855,
+       33,
+       29
+      ],
+      [
+       "and",
+       1079,
+       1853,
+       62,
+       31
+      ],
+      [
+       "around",
+       1160,
+       1854,
+       124,
+       30
+      ],
+      [
+       "London",
+       1304,
+       1854,
+       138,
+       31
+      ],
+      [
+       "as",
+       1463,
+       1866,
+       29,
+       19
+      ],
+      [
+       "they",
+       1513,
+       1854,
+       75,
+       41
+      ],
+      [
+       "were",
+       1608,
+       1866,
+       86,
+       19
+      ],
+      [
+       "modified",
+       1715,
+       1854,
+       157,
+       32
+      ]
+     ],
+     "text": "the English dialects used in and around London as they were modified",
+     "x0": 567,
+     "x1": 1872,
+     "y0": 1853,
+     "y1": 1895,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "over",
+       566,
+       1927,
+       78,
+       19
+      ],
+      [
+       "the",
+       662,
+       1915,
+       53,
+       31
+      ],
+      [
+       "centuries",
+       732,
+       1917,
+       155,
+       29
+      ],
+      [
+       "by",
+       902,
+       1916,
+       44,
+       40
+      ],
+      [
+       "speakers",
+       961,
+       1916,
+       141,
+       40
+      ],
+      [
+       "in",
+       1118,
+       1917,
+       34,
+       29
+      ],
+      [
+       "the",
+       1168,
+       1916,
+       53,
+       31
+      ],
+      [
+       "court,",
+       1238,
+       1925,
+       108,
+       30
+      ],
+      [
+       "by",
+       1368,
+       1917,
+       42,
+       40
+      ],
+      [
+       "scholars",
+       1426,
+       1917,
+       134,
+       31
+      ],
+      [
+       "from",
+       1576,
+       1917,
+       85,
+       31
+      ],
+      [
+       "universities",
+       1677,
+       1918,
+       195,
+       30
+      ]
+     ],
+     "text": "over the centuries by speakers in the court, by scholars from universities",
+     "x0": 566,
+     "x1": 1872,
+     "y0": 1915,
+     "y1": 1957,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       566,
+       1977,
+       61,
+       31
+      ],
+      [
+       "writers.",
+       648,
+       1979,
+       130,
+       29
+      ],
+      [
+       "Gradually",
+       818,
+       1978,
+       168,
+       41
+      ],
+      [
+       "the",
+       1013,
+       1978,
+       53,
+       31
+      ],
+      [
+       "English",
+       1092,
+       1978,
+       128,
+       41
+      ],
+      [
+       "used",
+       1246,
+       1979,
+       78,
+       30
+      ],
+      [
+       "by",
+       1349,
+       1979,
+       43,
+       40
+      ],
+      [
+       "the",
+       1418,
+       1979,
+       53,
+       31
+      ],
+      [
+       "upper",
+       1498,
+       1990,
+       102,
+       30
+      ],
+      [
+       "classes",
+       1626,
+       1979,
+       105,
+       32
+      ],
+      [
+       "in",
+       1758,
+       1981,
+       34,
+       29
+      ],
+      [
+       "the",
+       1818,
+       1980,
+       54,
+       31
+      ]
+     ],
+     "text": "and writers. Gradually the English used by the upper classes in the",
+     "x0": 566,
+     "x1": 1872,
+     "y0": 1977,
+     "y1": 2020,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "capital",
+       567,
+       2040,
+       109,
+       42
+      ],
+      [
+       "city",
+       697,
+       2042,
+       63,
+       40
+      ],
+      [
+       "diverged",
+       784,
+       2041,
+       152,
+       41
+      ],
+      [
+       "markedly",
+       960,
+       2041,
+       163,
+       41
+      ],
+      [
+       "from",
+       1148,
+       2041,
+       84,
+       31
+      ],
+      [
+       "the",
+       1258,
+       2042,
+       52,
+       30
+      ],
+      [
+       "English",
+       1336,
+       2041,
+       129,
+       42
+      ],
+      [
+       "used",
+       1490,
+       2042,
+       78,
+       31
+      ],
+      [
+       "by",
+       1592,
+       2042,
+       43,
+       42
+      ],
+      [
+       "other",
+       1661,
+       2042,
+       93,
+       31
+      ],
+      [
+       "social",
+       1778,
+       2043,
+       94,
+       31
+      ]
+     ],
+     "text": "capital city diverged markedly from the English used by other social",
+     "x0": 567,
+     "x1": 1872,
+     "y0": 2040,
+     "y1": 2084,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "groups",
+       566,
+       2115,
+       116,
+       30
+      ],
+      [
+       "and",
+       700,
+       2104,
+       62,
+       31
+      ],
+      [
+       "came",
+       780,
+       2116,
+       88,
+       19
+      ],
+      [
+       "to",
+       888,
+       2112,
+       33,
+       24
+      ],
+      [
+       "be",
+       940,
+       2104,
+       40,
+       32
+      ],
+      [
+       "regarded",
+       998,
+       2104,
+       152,
+       42
+      ],
+      [
+       "as",
+       1168,
+       2116,
+       28,
+       20
+      ],
+      [
+       "the",
+       1216,
+       2105,
+       53,
+       31
+      ],
+      [
+       "model",
+       1289,
+       2105,
+       110,
+       31
+      ],
+      [
+       "for",
+       1417,
+       2105,
+       50,
+       31
+      ],
+      [
+       "all",
+       1486,
+       2105,
+       37,
+       31
+      ],
+      [
+       "those",
+       1543,
+       2105,
+       89,
+       32
+      ],
+      [
+       "who",
+       1652,
+       2106,
+       78,
+       31
+      ],
+      [
+       "wished",
+       1750,
+       2106,
+       123,
+       31
+      ]
+     ],
+     "text": "groups and came to be regarded as the model for all those who wished",
+     "x0": 566,
+     "x1": 1873,
+     "y0": 2104,
+     "y1": 2146,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       566,
+       2176,
+       34,
+       23
+      ],
+      [
+       "speak",
+       618,
+       2168,
+       94,
+       40
+      ],
+      [
+       "and",
+       730,
+       2168,
+       62,
+       31
+      ],
+      [
+       "write",
+       808,
+       2169,
+       91,
+       30
+      ],
+      [
+       "well.",
+       917,
+       2168,
+       83,
+       31
+      ]
+     ],
+     "text": "to speak and write well.",
+     "x0": 566,
+     "x1": 1000,
+     "y0": 2168,
+     "y1": 2208,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 657,
+   "x1": 1879,
+   "y0": 1601,
+   "y1": 2208,
+   "kind": "body",
+   "cells": [
+    [
+     657
+    ],
+    [
+     565
+    ],
+    [
+     566
+    ],
+    [
+     566
+    ],
+    [
+     567
+    ],
+    [
+     566
+    ],
+    [
+     566
+    ],
+    [
+     567
+    ],
+    [
+     566
+    ],
+    [
+     566
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The standard variety has a number of features. First of all, the standard dialect is based on a selected variety of the language, usually it is the local speech of an area which is considered the nation’s political and commercial center. For example, standard English developed out of the English dialects used in and around London as they were modified over the centuries by speakers in the court, by scholars from universities and writers. Gradually the English used by the upper classes in the capital city diverged markedly from the English used by other social groups and came to be regarded as the model for all those who wished to speak and write well.",
+   "size": 12.94,
+   "text": "The standard variety has a number of features. First of all, the standard dialect is based on a selected variety of the language, usually it is the local speech of an area which is considered the nation’s political and commercial center. For example, standard English developed out of the English dialects used in and around London as they were modified over the centuries by speakers in the court, by scholars from universities and writers. Gradually the English used by the upper classes in the capital city diverged markedly from the English used by other social groups and came to be regarded as the model for all those who wished to speak and write well.",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Second,",
+       658,
+       2232,
+       144,
+       38
+      ],
+      [
+       "the",
+       835,
+       2232,
+       53,
+       31
+      ],
+      [
+       "standard",
+       919,
+       2232,
+       144,
+       31
+      ],
+      [
+       "dialect",
+       1093,
+       2232,
+       112,
+       31
+      ],
+      [
+       "is",
+       1235,
+       2233,
+       23,
+       30
+      ],
+      [
+       "not",
+       1289,
+       2241,
+       59,
+       23
+      ],
+      [
+       "a",
+       1379,
+       2244,
+       16,
+       20
+      ],
+      [
+       "dialect",
+       1426,
+       2232,
+       111,
+       32
+      ],
+      [
+       "a",
+       1569,
+       2245,
+       15,
+       19
+      ],
+      [
+       "child",
+       1616,
+       2232,
+       85,
+       32
+      ],
+      [
+       "acquires",
+       1732,
+       2235,
+       140,
+       39
+      ]
+     ],
+     "text": "Second, the standard dialect is not a dialect a child acquires",
+     "x0": 658,
+     "x1": 1872,
+     "y0": 2232,
+     "y1": 2274,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "naturally",
+       566,
+       2294,
+       150,
+       41
+      ],
+      [
+       "like",
+       737,
+       2294,
+       63,
+       31
+      ],
+      [
+       "his",
+       822,
+       2294,
+       46,
+       31
+      ],
+      [
+       "regional",
+       891,
+       2295,
+       140,
+       40
+      ],
+      [
+       "dialect.",
+       1053,
+       2295,
+       122,
+       31
+      ],
+      [
+       "It",
+       1210,
+       2297,
+       26,
+       29
+      ],
+      [
+       "is",
+       1257,
+       2296,
+       23,
+       30
+      ],
+      [
+       "a",
+       1303,
+       2307,
+       15,
+       19
+      ],
+      [
+       "superimposed",
+       1341,
+       2296,
+       240,
+       40
+      ],
+      [
+       "variety;",
+       1602,
+       2297,
+       136,
+       40
+      ],
+      [
+       "it",
+       1767,
+       2298,
+       23,
+       29
+      ],
+      [
+       "is",
+       1812,
+       2298,
+       22,
+       29
+      ],
+      [
+       "a",
+       1857,
+       2308,
+       15,
+       19
+      ]
+     ],
+     "text": "naturally like his regional dialect. It is a superimposed variety; it is a",
+     "x0": 566,
+     "x1": 1872,
+     "y0": 2294,
+     "y1": 2337,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "variety",
+       566,
+       2358,
+       118,
+       39
+      ],
+      [
+       "imposed",
+       701,
+       2358,
+       147,
+       40
+      ],
+      [
+       "from",
+       867,
+       2357,
+       85,
+       32
+      ],
+      [
+       "above",
+       973,
+       2358,
+       102,
+       31
+      ],
+      [
+       "over",
+       1097,
+       2369,
+       78,
+       20
+      ],
+      [
+       "the",
+       1196,
+       2358,
+       52,
+       31
+      ],
+      [
+       "range",
+       1271,
+       2370,
+       94,
+       29
+      ],
+      [
+       "of",
+       1388,
+       2359,
+       40,
+       31
+      ],
+      [
+       "regional",
+       1442,
+       2359,
+       140,
+       41
+      ],
+      [
+       "dialects.",
+       1604,
+       2359,
+       136,
+       31
+      ],
+      [
+       "Some",
+       1775,
+       2361,
+       97,
+       30
+      ]
+     ],
+     "text": "variety imposed from above over the range of regional dialects. Some",
+     "x0": 566,
+     "x1": 1872,
+     "y0": 2357,
+     "y1": 2400,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "government",
+       566,
+       2428,
+       213,
+       31
+      ],
+      [
+       "agency",
+       798,
+       2431,
+       120,
+       29
+      ],
+      [
+       "writes",
+       935,
+       2422,
+       104,
+       28
+      ],
+      [
+       "grammar",
+       1057,
+       2432,
+       156,
+       28
+      ],
+      [
+       "books",
+       1229,
+       2421,
+       103,
+       30
+      ],
+      [
+       "and",
+       1350,
+       2421,
+       61,
+       30
+      ],
+      [
+       "dictionaries",
+       1429,
+       2421,
+       198,
+       30
+      ],
+      [
+       "to",
+       1645,
+       2430,
+       34,
+       21
+      ],
+      [
+       "“fix”",
+       1699,
+       2419,
+       90,
+       33
+      ],
+      [
+       "this",
+       1814,
+       2422,
+       58,
+       30
+      ]
+     ],
+     "text": "government agency writes grammar books and dictionaries to “fix” this",
+     "x0": 566,
+     "x1": 1872,
+     "y0": 2419,
+     "y1": 2460,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "variety",
+       566,
+       2483,
+       118,
+       38
+      ],
+      [
+       "and",
+       702,
+       2481,
+       62,
+       31
+      ],
+      [
+       "everyone",
+       779,
+       2493,
+       160,
+       29
+      ],
+      [
+       "agrees",
+       955,
+       2493,
+       104,
+       29
+      ],
+      [
+       "on",
+       1075,
+       2494,
+       45,
+       19
+      ],
+      [
+       "what",
+       1134,
+       2482,
+       86,
+       31
+      ],
+      [
+       "is",
+       1235,
+       2484,
+       22,
+       29
+      ],
+      [
+       "correct",
+       1274,
+       2491,
+       122,
+       23
+      ],
+      [
+       "usage",
+       1411,
+       2494,
+       93,
+       30
+      ],
+      [
+       "of",
+       1520,
+       2483,
+       40,
+       31
+      ],
+      [
+       "the",
+       1569,
+       2483,
+       53,
+       31
+      ],
+      [
+       "language.",
+       1637,
+       2484,
+       165,
+       40
+      ],
+      [
+       "So",
+       1830,
+       2485,
+       42,
+       30
+      ]
+     ],
+     "text": "variety and everyone agrees on what is correct usage of the language. So",
+     "x0": 566,
+     "x1": 1872,
+     "y0": 2481,
+     "y1": 2524,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "it",
+       566,
+       2545,
+       23,
+       29
+      ],
+      [
+       "has",
+       616,
+       2544,
+       52,
+       30
+      ],
+      [
+       "a",
+       700,
+       2555,
+       16,
+       20
+      ],
+      [
+       "widely",
+       747,
+       2544,
+       117,
+       40
+      ],
+      [
+       "accepted",
+       896,
+       2544,
+       151,
+       41
+      ],
+      [
+       "codified",
+       1079,
+       2545,
+       139,
+       31
+      ],
+      [
+       "grammar",
+       1249,
+       2556,
+       157,
+       30
+      ],
+      [
+       "and",
+       1437,
+       2546,
+       61,
+       30
+      ],
+      [
+       "vocabulary.",
+       1529,
+       2546,
+       201,
+       41
+      ],
+      [
+       "Once",
+       1776,
+       2547,
+       96,
+       30
+      ]
+     ],
+     "text": "it has a widely accepted codified grammar and vocabulary. Once",
+     "x0": 566,
+     "x1": 1872,
+     "y0": 2544,
+     "y1": 2587,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "codification",
+       567,
+       2606,
+       204,
+       32
+      ],
+      [
+       "takes",
+       790,
+       2607,
+       83,
+       31
+      ],
+      [
+       "place,",
+       891,
+       2607,
+       104,
+       41
+      ],
+      [
+       "it",
+       1019,
+       2608,
+       24,
+       30
+      ],
+      [
+       "is",
+       1061,
+       2609,
+       23,
+       29
+      ],
+      [
+       "necessary",
+       1104,
+       2619,
+       160,
+       29
+      ],
+      [
+       "for",
+       1282,
+       2608,
+       50,
+       31
+      ],
+      [
+       "an",
+       1352,
+       2620,
+       39,
+       19
+      ],
+      [
+       "ambitious",
+       1410,
+       2608,
+       169,
+       32
+      ],
+      [
+       "citizen",
+       1600,
+       2610,
+       114,
+       30
+      ],
+      [
+       "to",
+       1734,
+       2618,
+       34,
+       22
+      ],
+      [
+       "learn",
+       1788,
+       2609,
+       85,
+       31
+      ]
+     ],
+     "text": "codification takes place, it is necessary for an ambitious citizen to learn",
+     "x0": 567,
+     "x1": 1873,
+     "y0": 2606,
+     "y1": 2648,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       566,
+       2676,
+       34,
+       22
+      ],
+      [
+       "use",
+       630,
+       2680,
+       54,
+       19
+      ],
+      [
+       "the",
+       718,
+       2668,
+       53,
+       31
+      ],
+      [
+       "correct",
+       805,
+       2677,
+       123,
+       22
+      ],
+      [
+       "language",
+       960,
+       2669,
+       152,
+       41
+      ],
+      [
+       "and",
+       1146,
+       2670,
+       62,
+       30
+      ],
+      [
+       "to",
+       1240,
+       2678,
+       34,
+       23
+      ],
+      [
+       "avoid",
+       1308,
+       2670,
+       95,
+       31
+      ],
+      [
+       "“incorrect”",
+       1438,
+       2668,
+       219,
+       33
+      ],
+      [
+       "language.",
+       1696,
+       2671,
+       164,
+       40
+      ]
+     ],
+     "text": "to use the correct language and to avoid “incorrect” language.",
+     "x0": 566,
+     "x1": 1860,
+     "y0": 2668,
+     "y1": 2711,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Therefore,",
+       566,
+       2730,
+       193,
+       38
+      ],
+      [
+       "the",
+       784,
+       2731,
+       52,
+       30
+      ],
+      [
+       "standard",
+       855,
+       2731,
+       143,
+       30
+      ],
+      [
+       "dialect",
+       1016,
+       2731,
+       112,
+       31
+      ],
+      [
+       "is",
+       1145,
+       2733,
+       23,
+       29
+      ],
+      [
+       "the",
+       1187,
+       2732,
+       53,
+       30
+      ],
+      [
+       "variety",
+       1258,
+       2733,
+       120,
+       39
+      ],
+      [
+       "which",
+       1395,
+       2732,
+       110,
+       31
+      ],
+      [
+       "is",
+       1524,
+       2734,
+       22,
+       29
+      ],
+      [
+       "taught",
+       1567,
+       2733,
+       109,
+       40
+      ],
+      [
+       "and",
+       1695,
+       2733,
+       62,
+       30
+      ],
+      [
+       "learnt",
+       1775,
+       2733,
+       99,
+       31
+      ]
+     ],
+     "text": "Therefore, the standard dialect is the variety which is taught and learnt",
+     "x0": 566,
+     "x1": 1874,
+     "y0": 2730,
+     "y1": 2773,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 658,
+   "x1": 1874,
+   "y0": 2232,
+   "y1": 2773,
+   "kind": "body",
+   "cells": [
+    [
+     658
+    ],
+    [
+     566
+    ],
+    [
+     566
+    ],
+    [
+     566
+    ],
+    [
+     566
+    ],
+    [
+     566
+    ],
+    [
+     567
+    ],
+    [
+     566
+    ],
+    [
+     566
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Second, the standard dialect is not a dialect a child acquires naturally like his regional dialect. It is a superimposed variety; it is a variety imposed from above over the range of regional dialects. Some government agency writes grammar books and dictionaries to “fix” this variety and everyone agrees on what is correct usage of the language. So it has a widely accepted codified grammar and vocabulary. Once codification takes place, it is necessary for an ambitious citizen to learn to use the correct language and to avoid “incorrect” language. Therefore, the standard dialect is the variety which is taught and learnt",
+   "size": 12.91,
+   "text": "Second, the standard dialect is not a dialect a child acquires naturally like his regional dialect. It is a superimposed variety; it is a variety imposed from above over the range of regional dialects. Some government agency writes grammar books and dictionaries to “fix” this variety and everyone agrees on what is correct usage of the language. So it has a widely accepted codified grammar and vocabulary. Once codification takes place, it is necessary for an ambitious citizen to learn to use the correct language and to avoid “incorrect” language. Therefore, the standard dialect is the variety which is taught and learnt",
+   "nlines": 9
+  }
+ ]
+}

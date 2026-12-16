@@ -1,0 +1,3206 @@
+{
+ "page": 34,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1938,
+ "body_size": 12.76,
+ "leading": 58.0,
+ "gap_med": 17.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 10 Language Acquisition",
+   "x0": 1418,
+   "x1": 1913,
+   "y0": 2896,
+   "y1": 2931
+  },
+  {
+   "text": "143",
+   "x0": 1966,
+   "x1": 2029,
+   "y0": 2901,
+   "y1": 2929
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "these",
+       622,
+       274,
+       85,
+       32
+      ],
+      [
+       "principles",
+       725,
+       274,
+       168,
+       41
+      ],
+      [
+       "and",
+       911,
+       274,
+       62,
+       31
+      ],
+      [
+       "the",
+       991,
+       274,
+       53,
+       31
+      ],
+      [
+       "variations",
+       1061,
+       276,
+       166,
+       30
+      ],
+      [
+       "in",
+       1244,
+       276,
+       34,
+       29
+      ],
+      [
+       "those",
+       1294,
+       274,
+       90,
+       32
+      ],
+      [
+       "principles",
+       1402,
+       275,
+       166,
+       40
+      ],
+      [
+       "which",
+       1584,
+       275,
+       111,
+       31
+      ],
+      [
+       "may",
+       1712,
+       286,
+       72,
+       29
+      ],
+      [
+       "exist",
+       1801,
+       277,
+       78,
+       29
+      ],
+      [
+       "in",
+       1895,
+       277,
+       33,
+       29
+      ]
+     ],
+     "text": "these principles and the variations in those principles which may exist in",
+     "x0": 622,
+     "x1": 1928,
+     "y0": 274,
+     "y1": 315,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       621,
+       333,
+       52,
+       31
+      ],
+      [
+       "particular",
+       692,
+       333,
+       165,
+       41
+      ],
+      [
+       "language",
+       874,
+       332,
+       152,
+       41
+      ],
+      [
+       "they",
+       1045,
+       332,
+       75,
+       41
+      ],
+      [
+       "are",
+       1139,
+       344,
+       49,
+       19
+      ],
+      [
+       "learning.",
+       1206,
+       332,
+       151,
+       41
+      ]
+     ],
+     "text": "the particular language they are learning.",
+     "x0": 621,
+     "x1": 1357,
+     "y0": 332,
+     "y1": 374,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 622,
+   "x1": 1928,
+   "y0": 274,
+   "y1": 374,
+   "kind": "body",
+   "cells": [
+    [
+     622
+    ],
+    [
+     621
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "these principles and the variations in those principles which may exist in the particular language they are learning.",
+   "size": 12.76,
+   "text": "these principles and the variations in those principles which may exist in the particular language they are learning.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "This",
+       712,
+       391,
+       77,
+       31
+      ],
+      [
+       "position",
+       807,
+       392,
+       139,
+       40
+      ],
+      [
+       "in",
+       964,
+       392,
+       32,
+       29
+      ],
+      [
+       "a",
+       1014,
+       402,
+       15,
+       19
+      ],
+      [
+       "way",
+       1046,
+       402,
+       71,
+       29
+      ],
+      [
+       "serves",
+       1133,
+       402,
+       101,
+       19
+      ],
+      [
+       "as",
+       1252,
+       402,
+       28,
+       19
+      ],
+      [
+       "an",
+       1298,
+       402,
+       38,
+       19
+      ],
+      [
+       "answer",
+       1353,
+       401,
+       121,
+       20
+      ],
+      [
+       "to",
+       1491,
+       398,
+       33,
+       22
+      ],
+      [
+       "the",
+       1543,
+       390,
+       53,
+       31
+      ],
+      [
+       "logical",
+       1612,
+       390,
+       132,
+       41
+      ],
+      [
+       "problem",
+       1760,
+       390,
+       168,
+       40
+      ]
+     ],
+     "text": "This position in a way serves as an answer to the logical problem",
+     "x0": 712,
+     "x1": 1928,
+     "y0": 390,
+     "y1": 432,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       621,
+       448,
+       40,
+       31
+      ],
+      [
+       "language",
+       672,
+       448,
+       152,
+       40
+      ],
+      [
+       "acquisition",
+       843,
+       449,
+       188,
+       39
+      ],
+      [
+       "that",
+       1050,
+       448,
+       65,
+       31
+      ],
+      [
+       "the",
+       1132,
+       448,
+       54,
+       30
+      ],
+      [
+       "behaviorist",
+       1203,
+       448,
+       191,
+       30
+      ],
+      [
+       "view",
+       1411,
+       449,
+       85,
+       29
+      ],
+      [
+       "fails",
+       1513,
+       447,
+       64,
+       31
+      ],
+      [
+       "to",
+       1595,
+       456,
+       33,
+       22
+      ],
+      [
+       "recognize.",
+       1648,
+       448,
+       178,
+       40
+      ],
+      [
+       "The",
+       1857,
+       447,
+       71,
+       31
+      ]
+     ],
+     "text": "of language acquisition that the behaviorist view fails to recognize. The",
+     "x0": 621,
+     "x1": 1928,
+     "y0": 447,
+     "y1": 488,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "logic",
+       620,
+       506,
+       84,
+       40
+      ],
+      [
+       "problem",
+       723,
+       506,
+       148,
+       40
+      ],
+      [
+       "means",
+       889,
+       517,
+       107,
+       19
+      ],
+      [
+       "the",
+       1018,
+       506,
+       53,
+       30
+      ],
+      [
+       "fact",
+       1093,
+       505,
+       60,
+       31
+      ],
+      [
+       "that",
+       1174,
+       506,
+       66,
+       30
+      ],
+      [
+       "children",
+       1261,
+       505,
+       142,
+       31
+      ],
+      [
+       "come",
+       1425,
+       517,
+       94,
+       19
+      ],
+      [
+       "to",
+       1541,
+       514,
+       33,
+       22
+      ],
+      [
+       "know",
+       1596,
+       505,
+       100,
+       31
+      ],
+      [
+       "more",
+       1718,
+       517,
+       90,
+       19
+      ],
+      [
+       "about",
+       1831,
+       505,
+       97,
+       31
+      ]
+     ],
+     "text": "logic problem means the fact that children come to know more about",
+     "x0": 620,
+     "x1": 1928,
+     "y0": 505,
+     "y1": 546,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       621,
+       563,
+       53,
+       31
+      ],
+      [
+       "structure",
+       691,
+       571,
+       153,
+       23
+      ],
+      [
+       "of",
+       861,
+       563,
+       41,
+       30
+      ],
+      [
+       "their",
+       910,
+       563,
+       81,
+       30
+      ],
+      [
+       "language",
+       1005,
+       563,
+       153,
+       41
+      ],
+      [
+       "than",
+       1174,
+       563,
+       75,
+       31
+      ],
+      [
+       "they",
+       1265,
+       563,
+       76,
+       40
+      ],
+      [
+       "could",
+       1357,
+       563,
+       96,
+       30
+      ],
+      [
+       "reasonably",
+       1469,
+       563,
+       183,
+       40
+      ],
+      [
+       "be",
+       1666,
+       563,
+       40,
+       30
+      ],
+      [
+       "expected",
+       1723,
+       563,
+       156,
+       40
+      ],
+      [
+       "to",
+       1894,
+       571,
+       34,
+       22
+      ]
+     ],
+     "text": "the structure of their language than they could reasonably be expected to",
+     "x0": 621,
+     "x1": 1928,
+     "y0": 563,
+     "y1": 604,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learn",
+       621,
+       620,
+       83,
+       31
+      ],
+      [
+       "from",
+       736,
+       620,
+       86,
+       31
+      ],
+      [
+       "the",
+       857,
+       620,
+       53,
+       31
+      ],
+      [
+       "language",
+       946,
+       620,
+       152,
+       41
+      ],
+      [
+       "samples",
+       1133,
+       620,
+       131,
+       41
+      ],
+      [
+       "available.",
+       1300,
+       620,
+       157,
+       31
+      ],
+      [
+       "So",
+       1506,
+       622,
+       42,
+       29
+      ],
+      [
+       "when",
+       1584,
+       620,
+       98,
+       31
+      ],
+      [
+       "exposed",
+       1718,
+       620,
+       141,
+       41
+      ],
+      [
+       "to",
+       1894,
+       629,
+       34,
+       22
+      ]
+     ],
+     "text": "learn from the language samples available. So when exposed to",
+     "x0": 621,
+     "x1": 1928,
+     "y0": 620,
+     "y1": 661,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "confusing",
+       622,
+       679,
+       169,
+       39
+      ],
+      [
+       "information",
+       808,
+       678,
+       208,
+       31
+      ],
+      [
+       "or",
+       1034,
+       690,
+       37,
+       19
+      ],
+      [
+       "when",
+       1088,
+       678,
+       98,
+       31
+      ],
+      [
+       "guidance",
+       1206,
+       678,
+       156,
+       40
+      ],
+      [
+       "or",
+       1383,
+       689,
+       36,
+       19
+      ],
+      [
+       "correction",
+       1439,
+       679,
+       179,
+       30
+      ],
+      [
+       "is",
+       1638,
+       680,
+       23,
+       28
+      ],
+      [
+       "not",
+       1681,
+       686,
+       58,
+       22
+      ],
+      [
+       "available,",
+       1759,
+       678,
+       163,
+       37
+      ]
+     ],
+     "text": "confusing information or when guidance or correction is not available,",
+     "x0": 622,
+     "x1": 1922,
+     "y0": 678,
+     "y1": 718,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "children,",
+       622,
+       736,
+       159,
+       37
+      ],
+      [
+       "born",
+       806,
+       736,
+       82,
+       30
+      ],
+      [
+       "with",
+       912,
+       736,
+       80,
+       30
+      ],
+      [
+       "UG,",
+       1016,
+       737,
+       83,
+       37
+      ],
+      [
+       "can",
+       1129,
+       747,
+       57,
+       19
+      ],
+      [
+       "discover",
+       1211,
+       736,
+       144,
+       30
+      ],
+      [
+       "for",
+       1378,
+       735,
+       50,
+       31
+      ],
+      [
+       "themselves",
+       1450,
+       735,
+       187,
+       31
+      ],
+      [
+       "the",
+       1662,
+       735,
+       53,
+       31
+      ],
+      [
+       "underlying",
+       1740,
+       736,
+       189,
+       40
+      ]
+     ],
+     "text": "children, born with UG, can discover for themselves the underlying",
+     "x0": 622,
+     "x1": 1929,
+     "y0": 735,
+     "y1": 776,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "rules",
+       621,
+       794,
+       80,
+       30
+      ],
+      [
+       "of",
+       720,
+       793,
+       40,
+       31
+      ],
+      [
+       "the",
+       776,
+       793,
+       53,
+       31
+      ],
+      [
+       "language",
+       852,
+       793,
+       152,
+       41
+      ],
+      [
+       "system.",
+       1028,
+       801,
+       124,
+       33
+      ],
+      [
+       "A",
+       1187,
+       794,
+       29,
+       30
+      ],
+      [
+       "typical",
+       1240,
+       793,
+       112,
+       41
+      ],
+      [
+       "example",
+       1376,
+       793,
+       144,
+       41
+      ],
+      [
+       "is",
+       1543,
+       795,
+       23,
+       29
+      ],
+      [
+       "provided",
+       1588,
+       793,
+       158,
+       41
+      ],
+      [
+       "by",
+       1768,
+       793,
+       42,
+       41
+      ],
+      [
+       "Lydia",
+       1834,
+       794,
+       94,
+       40
+      ]
+     ],
+     "text": "rules of the language system. A typical example is provided by Lydia",
+     "x0": 621,
+     "x1": 1928,
+     "y0": 793,
+     "y1": 834,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "White",
+       621,
+       852,
+       111,
+       31
+      ],
+      [
+       "(1989)",
+       754,
+       849,
+       130,
+       41
+      ],
+      [
+       ",",
+       901,
+       878,
+       8,
+       12
+      ],
+      [
+       "Lightbown",
+       931,
+       852,
+       194,
+       40
+      ],
+      [
+       "and",
+       1142,
+       852,
+       62,
+       31
+      ],
+      [
+       "Spada:(1993)",
+       1221,
+       849,
+       249,
+       43
+      ],
+      [
+       "to",
+       1495,
+       860,
+       33,
+       23
+      ],
+      [
+       "illustrate",
+       1544,
+       851,
+       147,
+       32
+      ],
+      [
+       "the",
+       1708,
+       852,
+       53,
+       31
+      ],
+      [
+       "complex",
+       1779,
+       852,
+       149,
+       40
+      ]
+     ],
+     "text": "White (1989) , Lightbown and Spada:(1993) to illustrate the complex",
+     "x0": 621,
+     "x1": 1928,
+     "y0": 849,
+     "y1": 892,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "relationships",
+       622,
+       910,
+       215,
+       41
+      ],
+      [
+       "between",
+       867,
+       910,
+       150,
+       31
+      ],
+      [
+       "the",
+       1051,
+       910,
+       53,
+       31
+      ],
+      [
+       "reflexive",
+       1139,
+       910,
+       149,
+       31
+      ],
+      [
+       "pronoun",
+       1322,
+       920,
+       152,
+       31
+      ],
+      [
+       "and",
+       1508,
+       910,
+       61,
+       31
+      ],
+      [
+       "its",
+       1603,
+       911,
+       36,
+       30
+      ],
+      [
+       "antecedent",
+       1674,
+       910,
+       188,
+       31
+      ],
+      [
+       "in",
+       1896,
+       912,
+       32,
+       28
+      ]
+     ],
+     "text": "relationships between the reflexive pronoun and its antecedent in",
+     "x0": 622,
+     "x1": 1928,
+     "y0": 910,
+     "y1": 951,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English.",
+       622,
+       969,
+       137,
+       39
+      ],
+      [
+       "The",
+       808,
+       968,
+       72,
+       31
+      ],
+      [
+       "following",
+       919,
+       968,
+       169,
+       40
+      ],
+      [
+       "sentences",
+       1125,
+       976,
+       162,
+       22
+      ],
+      [
+       "contain",
+       1327,
+       969,
+       129,
+       29
+      ],
+      [
+       "the",
+       1496,
+       967,
+       52,
+       31
+      ],
+      [
+       "reflexive",
+       1588,
+       967,
+       149,
+       31
+      ],
+      [
+       "pronoun",
+       1776,
+       978,
+       152,
+       30
+      ]
+     ],
+     "text": "English. The following sentences contain the reflexive pronoun",
+     "x0": 622,
+     "x1": 1928,
+     "y0": 967,
+     "y1": 1008,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“",
+       624,
+       1024,
+       15,
+       11
+      ],
+      [
+       "himself’.",
+       651,
+       1023,
+       146,
+       43
+      ],
+      [
+       "Both",
+       824,
+       1026,
+       88,
+       30
+      ],
+      [
+       "the",
+       928,
+       1026,
+       53,
+       30
+      ],
+      [
+       "pronoun",
+       997,
+       1036,
+       153,
+       30
+      ],
+      [
+       "and",
+       1165,
+       1025,
+       62,
+       31
+      ],
+      [
+       "the",
+       1242,
+       1025,
+       54,
+       31
+      ],
+      [
+       "noun",
+       1312,
+       1036,
+       91,
+       20
+      ],
+      [
+       "it",
+       1418,
+       1027,
+       23,
+       29
+      ],
+      [
+       "refers",
+       1457,
+       1025,
+       93,
+       31
+      ],
+      [
+       "to",
+       1566,
+       1033,
+       33,
+       23
+      ],
+      [
+       "(",
+       1620,
+       1023,
+       12,
+       41
+      ],
+      [
+       "the",
+       1644,
+       1025,
+       52,
+       31
+      ],
+      [
+       "antecedent",
+       1713,
+       1023,
+       208,
+       41
+      ],
+      [
+       ")",
+       1907,
+       1019,
+       18,
+       51
+      ]
+     ],
+     "text": "“ himself’. Both the pronoun and the noun it refers to ( the antecedent )",
+     "x0": 624,
+     "x1": 1925,
+     "y0": 1019,
+     "y1": 1070,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       622,
+       1095,
+       50,
+       19
+      ],
+      [
+       "italicized.",
+       690,
+       1084,
+       163,
+       30
+      ],
+      [
+       "An",
+       884,
+       1085,
+       53,
+       29
+      ],
+      [
+       "asterisk",
+       956,
+       1084,
+       124,
+       30
+      ],
+      [
+       "(*)",
+       1103,
+       1080,
+       71,
+       41
+      ],
+      [
+       "at",
+       1202,
+       1091,
+       29,
+       23
+      ],
+      [
+       "the",
+       1252,
+       1083,
+       52,
+       31
+      ],
+      [
+       "beginning",
+       1325,
+       1083,
+       176,
+       41
+      ],
+      [
+       "of",
+       1521,
+       1083,
+       40,
+       30
+      ],
+      [
+       "a",
+       1574,
+       1095,
+       16,
+       19
+      ],
+      [
+       "sentence",
+       1610,
+       1091,
+       149,
+       23
+      ],
+      [
+       "indicates",
+       1780,
+       1084,
+       149,
+       30
+      ]
+     ],
+     "text": "are italicized. An asterisk (*) at the beginning of a sentence indicates",
+     "x0": 622,
+     "x1": 1929,
+     "y0": 1080,
+     "y1": 1124,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       622,
+       1141,
+       65,
+       31
+      ],
+      [
+       "the",
+       705,
+       1141,
+       54,
+       31
+      ],
+      [
+       "sentence",
+       777,
+       1150,
+       149,
+       22
+      ],
+      [
+       "is",
+       944,
+       1142,
+       23,
+       30
+      ],
+      [
+       "ungrammatical.",
+       986,
+       1141,
+       269,
+       41
+      ]
+     ],
+     "text": "that the sentence is ungrammatical.",
+     "x0": 622,
+     "x1": 1255,
+     "y0": 1141,
+     "y1": 1182,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 712,
+   "x1": 1929,
+   "y0": 390,
+   "y1": 1182,
+   "kind": "body",
+   "cells": [
+    [
+     712
+    ],
+    [
+     621
+    ],
+    [
+     620
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     622
+    ],
+    [
+     622
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     622
+    ],
+    [
+     622
+    ],
+    [
+     624
+    ],
+    [
+     622
+    ],
+    [
+     622
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "This position in a way serves as an answer to the logical problem of language acquisition that the behaviorist view fails to recognize. The logic problem means the fact that children come to know more about the structure of their language than they could reasonably be expected to learn from the language samples available. So when exposed to confusing information or when guidance or correction is not available, children, born with UG, can discover for themselves the underlying rules of the language system. A typical example is provided by Lydia White (1989) , Lightbown and Spada:(1993) to illustrate the complex relationships between the reflexive pronoun and its antecedent in English. The following sentences contain the reflexive pronoun “ himself’. Both the pronoun and the noun it refers to ( the antecedent ) are italicized. An asterisk (*) at the beginning of a sentence indicates that the sentence is ungrammatical.",
+   "size": 12.77,
+   "text": "This position in a way serves as an answer to the logical problem of language acquisition that the behaviorist view fails to recognize. The logic problem means the fact that children come to know more about the structure of their language than they could reasonably be expected to learn from the language samples available. So when exposed to confusing information or when guidance or correction is not available, children, born with UG, can discover for themselves the underlying rules of the language system. A typical example is provided by Lydia White (1989) , Lightbown and Spada:(1993) to illustrate the complex relationships between the reflexive pronoun and its antecedent in English. The following sentences contain the reflexive pronoun “ himself’. Both the pronoun and the noun it refers to ( the antecedent ) are italicized. An asterisk (*) at the beginning of a sentence indicates that the sentence is ungrammatical.",
+   "nlines": 14
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(10-4)",
+       718,
+       1221,
+       146,
+       41
+      ],
+      [
+       "a.",
+       899,
+       1235,
+       26,
+       19
+      ],
+      [
+       "John",
+       955,
+       1224,
+       79,
+       40
+      ],
+      [
+       "saw",
+       1052,
+       1235,
+       60,
+       19
+      ],
+      [
+       "himself.",
+       1129,
+       1223,
+       119,
+       41
+      ]
+     ],
+     "text": "(10-4) a. John saw himself.",
+     "x0": 718,
+     "x1": 1248,
+     "y0": 1221,
+     "y1": 1264,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 718,
+   "x1": 1248,
+   "y0": 1221,
+   "y1": 1264,
+   "kind": "example",
+   "cells": [
+    [
+     718,
+     864
+    ]
+   ],
+   "style": "example",
+   "num": "10-4",
+   "title": "a. John saw himself.",
+   "size": 13.83,
+   "text": "(10-4) a. John saw himself.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "b.",
+       899,
+       1281,
+       26,
+       31
+      ],
+      [
+       "*",
+       948,
+       1278,
+       10,
+       10
+      ],
+      [
+       "Himself",
+       973,
+       1281,
+       131,
+       40
+      ],
+      [
+       "saw",
+       1112,
+       1292,
+       64,
+       19
+      ],
+      [
+       "John.",
+       1184,
+       1281,
+       90,
+       40
+      ]
+     ],
+     "text": "b. * Himself saw John.",
+     "x0": 899,
+     "x1": 1274,
+     "y0": 1278,
+     "y1": 1321,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 899,
+   "x1": 1274,
+   "y0": 1278,
+   "y1": 1321,
+   "kind": "body",
+   "cells": [
+    [
+     899
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "b. * Himself saw John.",
+   "size": 11.62,
+   "text": "b. * Himself saw John.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       624,
+       1367,
+       34,
+       28
+      ],
+      [
+       "(a)",
+       681,
+       1363,
+       58,
+       40
+      ],
+      [
+       "and",
+       766,
+       1365,
+       61,
+       30
+      ],
+      [
+       "(b),",
+       851,
+       1363,
+       66,
+       40
+      ],
+      [
+       "it",
+       969,
+       1366,
+       23,
+       29
+      ],
+      [
+       "seems",
+       1013,
+       1376,
+       99,
+       20
+      ],
+      [
+       "that",
+       1134,
+       1365,
+       65,
+       30
+      ],
+      [
+       "the",
+       1221,
+       1365,
+       52,
+       30
+      ],
+      [
+       "reflexive",
+       1296,
+       1364,
+       148,
+       31
+      ],
+      [
+       "pronoun",
+       1465,
+       1376,
+       152,
+       29
+      ],
+      [
+       "must",
+       1639,
+       1373,
+       83,
+       23
+      ],
+      [
+       "follow",
+       1744,
+       1365,
+       110,
+       31
+      ],
+      [
+       "the",
+       1876,
+       1365,
+       53,
+       31
+      ]
+     ],
+     "text": "In (a) and (b), it seems that the reflexive pronoun must follow the",
+     "x0": 624,
+     "x1": 1929,
+     "y0": 1363,
+     "y1": 1405,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "noun",
+       623,
+       1434,
+       91,
+       19
+      ],
+      [
+       "it",
+       731,
+       1424,
+       23,
+       29
+      ],
+      [
+       "refers",
+       772,
+       1422,
+       94,
+       31
+      ],
+      [
+       "to.",
+       885,
+       1430,
+       43,
+       22
+      ],
+      [
+       "But",
+       958,
+       1424,
+       65,
+       28
+      ],
+      [
+       "(c)",
+       1044,
+       1420,
+       60,
+       40
+      ],
+      [
+       "disproves",
+       1131,
+       1422,
+       160,
+       40
+      ],
+      [
+       "this:",
+       1310,
+       1422,
+       75,
+       35
+      ]
+     ],
+     "text": "noun it refers to. But (c) disproves this:",
+     "x0": 623,
+     "x1": 1385,
+     "y0": 1420,
+     "y1": 1462,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 624,
+   "x1": 1929,
+   "y0": 1363,
+   "y1": 1462,
+   "kind": "body",
+   "cells": [
+    [
+     624
+    ],
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "In (a) and (b), it seems that the reflexive pronoun must follow the noun it refers to. But (c) disproves this:",
+   "size": 13.77,
+   "text": "In (a) and (b), it seems that the reflexive pronoun must follow the noun it refers to. But (c) disproves this:",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "c.",
+       899,
+       1515,
+       21,
+       19
+      ],
+      [
+       "Looking",
+       958,
+       1504,
+       149,
+       40
+      ],
+      [
+       "after",
+       1124,
+       1503,
+       76,
+       31
+      ],
+      [
+       "himself",
+       1219,
+       1503,
+       117,
+       41
+      ],
+      [
+       "bores",
+       1344,
+       1504,
+       93,
+       30
+      ],
+      [
+       "John.",
+       1446,
+       1504,
+       90,
+       40
+      ]
+     ],
+     "text": "c. Looking after himself bores John.",
+     "x0": 899,
+     "x1": 1536,
+     "y0": 1503,
+     "y1": 1544,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 899,
+   "x1": 1536,
+   "y0": 1503,
+   "y1": 1544,
+   "kind": "body",
+   "cells": [
+    [
+     899
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "c. Looking after himself bores John.",
+   "size": 12.5,
+   "text": "c. Looking after himself bores John.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Now",
+       624,
+       1587,
+       89,
+       29
+      ],
+      [
+       "consider",
+       733,
+       1585,
+       146,
+       31
+      ],
+      [
+       "these",
+       897,
+       1585,
+       85,
+       30
+      ],
+      [
+       "two",
+       1002,
+       1593,
+       66,
+       23
+      ],
+      [
+       "sentences:",
+       1087,
+       1593,
+       179,
+       27
+      ]
+     ],
+     "text": "Now consider these two sentences:",
+     "x0": 624,
+     "x1": 1266,
+     "y0": 1585,
+     "y1": 1620,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 624,
+   "x1": 1266,
+   "y0": 1585,
+   "y1": 1620,
+   "kind": "body",
+   "cells": [
+    [
+     624
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Now consider these two sentences:",
+   "size": 13.03,
+   "text": "Now consider these two sentences:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "d.",
+       900,
+       1667,
+       27,
+       30
+      ],
+      [
+       "John",
+       959,
+       1667,
+       87,
+       40
+      ],
+      [
+       "said",
+       1065,
+       1667,
+       63,
+       30
+      ],
+      [
+       "that",
+       1146,
+       1667,
+       66,
+       30
+      ],
+      [
+       "Fred",
+       1230,
+       1667,
+       72,
+       30
+      ],
+      [
+       "liked",
+       1318,
+       1667,
+       85,
+       30
+      ],
+      [
+       "himself.",
+       1422,
+       1667,
+       118,
+       40
+      ]
+     ],
+     "text": "d. John said that Fred liked himself.",
+     "x0": 900,
+     "x1": 1540,
+     "y0": 1667,
+     "y1": 1707,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 900,
+   "x1": 1540,
+   "y0": 1667,
+   "y1": 1707,
+   "kind": "body",
+   "cells": [
+    [
+     900
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "d. John said that Fred liked himself.",
+   "size": 12.68,
+   "text": "d. John said that Fred liked himself.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "e.",
+       900,
+       1736,
+       23,
+       20
+      ],
+      [
+       "“John",
+       957,
+       1722,
+       104,
+       43
+      ],
+      [
+       "said",
+       1079,
+       1725,
+       64,
+       31
+      ],
+      [
+       "that",
+       1161,
+       1725,
+       65,
+       31
+      ],
+      [
+       "Fred",
+       1245,
+       1725,
+       71,
+       31
+      ],
+      [
+       "like",
+       1332,
+       1725,
+       62,
+       31
+      ],
+      [
+       "himself.",
+       1414,
+       1725,
+       118,
+       40
+      ]
+     ],
+     "text": "e. “John said that Fred like himself.",
+     "x0": 900,
+     "x1": 1532,
+     "y0": 1722,
+     "y1": 1765,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 900,
+   "x1": 1532,
+   "y0": 1722,
+   "y1": 1765,
+   "kind": "body",
+   "cells": [
+    [
+     900
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "e. “John said that Fred like himself.",
+   "size": 12.62,
+   "text": "e. “John said that Fred like himself.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Can",
+       624,
+       1811,
+       71,
+       29
+      ],
+      [
+       "the",
+       716,
+       1809,
+       53,
+       31
+      ],
+      [
+       "closest",
+       797,
+       1809,
+       111,
+       31
+      ],
+      [
+       "noun",
+       936,
+       1821,
+       90,
+       19
+      ],
+      [
+       "phrase",
+       1052,
+       1809,
+       110,
+       40
+      ],
+      [
+       "usually",
+       1190,
+       1809,
+       118,
+       40
+      ],
+      [
+       "be",
+       1335,
+       1809,
+       40,
+       31
+      ],
+      [
+       "the",
+       1403,
+       1809,
+       53,
+       31
+      ],
+      [
+       "antecedent?",
+       1485,
+       1809,
+       204,
+       31
+      ],
+      [
+       "Again",
+       1722,
+       1811,
+       103,
+       39
+      ],
+      [
+       "(h)",
+       1856,
+       1810,
+       63,
+       38
+      ]
+     ],
+     "text": "Can the closest noun phrase usually be the antecedent? Again (h)",
+     "x0": 624,
+     "x1": 1919,
+     "y0": 1809,
+     "y1": 1850,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "disproves",
+       623,
+       1867,
+       160,
+       40
+      ],
+      [
+       "it;",
+       801,
+       1868,
+       40,
+       34
+      ]
+     ],
+     "text": "disproves it;",
+     "x0": 623,
+     "x1": 841,
+     "y0": 1867,
+     "y1": 1907,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 624,
+   "x1": 1919,
+   "y0": 1809,
+   "y1": 1907,
+   "kind": "body",
+   "cells": [
+    [
+     624
+    ],
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Can the closest noun phrase usually be the antecedent? Again (h) disproves it;",
+   "size": 12.59,
+   "text": "Can the closest noun phrase usually be the antecedent? Again (h) disproves it;",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "h.",
+       900,
+       1949,
+       28,
+       31
+      ],
+      [
+       "John",
+       958,
+       1949,
+       79,
+       41
+      ],
+      [
+       "promised",
+       1056,
+       1949,
+       161,
+       41
+      ],
+      [
+       "Bill",
+       1234,
+       1949,
+       59,
+       31
+      ],
+      [
+       "to",
+       1313,
+       1958,
+       32,
+       22
+      ],
+      [
+       "wash",
+       1365,
+       1949,
+       85,
+       31
+      ],
+      [
+       "himself.",
+       1470,
+       1949,
+       118,
+       41
+      ]
+     ],
+     "text": "h. John promised Bill to wash himself.",
+     "x0": 900,
+     "x1": 1588,
+     "y0": 1949,
+     "y1": 1990,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 900,
+   "x1": 1588,
+   "y0": 1949,
+   "y1": 1990,
+   "kind": "body",
+   "cells": [
+    [
+     900
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "h. John promised Bill to wash himself.",
+   "size": 12.65,
+   "text": "h. John promised Bill to wash himself.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       623,
+       2031,
+       71,
+       31
+      ],
+      [
+       "situation",
+       730,
+       2033,
+       148,
+       29
+      ],
+      [
+       "becomes",
+       917,
+       2031,
+       151,
+       31
+      ],
+      [
+       "more",
+       1108,
+       2043,
+       90,
+       20
+      ],
+      [
+       "complicated",
+       1239,
+       2032,
+       212,
+       41
+      ],
+      [
+       "in",
+       1490,
+       2033,
+       32,
+       30
+      ],
+      [
+       "the",
+       1563,
+       2032,
+       53,
+       31
+      ],
+      [
+       "following",
+       1656,
+       2032,
+       168,
+       41
+      ],
+      [
+       "two",
+       1864,
+       2041,
+       65,
+       23
+      ]
+     ],
+     "text": "The situation becomes more complicated in the following two",
+     "x0": 623,
+     "x1": 1929,
+     "y0": 2031,
+     "y1": 2073,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 623,
+   "x1": 1929,
+   "y0": 2031,
+   "y1": 2073,
+   "kind": "body",
+   "cells": [
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The situation becomes more complicated in the following two",
+   "size": 12.76,
+   "text": "The situation becomes more complicated in the following two",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "sentences:",
+       623,
+       2099,
+       179,
+       26
+      ]
+     ],
+     "text": "sentences:",
+     "x0": 623,
+     "x1": 802,
+     "y0": 2099,
+     "y1": 2125,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 623,
+   "x1": 802,
+   "y0": 2099,
+   "y1": 2125,
+   "kind": "body",
+   "cells": [
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "sentences:",
+   "size": 12.76,
+   "text": "sentences:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "i.",
+       901,
+       2174,
+       18,
+       29
+      ],
+      [
+       "John",
+       954,
+       2172,
+       79,
+       41
+      ],
+      [
+       "believes",
+       1059,
+       2172,
+       137,
+       31
+      ],
+      [
+       "himself",
+       1223,
+       2172,
+       118,
+       41
+      ],
+      [
+       "to",
+       1358,
+       2181,
+       33,
+       22
+      ],
+      [
+       "be",
+       1418,
+       2172,
+       40,
+       31
+      ],
+      [
+       "intelligent.",
+       1485,
+       2173,
+       185,
+       40
+      ],
+      [
+       "(",
+       1714,
+       2171,
+       12,
+       40
+      ],
+      [
+       "Non-finite",
+       1743,
+       2171,
+       187,
+       40
+      ]
+     ],
+     "text": "i. John believes himself to be intelligent. ( Non-finite",
+     "x0": 901,
+     "x1": 1930,
+     "y0": 2171,
+     "y1": 2213,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 901,
+   "x1": 1930,
+   "y0": 2171,
+   "y1": 2213,
+   "kind": "body",
+   "cells": [
+    [
+     901
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "i. John believes himself to be intelligent. ( Non-finite",
+   "size": 12.76,
+   "text": "i. John believes himself to be intelligent. ( Non-finite",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "clause",
+       964,
+       2228,
+       119,
+       41
+      ],
+      [
+       ")",
+       1070,
+       2224,
+       17,
+       49
+      ]
+     ],
+     "text": "clause )",
+     "x0": 964,
+     "x1": 1087,
+     "y0": 2224,
+     "y1": 2273,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 964,
+   "x1": 1087,
+   "y0": 2224,
+   "y1": 2273,
+   "kind": "body",
+   "cells": [
+    [
+     964
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "clause )",
+   "size": 12.76,
+   "text": "clause )",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "j.",
+       892,
+       2290,
+       26,
+       39
+      ],
+      [
+       "“John",
+       954,
+       2285,
+       94,
+       44
+      ],
+      [
+       "believes",
+       1083,
+       2288,
+       137,
+       31
+      ],
+      [
+       "that",
+       1256,
+       2288,
+       65,
+       31
+      ],
+      [
+       "himself",
+       1358,
+       2288,
+       117,
+       41
+      ],
+      [
+       "is",
+       1502,
+       2290,
+       22,
+       29
+      ],
+      [
+       "intelligent.",
+       1560,
+       2288,
+       186,
+       41
+      ],
+      [
+       "(",
+       1798,
+       2287,
+       9,
+       39
+      ],
+      [
+       "Finite",
+       1824,
+       2287,
+       106,
+       39
+      ]
+     ],
+     "text": "j. “John believes that himself is intelligent. ( Finite",
+     "x0": 892,
+     "x1": 1930,
+     "y0": 2285,
+     "y1": 2329,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 892,
+   "x1": 1930,
+   "y0": 2285,
+   "y1": 2329,
+   "kind": "body",
+   "cells": [
+    [
+     892
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "j. “John believes that himself is intelligent. ( Finite",
+   "size": 12.76,
+   "text": "j. “John believes that himself is intelligent. ( Finite",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "clause",
+       947,
+       2344,
+       121,
+       41
+      ],
+      [
+       ")",
+       1053,
+       2340,
+       17,
+       49
+      ]
+     ],
+     "text": "clause )",
+     "x0": 947,
+     "x1": 1070,
+     "y0": 2340,
+     "y1": 2389,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 947,
+   "x1": 1070,
+   "y0": 2340,
+   "y1": 2389,
+   "kind": "body",
+   "cells": [
+    [
+     947
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "clause )",
+   "size": 12.76,
+   "text": "clause )",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       716,
+       2428,
+       70,
+       31
+      ],
+      [
+       "innatists",
+       807,
+       2430,
+       138,
+       29
+      ],
+      [
+       "argue",
+       969,
+       2440,
+       95,
+       28
+      ],
+      [
+       "that",
+       1088,
+       2429,
+       65,
+       30
+      ],
+      [
+       "children",
+       1177,
+       2429,
+       143,
+       30
+      ],
+      [
+       "could",
+       1344,
+       2429,
+       96,
+       30
+      ],
+      [
+       "not",
+       1464,
+       2437,
+       58,
+       22
+      ],
+      [
+       "discover",
+       1546,
+       2429,
+       145,
+       31
+      ],
+      [
+       "the",
+       1716,
+       2429,
+       52,
+       31
+      ],
+      [
+       "rules",
+       1794,
+       2430,
+       79,
+       30
+      ],
+      [
+       "of",
+       1899,
+       2430,
+       39,
+       30
+      ]
+     ],
+     "text": "The innatists argue that children could not discover the rules of",
+     "x0": 716,
+     "x1": 1938,
+     "y0": 2428,
+     "y1": 2468,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reflexive",
+       624,
+       2486,
+       149,
+       30
+      ],
+      [
+       "pronouns",
+       792,
+       2496,
+       165,
+       30
+      ],
+      [
+       "by",
+       980,
+       2486,
+       43,
+       40
+      ],
+      [
+       "trial",
+       1046,
+       2486,
+       65,
+       30
+      ],
+      [
+       "and",
+       1134,
+       2486,
+       61,
+       31
+      ],
+      [
+       "error.",
+       1219,
+       2497,
+       95,
+       20
+      ],
+      [
+       "Instead",
+       1351,
+       2487,
+       121,
+       30
+      ],
+      [
+       "children’s",
+       1496,
+       2486,
+       167,
+       31
+      ],
+      [
+       "acquisition",
+       1687,
+       2488,
+       187,
+       39
+      ],
+      [
+       "of",
+       1898,
+       2488,
+       40,
+       30
+      ]
+     ],
+     "text": "reflexive pronouns by trial and error. Instead children’s acquisition of",
+     "x0": 624,
+     "x1": 1938,
+     "y0": 2486,
+     "y1": 2527,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "these",
+       624,
+       2543,
+       86,
+       30
+      ],
+      [
+       "grammatical",
+       738,
+       2543,
+       212,
+       40
+      ],
+      [
+       "rules",
+       981,
+       2543,
+       80,
+       31
+      ],
+      [
+       "is",
+       1092,
+       2545,
+       24,
+       29
+      ],
+      [
+       "guided",
+       1147,
+       2544,
+       119,
+       40
+      ],
+      [
+       "by",
+       1296,
+       2544,
+       42,
+       40
+      ],
+      [
+       "principles",
+       1369,
+       2544,
+       167,
+       40
+      ],
+      [
+       "of",
+       1568,
+       2544,
+       40,
+       30
+      ],
+      [
+       "an",
+       1633,
+       2556,
+       39,
+       19
+      ],
+      [
+       "innate",
+       1704,
+       2546,
+       105,
+       29
+      ],
+      [
+       "UG.",
+       1842,
+       2546,
+       77,
+       30
+      ]
+     ],
+     "text": "these grammatical rules is guided by principles of an innate UG.",
+     "x0": 624,
+     "x1": 1919,
+     "y0": 2543,
+     "y1": 2584,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Different",
+       624,
+       2600,
+       159,
+       30
+      ],
+      [
+       "languages",
+       802,
+       2600,
+       166,
+       40
+      ],
+      [
+       "have",
+       993,
+       2600,
+       79,
+       31
+      ],
+      [
+       "different",
+       1097,
+       2600,
+       147,
+       31
+      ],
+      [
+       "rules",
+       1268,
+       2601,
+       79,
+       30
+      ],
+      [
+       "about",
+       1371,
+       2601,
+       98,
+       30
+      ],
+      [
+       "reflexives,",
+       1493,
+       2601,
+       180,
+       38
+      ],
+      [
+       "and",
+       1704,
+       2602,
+       61,
+       30
+      ],
+      [
+       "children",
+       1789,
+       2602,
+       143,
+       30
+      ]
+     ],
+     "text": "Different languages have different rules about reflexives, and children",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2600,
+     "y1": 2640,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "seem",
+       624,
+       2668,
+       86,
+       19
+      ],
+      [
+       "to",
+       728,
+       2665,
+       33,
+       23
+      ],
+      [
+       "be",
+       777,
+       2657,
+       40,
+       30
+      ],
+      [
+       "able",
+       834,
+       2657,
+       68,
+       31
+      ],
+      [
+       "to",
+       918,
+       2666,
+       34,
+       22
+      ],
+      [
+       "“know”",
+       970,
+       2655,
+       147,
+       33
+      ],
+      [
+       "the",
+       1139,
+       2658,
+       53,
+       30
+      ],
+      [
+       "rules",
+       1208,
+       2658,
+       80,
+       30
+      ],
+      [
+       "when",
+       1304,
+       2658,
+       98,
+       30
+      ],
+      [
+       "exposed",
+       1419,
+       2659,
+       141,
+       39
+      ],
+      [
+       "to",
+       1575,
+       2667,
+       33,
+       21
+      ],
+      [
+       "a",
+       1625,
+       2669,
+       15,
+       19
+      ],
+      [
+       "limited",
+       1656,
+       2659,
+       122,
+       30
+      ],
+      [
+       "number",
+       1795,
+       2659,
+       137,
+       30
+      ]
+     ],
+     "text": "seem to be able to “know” the rules when exposed to a limited number",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2655,
+     "y1": 2698,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       625,
+       2715,
+       39,
+       30
+      ],
+      [
+       "examples.",
+       676,
+       2715,
+       169,
+       40
+      ]
+     ],
+     "text": "of examples.",
+     "x0": 625,
+     "x1": 845,
+     "y0": 2715,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 716,
+   "x1": 1938,
+   "y0": 2428,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     716
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     625
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The innatists argue that children could not discover the rules of reflexive pronouns by trial and error. Instead children’s acquisition of these grammatical rules is guided by principles of an innate UG. Different languages have different rules about reflexives, and children seem to be able to “know” the rules when exposed to a limited number of examples.",
+   "size": 12.76,
+   "text": "The innatists argue that children could not discover the rules of reflexive pronouns by trial and error. Instead children’s acquisition of these grammatical rules is guided by principles of an innate UG. Different languages have different rules about reflexives, and children seem to be able to “know” the rules when exposed to a limited number of examples.",
+   "nlines": 6
+  }
+ ]
+}

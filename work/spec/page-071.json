@@ -1,0 +1,3911 @@
+{
+ "page": 71,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 600,
+ "right_margin": 1914,
+ "body_size": 13.05,
+ "leading": 60.0,
+ "gap_med": 18.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 12 Language and the Brain",
+   "x0": 1343,
+   "x1": 1894,
+   "y0": 2896,
+   "y1": 2930
+  },
+  {
+   "text": "187",
+   "x0": 1947,
+   "x1": 2012,
+   "y0": 2903,
+   "y1": 2931
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "take",
+       601,
+       276,
+       70,
+       31
+      ],
+      [
+       "some",
+       689,
+       287,
+       90,
+       20
+      ],
+      [
+       "rereading",
+       798,
+       276,
+       164,
+       41
+      ],
+      [
+       "to",
+       980,
+       284,
+       33,
+       23
+      ],
+      [
+       "realize",
+       1032,
+       275,
+       110,
+       32
+      ],
+      [
+       "that",
+       1161,
+       275,
+       65,
+       32
+      ],
+      [
+       "raced",
+       1245,
+       276,
+       77,
+       31
+      ],
+      [
+       "past",
+       1334,
+       283,
+       68,
+       34
+      ],
+      [
+       "the",
+       1418,
+       276,
+       46,
+       30
+      ],
+      [
+       "bam",
+       1481,
+       275,
+       67,
+       31
+      ],
+      [
+       "is",
+       1566,
+       277,
+       23,
+       29
+      ],
+      [
+       "in",
+       1606,
+       277,
+       34,
+       29
+      ],
+      [
+       "fact",
+       1658,
+       275,
+       60,
+       31
+      ],
+      [
+       "a",
+       1735,
+       287,
+       17,
+       19
+      ],
+      [
+       "reduced",
+       1769,
+       275,
+       140,
+       31
+      ]
+     ],
+     "text": "take some rereading to realize that raced past the bam is in fact a reduced",
+     "x0": 601,
+     "x1": 1909,
+     "y0": 275,
+     "y1": 317,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "relative",
+       601,
+       336,
+       126,
+       32
+      ],
+      [
+       "clause",
+       749,
+       336,
+       101,
+       32
+      ],
+      [
+       "with",
+       875,
+       336,
+       80,
+       31
+      ],
+      [
+       "a",
+       980,
+       347,
+       15,
+       21
+      ],
+      [
+       "passive",
+       1020,
+       338,
+       118,
+       38
+      ],
+      [
+       "participle",
+       1163,
+       336,
+       161,
+       40
+      ],
+      [
+       "modifying",
+       1350,
+       336,
+       181,
+       41
+      ],
+      [
+       "the",
+       1555,
+       336,
+       53,
+       31
+      ],
+      [
+       "NP",
+       1634,
+       337,
+       60,
+       30
+      ],
+      [
+       "The",
+       1724,
+       336,
+       61,
+       31
+      ],
+      [
+       "horse,",
+       1810,
+       336,
+       93,
+       38
+      ]
+     ],
+     "text": "relative clause with a passive participle modifying the NP The horse,",
+     "x0": 601,
+     "x1": 1903,
+     "y0": 336,
+     "y1": 377,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "implying",
+       601,
+       396,
+       157,
+       41
+      ],
+      [
+       "that",
+       775,
+       396,
+       65,
+       31
+      ],
+      [
+       "fell",
+       852,
+       396,
+       56,
+       41
+      ],
+      [
+       "is",
+       929,
+       398,
+       23,
+       29
+      ],
+      [
+       "the",
+       976,
+       396,
+       53,
+       31
+      ],
+      [
+       "main",
+       1052,
+       397,
+       86,
+       30
+      ],
+      [
+       "verb.",
+       1160,
+       396,
+       88,
+       31
+      ],
+      [
+       "The",
+       1284,
+       396,
+       71,
+       31
+      ],
+      [
+       "correct",
+       1379,
+       404,
+       123,
+       23
+      ],
+      [
+       "reading",
+       1524,
+       396,
+       130,
+       41
+      ],
+      [
+       "is",
+       1676,
+       397,
+       23,
+       30
+      ],
+      [
+       "then;",
+       1723,
+       396,
+       93,
+       36
+      ],
+      [
+       "The",
+       1850,
+       396,
+       60,
+       31
+      ]
+     ],
+     "text": "implying that fell is the main verb. The correct reading is then; The",
+     "x0": 601,
+     "x1": 1910,
+     "y0": 396,
+     "y1": 437,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "horse",
+       602,
+       456,
+       78,
+       31
+      ],
+      [
+       "(",
+       701,
+       453,
+       11,
+       41
+      ],
+      [
+       "that",
+       726,
+       456,
+       60,
+       31
+      ],
+      [
+       "was",
+       803,
+       467,
+       57,
+       20
+      ],
+      [
+       "raced",
+       879,
+       456,
+       77,
+       31
+      ],
+      [
+       "past",
+       968,
+       463,
+       67,
+       34
+      ],
+      [
+       "the",
+       1053,
+       456,
+       45,
+       31
+      ],
+      [
+       "barn)",
+       1116,
+       453,
+       86,
+       42
+      ],
+      [
+       "fell.",
+       1218,
+       456,
+       65,
+       41
+      ]
+     ],
+     "text": "horse ( that was raced past the barn) fell.",
+     "x0": 602,
+     "x1": 1283,
+     "y0": 453,
+     "y1": 497,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 601,
+   "x1": 1910,
+   "y0": 275,
+   "y1": 497,
+   "kind": "body",
+   "cells": [
+    [
+     601
+    ],
+    [
+     601
+    ],
+    [
+     601
+    ],
+    [
+     602
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "take some rereading to realize that raced past the bam is in fact a reduced relative clause with a passive participle modifying the NP The horse, implying that fell is the main verb. The correct reading is then; The horse ( that was raced past the barn) fell.",
+   "size": 11.91,
+   "text": "take some rereading to realize that raced past the bam is in fact a reduced relative clause with a passive participle modifying the NP The horse, implying that fell is the main verb. The correct reading is then; The horse ( that was raced past the barn) fell.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       693,
+       516,
+       72,
+       31
+      ],
+      [
+       "ways",
+       790,
+       528,
+       84,
+       29
+      ],
+      [
+       "in",
+       904,
+       517,
+       32,
+       30
+      ],
+      [
+       "which",
+       964,
+       516,
+       110,
+       31
+      ],
+      [
+       "native",
+       1103,
+       517,
+       103,
+       30
+      ],
+      [
+       "speakers",
+       1236,
+       516,
+       142,
+       41
+      ],
+      [
+       "misunderstand",
+       1408,
+       516,
+       251,
+       31
+      ],
+      [
+       "garden",
+       1688,
+       516,
+       117,
+       41
+      ],
+      [
+       "path",
+       1835,
+       516,
+       73,
+       41
+      ]
+     ],
+     "text": "The ways in which native speakers misunderstand garden path",
+     "x0": 693,
+     "x1": 1908,
+     "y0": 516,
+     "y1": 557,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sentences",
+       601,
+       584,
+       163,
+       23
+      ],
+      [
+       "seem",
+       782,
+       587,
+       86,
+       20
+      ],
+      [
+       "to",
+       885,
+       585,
+       34,
+       22
+      ],
+      [
+       "reveal",
+       936,
+       576,
+       103,
+       31
+      ],
+      [
+       "that",
+       1055,
+       576,
+       65,
+       31
+      ],
+      [
+       "we",
+       1136,
+       587,
+       51,
+       20
+      ],
+      [
+       "construct",
+       1204,
+       584,
+       161,
+       23
+      ],
+      [
+       "syntactic",
+       1381,
+       577,
+       149,
+       40
+      ],
+      [
+       "representations",
+       1547,
+       578,
+       261,
+       39
+      ],
+      [
+       "from",
+       1825,
+       576,
+       85,
+       31
+      ]
+     ],
+     "text": "sentences seem to reveal that we construct syntactic representations from",
+     "x0": 601,
+     "x1": 1910,
+     "y0": 576,
+     "y1": 617,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       602,
+       636,
+       53,
+       31
+      ],
+      [
+       "beginning",
+       672,
+       636,
+       178,
+       41
+      ],
+      [
+       "of",
+       867,
+       636,
+       41,
+       31
+      ],
+      [
+       "the",
+       919,
+       636,
+       53,
+       31
+      ],
+      [
+       "sentences",
+       991,
+       645,
+       162,
+       22
+      ],
+      [
+       "to",
+       1172,
+       645,
+       33,
+       22
+      ],
+      [
+       "the",
+       1226,
+       636,
+       53,
+       31
+      ],
+      [
+       "end",
+       1299,
+       636,
+       64,
+       31
+      ],
+      [
+       "and",
+       1382,
+       636,
+       62,
+       31
+      ],
+      [
+       "that",
+       1463,
+       636,
+       65,
+       31
+      ],
+      [
+       "our",
+       1547,
+       648,
+       61,
+       19
+      ],
+      [
+       "sentence",
+       1626,
+       645,
+       149,
+       22
+      ],
+      [
+       "parsers",
+       1795,
+       647,
+       115,
+       30
+      ]
+     ],
+     "text": "the beginning of the sentences to the end and that our sentence parsers",
+     "x0": 602,
+     "x1": 1910,
+     "y0": 636,
+     "y1": 677,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       601,
+       707,
+       50,
+       20
+      ],
+      [
+       "organized",
+       671,
+       696,
+       170,
+       40
+      ],
+      [
+       "so",
+       860,
+       707,
+       34,
+       20
+      ],
+      [
+       "that",
+       917,
+       696,
+       66,
+       31
+      ],
+      [
+       "we",
+       1004,
+       707,
+       51,
+       20
+      ],
+      [
+       "make",
+       1077,
+       696,
+       92,
+       31
+      ],
+      [
+       "a",
+       1192,
+       707,
+       16,
+       20
+      ],
+      [
+       "number",
+       1230,
+       696,
+       138,
+       31
+      ],
+      [
+       "of",
+       1389,
+       696,
+       40,
+       31
+      ],
+      [
+       "assumptions",
+       1444,
+       697,
+       208,
+       40
+      ],
+      [
+       "about",
+       1675,
+       696,
+       97,
+       31
+      ],
+      [
+       "how",
+       1794,
+       696,
+       78,
+       31
+      ],
+      [
+       "a",
+       1894,
+       708,
+       15,
+       19
+      ]
+     ],
+     "text": "are organized so that we make a number of assumptions about how a",
+     "x0": 601,
+     "x1": 1909,
+     "y0": 696,
+     "y1": 737,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sentence",
+       601,
+       763,
+       149,
+       23
+      ],
+      [
+       "will",
+       768,
+       755,
+       64,
+       31
+      ],
+      [
+       "proceed.",
+       847,
+       755,
+       151,
+       41
+      ],
+      [
+       "Garden",
+       1027,
+       755,
+       129,
+       31
+      ],
+      [
+       "path",
+       1171,
+       755,
+       74,
+       41
+      ],
+      [
+       "sentences",
+       1261,
+       764,
+       163,
+       22
+      ],
+      [
+       "also",
+       1439,
+       755,
+       63,
+       31
+      ],
+      [
+       "tell",
+       1519,
+       756,
+       51,
+       30
+      ],
+      [
+       "us",
+       1586,
+       767,
+       35,
+       19
+      ],
+      [
+       "that",
+       1637,
+       756,
+       65,
+       30
+      ],
+      [
+       "the",
+       1717,
+       755,
+       54,
+       31
+      ],
+      [
+       "parsing",
+       1787,
+       757,
+       124,
+       39
+      ]
+     ],
+     "text": "sentence will proceed. Garden path sentences also tell us that the parsing",
+     "x0": 601,
+     "x1": 1911,
+     "y0": 755,
+     "y1": 796,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "system",
+       601,
+       823,
+       116,
+       32
+      ],
+      [
+       "is",
+       733,
+       816,
+       23,
+       29
+      ],
+      [
+       "a",
+       780,
+       826,
+       8,
+       19
+      ],
+      [
+       "module",
+       804,
+       815,
+       133,
+       30
+      ],
+      [
+       "that",
+       955,
+       815,
+       65,
+       30
+      ],
+      [
+       "operates",
+       1036,
+       824,
+       142,
+       31
+      ],
+      [
+       "automatically",
+       1194,
+       815,
+       232,
+       40
+      ],
+      [
+       "and",
+       1443,
+       815,
+       61,
+       30
+      ],
+      [
+       "independently",
+       1520,
+       815,
+       251,
+       40
+      ],
+      [
+       "of",
+       1788,
+       815,
+       41,
+       30
+      ],
+      [
+       "top-",
+       1839,
+       824,
+       74,
+       32
+      ]
+     ],
+     "text": "system is a module that operates automatically and independently of top-",
+     "x0": 601,
+     "x1": 1913,
+     "y0": 815,
+     "y1": 856,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "down",
+       602,
+       874,
+       101,
+       31
+      ],
+      [
+       "knowledge",
+       721,
+       874,
+       193,
+       41
+      ],
+      [
+       "because",
+       934,
+       874,
+       134,
+       31
+      ],
+      [
+       "when",
+       1089,
+       874,
+       98,
+       31
+      ],
+      [
+       "we",
+       1208,
+       885,
+       51,
+       20
+      ],
+      [
+       "read",
+       1281,
+       874,
+       73,
+       31
+      ],
+      [
+       "the",
+       1376,
+       874,
+       53,
+       31
+      ],
+      [
+       "garden",
+       1451,
+       874,
+       117,
+       41
+      ],
+      [
+       "path",
+       1589,
+       874,
+       75,
+       41
+      ],
+      [
+       "sentence",
+       1685,
+       883,
+       149,
+       22
+      ],
+      [
+       "the",
+       1856,
+       874,
+       54,
+       32
+      ]
+     ],
+     "text": "down knowledge because when we read the garden path sentence the",
+     "x0": 602,
+     "x1": 1910,
+     "y0": 874,
+     "y1": 915,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "second",
+       602,
+       934,
+       120,
+       31
+      ],
+      [
+       "time",
+       740,
+       935,
+       77,
+       30
+      ],
+      [
+       "we",
+       836,
+       945,
+       52,
+       20
+      ],
+      [
+       "will",
+       909,
+       934,
+       65,
+       31
+      ],
+      [
+       "make",
+       994,
+       934,
+       94,
+       31
+      ],
+      [
+       "the",
+       1109,
+       934,
+       53,
+       31
+      ],
+      [
+       "same",
+       1184,
+       945,
+       84,
+       20
+      ],
+      [
+       "misinterpretation",
+       1289,
+       935,
+       300,
+       40
+      ],
+      [
+       "though",
+       1611,
+       934,
+       125,
+       41
+      ],
+      [
+       "we",
+       1757,
+       946,
+       51,
+       20
+      ],
+      [
+       "have",
+       1830,
+       935,
+       80,
+       31
+      ]
+     ],
+     "text": "second time we will make the same misinterpretation though we have",
+     "x0": 602,
+     "x1": 1910,
+     "y0": 934,
+     "y1": 975,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "known",
+       602,
+       994,
+       124,
+       30
+      ],
+      [
+       "the",
+       744,
+       994,
+       54,
+       31
+      ],
+      [
+       "correct",
+       817,
+       1003,
+       122,
+       22
+      ],
+      [
+       "analysis",
+       957,
+       994,
+       127,
+       40
+      ],
+      [
+       "for",
+       1102,
+       994,
+       50,
+       31
+      ],
+      [
+       "the",
+       1169,
+       994,
+       53,
+       31
+      ],
+      [
+       "sentence.",
+       1241,
+       1003,
+       160,
+       22
+      ]
+     ],
+     "text": "known the correct analysis for the sentence.",
+     "x0": 602,
+     "x1": 1401,
+     "y0": 994,
+     "y1": 1034,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 693,
+   "x1": 1913,
+   "y0": 516,
+   "y1": 1034,
+   "kind": "body",
+   "cells": [
+    [
+     693
+    ],
+    [
+     601
+    ],
+    [
+     602
+    ],
+    [
+     601
+    ],
+    [
+     601
+    ],
+    [
+     601
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The ways in which native speakers misunderstand garden path sentences seem to reveal that we construct syntactic representations from the beginning of the sentences to the end and that our sentence parsers are organized so that we make a number of assumptions about how a sentence will proceed. Garden path sentences also tell us that the parsing system is a module that operates automatically and independently of top- down knowledge because when we read the garden path sentence the second time we will make the same misinterpretation though we have known the correct analysis for the sentence.",
+   "size": 12.95,
+   "text": "The ways in which native speakers misunderstand garden path sentences seem to reveal that we construct syntactic representations from the beginning of the sentences to the end and that our sentence parsers are organized so that we make a number of assumptions about how a sentence will proceed. Garden path sentences also tell us that the parsing system is a module that operates automatically and independently of top- down knowledge because when we read the garden path sentence the second time we will make the same misinterpretation though we have known the correct analysis for the sentence.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "It",
+       696,
+       1055,
+       25,
+       29
+      ],
+      [
+       "has",
+       740,
+       1054,
+       52,
+       30
+      ],
+      [
+       "been",
+       815,
+       1054,
+       83,
+       31
+      ],
+      [
+       "claimed",
+       923,
+       1054,
+       134,
+       31
+      ],
+      [
+       "that",
+       1080,
+       1054,
+       66,
+       31
+      ],
+      [
+       "the",
+       1169,
+       1054,
+       53,
+       31
+      ],
+      [
+       "garden",
+       1247,
+       1054,
+       116,
+       41
+      ],
+      [
+       "path",
+       1387,
+       1054,
+       74,
+       41
+      ],
+      [
+       "effect",
+       1486,
+       1054,
+       94,
+       31
+      ],
+      [
+       "results",
+       1604,
+       1055,
+       106,
+       30
+      ],
+      [
+       "from",
+       1734,
+       1054,
+       85,
+       31
+      ],
+      [
+       "two",
+       1843,
+       1064,
+       67,
+       22
+      ]
+     ],
+     "text": "It has been claimed that the garden path effect results from two",
+     "x0": 696,
+     "x1": 1910,
+     "y0": 1054,
+     "y1": 1095,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "principles",
+       602,
+       1114,
+       167,
+       40
+      ],
+      [
+       "of",
+       792,
+       1114,
+       40,
+       30
+      ],
+      [
+       "parsing.",
+       850,
+       1115,
+       133,
+       40
+      ],
+      [
+       "They",
+       1021,
+       1114,
+       93,
+       40
+      ],
+      [
+       "are",
+       1139,
+       1125,
+       50,
+       20
+      ],
+      [
+       "the",
+       1214,
+       1114,
+       53,
+       31
+      ],
+      [
+       "minimal",
+       1292,
+       1114,
+       168,
+       31
+      ],
+      [
+       "attachment",
+       1486,
+       1114,
+       224,
+       31
+      ],
+      [
+       "principle",
+       1735,
+       1115,
+       175,
+       40
+      ]
+     ],
+     "text": "principles of parsing. They are the minimal attachment principle",
+     "x0": 602,
+     "x1": 1910,
+     "y0": 1114,
+     "y1": 1155,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       602,
+       1173,
+       62,
+       31
+      ],
+      [
+       "the",
+       682,
+       1174,
+       54,
+       30
+      ],
+      [
+       "late",
+       753,
+       1173,
+       70,
+       31
+      ],
+      [
+       "closure",
+       844,
+       1173,
+       139,
+       31
+      ],
+      [
+       "principle.",
+       1004,
+       1174,
+       186,
+       40
+      ],
+      [
+       "The",
+       1224,
+       1173,
+       71,
+       32
+      ],
+      [
+       "former",
+       1317,
+       1174,
+       121,
+       31
+      ],
+      [
+       "principle",
+       1458,
+       1174,
+       153,
+       41
+      ],
+      [
+       "states;",
+       1632,
+       1182,
+       106,
+       28
+      ],
+      [
+       "“Create",
+       1768,
+       1173,
+       143,
+       33
+      ]
+     ],
+     "text": "and the late closure principle. The former principle states; “Create",
+     "x0": 602,
+     "x1": 1911,
+     "y0": 1173,
+     "y1": 1215,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       603,
+       1233,
+       53,
+       31
+      ],
+      [
+       "simplest",
+       676,
+       1233,
+       139,
+       41
+      ],
+      [
+       "structure",
+       838,
+       1241,
+       153,
+       23
+      ],
+      [
+       "consistent",
+       1016,
+       1234,
+       171,
+       30
+      ],
+      [
+       "with",
+       1210,
+       1233,
+       80,
+       31
+      ],
+      [
+       "the",
+       1314,
+       1233,
+       54,
+       31
+      ],
+      [
+       "grammar",
+       1392,
+       1245,
+       156,
+       29
+      ],
+      [
+       "of",
+       1572,
+       1234,
+       41,
+       31
+      ],
+      [
+       "the",
+       1630,
+       1234,
+       53,
+       31
+      ],
+      [
+       "language.",
+       1708,
+       1234,
+       163,
+       41
+      ],
+      [
+       "”",
+       1889,
+       1232,
+       15,
+       10
+      ]
+     ],
+     "text": "the simplest structure consistent with the grammar of the language. ”",
+     "x0": 603,
+     "x1": 1904,
+     "y0": 1232,
+     "y1": 1275,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "For",
+       604,
+       1295,
+       59,
+       29
+      ],
+      [
+       "example,",
+       681,
+       1293,
+       162,
+       41
+      ],
+      [
+       "a",
+       872,
+       1305,
+       16,
+       19
+      ],
+      [
+       "sentence",
+       911,
+       1302,
+       150,
+       23
+      ],
+      [
+       "fragment",
+       1083,
+       1293,
+       157,
+       42
+      ],
+      [
+       "such",
+       1262,
+       1294,
+       77,
+       31
+      ],
+      [
+       "as",
+       1363,
+       1305,
+       29,
+       20
+      ],
+      [
+       "The",
+       1419,
+       1295,
+       61,
+       30
+      ],
+      [
+       "girl",
+       1496,
+       1294,
+       55,
+       41
+      ],
+      [
+       "told",
+       1574,
+       1295,
+       57,
+       30
+      ],
+      [
+       "the",
+       1655,
+       1294,
+       45,
+       31
+      ],
+      [
+       "story,",
+       1721,
+       1302,
+       90,
+       33
+      ]
+     ],
+     "text": "For example, a sentence fragment such as The girl told the story,",
+     "x0": 604,
+     "x1": 1811,
+     "y0": 1293,
+     "y1": 1335,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 696,
+   "x1": 1911,
+   "y0": 1054,
+   "y1": 1335,
+   "kind": "body",
+   "cells": [
+    [
+     696
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ],
+    [
+     603
+    ],
+    [
+     604
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "It has been claimed that the garden path effect results from two principles of parsing. They are the minimal attachment principle and the late closure principle. The former principle states; “Create the simplest structure consistent with the grammar of the language. ” For example, a sentence fragment such as The girl told the story,",
+   "size": 13.23,
+   "text": "It has been claimed that the garden path effect results from two principles of parsing. They are the minimal attachment principle and the late closure principle. The former principle states; “Create the simplest structure consistent with the grammar of the language. ” For example, a sentence fragment such as The girl told the story,",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "could",
+       603,
+       1353,
+       97,
+       31
+      ],
+      [
+       "be",
+       717,
+       1353,
+       40,
+       31
+      ],
+      [
+       "interpreted",
+       776,
+       1354,
+       193,
+       40
+      ],
+      [
+       "either",
+       989,
+       1353,
+       100,
+       31
+      ],
+      [
+       "as",
+       1108,
+       1365,
+       29,
+       20
+      ],
+      [
+       "a",
+       1158,
+       1365,
+       16,
+       19
+      ],
+      [
+       "clause,",
+       1194,
+       1354,
+       118,
+       38
+      ],
+      [
+       "in",
+       1338,
+       1355,
+       34,
+       30
+      ],
+      [
+       "which",
+       1391,
+       1354,
+       110,
+       31
+      ],
+      [
+       "The",
+       1525,
+       1354,
+       60,
+       31
+      ],
+      [
+       "girl",
+       1599,
+       1355,
+       55,
+       40
+      ],
+      [
+       "is",
+       1672,
+       1356,
+       23,
+       29
+      ],
+      [
+       "the",
+       1717,
+       1354,
+       53,
+       31
+      ],
+      [
+       "subject",
+       1791,
+       1355,
+       121,
+       40
+      ]
+     ],
+     "text": "could be interpreted either as a clause, in which The girl is the subject",
+     "x0": 603,
+     "x1": 1912,
+     "y0": 1353,
+     "y1": 1395,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       603,
+       1413,
+       61,
+       31
+      ],
+      [
+       "told",
+       682,
+       1413,
+       58,
+       30
+      ],
+      [
+       "the",
+       754,
+       1413,
+       46,
+       31
+      ],
+      [
+       "story",
+       813,
+       1420,
+       75,
+       34
+      ],
+      [
+       "is",
+       902,
+       1415,
+       23,
+       29
+      ],
+      [
+       "the",
+       942,
+       1413,
+       53,
+       31
+      ],
+      [
+       "VP,",
+       1011,
+       1415,
+       72,
+       36
+      ],
+      [
+       "or",
+       1104,
+       1425,
+       37,
+       19
+      ],
+      [
+       "as",
+       1156,
+       1425,
+       29,
+       19
+      ],
+      [
+       "a",
+       1201,
+       1425,
+       15,
+       19
+      ],
+      [
+       "noun",
+       1233,
+       1425,
+       90,
+       20
+      ],
+      [
+       "phrase",
+       1339,
+       1414,
+       109,
+       41
+      ],
+      [
+       "in",
+       1464,
+       1416,
+       34,
+       29
+      ],
+      [
+       "a",
+       1513,
+       1426,
+       15,
+       19
+      ],
+      [
+       "sentence",
+       1544,
+       1422,
+       149,
+       23
+      ],
+      [
+       "such",
+       1709,
+       1415,
+       77,
+       30
+      ],
+      [
+       "as",
+       1803,
+       1426,
+       29,
+       19
+      ],
+      [
+       "The",
+       1852,
+       1415,
+       61,
+       31
+      ]
+     ],
+     "text": "and told the story is the VP, or as a noun phrase in a sentence such as The",
+     "x0": 603,
+     "x1": 1913,
+     "y0": 1413,
+     "y1": 1455,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "girl",
+       598,
+       1473,
+       55,
+       40
+      ],
+      [
+       "(who",
+       674,
+       1470,
+       91,
+       41
+      ],
+      [
+       "was)",
+       789,
+       1471,
+       79,
+       40
+      ],
+      [
+       "told",
+       901,
+       1473,
+       57,
+       31
+      ],
+      [
+       "the",
+       982,
+       1473,
+       45,
+       31
+      ],
+      [
+       "story,",
+       1049,
+       1480,
+       90,
+       34
+      ],
+      [
+       "cried.",
+       1169,
+       1473,
+       79,
+       31
+      ],
+      [
+       "According",
+       1284,
+       1474,
+       185,
+       41
+      ],
+      [
+       "to",
+       1492,
+       1483,
+       34,
+       22
+      ],
+      [
+       "minimal",
+       1550,
+       1474,
+       143,
+       31
+      ],
+      [
+       "attachment",
+       1718,
+       1474,
+       194,
+       31
+      ]
+     ],
+     "text": "girl (who was) told the story, cried. According to minimal attachment",
+     "x0": 598,
+     "x1": 1912,
+     "y0": 1470,
+     "y1": 1515,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "principle,",
+       602,
+       1532,
+       172,
+       41
+      ],
+      [
+       "we",
+       800,
+       1544,
+       51,
+       19
+      ],
+      [
+       "prefer",
+       875,
+       1532,
+       104,
+       42
+      ],
+      [
+       "the",
+       1003,
+       1533,
+       54,
+       31
+      ],
+      [
+       "former",
+       1082,
+       1533,
+       120,
+       31
+      ],
+      [
+       "interpretation",
+       1225,
+       1534,
+       239,
+       40
+      ],
+      [
+       "since",
+       1489,
+       1535,
+       85,
+       30
+      ],
+      [
+       "it",
+       1600,
+       1535,
+       22,
+       30
+      ],
+      [
+       "is",
+       1646,
+       1535,
+       24,
+       30
+      ],
+      [
+       "the",
+       1695,
+       1534,
+       53,
+       31
+      ],
+      [
+       "simplest",
+       1773,
+       1534,
+       139,
+       41
+      ]
+     ],
+     "text": "principle, we prefer the former interpretation since it is the simplest",
+     "x0": 602,
+     "x1": 1912,
+     "y0": 1532,
+     "y1": 1575,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "structure.",
+       602,
+       1600,
+       165,
+       23
+      ]
+     ],
+     "text": "structure.",
+     "x0": 602,
+     "x1": 767,
+     "y0": 1600,
+     "y1": 1623,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 603,
+   "x1": 1913,
+   "y0": 1353,
+   "y1": 1623,
+   "kind": "body",
+   "cells": [
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     598
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "could be interpreted either as a clause, in which The girl is the subject and told the story is the VP, or as a noun phrase in a sentence such as The girl (who was) told the story, cried. According to minimal attachment principle, we prefer the former interpretation since it is the simplest structure.",
+   "size": 13.05,
+   "text": "could be interpreted either as a clause, in which The girl is the subject and told the story is the VP, or as a noun phrase in a sentence such as The girl (who was) told the story, cried. According to minimal attachment principle, we prefer the former interpretation since it is the simplest structure.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Late",
+       696,
+       1654,
+       72,
+       29
+      ],
+      [
+       "closure",
+       791,
+       1652,
+       121,
+       31
+      ],
+      [
+       "principle",
+       938,
+       1653,
+       154,
+       40
+      ],
+      [
+       "states:",
+       1118,
+       1661,
+       105,
+       27
+      ],
+      [
+       "“",
+       1256,
+       1651,
+       16,
+       11
+      ],
+      [
+       "Attach",
+       1285,
+       1653,
+       115,
+       31
+      ],
+      [
+       "incoming",
+       1426,
+       1654,
+       168,
+       40
+      ],
+      [
+       "materials",
+       1619,
+       1654,
+       152,
+       31
+      ],
+      [
+       "to",
+       1798,
+       1662,
+       33,
+       23
+      ],
+      [
+       "the",
+       1858,
+       1654,
+       54,
+       31
+      ]
+     ],
+     "text": "Late closure principle states: “ Attach incoming materials to the",
+     "x0": 696,
+     "x1": 1912,
+     "y0": 1651,
+     "y1": 1694,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "phrase",
+       603,
+       1712,
+       109,
+       41
+      ],
+      [
+       "that",
+       731,
+       1712,
+       66,
+       31
+      ],
+      [
+       "is",
+       814,
+       1714,
+       23,
+       29
+      ],
+      [
+       "currently",
+       856,
+       1713,
+       158,
+       40
+      ],
+      [
+       "being",
+       1032,
+       1712,
+       98,
+       42
+      ],
+      [
+       "processed.",
+       1146,
+       1713,
+       178,
+       41
+      ],
+      [
+       "”.",
+       1341,
+       1710,
+       33,
+       34
+      ],
+      [
+       "For",
+       1405,
+       1715,
+       61,
+       29
+      ],
+      [
+       "example,",
+       1483,
+       1714,
+       163,
+       40
+      ]
+     ],
+     "text": "phrase that is currently being processed. ”. For example,",
+     "x0": 603,
+     "x1": 1646,
+     "y0": 1710,
+     "y1": 1754,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 696,
+   "x1": 1912,
+   "y0": 1651,
+   "y1": 1754,
+   "kind": "body",
+   "cells": [
+    [
+     696
+    ],
+    [
+     603
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Late closure principle states: “ Attach incoming materials to the phrase that is currently being processed. ”. For example,",
+   "size": 13.15,
+   "text": "Late closure principle states: “ Attach incoming materials to the phrase that is currently being processed. ”. For example,",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(12-7)",
+       699,
+       1793,
+       147,
+       39
+      ],
+      [
+       "Tom",
+       872,
+       1797,
+       88,
+       28
+      ],
+      [
+       "said",
+       978,
+       1795,
+       63,
+       31
+      ],
+      [
+       "that",
+       1059,
+       1795,
+       66,
+       31
+      ],
+      [
+       "Bill",
+       1141,
+       1795,
+       61,
+       31
+      ],
+      [
+       "had",
+       1220,
+       1795,
+       62,
+       31
+      ],
+      [
+       "taken",
+       1300,
+       1796,
+       94,
+       30
+      ],
+      [
+       "the",
+       1413,
+       1796,
+       52,
+       31
+      ],
+      [
+       "cleaning",
+       1485,
+       1796,
+       144,
+       41
+      ],
+      [
+       "out",
+       1647,
+       1805,
+       57,
+       22
+      ],
+      [
+       "yesterday.",
+       1721,
+       1797,
+       173,
+       40
+      ]
+     ],
+     "text": "(12-7) Tom said that Bill had taken the cleaning out yesterday.",
+     "x0": 699,
+     "x1": 1894,
+     "y0": 1793,
+     "y1": 1837,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 699,
+   "x1": 1894,
+   "y0": 1793,
+   "y1": 1837,
+   "kind": "example",
+   "cells": [
+    [
+     699,
+     846
+    ]
+   ],
+   "style": "example",
+   "num": "12-7",
+   "title": "Tom said that Bill had taken the cleaning out yesterday.",
+   "size": 13.05,
+   "text": "(12-7) Tom said that Bill had taken the cleaning out yesterday.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Here",
+       696,
+       1879,
+       87,
+       29
+      ],
+      [
+       "the",
+       800,
+       1877,
+       54,
+       31
+      ],
+      [
+       "adverb",
+       870,
+       1877,
+       117,
+       31
+      ],
+      [
+       "yesterday",
+       1004,
+       1878,
+       144,
+       40
+      ],
+      [
+       "may",
+       1163,
+       1889,
+       72,
+       29
+      ],
+      [
+       "be",
+       1251,
+       1878,
+       40,
+       30
+      ],
+      [
+       "attached",
+       1308,
+       1878,
+       144,
+       31
+      ],
+      [
+       "to",
+       1468,
+       1886,
+       34,
+       23
+      ],
+      [
+       "the",
+       1519,
+       1878,
+       53,
+       31
+      ],
+      [
+       "main",
+       1589,
+       1880,
+       85,
+       29
+      ],
+      [
+       "clause",
+       1691,
+       1879,
+       101,
+       30
+      ],
+      [
+       "(",
+       1813,
+       1877,
+       11,
+       40
+      ],
+      [
+       "Tom",
+       1840,
+       1880,
+       71,
+       30
+      ]
+     ],
+     "text": "Here the adverb yesterday may be attached to the main clause ( Tom",
+     "x0": 696,
+     "x1": 1911,
+     "y0": 1877,
+     "y1": 1918,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "said",
+       603,
+       1936,
+       62,
+       31
+      ],
+      [
+       "....)",
+       684,
+       1934,
+       65,
+       40
+      ],
+      [
+       "or",
+       776,
+       1948,
+       36,
+       19
+      ],
+      [
+       "the",
+       830,
+       1936,
+       53,
+       31
+      ],
+      [
+       "subsequent",
+       902,
+       1937,
+       192,
+       40
+      ],
+      [
+       "subordinate",
+       1112,
+       1937,
+       203,
+       31
+      ],
+      [
+       "clause",
+       1334,
+       1938,
+       101,
+       30
+      ],
+      [
+       "(",
+       1444,
+       1930,
+       18,
+       51
+      ],
+      [
+       "Bill",
+       1457,
+       1936,
+       82,
+       39
+      ],
+      [
+       "had",
+       1557,
+       1938,
+       57,
+       30
+      ],
+      [
+       "taken",
+       1632,
+       1938,
+       83,
+       30
+      ],
+      [
+       "....).",
+       1736,
+       1936,
+       83,
+       40
+      ],
+      [
+       "But",
+       1849,
+       1940,
+       64,
+       29
+      ]
+     ],
+     "text": "said ....) or the subsequent subordinate clause ( Bill had taken ....). But",
+     "x0": 603,
+     "x1": 1913,
+     "y0": 1930,
+     "y1": 1981,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "we",
+       603,
+       2007,
+       51,
+       19
+      ],
+      [
+       "prefer",
+       674,
+       1996,
+       104,
+       40
+      ],
+      [
+       "to",
+       802,
+       2004,
+       33,
+       22
+      ],
+      [
+       "attach",
+       860,
+       1996,
+       102,
+       31
+      ],
+      [
+       "the",
+       987,
+       1996,
+       53,
+       31
+      ],
+      [
+       "adverb",
+       1065,
+       1996,
+       116,
+       31
+      ],
+      [
+       "to",
+       1207,
+       2005,
+       34,
+       22
+      ],
+      [
+       "the",
+       1266,
+       1997,
+       54,
+       30
+      ],
+      [
+       "subordinate",
+       1345,
+       1997,
+       203,
+       30
+      ],
+      [
+       "clause.",
+       1573,
+       1997,
+       112,
+       31
+      ],
+      [
+       "A",
+       1722,
+       1998,
+       29,
+       30
+      ],
+      [
+       "primary",
+       1776,
+       1999,
+       136,
+       39
+      ]
+     ],
+     "text": "we prefer to attach the adverb to the subordinate clause. A primary",
+     "x0": 603,
+     "x1": 1912,
+     "y0": 1996,
+     "y1": 2038,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "motivation",
+       603,
+       2057,
+       192,
+       30
+      ],
+      [
+       "for",
+       814,
+       2055,
+       51,
+       31
+      ],
+      [
+       "this",
+       888,
+       2055,
+       59,
+       32
+      ],
+      [
+       "strategy",
+       972,
+       2064,
+       132,
+       33
+      ],
+      [
+       "is",
+       1128,
+       2058,
+       24,
+       29
+      ],
+      [
+       "that",
+       1176,
+       2056,
+       66,
+       31
+      ],
+      [
+       "it",
+       1264,
+       2058,
+       24,
+       29
+      ],
+      [
+       "reduces",
+       1312,
+       2057,
+       131,
+       31
+      ],
+      [
+       "the",
+       1468,
+       2057,
+       53,
+       31
+      ],
+      [
+       "burden",
+       1545,
+       2056,
+       125,
+       32
+      ],
+      [
+       "on",
+       1695,
+       2068,
+       44,
+       20
+      ],
+      [
+       "working",
+       1763,
+       2057,
+       151,
+       41
+      ]
+     ],
+     "text": "motivation for this strategy is that it reduces the burden on working",
+     "x0": 603,
+     "x1": 1914,
+     "y0": 2055,
+     "y1": 2098,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "memory",
+       604,
+       2127,
+       148,
+       30
+      ],
+      [
+       "during",
+       770,
+       2116,
+       116,
+       41
+      ],
+      [
+       "parsing.",
+       904,
+       2118,
+       133,
+       39
+      ]
+     ],
+     "text": "memory during parsing.",
+     "x0": 604,
+     "x1": 1037,
+     "y0": 2116,
+     "y1": 2157,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 696,
+   "x1": 1914,
+   "y0": 1877,
+   "y1": 2157,
+   "kind": "body",
+   "cells": [
+    [
+     696
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     604
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Here the adverb yesterday may be attached to the main clause ( Tom said ....) or the subsequent subordinate clause ( Bill had taken ....). But we prefer to attach the adverb to the subordinate clause. A primary motivation for this strategy is that it reduces the burden on working memory during parsing.",
+   "size": 12.76,
+   "text": "Here the adverb yesterday may be attached to the main clause ( Tom said ....) or the subsequent subordinate clause ( Bill had taken ....). But we prefer to attach the adverb to the subordinate clause. A primary motivation for this strategy is that it reduces the burden on working memory during parsing.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Sentence",
+       697,
+       2177,
+       176,
+       31
+      ],
+      [
+       "ambiguity.",
+       893,
+       2176,
+       213,
+       42
+      ],
+      [
+       "The",
+       1140,
+       2177,
+       72,
+       31
+      ],
+      [
+       "study",
+       1234,
+       2178,
+       92,
+       40
+      ],
+      [
+       "of",
+       1349,
+       2177,
+       40,
+       31
+      ],
+      [
+       "sentence",
+       1404,
+       2186,
+       149,
+       23
+      ],
+      [
+       "ambiguity",
+       1576,
+       2178,
+       176,
+       41
+      ],
+      [
+       "has",
+       1775,
+       2178,
+       52,
+       31
+      ],
+      [
+       "also",
+       1850,
+       2178,
+       62,
+       31
+      ]
+     ],
+     "text": "Sentence ambiguity. The study of sentence ambiguity has also",
+     "x0": 697,
+     "x1": 1912,
+     "y0": 2176,
+     "y1": 2219,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "contributed",
+       604,
+       2236,
+       204,
+       31
+      ],
+      [
+       "to",
+       827,
+       2245,
+       33,
+       22
+      ],
+      [
+       "how",
+       879,
+       2236,
+       79,
+       31
+      ],
+      [
+       "syntactic",
+       976,
+       2238,
+       149,
+       39
+      ],
+      [
+       "processing",
+       1144,
+       2239,
+       181,
+       39
+      ],
+      [
+       "is",
+       1344,
+       2239,
+       23,
+       29
+      ],
+      [
+       "accomplished.",
+       1387,
+       2238,
+       245,
+       41
+      ],
+      [
+       "For",
+       1666,
+       2240,
+       60,
+       29
+      ],
+      [
+       "example,",
+       1745,
+       2238,
+       162,
+       41
+      ]
+     ],
+     "text": "contributed to how syntactic processing is accomplished. For example,",
+     "x0": 604,
+     "x1": 1907,
+     "y0": 2236,
+     "y1": 2279,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       604,
+       2296,
+       53,
+       31
+      ],
+      [
+       "word",
+       676,
+       2296,
+       93,
+       31
+      ],
+      [
+       "rose",
+       788,
+       2307,
+       57,
+       20
+      ],
+      [
+       "in",
+       862,
+       2298,
+       32,
+       29
+      ],
+      [
+       "They",
+       917,
+       2296,
+       80,
+       41
+      ],
+      [
+       "all",
+       1015,
+       2297,
+       38,
+       30
+      ],
+      [
+       "rose",
+       1071,
+       2308,
+       57,
+       20
+      ],
+      [
+       "is",
+       1144,
+       2298,
+       23,
+       30
+      ],
+      [
+       "ambiguous.",
+       1187,
+       2297,
+       200,
+       41
+      ],
+      [
+       "It",
+       1419,
+       2299,
+       26,
+       29
+      ],
+      [
+       "can",
+       1464,
+       2309,
+       58,
+       19
+      ],
+      [
+       "mean",
+       1541,
+       2309,
+       94,
+       20
+      ],
+      [
+       "either",
+       1655,
+       2298,
+       101,
+       31
+      ],
+      [
+       "stand",
+       1774,
+       2298,
+       85,
+       31
+      ],
+      [
+       "or",
+       1877,
+       2298,
+       37,
+       31
+      ]
+     ],
+     "text": "the word rose in They all rose is ambiguous. It can mean either stand or",
+     "x0": 604,
+     "x1": 1914,
+     "y0": 2296,
+     "y1": 2338,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "flower.",
+       594,
+       2356,
+       112,
+       40
+      ],
+      [
+       "However,",
+       737,
+       2358,
+       183,
+       36
+      ],
+      [
+       "it",
+       943,
+       2358,
+       24,
+       29
+      ],
+      [
+       "seems",
+       986,
+       2368,
+       101,
+       19
+      ],
+      [
+       "that",
+       1107,
+       2357,
+       65,
+       31
+      ],
+      [
+       "the",
+       1192,
+       2357,
+       54,
+       31
+      ],
+      [
+       "context",
+       1267,
+       2366,
+       132,
+       22
+      ],
+      [
+       "would",
+       1418,
+       2357,
+       112,
+       31
+      ],
+      [
+       "restrict",
+       1550,
+       2359,
+       118,
+       30
+      ],
+      [
+       "the",
+       1689,
+       2358,
+       53,
+       31
+      ],
+      [
+       "meaning",
+       1763,
+       2360,
+       151,
+       39
+      ]
+     ],
+     "text": "flower. However, it seems that the context would restrict the meaning",
+     "x0": 594,
+     "x1": 1914,
+     "y0": 2356,
+     "y1": 2399,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       604,
+       2416,
+       41,
+       31
+      ],
+      [
+       "rose",
+       656,
+       2428,
+       56,
+       19
+      ],
+      [
+       "to",
+       728,
+       2425,
+       33,
+       22
+      ],
+      [
+       "stand",
+       777,
+       2416,
+       85,
+       31
+      ],
+      [
+       "only.",
+       877,
+       2416,
+       86,
+       41
+      ],
+      [
+       "To",
+       992,
+       2418,
+       52,
+       30
+      ],
+      [
+       "see",
+       1060,
+       2428,
+       50,
+       20
+      ],
+      [
+       "whether",
+       1126,
+       2417,
+       147,
+       31
+      ],
+      [
+       "or",
+       1289,
+       2429,
+       37,
+       19
+      ],
+      [
+       "not",
+       1342,
+       2426,
+       58,
+       22
+      ],
+      [
+       "only",
+       1416,
+       2418,
+       75,
+       41
+      ],
+      [
+       "stand",
+       1507,
+       2418,
+       85,
+       31
+      ],
+      [
+       "is",
+       1606,
+       2419,
+       23,
+       30
+      ],
+      [
+       "activated",
+       1645,
+       2419,
+       154,
+       30
+      ],
+      [
+       "when",
+       1815,
+       2419,
+       97,
+       31
+      ]
+     ],
+     "text": "of rose to stand only. To see whether or not only stand is activated when",
+     "x0": 604,
+     "x1": 1912,
+     "y0": 2416,
+     "y1": 2459,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "people",
+       604,
+       2476,
+       116,
+       41
+      ],
+      [
+       "process",
+       758,
+       2488,
+       125,
+       29
+      ],
+      [
+       "the",
+       925,
+       2476,
+       54,
+       32
+      ],
+      [
+       "sentence,",
+       1021,
+       2485,
+       166,
+       31
+      ],
+      [
+       "researchers",
+       1235,
+       2477,
+       189,
+       32
+      ],
+      [
+       "use",
+       1466,
+       2489,
+       54,
+       20
+      ],
+      [
+       "a",
+       1562,
+       2490,
+       16,
+       19
+      ],
+      [
+       "lexical",
+       1619,
+       2478,
+       109,
+       32
+      ],
+      [
+       "decision",
+       1771,
+       2479,
+       142,
+       31
+      ]
+     ],
+     "text": "people process the sentence, researchers use a lexical decision",
+     "x0": 604,
+     "x1": 1913,
+     "y0": 2476,
+     "y1": 2517,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "experiment",
+       605,
+       2537,
+       199,
+       40
+      ],
+      [
+       "in",
+       822,
+       2538,
+       33,
+       29
+      ],
+      [
+       "which",
+       873,
+       2536,
+       110,
+       31
+      ],
+      [
+       "They",
+       1005,
+       2537,
+       80,
+       40
+      ],
+      [
+       "all",
+       1102,
+       2536,
+       38,
+       32
+      ],
+      [
+       "rose",
+       1158,
+       2549,
+       56,
+       19
+      ],
+      [
+       "is",
+       1230,
+       2539,
+       23,
+       29
+      ],
+      [
+       "used",
+       1272,
+       2537,
+       77,
+       32
+      ],
+      [
+       "as",
+       1366,
+       2549,
+       30,
+       20
+      ],
+      [
+       "the",
+       1414,
+       2538,
+       53,
+       31
+      ],
+      [
+       "prime.",
+       1485,
+       2539,
+       113,
+       39
+      ],
+      [
+       "After",
+       1627,
+       2538,
+       91,
+       31
+      ],
+      [
+       "seeing",
+       1735,
+       2540,
+       108,
+       39
+      ],
+      [
+       "the",
+       1860,
+       2539,
+       53,
+       31
+      ]
+     ],
+     "text": "experiment in which They all rose is used as the prime. After seeing the",
+     "x0": 605,
+     "x1": 1913,
+     "y0": 2536,
+     "y1": 2579,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sentence,",
+       604,
+       2604,
+       167,
+       29
+      ],
+      [
+       "subjects",
+       794,
+       2596,
+       134,
+       41
+      ],
+      [
+       "were",
+       946,
+       2608,
+       86,
+       20
+      ],
+      [
+       "presented",
+       1051,
+       2597,
+       166,
+       40
+      ],
+      [
+       "with",
+       1236,
+       2597,
+       80,
+       31
+      ],
+      [
+       "either",
+       1336,
+       2597,
+       101,
+       31
+      ],
+      [
+       "the",
+       1456,
+       2598,
+       53,
+       30
+      ],
+      [
+       "word",
+       1528,
+       2598,
+       93,
+       31
+      ],
+      [
+       "flower",
+       1631,
+       2598,
+       105,
+       41
+      ],
+      [
+       "or",
+       1752,
+       2610,
+       37,
+       19
+      ],
+      [
+       "stand.",
+       1808,
+       2599,
+       93,
+       30
+      ]
+     ],
+     "text": "sentence, subjects were presented with either the word flower or stand.",
+     "x0": 604,
+     "x1": 1901,
+     "y0": 2596,
+     "y1": 2639,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Researchers",
+       604,
+       2655,
+       211,
+       31
+      ],
+      [
+       "found",
+       832,
+       2655,
+       104,
+       32
+      ],
+      [
+       "that",
+       955,
+       2656,
+       66,
+       31
+      ],
+      [
+       "the",
+       1041,
+       2656,
+       53,
+       31
+      ],
+      [
+       "sentence",
+       1115,
+       2664,
+       149,
+       24
+      ],
+      [
+       "facilitated",
+       1285,
+       2657,
+       167,
+       31
+      ],
+      [
+       "lexical",
+       1472,
+       2657,
+       110,
+       32
+      ],
+      [
+       "decision",
+       1602,
+       2658,
+       143,
+       31
+      ],
+      [
+       "response",
+       1765,
+       2670,
+       148,
+       29
+      ]
+     ],
+     "text": "Researchers found that the sentence facilitated lexical decision response",
+     "x0": 604,
+     "x1": 1913,
+     "y0": 2655,
+     "y1": 2699,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "times",
+       605,
+       2717,
+       90,
+       29
+      ],
+      [
+       "to",
+       715,
+       2724,
+       34,
+       22
+      ],
+      [
+       "both",
+       764,
+       2715,
+       81,
+       31
+      ],
+      [
+       "words,",
+       860,
+       2716,
+       123,
+       38
+      ],
+      [
+       "that",
+       1005,
+       2716,
+       65,
+       31
+      ],
+      [
+       "is,",
+       1085,
+       2718,
+       40,
+       37
+      ],
+      [
+       "both",
+       1145,
+       2716,
+       81,
+       31
+      ],
+      [
+       "meanings",
+       1242,
+       2718,
+       163,
+       39
+      ],
+      [
+       "of",
+       1421,
+       2717,
+       41,
+       31
+      ],
+      [
+       "the",
+       1470,
+       2717,
+       53,
+       31
+      ],
+      [
+       "word",
+       1539,
+       2718,
+       93,
+       30
+      ],
+      [
+       "in",
+       1647,
+       2719,
+       33,
+       29
+      ],
+      [
+       "the",
+       1696,
+       2718,
+       53,
+       31
+      ],
+      [
+       "sentence",
+       1764,
+       2726,
+       150,
+       23
+      ]
+     ],
+     "text": "times to both words, that is, both meanings of the word in the sentence",
+     "x0": 605,
+     "x1": 1914,
+     "y0": 2715,
+     "y1": 2757,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 697,
+   "x1": 1914,
+   "y0": 2176,
+   "y1": 2757,
+   "kind": "body",
+   "cells": [
+    [
+     697
+    ],
+    [
+     604
+    ],
+    [
+     604
+    ],
+    [
+     594
+    ],
+    [
+     604
+    ],
+    [
+     604
+    ],
+    [
+     605
+    ],
+    [
+     604
+    ],
+    [
+     604
+    ],
+    [
+     605
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Sentence ambiguity. The study of sentence ambiguity has also contributed to how syntactic processing is accomplished. For example, the word rose in They all rose is ambiguous. It can mean either stand or flower. However, it seems that the context would restrict the meaning of rose to stand only. To see whether or not only stand is activated when people process the sentence, researchers use a lexical decision experiment in which They all rose is used as the prime. After seeing the sentence, subjects were presented with either the word flower or stand. Researchers found that the sentence facilitated lexical decision response times to both words, that is, both meanings of the word in the sentence",
+   "size": 13.05,
+   "text": "Sentence ambiguity. The study of sentence ambiguity has also contributed to how syntactic processing is accomplished. For example, the word rose in They all rose is ambiguous. It can mean either stand or flower. However, it seems that the context would restrict the meaning of rose to stand only. To see whether or not only stand is activated when people process the sentence, researchers use a lexical decision experiment in which They all rose is used as the prime. After seeing the sentence, subjects were presented with either the word flower or stand. Researchers found that the sentence facilitated lexical decision response times to both words, that is, both meanings of the word in the sentence",
+   "nlines": 10
+  }
+ ]
+}

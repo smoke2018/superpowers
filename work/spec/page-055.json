@@ -1,0 +1,2622 @@
+{
+ "page": 55,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 420,
+ "right_margin": 1863,
+ "body_size": 12.01,
+ "leading": 60,
+ "gap_med": 22,
+ "banners": [
+  {
+   "text": "REVISION EXERCISES:",
+   "x0": 497,
+   "x1": 986,
+   "y0": 402,
+   "y1": 445,
+   "bar": [
+    28,
+    374,
+    1102,
+    467
+   ]
+  },
+  {
+   "text": "FOR FURTHER READING:",
+   "x0": 502,
+   "x1": 1048,
+   "y0": 2059,
+   "y1": 2102,
+   "bar": [
+    28,
+    2029,
+    1143,
+    2125
+   ]
+  },
+  {
+   "text": "are",
+   "x0": 1045,
+   "x1": 1158,
+   "y0": 2127,
+   "y1": 2138,
+   "bar": [
+    28,
+    2029,
+    1143,
+    2125
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 11 Second Language Acquisition | 169",
+   "x0": 1294,
+   "x1": 2019,
+   "y0": 2886,
+   "y1": 2929
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "1.",
+       369,
+       535,
+       27,
+       27
+      ],
+      [
+       "To",
+       417,
+       535,
+       42,
+       28
+      ],
+      [
+       "what",
+       474,
+       533,
+       84,
+       29
+      ],
+      [
+       "extent",
+       574,
+       538,
+       98,
+       24
+      ],
+      [
+       "is",
+       688,
+       533,
+       20,
+       29
+      ],
+      [
+       "second",
+       726,
+       532,
+       113,
+       30
+      ],
+      [
+       "language",
+       857,
+       532,
+       145,
+       37
+      ],
+      [
+       "learning",
+       1016,
+       532,
+       125,
+       37
+      ],
+      [
+       "similar",
+       1159,
+       532,
+       102,
+       29
+      ],
+      [
+       "to",
+       1274,
+       537,
+       33,
+       24
+      ],
+      [
+       "first",
+       1323,
+       531,
+       64,
+       30
+      ],
+      [
+       "language",
+       1403,
+       532,
+       145,
+       36
+      ],
+      [
+       "leaming?",
+       1563,
+       531,
+       146,
+       37
+      ],
+      [
+       "Can",
+       1722,
+       532,
+       58,
+       29
+      ],
+      [
+       "you",
+       1795,
+       540,
+       58,
+       29
+      ]
+     ],
+     "text": "1. To what extent is second language learning similar to first language leaming? Can you",
+     "x0": 369,
+     "x1": 1853,
+     "y0": 531,
+     "y1": 569,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 369,
+   "x1": 1853,
+   "y0": 531,
+   "y1": 569,
+   "kind": "body",
+   "cells": [
+    [
+     369
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "1. To what extent is second language learning similar to first language leaming? Can you",
+   "size": 12.01,
+   "text": "1. To what extent is second language learning similar to first language leaming? Can you",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "list",
+       419,
+       593,
+       45,
+       28
+      ],
+      [
+       "the",
+       480,
+       593,
+       51,
+       28
+      ],
+      [
+       "similarities",
+       547,
+       592,
+       162,
+       29
+      ],
+      [
+       "based",
+       728,
+       592,
+       91,
+       29
+      ],
+      [
+       "on",
+       838,
+       601,
+       39,
+       20
+      ],
+      [
+       "your",
+       895,
+       601,
+       74,
+       28
+      ],
+      [
+       "own",
+       985,
+       601,
+       70,
+       20
+      ],
+      [
+       "learning",
+       1074,
+       592,
+       125,
+       36
+      ],
+      [
+       "experiences?",
+       1217,
+       592,
+       202,
+       36
+      ]
+     ],
+     "text": "list the similarities based on your own learning experiences?",
+     "x0": 419,
+     "x1": 1419,
+     "y0": 592,
+     "y1": 629,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 419,
+   "x1": 1419,
+   "y0": 592,
+   "y1": 629,
+   "kind": "body",
+   "cells": [
+    [
+     419
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "list the similarities based on your own learning experiences?",
+   "size": 11.76,
+   "text": "list the similarities based on your own learning experiences?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2.",
+       366,
+       653,
+       31,
+       27
+      ],
+      [
+       "Try",
+       419,
+       653,
+       53,
+       35
+      ],
+      [
+       "to",
+       494,
+       657,
+       32,
+       23
+      ],
+      [
+       "observe",
+       551,
+       652,
+       124,
+       28
+      ],
+      [
+       "yourself",
+       696,
+       651,
+       132,
+       37
+      ],
+      [
+       "and",
+       848,
+       651,
+       57,
+       29
+      ],
+      [
+       "pay",
+       931,
+       660,
+       55,
+       28
+      ],
+      [
+       "attention",
+       1009,
+       651,
+       142,
+       29
+      ],
+      [
+       "to",
+       1177,
+       656,
+       32,
+       24
+      ],
+      [
+       "your",
+       1233,
+       660,
+       74,
+       27
+      ],
+      [
+       "own",
+       1329,
+       660,
+       71,
+       20
+      ],
+      [
+       "leaming",
+       1426,
+       650,
+       126,
+       37
+      ],
+      [
+       "experience,",
+       1577,
+       650,
+       176,
+       37
+      ],
+      [
+       "what",
+       1773,
+       650,
+       83,
+       29
+      ]
+     ],
+     "text": "2. Try to observe yourself and pay attention to your own leaming experience, what",
+     "x0": 366,
+     "x1": 1856,
+     "y0": 650,
+     "y1": 688,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 366,
+   "x1": 1856,
+   "y0": 650,
+   "y1": 688,
+   "kind": "body",
+   "cells": [
+    [
+     366
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "2. Try to observe yourself and pay attention to your own leaming experience, what",
+   "size": 12.01,
+   "text": "2. Try to observe yourself and pay attention to your own leaming experience, what",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "conclusions",
+       419,
+       711,
+       189,
+       29
+      ],
+      [
+       "can",
+       624,
+       720,
+       53,
+       20
+      ],
+      [
+       "you",
+       691,
+       720,
+       58,
+       27
+      ],
+      [
+       "reach",
+       767,
+       710,
+       81,
+       29
+      ],
+      [
+       "about",
+       865,
+       710,
+       94,
+       30
+      ],
+      [
+       "the",
+       972,
+       710,
+       52,
+       29
+      ],
+      [
+       "role",
+       1038,
+       710,
+       58,
+       29
+      ],
+      [
+       "of",
+       1109,
+       710,
+       37,
+       29
+      ],
+      [
+       "Chinese",
+       1157,
+       710,
+       124,
+       29
+      ],
+      [
+       "in",
+       1295,
+       710,
+       25,
+       29
+      ],
+      [
+       "your",
+       1335,
+       719,
+       75,
+       28
+      ],
+      [
+       "English",
+       1424,
+       710,
+       116,
+       36
+      ],
+      [
+       "learning?",
+       1556,
+       710,
+       146,
+       36
+      ],
+      [
+       "On",
+       1715,
+       711,
+       44,
+       28
+      ],
+      [
+       "what",
+       1773,
+       710,
+       83,
+       29
+      ]
+     ],
+     "text": "conclusions can you reach about the role of Chinese in your English learning? On what",
+     "x0": 419,
+     "x1": 1856,
+     "y0": 710,
+     "y1": 747,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "occasions",
+       419,
+       771,
+       155,
+       28
+      ],
+      [
+       "are",
+       592,
+       779,
+       47,
+       20
+      ],
+      [
+       "you",
+       659,
+       779,
+       57,
+       28
+      ],
+      [
+       "more",
+       743,
+       779,
+       81,
+       20
+      ],
+      [
+       "likely",
+       846,
+       770,
+       79,
+       37
+      ],
+      [
+       "to",
+       946,
+       775,
+       32,
+       24
+      ],
+      [
+       "use",
+       1002,
+       779,
+       55,
+       20
+      ],
+      [
+       "or",
+       1078,
+       779,
+       34,
+       20
+      ],
+      [
+       "depend",
+       1134,
+       769,
+       117,
+       37
+      ],
+      [
+       "on",
+       1276,
+       779,
+       39,
+       19
+      ],
+      [
+       "Chinese",
+       1340,
+       769,
+       124,
+       30
+      ],
+      [
+       "in",
+       1486,
+       770,
+       26,
+       28
+      ],
+      [
+       "learning",
+       1536,
+       769,
+       126,
+       37
+      ],
+      [
+       "and",
+       1686,
+       769,
+       57,
+       30
+      ],
+      [
+       "using",
+       1768,
+       770,
+       87,
+       36
+      ]
+     ],
+     "text": "occasions are you more likely to use or depend on Chinese in learning and using",
+     "x0": 419,
+     "x1": 1855,
+     "y0": 769,
+     "y1": 807,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English?",
+       421,
+       830,
+       135,
+       37
+      ]
+     ],
+     "text": "English?",
+     "x0": 421,
+     "x1": 556,
+     "y0": 830,
+     "y1": 867,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 419,
+   "x1": 1856,
+   "y0": 710,
+   "y1": 867,
+   "kind": "body",
+   "cells": [
+    [
+     419
+    ],
+    [
+     419
+    ],
+    [
+     421
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "conclusions can you reach about the role of Chinese in your English learning? On what occasions are you more likely to use or depend on Chinese in learning and using English?",
+   "size": 12.01,
+   "text": "conclusions can you reach about the role of Chinese in your English learning? On what occasions are you more likely to use or depend on Chinese in learning and using English?",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "3.",
+       366,
+       892,
+       31,
+       27
+      ],
+      [
+       "Identify",
+       421,
+       890,
+       122,
+       37
+      ],
+      [
+       "the",
+       559,
+       890,
+       51,
+       29
+      ],
+      [
+       "errors",
+       627,
+       899,
+       91,
+       20
+      ],
+      [
+       "in",
+       740,
+       890,
+       24,
+       29
+      ],
+      [
+       "the",
+       785,
+       890,
+       52,
+       29
+      ],
+      [
+       "following",
+       854,
+       889,
+       152,
+       37
+      ],
+      [
+       "sentences",
+       1027,
+       895,
+       155,
+       24
+      ],
+      [
+       "and",
+       1203,
+       889,
+       56,
+       29
+      ],
+      [
+       "trace",
+       1280,
+       895,
+       78,
+       24
+      ],
+      [
+       "the",
+       1375,
+       889,
+       51,
+       29
+      ],
+      [
+       "possible",
+       1445,
+       889,
+       132,
+       37
+      ],
+      [
+       "causes",
+       1595,
+       898,
+       104,
+       21
+      ],
+      [
+       "for",
+       1720,
+       889,
+       48,
+       30
+      ],
+      [
+       "each",
+       1786,
+       889,
+       69,
+       30
+      ]
+     ],
+     "text": "3. Identify the errors in the following sentences and trace the possible causes for each",
+     "x0": 366,
+     "x1": 1855,
+     "y0": 889,
+     "y1": 927,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 366,
+   "x1": 1855,
+   "y0": 889,
+   "y1": 927,
+   "kind": "body",
+   "cells": [
+    [
+     366
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "3. Identify the errors in the following sentences and trace the possible causes for each",
+   "size": 12.01,
+   "text": "3. Identify the errors in the following sentences and trace the possible causes for each",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "error.",
+       419,
+       959,
+       87,
+       20
+      ]
+     ],
+     "text": "error.",
+     "x0": 419,
+     "x1": 506,
+     "y0": 959,
+     "y1": 979,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 419,
+   "x1": 506,
+   "y0": 959,
+   "y1": 979,
+   "kind": "body",
+   "cells": [
+    [
+     419
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "error.",
+   "size": 12.01,
+   "text": "error.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "a)",
+       420,
+       1011,
+       26,
+       33
+      ],
+      [
+       "Please",
+       468,
+       1009,
+       92,
+       30
+      ],
+      [
+       "do",
+       576,
+       1010,
+       40,
+       29
+      ],
+      [
+       "not",
+       635,
+       1015,
+       54,
+       24
+      ],
+      [
+       "hinder",
+       705,
+       1009,
+       103,
+       30
+      ],
+      [
+       "my",
+       824,
+       1018,
+       47,
+       28
+      ],
+      [
+       "work.",
+       885,
+       1009,
+       97,
+       30
+      ]
+     ],
+     "text": "a) Please do not hinder my work.",
+     "x0": 420,
+     "x1": 982,
+     "y0": 1009,
+     "y1": 1046,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 420,
+   "x1": 982,
+   "y0": 1009,
+   "y1": 1046,
+   "kind": "body",
+   "cells": [
+    [
+     420
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "a) Please do not hinder my work.",
+   "size": 12.05,
+   "text": "a) Please do not hinder my work.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "b)",
+       420,
+       1069,
+       30,
+       35
+      ],
+      [
+       "—",
+       471,
+       1083,
+       39,
+       2
+      ],
+      [
+       "Would",
+       527,
+       1069,
+       104,
+       29
+      ],
+      [
+       "you",
+       648,
+       1078,
+       59,
+       28
+      ],
+      [
+       "mind",
+       726,
+       1069,
+       78,
+       29
+      ],
+      [
+       "lending",
+       823,
+       1069,
+       117,
+       36
+      ],
+      [
+       "me",
+       958,
+       1078,
+       47,
+       20
+      ],
+      [
+       "your",
+       1019,
+       1078,
+       75,
+       28
+      ],
+      [
+       "tape-recorder?",
+       1108,
+       1068,
+       237,
+       38
+      ]
+     ],
+     "text": "b) — Would you mind lending me your tape-recorder?",
+     "x0": 420,
+     "x1": 1345,
+     "y0": 1068,
+     "y1": 1106,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 420,
+   "x1": 1345,
+   "y0": 1068,
+   "y1": 1106,
+   "kind": "body",
+   "cells": [
+    [
+     420
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "b) — Would you mind lending me your tape-recorder?",
+   "size": 11.98,
+   "text": "b) — Would you mind lending me your tape-recorder?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "—",
+       470,
+       1143,
+       40,
+       2
+      ],
+      [
+       "Yes,",
+       526,
+       1130,
+       65,
+       31
+      ],
+      [
+       "certainly.",
+       607,
+       1128,
+       140,
+       38
+      ]
+     ],
+     "text": "— Yes, certainly.",
+     "x0": 470,
+     "x1": 747,
+     "y0": 1128,
+     "y1": 1166,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 470,
+   "x1": 747,
+   "y0": 1128,
+   "y1": 1166,
+   "kind": "body",
+   "cells": [
+    [
+     470
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "— Yes, certainly.",
+   "size": 11.15,
+   "text": "— Yes, certainly.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "c)",
+       420,
+       1190,
+       26,
+       34
+      ],
+      [
+       "During",
+       468,
+       1189,
+       108,
+       36
+      ],
+      [
+       "the",
+       595,
+       1189,
+       51,
+       28
+      ],
+      [
+       "meeting",
+       662,
+       1189,
+       126,
+       36
+      ],
+      [
+       "we",
+       805,
+       1198,
+       48,
+       19
+      ],
+      [
+       "discussed",
+       869,
+       1188,
+       155,
+       29
+      ],
+      [
+       "about",
+       1042,
+       1188,
+       94,
+       29
+      ],
+      [
+       "the",
+       1152,
+       1188,
+       52,
+       29
+      ],
+      [
+       "research",
+       1221,
+       1188,
+       129,
+       29
+      ],
+      [
+       "project.",
+       1369,
+       1189,
+       119,
+       36
+      ]
+     ],
+     "text": "c) During the meeting we discussed about the research project.",
+     "x0": 420,
+     "x1": 1488,
+     "y0": 1188,
+     "y1": 1225,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 420,
+   "x1": 1488,
+   "y0": 1188,
+   "y1": 1225,
+   "kind": "body",
+   "cells": [
+    [
+     420
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "c) During the meeting we discussed about the research project.",
+   "size": 12.08,
+   "text": "c) During the meeting we discussed about the research project.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "d)",
+       420,
+       1248,
+       31,
+       35
+      ],
+      [
+       "Alison",
+       470,
+       1248,
+       97,
+       29
+      ],
+      [
+       "is",
+       586,
+       1248,
+       21,
+       29
+      ],
+      [
+       "in",
+       627,
+       1248,
+       25,
+       29
+      ],
+      [
+       "poor",
+       671,
+       1257,
+       77,
+       28
+      ],
+      [
+       "health.",
+       764,
+       1248,
+       107,
+       29
+      ],
+      [
+       "She",
+       886,
+       1248,
+       56,
+       29
+      ],
+      [
+       "is",
+       957,
+       1248,
+       22,
+       29
+      ],
+      [
+       "easy",
+       997,
+       1257,
+       68,
+       28
+      ],
+      [
+       "to",
+       1080,
+       1254,
+       33,
+       23
+      ],
+      [
+       "catch",
+       1130,
+       1248,
+       83,
+       29
+      ],
+      [
+       "cold.",
+       1232,
+       1248,
+       77,
+       29
+      ]
+     ],
+     "text": "d) Alison is in poor health. She is easy to catch cold.",
+     "x0": 420,
+     "x1": 1309,
+     "y0": 1248,
+     "y1": 1285,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 420,
+   "x1": 1309,
+   "y0": 1248,
+   "y1": 1285,
+   "kind": "body",
+   "cells": [
+    [
+     420
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "d) Alison is in poor health. She is easy to catch cold.",
+   "size": 12.01,
+   "text": "d) Alison is in poor health. She is easy to catch cold.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "e)",
+       420,
+       1310,
+       27,
+       33
+      ],
+      [
+       "The",
+       466,
+       1308,
+       62,
+       29
+      ],
+      [
+       "light",
+       544,
+       1307,
+       70,
+       38
+      ],
+      [
+       "can",
+       631,
+       1317,
+       52,
+       20
+      ],
+      [
+       "impress",
+       702,
+       1308,
+       121,
+       37
+      ],
+      [
+       "the",
+       842,
+       1308,
+       51,
+       29
+      ],
+      [
+       "film",
+       908,
+       1307,
+       59,
+       30
+      ],
+      [
+       "and",
+       984,
+       1308,
+       56,
+       29
+      ],
+      [
+       "in",
+       1059,
+       1308,
+       26,
+       29
+      ],
+      [
+       "this",
+       1104,
+       1308,
+       56,
+       29
+      ],
+      [
+       "way",
+       1178,
+       1317,
+       66,
+       28
+      ],
+      [
+       "to",
+       1259,
+       1313,
+       32,
+       24
+      ],
+      [
+       "fix",
+       1308,
+       1308,
+       39,
+       29
+      ],
+      [
+       "the",
+       1362,
+       1308,
+       52,
+       29
+      ],
+      [
+       "image",
+       1430,
+       1308,
+       94,
+       37
+      ],
+      [
+       "of",
+       1540,
+       1307,
+       36,
+       31
+      ],
+      [
+       "the",
+       1589,
+       1308,
+       52,
+       29
+      ],
+      [
+       "film.",
+       1656,
+       1308,
+       70,
+       29
+      ]
+     ],
+     "text": "e) The light can impress the film and in this way to fix the image of the film.",
+     "x0": 420,
+     "x1": 1726,
+     "y0": 1307,
+     "y1": 1345,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 420,
+   "x1": 1726,
+   "y0": 1307,
+   "y1": 1345,
+   "kind": "body",
+   "cells": [
+    [
+     420
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "e) The light can impress the film and in this way to fix the image of the film.",
+   "size": 12.1,
+   "text": "e) The light can impress the film and in this way to fix the image of the film.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "f)",
+       420,
+       1368,
+       22,
+       35
+      ],
+      [
+       "The",
+       462,
+       1368,
+       62,
+       29
+      ],
+      [
+       "scenery",
+       539,
+       1377,
+       119,
+       28
+      ],
+      [
+       "is",
+       675,
+       1368,
+       21,
+       29
+      ],
+      [
+       "too",
+       714,
+       1373,
+       54,
+       24
+      ],
+      [
+       "beautiful",
+       787,
+       1368,
+       139,
+       29
+      ],
+      [
+       "to",
+       943,
+       1373,
+       32,
+       24
+      ],
+      [
+       "describe",
+       993,
+       1368,
+       132,
+       29
+      ],
+      [
+       "it.",
+       1142,
+       1368,
+       28,
+       29
+      ]
+     ],
+     "text": "f) The scenery is too beautiful to describe it.",
+     "x0": 420,
+     "x1": 1170,
+     "y0": 1368,
+     "y1": 1405,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 420,
+   "x1": 1170,
+   "y0": 1368,
+   "y1": 1405,
+   "kind": "body",
+   "cells": [
+    [
+     420
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "f) The scenery is too beautiful to describe it.",
+   "size": 12.04,
+   "text": "f) The scenery is too beautiful to describe it.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "4.",
+       367,
+       1430,
+       31,
+       26
+      ],
+      [
+       "Based",
+       423,
+       1428,
+       90,
+       28
+      ],
+      [
+       "on",
+       539,
+       1437,
+       40,
+       19
+      ],
+      [
+       "your",
+       603,
+       1437,
+       75,
+       28
+      ],
+      [
+       "own",
+       700,
+       1437,
+       71,
+       20
+      ],
+      [
+       "experience,",
+       797,
+       1428,
+       176,
+       36
+      ],
+      [
+       "give",
+       994,
+       1428,
+       65,
+       36
+      ],
+      [
+       "at",
+       1081,
+       1433,
+       29,
+       24
+      ],
+      [
+       "least",
+       1135,
+       1428,
+       70,
+       29
+      ],
+      [
+       "three",
+       1229,
+       1428,
+       79,
+       29
+      ],
+      [
+       "examples",
+       1334,
+       1428,
+       142,
+       36
+      ],
+      [
+       "which",
+       1501,
+       1428,
+       98,
+       29
+      ],
+      [
+       "are",
+       1624,
+       1437,
+       48,
+       20
+      ],
+      [
+       "related",
+       1696,
+       1428,
+       103,
+       29
+      ],
+      [
+       "to",
+       1825,
+       1433,
+       32,
+       24
+      ]
+     ],
+     "text": "4. Based on your own experience, give at least three examples which are related to",
+     "x0": 367,
+     "x1": 1857,
+     "y0": 1428,
+     "y1": 1465,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 367,
+   "x1": 1857,
+   "y0": 1428,
+   "y1": 1465,
+   "kind": "body",
+   "cells": [
+    [
+     367
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "4. Based on your own experience, give at least three examples which are related to",
+   "size": 12.01,
+   "text": "4. Based on your own experience, give at least three examples which are related to",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "overgeneralization",
+       422,
+       1487,
+       288,
+       37
+      ],
+      [
+       "and",
+       729,
+       1487,
+       57,
+       29
+      ],
+      [
+       "performance",
+       805,
+       1487,
+       202,
+       37
+      ],
+      [
+       "errors.",
+       1023,
+       1496,
+       103,
+       21
+      ]
+     ],
+     "text": "overgeneralization and performance errors.",
+     "x0": 422,
+     "x1": 1126,
+     "y0": 1487,
+     "y1": 1524,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 422,
+   "x1": 1126,
+   "y0": 1487,
+   "y1": 1524,
+   "kind": "body",
+   "cells": [
+    [
+     422
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "overgeneralization and performance errors.",
+   "size": 11.58,
+   "text": "overgeneralization and performance errors.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "5.",
+       368,
+       1549,
+       31,
+       27
+      ],
+      [
+       "What",
+       420,
+       1547,
+       85,
+       29
+      ],
+      [
+       "kind",
+       522,
+       1547,
+       70,
+       29
+      ],
+      [
+       "of",
+       610,
+       1546,
+       36,
+       30
+      ],
+      [
+       "language",
+       660,
+       1547,
+       145,
+       37
+      ],
+      [
+       "learner",
+       821,
+       1547,
+       107,
+       29
+      ],
+      [
+       "are",
+       943,
+       1556,
+       47,
+       20
+      ],
+      [
+       "you?",
+       1004,
+       1548,
+       79,
+       36
+      ],
+      [
+       "Have",
+       1100,
+       1548,
+       76,
+       28
+      ],
+      [
+       "you",
+       1190,
+       1556,
+       57,
+       28
+      ],
+      [
+       "ever",
+       1267,
+       1556,
+       64,
+       20
+      ],
+      [
+       "thought",
+       1346,
+       1547,
+       133,
+       37
+      ],
+      [
+       "of",
+       1497,
+       1547,
+       37,
+       29
+      ],
+      [
+       "why",
+       1547,
+       1547,
+       69,
+       37
+      ],
+      [
+       "and",
+       1633,
+       1547,
+       57,
+       29
+      ],
+      [
+       "how",
+       1710,
+       1547,
+       70,
+       30
+      ],
+      [
+       "you",
+       1798,
+       1557,
+       58,
+       27
+      ]
+     ],
+     "text": "5. What kind of language learner are you? Have you ever thought of why and how you",
+     "x0": 368,
+     "x1": 1856,
+     "y0": 1546,
+     "y1": 1584,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 368,
+   "x1": 1856,
+   "y0": 1546,
+   "y1": 1584,
+   "kind": "body",
+   "cells": [
+    [
+     368
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "5. What kind of language learner are you? Have you ever thought of why and how you",
+   "size": 12.01,
+   "text": "5. What kind of language learner are you? Have you ever thought of why and how you",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "learn",
+       423,
+       1606,
+       73,
+       29
+      ],
+      [
+       "English?",
+       516,
+       1606,
+       136,
+       37
+      ]
+     ],
+     "text": "learn English?",
+     "x0": 423,
+     "x1": 652,
+     "y0": 1606,
+     "y1": 1643,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 423,
+   "x1": 652,
+   "y0": 1606,
+   "y1": 1643,
+   "kind": "body",
+   "cells": [
+    [
+     423
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "learn English?",
+   "size": 11.31,
+   "text": "learn English?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "6.",
+       368,
+       1667,
+       31,
+       28
+      ],
+      [
+       "List",
+       424,
+       1666,
+       54,
+       29
+      ],
+      [
+       "the",
+       501,
+       1666,
+       52,
+       29
+      ],
+      [
+       "learning",
+       577,
+       1666,
+       125,
+       37
+      ],
+      [
+       "strategies",
+       728,
+       1666,
+       151,
+       37
+      ],
+      [
+       "you",
+       904,
+       1675,
+       58,
+       28
+      ],
+      [
+       "use",
+       989,
+       1675,
+       55,
+       20
+      ],
+      [
+       "frequently,",
+       1067,
+       1666,
+       173,
+       37
+      ],
+      [
+       "and",
+       1263,
+       1666,
+       57,
+       29
+      ],
+      [
+       "then",
+       1346,
+       1666,
+       70,
+       29
+      ],
+      [
+       "compare",
+       1443,
+       1675,
+       139,
+       28
+      ],
+      [
+       "them",
+       1605,
+       1666,
+       82,
+       30
+      ],
+      [
+       "with",
+       1710,
+       1667,
+       72,
+       29
+      ],
+      [
+       "the",
+       1808,
+       1667,
+       52,
+       29
+      ]
+     ],
+     "text": "6. List the learning strategies you use frequently, and then compare them with the",
+     "x0": 368,
+     "x1": 1860,
+     "y0": 1666,
+     "y1": 1703,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 368,
+   "x1": 1860,
+   "y0": 1666,
+   "y1": 1703,
+   "kind": "body",
+   "cells": [
+    [
+     368
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "6. List the learning strategies you use frequently, and then compare them with the",
+   "size": 12.01,
+   "text": "6. List the learning strategies you use frequently, and then compare them with the",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "strategies",
+       423,
+       1726,
+       151,
+       36
+      ],
+      [
+       "listed",
+       593,
+       1725,
+       81,
+       29
+      ],
+      [
+       "in",
+       693,
+       1726,
+       26,
+       28
+      ],
+      [
+       "11.",
+       738,
+       1728,
+       46,
+       26
+      ],
+      [
+       "8.",
+       799,
+       1727,
+       31,
+       28
+      ]
+     ],
+     "text": "strategies listed in 11. 8.",
+     "x0": 423,
+     "x1": 830,
+     "y0": 1725,
+     "y1": 1762,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 423,
+   "x1": 830,
+   "y0": 1725,
+   "y1": 1762,
+   "kind": "body",
+   "cells": [
+    [
+     423
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "strategies listed in 11. 8.",
+   "size": 11.89,
+   "text": "strategies listed in 11. 8.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "7.",
+       368,
+       1786,
+       32,
+       27
+      ],
+      [
+       "Identify",
+       423,
+       1784,
+       122,
+       37
+      ],
+      [
+       "personality",
+       562,
+       1785,
+       174,
+       36
+      ],
+      [
+       "factors",
+       754,
+       1785,
+       109,
+       29
+      ],
+      [
+       "that",
+       883,
+       1785,
+       65,
+       29
+      ],
+      [
+       "may",
+       967,
+       1794,
+       64,
+       28
+      ],
+      [
+       "contribute",
+       1050,
+       1785,
+       168,
+       29
+      ],
+      [
+       "to",
+       1235,
+       1791,
+       33,
+       23
+      ],
+      [
+       "the",
+       1288,
+       1785,
+       52,
+       29
+      ],
+      [
+       "success",
+       1359,
+       1794,
+       121,
+       20
+      ],
+      [
+       "of",
+       1501,
+       1785,
+       37,
+       29
+      ],
+      [
+       "learning",
+       1555,
+       1785,
+       125,
+       37
+      ],
+      [
+       "a",
+       1701,
+       1794,
+       15,
+       20
+      ],
+      [
+       "second/",
+       1736,
+       1785,
+       127,
+       31
+      ]
+     ],
+     "text": "7. Identify personality factors that may contribute to the success of learning a second/",
+     "x0": 368,
+     "x1": 1863,
+     "y0": 1784,
+     "y1": 1822,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 368,
+   "x1": 1863,
+   "y0": 1784,
+   "y1": 1822,
+   "kind": "body",
+   "cells": [
+    [
+     368
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "7. Identify personality factors that may contribute to the success of learning a second/",
+   "size": 12.01,
+   "text": "7. Identify personality factors that may contribute to the success of learning a second/",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "foreign",
+       422,
+       1844,
+       113,
+       36
+      ],
+      [
+       "language.",
+       555,
+       1844,
+       153,
+       37
+      ]
+     ],
+     "text": "foreign language.",
+     "x0": 422,
+     "x1": 708,
+     "y0": 1844,
+     "y1": 1881,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 422,
+   "x1": 708,
+   "y0": 1844,
+   "y1": 1881,
+   "kind": "body",
+   "cells": [
+    [
+     422
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "foreign language.",
+   "size": 11.61,
+   "text": "foreign language.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Archibald,",
+       370,
+       2190,
+       198,
+       37
+      ],
+      [
+       "J.",
+       546,
+       2186,
+       31,
+       46
+      ],
+      [
+       "ed.",
+       587,
+       2190,
+       47,
+       30
+      ],
+      [
+       "Second",
+       652,
+       2190,
+       114,
+       30
+      ],
+      [
+       "Language",
+       789,
+       2192,
+       153,
+       36
+      ],
+      [
+       "Acquisition",
+       962,
+       2191,
+       177,
+       37
+      ],
+      [
+       "and",
+       1164,
+       2191,
+       58,
+       29
+      ],
+      [
+       "Linguistic",
+       1245,
+       2191,
+       152,
+       37
+      ],
+      [
+       "Theory.",
+       1420,
+       2191,
+       122,
+       37
+      ],
+      [
+       "Oxford:",
+       1562,
+       2191,
+       121,
+       30
+      ],
+      [
+       "Blackwell,",
+       1704,
+       2192,
+       158,
+       33
+      ]
+     ],
+     "text": "Archibald, J. ed. Second Language Acquisition and Linguistic Theory. Oxford: Blackwell,",
+     "x0": 370,
+     "x1": 1862,
+     "y0": 2186,
+     "y1": 2232,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 370,
+   "x1": 1862,
+   "y0": 2186,
+   "y1": 2232,
+   "kind": "body",
+   "cells": [
+    [
+     370
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Archibald, J. ed. Second Language Acquisition and Linguistic Theory. Oxford: Blackwell,",
+   "size": 12.01,
+   "text": "Archibald, J. ed. Second Language Acquisition and Linguistic Theory. Oxford: Blackwell,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "1999.",
+       457,
+       2252,
+       92,
+       28
+      ]
+     ],
+     "text": "1999.",
+     "x0": 457,
+     "x1": 549,
+     "y0": 2252,
+     "y1": 2280,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 457,
+   "x1": 549,
+   "y0": 2252,
+   "y1": 2280,
+   "kind": "body",
+   "cells": [
+    [
+     457
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "1999.",
+   "size": 12.01,
+   "text": "1999.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "White,",
+       371,
+       2310,
+       104,
+       33
+      ],
+      [
+       "L.",
+       494,
+       2312,
+       24,
+       27
+      ],
+      [
+       "Second",
+       538,
+       2311,
+       113,
+       29
+      ],
+      [
+       "Language",
+       677,
+       2312,
+       152,
+       36
+      ],
+      [
+       "Acquisition",
+       852,
+       2312,
+       177,
+       36
+      ],
+      [
+       "and",
+       1056,
+       2312,
+       57,
+       28
+      ],
+      [
+       "Universal",
+       1140,
+       2312,
+       145,
+       29
+      ],
+      [
+       "Grammar.",
+       1307,
+       2313,
+       156,
+       28
+      ],
+      [
+       "Cambridge:",
+       1485,
+       2312,
+       181,
+       37
+      ],
+      [
+       "Cambridge",
+       1689,
+       2312,
+       173,
+       38
+      ]
+     ],
+     "text": "White, L. Second Language Acquisition and Universal Grammar. Cambridge: Cambridge",
+     "x0": 371,
+     "x1": 1862,
+     "y0": 2310,
+     "y1": 2350,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 371,
+   "x1": 1862,
+   "y0": 2310,
+   "y1": 2350,
+   "kind": "body",
+   "cells": [
+    [
+     371
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "White, L. Second Language Acquisition and Universal Grammar. Cambridge: Cambridge",
+   "size": 12.01,
+   "text": "White, L. Second Language Acquisition and Universal Grammar. Cambridge: Cambridge",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "University",
+       456,
+       2370,
+       158,
+       37
+      ],
+      [
+       "Press,",
+       631,
+       2372,
+       89,
+       31
+      ],
+      [
+       "2003.",
+       733,
+       2372,
+       95,
+       28
+      ]
+     ],
+     "text": "University Press, 2003.",
+     "x0": 456,
+     "x1": 828,
+     "y0": 2370,
+     "y1": 2407,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 456,
+   "x1": 828,
+   "y0": 2370,
+   "y1": 2407,
+   "kind": "body",
+   "cells": [
+    [
+     456
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "University Press, 2003.",
+   "size": 11.32,
+   "text": "University Press, 2003.",
+   "nlines": 1
+  }
+ ]
+}

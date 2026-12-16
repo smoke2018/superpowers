@@ -1,0 +1,3666 @@
+{
+ "page": 74,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 210,
+ "right_margin": 1863,
+ "body_size": 10.64,
+ "leading": 53.0,
+ "gap_med": 18.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "192",
+   "x0": 107,
+   "x1": 171,
+   "y0": 2899,
+   "y1": 2928
+  },
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 231,
+   "x1": 919,
+   "y0": 2899,
+   "y1": 2932
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "A",
+       315,
+       495,
+       46,
+       83
+      ],
+      [
+       "Glossary",
+       414,
+       494,
+       380,
+       91
+      ],
+      [
+       "in",
+       850,
+       494,
+       69,
+       83
+      ],
+      [
+       "English",
+       974,
+       494,
+       302,
+       91
+      ],
+      [
+       "and",
+       1329,
+       493,
+       149,
+       85
+      ],
+      [
+       "Chinese",
+       1533,
+       492,
+       330,
+       85
+      ]
+     ],
+     "text": "A Glossary in English and Chinese",
+     "x0": 315,
+     "x1": 1863,
+     "y0": 492,
+     "y1": 585,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 315,
+   "x1": 1863,
+   "y0": 492,
+   "y1": 585,
+   "kind": "body",
+   "cells": [
+    [
+     315
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "A Glossary in English and Chinese",
+   "size": 10.64,
+   "text": "A Glossary in English and Chinese",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "acculturation",
+       207,
+       1009,
+       186,
+       26
+      ],
+      [
+       "[Al",
+       401,
+       1002,
+       39,
+       45
+      ],
+      [
+       "{Kit",
+       444,
+       1006,
+       108,
+       34
+      ]
+     ],
+     "text": "acculturation [Al {Kit",
+     "x0": 207,
+     "x1": 552,
+     "y0": 1002,
+     "y1": 1047,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 207,
+   "x1": 552,
+   "y0": 1002,
+   "y1": 1047,
+   "kind": "body",
+   "cells": [
+    [
+     207
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "acculturation [Al {Kit",
+   "size": 11.12,
+   "text": "acculturation [Al {Kit",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "back",
+       1056,
+       1009,
+       66,
+       26
+      ],
+      [
+       "vowel",
+       1136,
+       1010,
+       87,
+       25
+      ],
+      [
+       "JIC",
+       1239,
+       1006,
+       108,
+       34
+      ]
+     ],
+     "text": "back vowel JIC",
+     "x0": 1056,
+     "x1": 1347,
+     "y0": 1006,
+     "y1": 1040,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1056,
+   "x1": 1347,
+   "y0": 1006,
+   "y1": 1040,
+   "kind": "body",
+   "cells": [
+    [
+     1056
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "back vowel JIC",
+   "size": 13.29,
+   "text": "back vowel JIC",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "acoustic",
+       208,
+       1067,
+       112,
+       25
+      ],
+      [
+       "phonetics",
+       335,
+       1066,
+       137,
+       34
+      ],
+      [
+       "Fa2#i8",
+       491,
+       1058,
+       104,
+       46
+      ],
+      [
+       "Fy",
+       606,
+       1058,
+       66,
+       46
+      ]
+     ],
+     "text": "acoustic phonetics Fa2#i8 Fy",
+     "x0": 208,
+     "x1": 672,
+     "y0": 1058,
+     "y1": 1104,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 672,
+   "y0": 1058,
+   "y1": 1104,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "acoustic phonetics Fa2#i8 Fy",
+   "size": 11.27,
+   "text": "acoustic phonetics Fa2#i8 Fy",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "base",
+       1056,
+       1066,
+       59,
+       26
+      ],
+      [
+       "#£",
+       1138,
+       1059,
+       23,
+       45
+      ],
+      [
+       "aH",
+       1168,
+       1059,
+       33,
+       45
+      ]
+     ],
+     "text": "base #£ aH",
+     "x0": 1056,
+     "x1": 1201,
+     "y0": 1059,
+     "y1": 1104,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1056,
+   "x1": 1201,
+   "y0": 1059,
+   "y1": 1104,
+   "kind": "body",
+   "cells": [
+    [
+     1056
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "base #£ aH",
+   "size": 10.64,
+   "text": "base #£ aH",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "acquired",
+       208,
+       1124,
+       122,
+       34
+      ],
+      [
+       "dysgraphia",
+       344,
+       1124,
+       150,
+       34
+      ],
+      [
+       ">J",
+       517,
+       1116,
+       20,
+       47
+      ],
+      [
+       "4#t£",
+       552,
+       1121,
+       60,
+       34
+      ],
+      [
+       "445",
+       626,
+       1116,
+       56,
+       47
+      ],
+      [
+       "fet",
+       701,
+       1116,
+       32,
+       47
+      ],
+      [
+       "ag",
+       740,
+       1116,
+       31,
+       47
+      ]
+     ],
+     "text": "acquired dysgraphia >J 4#t£ 445 fet ag",
+     "x0": 208,
+     "x1": 771,
+     "y0": 1116,
+     "y1": 1163,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 771,
+   "y0": 1116,
+   "y1": 1163,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "acquired dysgraphia >J 4#t£ 445 fet ag",
+   "size": 10.28,
+   "text": "acquired dysgraphia >J 4#t£ 445 fet ag",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "behaviorism",
+       1056,
+       1124,
+       175,
+       26
+      ],
+      [
+       "47",
+       1247,
+       1121,
+       33,
+       34
+      ],
+      [
+       "4",
+       1294,
+       1121,
+       17,
+       34
+      ],
+      [
+       "=",
+       1330,
+       1121,
+       16,
+       33
+      ],
+      [
+       "SL",
+       1365,
+       1117,
+       28,
+       47
+      ]
+     ],
+     "text": "behaviorism 47 4 = SL",
+     "x0": 1056,
+     "x1": 1393,
+     "y0": 1117,
+     "y1": 1164,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1056,
+   "x1": 1393,
+   "y0": 1117,
+   "y1": 1164,
+   "kind": "body",
+   "cells": [
+    [
+     1056
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "behaviorism 47 4 = SL",
+   "size": 10.43,
+   "text": "behaviorism 47 4 = SL",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "acquired",
+       208,
+       1181,
+       122,
+       34
+      ],
+      [
+       "dyslexia",
+       344,
+       1181,
+       111,
+       34
+      ],
+      [
+       "+)",
+       480,
+       1173,
+       20,
+       48
+      ],
+      [
+       "79£",
+       508,
+       1177,
+       185,
+       35
+      ],
+      [
+       "5",
+       592,
+       1173,
+       16,
+       48
+      ],
+      [
+       "iSf4E",
+       624,
+       1177,
+       69,
+       35
+      ]
+     ],
+     "text": "acquired dyslexia +) 79£ 5 iSf4E",
+     "x0": 208,
+     "x1": 693,
+     "y0": 1173,
+     "y1": 1221,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 693,
+   "y0": 1173,
+   "y1": 1221,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "acquired dyslexia +) 79£ 5 iSf4E",
+   "size": 10.44,
+   "text": "acquired dyslexia +) 79£ 5 iSf4E",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "behaviorist",
+       1056,
+       1181,
+       156,
+       26
+      ],
+      [
+       "77",
+       1227,
+       1178,
+       34,
+       34
+      ],
+      [
+       "AE",
+       1267,
+       1178,
+       31,
+       34
+      ],
+      [
+       "M4",
+       1304,
+       1178,
+       108,
+       34
+      ]
+     ],
+     "text": "behaviorist 77 AE M4",
+     "x0": 1056,
+     "x1": 1412,
+     "y0": 1178,
+     "y1": 1212,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1056,
+   "x1": 1412,
+   "y0": 1178,
+   "y1": 1212,
+   "kind": "body",
+   "cells": [
+    [
+     1056
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "behaviorist 77 AE M4",
+   "size": 11.34,
+   "text": "behaviorist 77 AE M4",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "acquisition",
+       208,
+       1240,
+       153,
+       32
+      ],
+      [
+       ">]",
+       379,
+       1237,
+       29,
+       31
+      ],
+      [
+       "7§",
+       415,
+       1235,
+       33,
+       34
+      ]
+     ],
+     "text": "acquisition >] 7§",
+     "x0": 208,
+     "x1": 448,
+     "y0": 1235,
+     "y1": 1272,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 448,
+   "y0": 1235,
+   "y1": 1272,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "acquisition >] 7§",
+   "size": 10.05,
+   "text": "acquisition >] 7§",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "bilabial",
+       1056,
+       1238,
+       101,
+       26
+      ],
+      [
+       "SU",
+       1174,
+       1235,
+       107,
+       34
+      ]
+     ],
+     "text": "bilabial SU",
+     "x0": 1056,
+     "x1": 1281,
+     "y0": 1235,
+     "y1": 1269,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1056,
+   "x1": 1281,
+   "y0": 1235,
+   "y1": 1269,
+   "kind": "body",
+   "cells": [
+    [
+     1056
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "bilabial SU",
+   "size": 10.64,
+   "text": "bilabial SU",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "acronym",
+       208,
+       1304,
+       126,
+       24
+      ],
+      [
+       "iA]",
+       342,
+       1288,
+       42,
+       49
+      ],
+      [
+       "Ba",
+       395,
+       1288,
+       18,
+       49
+      ],
+      [
+       "=",
+       428,
+       1292,
+       17,
+       34
+      ],
+      [
+       "8}",
+       469,
+       1288,
+       21,
+       49
+      ],
+      [
+       "4a",
+       506,
+       1288,
+       21,
+       49
+      ],
+      [
+       "We",
+       542,
+       1288,
+       22,
+       49
+      ],
+      [
+       "1)",
+       579,
+       1288,
+       29,
+       49
+      ]
+     ],
+     "text": "acronym iA] Ba = 8} 4a We 1)",
+     "x0": 208,
+     "x1": 608,
+     "y0": 1288,
+     "y1": 1337,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 608,
+   "y0": 1288,
+   "y1": 1337,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "acronym iA] Ba = 8} 4a We 1)",
+   "size": 9.16,
+   "text": "acronym iA] Ba = 8} 4a We 1)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "bilingualism",
+       1056,
+       1295,
+       173,
+       34
+      ],
+      [
+       "Wig",
+       1255,
+       1288,
+       62,
+       46
+      ],
+      [
+       "AMA",
+       1331,
+       1288,
+       61,
+       46
+      ]
+     ],
+     "text": "bilingualism Wig AMA",
+     "x0": 1056,
+     "x1": 1392,
+     "y0": 1288,
+     "y1": 1334,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1056,
+   "x1": 1392,
+   "y0": 1288,
+   "y1": 1334,
+   "kind": "body",
+   "cells": [
+    [
+     1056
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "bilingualism Wig AMA",
+   "size": 9.99,
+   "text": "bilingualism Wig AMA",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "binary",
+       1056,
+       1353,
+       90,
+       33
+      ],
+      [
+       "cuttings",
+       1161,
+       1354,
+       111,
+       32
+      ],
+      [
+       "—4}(",
+       1288,
+       1349,
+       87,
+       35
+      ],
+      [
+       "APE",
+       1403,
+       1345,
+       58,
+       49
+      ],
+      [
+       "RST",
+       1460,
+       1349,
+       165,
+       35
+      ],
+      [
+       "HT)",
+       1574,
+       1345,
+       54,
+       49
+      ]
+     ],
+     "text": "binary cuttings —4}( APE RST HT)",
+     "x0": 1056,
+     "x1": 1628,
+     "y0": 1345,
+     "y1": 1394,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1056,
+   "x1": 1628,
+   "y0": 1345,
+   "y1": 1394,
+   "kind": "body",
+   "cells": [
+    [
+     1056
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "binary cuttings —4}( APE RST HT)",
+   "size": 11.07,
+   "text": "binary cuttings —4}( APE RST HT)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "add;",
+       208,
+       1352,
+       63,
+       32
+      ],
+      [
+       "addition",
+       291,
+       1352,
+       117,
+       26
+      ],
+      [
+       "#8",
+       424,
+       1349,
+       70,
+       33
+      ]
+     ],
+     "text": "add; addition #8",
+     "x0": 208,
+     "x1": 494,
+     "y0": 1349,
+     "y1": 1384,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 494,
+   "y0": 1349,
+   "y1": 1384,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "add; addition #8",
+   "size": 12.5,
+   "text": "add; addition #8",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "addresser",
+       208,
+       1409,
+       128,
+       26
+      ],
+      [
+       "Rig",
+       352,
+       1406,
+       108,
+       33
+      ],
+      [
+       "A",
+       438,
+       1402,
+       27,
+       44
+      ]
+     ],
+     "text": "addresser Rig A",
+     "x0": 208,
+     "x1": 465,
+     "y0": 1402,
+     "y1": 1446,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 465,
+   "y0": 1402,
+   "y1": 1446,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "addresser Rig A",
+   "size": 11.33,
+   "text": "addresser Rig A",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "blending",
+       1056,
+       1409,
+       126,
+       34
+      ],
+      [
+       "‘R4R%",
+       1199,
+       1406,
+       107,
+       34
+      ]
+     ],
+     "text": "blending ‘R4R%",
+     "x0": 1056,
+     "x1": 1306,
+     "y0": 1406,
+     "y1": 1443,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1056,
+   "x1": 1306,
+   "y0": 1406,
+   "y1": 1443,
+   "kind": "body",
+   "cells": [
+    [
+     1056
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "blending ‘R4R%",
+   "size": 10.52,
+   "text": "blending ‘R4R%",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "addressee",
+       208,
+       1466,
+       131,
+       26
+      ],
+      [
+       "SiG",
+       354,
+       1463,
+       110,
+       34
+      ],
+      [
+       "A",
+       441,
+       1459,
+       28,
+       46
+      ]
+     ],
+     "text": "addressee SiG A",
+     "x0": 208,
+     "x1": 469,
+     "y0": 1459,
+     "y1": 1505,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 469,
+   "y0": 1459,
+   "y1": 1505,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "addressee SiG A",
+   "size": 11.12,
+   "text": "addressee SiG A",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "borrowing",
+       1057,
+       1466,
+       153,
+       34
+      ],
+      [
+       "fff",
+       1225,
+       1463,
+       70,
+       35
+      ]
+     ],
+     "text": "borrowing fff",
+     "x0": 1057,
+     "x1": 1295,
+     "y0": 1463,
+     "y1": 1500,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1057,
+   "x1": 1295,
+   "y0": 1463,
+   "y1": 1500,
+   "kind": "body",
+   "cells": [
+    [
+     1057
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "borrowing fff",
+   "size": 12.48,
+   "text": "borrowing fff",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "adjacency",
+       208,
+       1523,
+       138,
+       34
+      ],
+      [
+       "#84",
+       362,
+       1519,
+       164,
+       36
+      ],
+      [
+       ";",
+       438,
+       1515,
+       13,
+       47
+      ],
+      [
+       "FHE",
+       466,
+       1519,
+       60,
+       36
+      ]
+     ],
+     "text": "adjacency #84 ; FHE",
+     "x0": 208,
+     "x1": 526,
+     "y0": 1515,
+     "y1": 1562,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 526,
+   "y0": 1515,
+   "y1": 1562,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "adjacency #84 ; FHE",
+   "size": 10.73,
+   "text": "adjacency #84 ; FHE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "bottom-up",
+       1057,
+       1524,
+       156,
+       34
+      ],
+      [
+       "processing",
+       1228,
+       1525,
+       148,
+       33
+      ],
+      [
+       "A",
+       1396,
+       1520,
+       22,
+       35
+      ],
+      [
+       "Fi",
+       1442,
+       1522,
+       49,
+       32
+      ],
+      [
+       "Fil,",
+       1520,
+       1545,
+       108,
+       10
+      ],
+      [
+       "A",
+       1642,
+       1520,
+       22,
+       35
+      ],
+      [
+       "Fi",
+       1681,
+       1521,
+       57,
+       33
+      ],
+      [
+       "Abe",
+       1780,
+       1516,
+       80,
+       52
+      ]
+     ],
+     "text": "bottom-up processing A Fi Fil, A Fi Abe",
+     "x0": 1057,
+     "x1": 1860,
+     "y0": 1516,
+     "y1": 1568,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "affix",
+       208,
+       1581,
+       60,
+       26
+      ],
+      [
+       "in)",
+       283,
+       1578,
+       72,
+       33
+      ],
+      [
+       "4h",
+       325,
+       1572,
+       32,
+       54
+      ]
+     ],
+     "text": "affix in) 4h",
+     "x0": 208,
+     "x1": 357,
+     "y0": 1572,
+     "y1": 1626,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1057,
+   "x1": 1860,
+   "y0": 1516,
+   "y1": 1626,
+   "kind": "body",
+   "cells": [
+    [
+     1057
+    ],
+    [
+     208
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "bottom-up processing A Fi Fil, A Fi Abe affix in) 4h",
+   "size": 10.64,
+   "text": "bottom-up processing A Fi Fil, A Fi Abe affix in) 4h",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "brain",
+       1057,
+       1582,
+       72,
+       26
+      ],
+      [
+       "stem",
+       1144,
+       1589,
+       65,
+       19
+      ],
+      [
+       "fpj-F",
+       1224,
+       1579,
+       72,
+       33
+      ]
+     ],
+     "text": "brain stem fpj-F",
+     "x0": 1057,
+     "x1": 1296,
+     "y0": 1579,
+     "y1": 1612,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1057,
+   "x1": 1296,
+   "y0": 1579,
+   "y1": 1612,
+   "kind": "body",
+   "cells": [
+    [
+     1057
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "brain stem fpj-F",
+   "size": 10.53,
+   "text": "brain stem fpj-F",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "affricates",
+       208,
+       1638,
+       122,
+       27
+      ],
+      [
+       "ZF",
+       346,
+       1635,
+       108,
+       35
+      ],
+      [
+       "FT",
+       427,
+       1631,
+       32,
+       47
+      ]
+     ],
+     "text": "affricates ZF FT",
+     "x0": 208,
+     "x1": 459,
+     "y0": 1631,
+     "y1": 1678,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 459,
+   "y0": 1631,
+   "y1": 1678,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "affricates ZF FT",
+   "size": 10.88,
+   "text": "affricates ZF FT",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Broca’s",
+       1057,
+       1637,
+       117,
+       28
+      ],
+      [
+       "aphasia",
+       1189,
+       1639,
+       100,
+       34
+      ],
+      [
+       "##Y",
+       1314,
+       1632,
+       58,
+       49
+      ],
+      [
+       "K-AiGAE",
+       1381,
+       1636,
+       392,
+       35
+      ],
+      [
+       ";",
+       1534,
+       1632,
+       10,
+       49
+      ],
+      [
+       "HIS",
+       1563,
+       1632,
+       58,
+       49
+      ],
+      [
+       "KA",
+       1641,
+       1632,
+       49,
+       49
+      ],
+      [
+       "IBE",
+       1698,
+       1632,
+       78,
+       49
+      ]
+     ],
+     "text": "Broca’s aphasia ##Y K-AiGAE ; HIS KA IBE",
+     "x0": 1057,
+     "x1": 1776,
+     "y0": 1632,
+     "y1": 1681,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1057,
+   "x1": 1776,
+   "y0": 1632,
+   "y1": 1681,
+   "kind": "body",
+   "cells": [
+    [
+     1057
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Broca’s aphasia ##Y K-AiGAE ; HIS KA IBE",
+   "size": 10.96,
+   "text": "Broca’s aphasia ##Y K-AiGAE ; HIS KA IBE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "agent",
+       208,
+       1704,
+       76,
+       25
+      ],
+      [
+       "fa",
+       299,
+       1693,
+       71,
+       33
+      ],
+      [
+       "St",
+       346,
+       1689,
+       22,
+       49
+      ],
+      [
+       ",",
+       380,
+       1718,
+       6,
+       9
+      ],
+      [
+       "Hi",
+       393,
+       1693,
+       110,
+       34
+      ],
+      [
+       "&",
+       481,
+       1689,
+       26,
+       49
+      ]
+     ],
+     "text": "agent fa St , Hi &",
+     "x0": 208,
+     "x1": 507,
+     "y0": 1689,
+     "y1": 1738,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 507,
+   "y0": 1689,
+   "y1": 1738,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "agent fa St , Hi &",
+   "size": 12.04,
+   "text": "agent fa St , Hi &",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Broca’s",
+       1058,
+       1694,
+       116,
+       28
+      ],
+      [
+       "area",
+       1189,
+       1706,
+       55,
+       16
+      ],
+      [
+       "HP",
+       1278,
+       1693,
+       48,
+       34
+      ],
+      [
+       "EK;",
+       1346,
+       1708,
+       77,
+       19
+      ],
+      [
+       "HIKE",
+       1432,
+       1693,
+       144,
+       34
+      ]
+     ],
+     "text": "Broca’s area HP EK; HIKE",
+     "x0": 1058,
+     "x1": 1576,
+     "y0": 1693,
+     "y1": 1727,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1576,
+   "y0": 1693,
+   "y1": 1727,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Broca’s area HP EK; HIKE",
+   "size": 13.31,
+   "text": "Broca’s area HP EK; HIKE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "agreement",
+       208,
+       1760,
+       150,
+       26
+      ],
+      [
+       "rule",
+       372,
+       1753,
+       54,
+       25
+      ],
+      [
+       "—XK",
+       442,
+       1749,
+       221,
+       35
+      ],
+      [
+       "AK",
+       560,
+       1745,
+       20,
+       48
+      ],
+      [
+       "Ml",
+       600,
+       1749,
+       63,
+       35
+      ]
+     ],
+     "text": "agreement rule —XK AK Ml",
+     "x0": 208,
+     "x1": 663,
+     "y0": 1745,
+     "y1": 1793,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 663,
+   "y0": 1745,
+   "y1": 1793,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "agreement rule —XK AK Ml",
+   "size": 10.97,
+   "text": "agreement rule —XK AK Ml",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "bound",
+       1057,
+       1753,
+       93,
+       26
+      ],
+      [
+       "morpheme",
+       1165,
+       1753,
+       157,
+       34
+      ],
+      [
+       "Fi",
+       1337,
+       1750,
+       34,
+       34
+      ],
+      [
+       "@ig",
+       1376,
+       1750,
+       108,
+       34
+      ],
+      [
+       "wR",
+       1465,
+       1746,
+       23,
+       45
+      ]
+     ],
+     "text": "bound morpheme Fi @ig wR",
+     "x0": 1057,
+     "x1": 1488,
+     "y0": 1746,
+     "y1": 1791,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1057,
+   "x1": 1488,
+   "y0": 1746,
+   "y1": 1791,
+   "kind": "body",
+   "cells": [
+    [
+     1057
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "bound morpheme Fi @ig wR",
+   "size": 10.46,
+   "text": "bound morpheme Fi @ig wR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Amalgamation",
+       208,
+       1810,
+       210,
+       33
+      ],
+      [
+       "30",
+       437,
+       1801,
+       28,
+       46
+      ],
+      [
+       "{(",
+       472,
+       1801,
+       31,
+       46
+      ],
+      [
+       "At",
+       509,
+       1806,
+       71,
+       35
+      ]
+     ],
+     "text": "Amalgamation 30 {( At",
+     "x0": 208,
+     "x1": 580,
+     "y0": 1801,
+     "y1": 1847,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 580,
+   "y0": 1801,
+   "y1": 1847,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Amalgamation 30 {( At",
+   "size": 11.11,
+   "text": "Amalgamation 30 {( At",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "broad",
+       1057,
+       1810,
+       81,
+       26
+      ],
+      [
+       "transcription",
+       1154,
+       1812,
+       178,
+       32
+      ],
+      [
+       "Sirkiney",
+       1348,
+       1807,
+       147,
+       34
+      ]
+     ],
+     "text": "broad transcription Sirkiney",
+     "x0": 1057,
+     "x1": 1495,
+     "y0": 1807,
+     "y1": 1844,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1057,
+   "x1": 1495,
+   "y0": 1807,
+   "y1": 1844,
+   "kind": "body",
+   "cells": [
+    [
+     1057
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "broad transcription Sirkiney",
+   "size": 11.09,
+   "text": "broad transcription Sirkiney",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "allophone",
+       208,
+       1867,
+       141,
+       34
+      ],
+      [
+       "=",
+       364,
+       1864,
+       18,
+       33
+      ],
+      [
+       "(127",
+       402,
+       1863,
+       110,
+       35
+      ],
+      [
+       "(",
+       481,
+       1858,
+       35,
+       52
+      ]
+     ],
+     "text": "allophone = (127 (",
+     "x0": 208,
+     "x1": 516,
+     "y0": 1858,
+     "y1": 1910,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 516,
+   "y0": 1858,
+   "y1": 1910,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "allophone = (127 (",
+   "size": 11.78,
+   "text": "allophone = (127 (",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "caretaker",
+       1058,
+       1867,
+       129,
+       26
+      ],
+      [
+       "talk",
+       1201,
+       1867,
+       50,
+       26
+      ],
+      [
+       "(RUBS",
+       1266,
+       1864,
+       185,
+       34
+      ]
+     ],
+     "text": "caretaker talk (RUBS",
+     "x0": 1058,
+     "x1": 1451,
+     "y0": 1864,
+     "y1": 1898,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1451,
+   "y0": 1864,
+   "y1": 1898,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "caretaker talk (RUBS",
+   "size": 12.97,
+   "text": "caretaker talk (RUBS",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "alveolar",
+       208,
+       1924,
+       111,
+       26
+      ],
+      [
+       "Py",
+       338,
+       1916,
+       27,
+       46
+      ],
+      [
+       "a=",
+       371,
+       1921,
+       71,
+       34
+      ]
+     ],
+     "text": "alveolar Py a=",
+     "x0": 208,
+     "x1": 442,
+     "y0": 1916,
+     "y1": 1962,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 442,
+   "y0": 1916,
+   "y1": 1962,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "alveolar Py a=",
+   "size": 11.49,
+   "text": "alveolar Py a=",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "case",
+       1058,
+       1934,
+       55,
+       16
+      ],
+      [
+       "#§",
+       1128,
+       1921,
+       34,
+       34
+      ]
+     ],
+     "text": "case #§",
+     "x0": 1058,
+     "x1": 1162,
+     "y0": 1921,
+     "y1": 1955,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1162,
+   "y0": 1921,
+   "y1": 1955,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "case #§",
+   "size": 10.64,
+   "text": "case #§",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "angular",
+       208,
+       1981,
+       105,
+       34
+      ],
+      [
+       "gyrus",
+       327,
+       1991,
+       75,
+       24
+      ],
+      [
+       "ff",
+       419,
+       1978,
+       29,
+       34
+      ],
+      [
+       "[Al",
+       458,
+       1979,
+       29,
+       32
+      ]
+     ],
+     "text": "angular gyrus ff [Al",
+     "x0": 208,
+     "x1": 487,
+     "y0": 1978,
+     "y1": 2015,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 487,
+   "y0": 1978,
+   "y1": 2015,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "angular gyrus ff [Al",
+   "size": 9.94,
+   "text": "angular gyrus ff [Al",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "case",
+       1058,
+       1991,
+       55,
+       17
+      ],
+      [
+       "grammar",
+       1128,
+       1991,
+       128,
+       25
+      ],
+      [
+       "#ig}E",
+       1271,
+       1979,
+       109,
+       34
+      ]
+     ],
+     "text": "case grammar #ig}E",
+     "x0": 1058,
+     "x1": 1380,
+     "y0": 1979,
+     "y1": 2016,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1380,
+   "y0": 1979,
+   "y1": 2016,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "case grammar #ig}E",
+   "size": 11.15,
+   "text": "case grammar #ig}E",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "antonymy",
+       208,
+       2046,
+       145,
+       26
+      ],
+      [
+       "2",
+       379,
+       2036,
+       22,
+       33
+      ],
+      [
+       "XR",
+       407,
+       2035,
+       109,
+       35
+      ]
+     ],
+     "text": "antonymy 2 XR",
+     "x0": 208,
+     "x1": 516,
+     "y0": 2035,
+     "y1": 2072,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 516,
+   "y0": 2035,
+   "y1": 2072,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "antonymy 2 XR",
+   "size": 13.69,
+   "text": "antonymy 2 XR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "category",
+       1058,
+       2047,
+       120,
+       26
+      ],
+      [
+       "{BG",
+       1195,
+       2036,
+       71,
+       35
+      ]
+     ],
+     "text": "category {BG",
+     "x0": 1058,
+     "x1": 1266,
+     "y0": 2036,
+     "y1": 2073,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1266,
+   "y0": 2036,
+   "y1": 2073,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "category {BG",
+   "size": 10.64,
+   "text": "category {BG",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "antonym",
+       208,
+       2104,
+       128,
+       25
+      ],
+      [
+       "Jz",
+       352,
+       2094,
+       32,
+       32
+      ],
+      [
+       "SC",
+       395,
+       2089,
+       23,
+       45
+      ],
+      [
+       "ia]",
+       425,
+       2093,
+       35,
+       33
+      ]
+     ],
+     "text": "antonym Jz SC ia]",
+     "x0": 208,
+     "x1": 460,
+     "y0": 2089,
+     "y1": 2134,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 460,
+   "y0": 2089,
+   "y1": 2134,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "antonym Jz SC ia]",
+   "size": 9.72,
+   "text": "antonym Jz SC ia]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "causative",
+       1058,
+       2098,
+       126,
+       25
+      ],
+      [
+       "verb",
+       1199,
+       2097,
+       62,
+       26
+      ],
+      [
+       "(#72zh",
+       1277,
+       2093,
+       146,
+       35
+      ],
+      [
+       "ial",
+       1387,
+       2089,
+       39,
+       45
+      ]
+     ],
+     "text": "causative verb (#72zh ial",
+     "x0": 1058,
+     "x1": 1426,
+     "y0": 2089,
+     "y1": 2134,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1426,
+   "y0": 2089,
+   "y1": 2134,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "causative verb (#72zh ial",
+   "size": 10.43,
+   "text": "causative verb (#72zh ial",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "aphasia",
+       208,
+       2153,
+       100,
+       34
+      ],
+      [
+       "Ki#",
+       324,
+       2150,
+       108,
+       34
+      ],
+      [
+       "iE",
+       399,
+       2146,
+       37,
+       47
+      ]
+     ],
+     "text": "aphasia Ki# iE",
+     "x0": 208,
+     "x1": 436,
+     "y0": 2146,
+     "y1": 2193,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 436,
+   "y0": 2146,
+   "y1": 2193,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "aphasia Ki# iE",
+   "size": 11.0,
+   "text": "aphasia Ki# iE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "central",
+       1058,
+       2154,
+       94,
+       26
+      ],
+      [
+       "sulcus",
+       1167,
+       2154,
+       83,
+       26
+      ],
+      [
+       "\"P22",
+       1268,
+       2151,
+       29,
+       34
+      ],
+      [
+       "}4",
+       1345,
+       2151,
+       29,
+       34
+      ]
+     ],
+     "text": "central sulcus \"P22 }4",
+     "x0": 1058,
+     "x1": 1374,
+     "y0": 2151,
+     "y1": 2185,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1374,
+   "y0": 2151,
+   "y1": 2185,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "central sulcus \"P22 }4",
+   "size": 10.07,
+   "text": "central sulcus \"P22 }4",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "applied",
+       208,
+       2210,
+       102,
+       35
+      ],
+      [
+       "linguistics",
+       325,
+       2210,
+       139,
+       34
+      ],
+      [
+       "hv",
+       485,
+       2204,
+       27,
+       45
+      ],
+      [
+       "FAB",
+       526,
+       2208,
+       61,
+       34
+      ],
+      [
+       "Bt",
+       601,
+       2208,
+       63,
+       34
+      ]
+     ],
+     "text": "applied linguistics hv FAB Bt",
+     "x0": 208,
+     "x1": 664,
+     "y0": 2204,
+     "y1": 2249,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 664,
+   "y0": 2204,
+   "y1": 2249,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "applied linguistics hv FAB Bt",
+   "size": 10.84,
+   "text": "applied linguistics hv FAB Bt",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "central",
+       1058,
+       2212,
+       94,
+       26
+      ],
+      [
+       "vowel",
+       1167,
+       2212,
+       87,
+       26
+      ],
+      [
+       "\"PIC",
+       1272,
+       2209,
+       106,
+       34
+      ]
+     ],
+     "text": "central vowel \"PIC",
+     "x0": 1058,
+     "x1": 1378,
+     "y0": 2209,
+     "y1": 2243,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1378,
+   "y0": 2209,
+   "y1": 2243,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "central vowel \"PIC",
+   "size": 11.91,
+   "text": "central vowel \"PIC",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cerebellum",
+       1058,
+       2269,
+       157,
+       26
+      ],
+      [
+       "/|\\",
+       1231,
+       2266,
+       34,
+       34
+      ],
+      [
+       "Agi",
+       1268,
+       2261,
+       36,
+       46
+      ]
+     ],
+     "text": "cerebellum /|\\ Agi",
+     "x0": 1058,
+     "x1": 1304,
+     "y0": 2261,
+     "y1": 2307,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1304,
+   "y0": 2261,
+   "y1": 2307,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "cerebellum /|\\ Agi",
+   "size": 9.71,
+   "text": "cerebellum /|\\ Agi",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "arbitrariness",
+       208,
+       2268,
+       169,
+       26
+      ],
+      [
+       "{ESSE",
+       393,
+       2264,
+       109,
+       35
+      ]
+     ],
+     "text": "arbitrariness {ESSE",
+     "x0": 208,
+     "x1": 502,
+     "y0": 2264,
+     "y1": 2299,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 502,
+   "y0": 2264,
+   "y1": 2299,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "arbitrariness {ESSE",
+   "size": 10.43,
+   "text": "arbitrariness {ESSE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "argument",
+       208,
+       2332,
+       138,
+       27
+      ],
+      [
+       "4830",
+       360,
+       2322,
+       72,
+       34
+      ]
+     ],
+     "text": "argument 4830",
+     "x0": 208,
+     "x1": 432,
+     "y0": 2322,
+     "y1": 2359,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 432,
+   "y0": 2322,
+   "y1": 2359,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "argument 4830",
+   "size": 10.56,
+   "text": "argument 4830",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cerebrum",
+       1058,
+       2326,
+       136,
+       26
+      ],
+      [
+       "Ki",
+       1210,
+       2323,
+       72,
+       34
+      ]
+     ],
+     "text": "cerebrum Ki",
+     "x0": 1058,
+     "x1": 1282,
+     "y0": 2323,
+     "y1": 2357,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1282,
+   "y0": 2323,
+   "y1": 2357,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "cerebrum Ki",
+   "size": 10.64,
+   "text": "cerebrum Ki",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cerebral",
+       1058,
+       2384,
+       112,
+       26
+      ],
+      [
+       "hemisphere",
+       1184,
+       2384,
+       164,
+       34
+      ],
+      [
+       "A",
+       1372,
+       2381,
+       16,
+       34
+      ],
+      [
+       "Api",
+       1402,
+       2381,
+       109,
+       35
+      ],
+      [
+       "ER",
+       1481,
+       2377,
+       35,
+       45
+      ]
+     ],
+     "text": "cerebral hemisphere A Api ER",
+     "x0": 1058,
+     "x1": 1516,
+     "y0": 2377,
+     "y1": 2422,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1516,
+   "y0": 2377,
+   "y1": 2422,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "cerebral hemisphere A Api ER",
+   "size": 10.55,
+   "text": "cerebral hemisphere A Api ER",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "articulatory",
+       208,
+       2383,
+       163,
+       33
+      ],
+      [
+       "phonetics",
+       385,
+       2383,
+       136,
+       34
+      ],
+      [
+       "Ris",
+       552,
+       2380,
+       93,
+       34
+      ],
+      [
+       "BE",
+       664,
+       2380,
+       58,
+       34
+      ]
+     ],
+     "text": "articulatory phonetics Ris BE",
+     "x0": 208,
+     "x1": 722,
+     "y0": 2380,
+     "y1": 2417,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 722,
+   "y0": 2380,
+   "y1": 2417,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "articulatory phonetics Ris BE",
+   "size": 12.37,
+   "text": "articulatory phonetics Ris BE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "articulatory",
+       208,
+       2440,
+       162,
+       33
+      ],
+      [
+       "variables",
+       385,
+       2440,
+       121,
+       25
+      ],
+      [
+       "A7y",
+       530,
+       2433,
+       59,
+       44
+      ],
+      [
+       "2EIR",
+       603,
+       2433,
+       64,
+       44
+      ]
+     ],
+     "text": "articulatory variables A7y 2EIR",
+     "x0": 208,
+     "x1": 667,
+     "y0": 2433,
+     "y1": 2477,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 667,
+   "y0": 2433,
+   "y1": 2477,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "articulatory variables A7y 2EIR",
+   "size": 10.18,
+   "text": "articulatory variables A7y 2EIR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "channel",
+       1058,
+       2441,
+       110,
+       25
+      ],
+      [
+       "22j8",
+       1184,
+       2438,
+       70,
+       33
+      ]
+     ],
+     "text": "channel 22j8",
+     "x0": 1058,
+     "x1": 1254,
+     "y0": 2438,
+     "y1": 2471,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1254,
+   "y0": 2438,
+   "y1": 2471,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "channel 22j8",
+   "size": 10.64,
+   "text": "channel 22j8",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "classical",
+       1058,
+       2497,
+       106,
+       26
+      ],
+      [
+       "language",
+       1179,
+       2498,
+       125,
+       33
+      ],
+      [
+       "4",
+       1331,
+       2494,
+       20,
+       35
+      ],
+      [
+       "HIB",
+       1357,
+       2494,
+       109,
+       34
+      ],
+      [
+       "A",
+       1444,
+       2490,
+       27,
+       45
+      ]
+     ],
+     "text": "classical language 4 HIB A",
+     "x0": 1058,
+     "x1": 1471,
+     "y0": 2490,
+     "y1": 2535,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1471,
+   "y0": 2490,
+   "y1": 2535,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "classical language 4 HIB A",
+   "size": 10.72,
+   "text": "classical language 4 HIB A",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "aspiration",
+       208,
+       2497,
+       136,
+       33
+      ],
+      [
+       "1K",
+       360,
+       2493,
+       72,
+       34
+      ]
+     ],
+     "text": "aspiration 1K",
+     "x0": 208,
+     "x1": 432,
+     "y0": 2493,
+     "y1": 2530,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 432,
+   "y0": 2493,
+   "y1": 2530,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "aspiration 1K",
+   "size": 11.75,
+   "text": "aspiration 1K",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "clipped",
+       1058,
+       2555,
+       102,
+       33
+      ],
+      [
+       "word",
+       1176,
+       2555,
+       75,
+       25
+      ],
+      [
+       "448%",
+       1265,
+       2552,
+       35,
+       33
+      ],
+      [
+       "ia]",
+       1342,
+       2548,
+       35,
+       45
+      ]
+     ],
+     "text": "clipped word 448% ia]",
+     "x0": 1058,
+     "x1": 1377,
+     "y0": 2548,
+     "y1": 2593,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1377,
+   "y0": 2548,
+   "y1": 2593,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "clipped word 448% ia]",
+   "size": 9.92,
+   "text": "clipped word 448% ia]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "assertive",
+       208,
+       2554,
+       116,
+       24
+      ],
+      [
+       "[AiR",
+       342,
+       2550,
+       106,
+       33
+      ]
+     ],
+     "text": "assertive [AiR",
+     "x0": 208,
+     "x1": 448,
+     "y0": 2550,
+     "y1": 2583,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 448,
+   "y0": 2550,
+   "y1": 2583,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "assertive [AiR",
+   "size": 11.86,
+   "text": "assertive [AiR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "assimilation",
+       208,
+       2610,
+       165,
+       25
+      ],
+      [
+       "rule",
+       387,
+       2610,
+       55,
+       25
+      ],
+      [
+       "[A]",
+       453,
+       2603,
+       41,
+       44
+      ],
+      [
+       "{LAL",
+       495,
+       2607,
+       108,
+       33
+      ]
+     ],
+     "text": "assimilation rule [A] {LAL",
+     "x0": 208,
+     "x1": 603,
+     "y0": 2603,
+     "y1": 2647,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 603,
+   "y0": 2603,
+   "y1": 2647,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "assimilation rule [A] {LAL",
+   "size": 10.25,
+   "text": "assimilation rule [A] {LAL",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "closed",
+       1058,
+       2611,
+       86,
+       26
+      ],
+      [
+       "class",
+       1160,
+       2612,
+       58,
+       25
+      ],
+      [
+       "word",
+       1233,
+       2612,
+       76,
+       25
+      ],
+      [
+       "£}/4]",
+       1323,
+       2609,
+       35,
+       33
+      ],
+      [
+       "iaj3",
+       1363,
+       2608,
+       108,
+       34
+      ]
+     ],
+     "text": "closed class word £}/4] iaj3",
+     "x0": 1058,
+     "x1": 1471,
+     "y0": 2608,
+     "y1": 2642,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1471,
+   "y0": 2608,
+   "y1": 2642,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "closed class word £}/4] iaj3",
+   "size": 10.53,
+   "text": "closed class word £}/4] iaj3",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "auditory",
+       208,
+       2666,
+       119,
+       34
+      ],
+      [
+       "phonetics",
+       342,
+       2667,
+       136,
+       33
+      ],
+      [
+       "Wr",
+       499,
+       2664,
+       28,
+       32
+      ],
+      [
+       "ariB",
+       541,
+       2658,
+       62,
+       46
+      ],
+      [
+       "fF",
+       621,
+       2664,
+       57,
+       34
+      ]
+     ],
+     "text": "auditory phonetics Wr ariB fF",
+     "x0": 208,
+     "x1": 678,
+     "y0": 2658,
+     "y1": 2704,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 678,
+   "y0": 2658,
+   "y1": 2704,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "auditory phonetics Wr ariB fF",
+   "size": 11.07,
+   "text": "auditory phonetics Wr ariB fF",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "code",
+       1058,
+       2668,
+       66,
+       26
+      ],
+      [
+       "{t83",
+       1140,
+       2664,
+       72,
+       35
+      ]
+     ],
+     "text": "code {t83",
+     "x0": 1058,
+     "x1": 1212,
+     "y0": 2664,
+     "y1": 2699,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1212,
+   "y0": 2664,
+   "y1": 2699,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "code {t83",
+   "size": 10.64,
+   "text": "code {t83",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "back-formation",
+       208,
+       2723,
+       221,
+       26
+      ],
+      [
+       "ji",
+       441,
+       2715,
+       36,
+       46
+      ],
+      [
+       "fi",
+       487,
+       2715,
+       24,
+       46
+      ],
+      [
+       "ia]",
+       520,
+       2720,
+       72,
+       34
+      ]
+     ],
+     "text": "back-formation ji fi ia]",
+     "x0": 208,
+     "x1": 592,
+     "y0": 2715,
+     "y1": 2761,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 208,
+   "x1": 592,
+   "y0": 2715,
+   "y1": 2761,
+   "kind": "body",
+   "cells": [
+    [
+     208
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "back-formation ji fi ia]",
+   "size": 11.94,
+   "text": "back-formation ji fi ia]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cognitive",
+       1058,
+       2726,
+       131,
+       33
+      ],
+      [
+       "strategies",
+       1204,
+       2726,
+       127,
+       33
+      ],
+      [
+       "1A",
+       1350,
+       2722,
+       27,
+       34
+      ],
+      [
+       "Ml",
+       1391,
+       2718,
+       27,
+       45
+      ],
+      [
+       "Fe",
+       1429,
+       2718,
+       23,
+       45
+      ],
+      [
+       "RS",
+       1462,
+       2718,
+       33,
+       45
+      ]
+     ],
+     "text": "cognitive strategies 1A Ml Fe RS",
+     "x0": 1058,
+     "x1": 1495,
+     "y0": 2718,
+     "y1": 2763,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1058,
+   "x1": 1495,
+   "y0": 2718,
+   "y1": 2763,
+   "kind": "body",
+   "cells": [
+    [
+     1058
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "cognitive strategies 1A Ml Fe RS",
+   "size": 9.29,
+   "text": "cognitive strategies 1A Ml Fe RS",
+   "nlines": 1
+  }
+ ]
+}

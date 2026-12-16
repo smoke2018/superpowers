@@ -1,0 +1,5591 @@
+{
+ "page": 75,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 1110,
+ "right_margin": 1917,
+ "body_size": 10.52,
+ "leading": 52.0,
+ "gap_med": 15.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A Glossary in English and Chinese",
+   "x0": 1416,
+   "x1": 1898,
+   "y0": 2893,
+   "y1": 2926
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "creole",
+       1103,
+       267,
+       85,
+       25
+      ],
+      [
+       "5¢",
+       1207,
+       258,
+       34,
+       50
+      ],
+      [
+       "8",
+       1257,
+       265,
+       13,
+       30
+      ],
+      [
+       "8",
+       1290,
+       263,
+       18,
+       33
+      ],
+      [
+       "His",
+       1323,
+       263,
+       60,
+       33
+      ],
+      [
+       "RAIA",
+       1397,
+       262,
+       124,
+       35
+      ]
+     ],
+     "text": "creole 5¢ 8 8 His RAIA",
+     "x0": 1103,
+     "x1": 1521,
+     "y0": 258,
+     "y1": 308,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1103,
+   "x1": 1521,
+   "y0": 258,
+   "y1": 308,
+   "kind": "body",
+   "cells": [
+    [
+     1103
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "creole 5¢ 8 8 His RAIA",
+   "size": 12.46,
+   "text": "creole 5¢ 8 8 His RAIA",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cohort",
+       255,
+       269,
+       93,
+       25
+      ],
+      [
+       "model",
+       363,
+       268,
+       90,
+       25
+      ],
+      [
+       "28",
+       468,
+       260,
+       31,
+       45
+      ],
+      [
+       "AG",
+       509,
+       260,
+       27,
+       45
+      ],
+      [
+       "fH",
+       542,
+       264,
+       72,
+       34
+      ]
+     ],
+     "text": "cohort model 28 AG fH",
+     "x0": 255,
+     "x1": 614,
+     "y0": 260,
+     "y1": 305,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 255,
+   "x1": 614,
+   "y0": 260,
+   "y1": 305,
+   "kind": "body",
+   "cells": [
+    [
+     255
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "cohort model 28 AG fH",
+   "size": 10.67,
+   "text": "cohort model 28 AG fH",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Critical",
+       1104,
+       322,
+       104,
+       26
+      ],
+      [
+       "Period",
+       1224,
+       322,
+       93,
+       26
+      ],
+      [
+       "Hypothesis",
+       1333,
+       321,
+       158,
+       34
+      ],
+      [
+       "Ii",
+       1507,
+       318,
+       32,
+       34
+      ],
+      [
+       "FHA(E",
+       1546,
+       317,
+       147,
+       35
+      ],
+      [
+       "it,",
+       1659,
+       313,
+       36,
+       46
+      ]
+     ],
+     "text": "Critical Period Hypothesis Ii FHA(E it,",
+     "x0": 1104,
+     "x1": 1695,
+     "y0": 313,
+     "y1": 359,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1104,
+   "x1": 1695,
+   "y0": 313,
+   "y1": 359,
+   "kind": "body",
+   "cells": [
+    [
+     1104
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Critical Period Hypothesis Ii FHA(E it,",
+   "size": 10.68,
+   "text": "Critical Period Hypothesis Ii FHA(E it,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "co-hyponyms",
+       255,
+       324,
+       195,
+       34
+      ],
+      [
+       "Ff]",
+       466,
+       320,
+       70,
+       34
+      ],
+      [
+       "F",
+       555,
+       321,
+       13,
+       32
+      ],
+      [
+       "ia]",
+       581,
+       320,
+       69,
+       33
+      ]
+     ],
+     "text": "co-hyponyms Ff] F ia]",
+     "x0": 255,
+     "x1": 650,
+     "y0": 320,
+     "y1": 358,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 255,
+   "x1": 650,
+   "y0": 320,
+   "y1": 358,
+   "kind": "body",
+   "cells": [
+    [
+     255
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "co-hyponyms Ff] F ia]",
+   "size": 12.43,
+   "text": "co-hyponyms Ff] F ia]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cross-association",
+       1104,
+       379,
+       232,
+       25
+      ],
+      [
+       "7",
+       1365,
+       377,
+       15,
+       29
+      ],
+      [
+       "#H",
+       1390,
+       371,
+       29,
+       43
+      ],
+      [
+       "Re",
+       1433,
+       371,
+       22,
+       43
+      ],
+      [
+       "AS",
+       1469,
+       375,
+       30,
+       33
+      ]
+     ],
+     "text": "cross-association 7 #H Re AS",
+     "x0": 1104,
+     "x1": 1499,
+     "y0": 371,
+     "y1": 414,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1104,
+   "x1": 1499,
+   "y0": 371,
+   "y1": 414,
+   "kind": "body",
+   "cells": [
+    [
+     1104
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "cross-association 7 #H Re AS",
+   "size": 9.39,
+   "text": "cross-association 7 #H Re AS",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "coinage",
+       255,
+       382,
+       108,
+       32
+      ],
+      [
+       "@!",
+       381,
+       377,
+       28,
+       34
+      ],
+      [
+       "fia]",
+       454,
+       377,
+       34,
+       33
+      ]
+     ],
+     "text": "coinage @! fia]",
+     "x0": 255,
+     "x1": 488,
+     "y0": 377,
+     "y1": 414,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 255,
+   "x1": 488,
+   "y0": 377,
+   "y1": 414,
+   "kind": "body",
+   "cells": [
+    [
+     255
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "coinage @! fia]",
+   "size": 10.59,
+   "text": "coinage @! fia]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cultural",
+       1104,
+       434,
+       105,
+       25
+      ],
+      [
+       "difference",
+       1225,
+       433,
+       140,
+       26
+      ],
+      [
+       "3C(432",
+       1381,
+       430,
+       146,
+       34
+      ],
+      [
+       "54",
+       1499,
+       426,
+       30,
+       44
+      ]
+     ],
+     "text": "cultural difference 3C(432 54",
+     "x0": 1104,
+     "x1": 1529,
+     "y0": 426,
+     "y1": 470,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1104,
+   "x1": 1529,
+   "y0": 426,
+   "y1": 470,
+   "kind": "body",
+   "cells": [
+    [
+     1104
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "cultural difference 3C(432 54",
+   "size": 10.18,
+   "text": "cultural difference 3C(432 54",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "colour",
+       255,
+       436,
+       92,
+       26
+      ],
+      [
+       "word",
+       361,
+       436,
+       76,
+       25
+      ],
+      [
+       "£4,%2",
+       449,
+       428,
+       69,
+       45
+      ],
+      [
+       "in]",
+       524,
+       428,
+       36,
+       45
+      ]
+     ],
+     "text": "colour word £4,%2 in]",
+     "x0": 255,
+     "x1": 560,
+     "y0": 428,
+     "y1": 473,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 255,
+   "x1": 560,
+   "y0": 428,
+   "y1": 473,
+   "kind": "body",
+   "cells": [
+    [
+     255
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "colour word £4,%2 in]",
+   "size": 9.57,
+   "text": "colour word £4,%2 in]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cultural",
+       1104,
+       490,
+       106,
+       25
+      ],
+      [
+       "diffusion",
+       1225,
+       489,
+       123,
+       26
+      ],
+      [
+       "3C4K",
+       1365,
+       485,
+       146,
+       35
+      ],
+      [
+       "4\"",
+       1441,
+       481,
+       27,
+       45
+      ],
+      [
+       "#X",
+       1482,
+       481,
+       31,
+       45
+      ]
+     ],
+     "text": "cultural diffusion 3C4K 4\" #X",
+     "x0": 1104,
+     "x1": 1513,
+     "y0": 481,
+     "y1": 526,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1104,
+   "x1": 1513,
+   "y0": 481,
+   "y1": 526,
+   "kind": "body",
+   "cells": [
+    [
+     1104
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "cultural diffusion 3C4K 4\" #X",
+   "size": 9.53,
+   "text": "cultural diffusion 3C4K 4\" #X",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "commissives",
+       255,
+       493,
+       176,
+       24
+      ],
+      [
+       "IFA",
+       448,
+       488,
+       107,
+       34
+      ]
+     ],
+     "text": "commissives IFA",
+     "x0": 255,
+     "x1": 555,
+     "y0": 488,
+     "y1": 522,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 255,
+   "x1": 555,
+   "y0": 488,
+   "y1": 522,
+   "kind": "body",
+   "cells": [
+    [
+     255
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "commissives IFA",
+   "size": 12.12,
+   "text": "commissives IFA",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cultural",
+       1104,
+       546,
+       106,
+       25
+      ],
+      [
+       "imperialism",
+       1226,
+       545,
+       165,
+       33
+      ],
+      [
+       "3¢",
+       1408,
+       537,
+       30,
+       46
+      ],
+      [
+       "4b",
+       1444,
+       541,
+       69,
+       34
+      ],
+      [
+       "A977",
+       1521,
+       537,
+       66,
+       46
+      ],
+      [
+       "EE",
+       1602,
+       541,
+       62,
+       33
+      ],
+      [
+       "SL",
+       1678,
+       537,
+       28,
+       46
+      ]
+     ],
+     "text": "cultural imperialism 3¢ 4b A977 EE SL",
+     "x0": 1104,
+     "x1": 1706,
+     "y0": 537,
+     "y1": 583,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1104,
+   "x1": 1706,
+   "y0": 537,
+   "y1": 583,
+   "kind": "body",
+   "cells": [
+    [
+     1104
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "cultural imperialism 3¢ 4b A977 EE SL",
+   "size": 10.72,
+   "text": "cultural imperialism 3¢ 4b A977 EE SL",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "communicative",
+       255,
+       548,
+       222,
+       25
+      ],
+      [
+       "competence",
+       493,
+       554,
+       172,
+       26
+      ],
+      [
+       "2¢hRAEFT",
+       682,
+       543,
+       143,
+       33
+      ]
+     ],
+     "text": "communicative competence 2¢hRAEFT",
+     "x0": 255,
+     "x1": 825,
+     "y0": 543,
+     "y1": 580,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 255,
+   "x1": 825,
+   "y0": 543,
+   "y1": 580,
+   "kind": "body",
+   "cells": [
+    [
+     255
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "communicative competence 2¢hRAEFT",
+   "size": 10.05,
+   "text": "communicative competence 2¢hRAEFT",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "competence",
+       256,
+       610,
+       172,
+       26
+      ],
+      [
+       "ifm",
+       439,
+       594,
+       66,
+       46
+      ],
+      [
+       "AEF",
+       524,
+       594,
+       64,
+       46
+      ]
+     ],
+     "text": "competence ifm AEF",
+     "x0": 256,
+     "x1": 588,
+     "y0": 594,
+     "y1": 640,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 256,
+   "x1": 588,
+   "y0": 594,
+   "y1": 640,
+   "kind": "body",
+   "cells": [
+    [
+     256
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "competence ifm AEF",
+   "size": 11.02,
+   "text": "competence ifm AEF",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cultural",
+       1105,
+       601,
+       105,
+       26
+      ],
+      [
+       "overlap",
+       1226,
+       601,
+       103,
+       33
+      ],
+      [
+       "(LHS",
+       1346,
+       597,
+       146,
+       34
+      ]
+     ],
+     "text": "cultural overlap (LHS",
+     "x0": 1105,
+     "x1": 1492,
+     "y0": 597,
+     "y1": 634,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1105,
+   "x1": 1492,
+   "y0": 597,
+   "y1": 634,
+   "kind": "body",
+   "cells": [
+    [
+     1105
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "cultural overlap (LHS",
+   "size": 12.53,
+   "text": "cultural overlap (LHS",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cultural",
+       1105,
+       657,
+       105,
+       26
+      ],
+      [
+       "transmission",
+       1226,
+       658,
+       174,
+       24
+      ],
+      [
+       "3C",
+       1420,
+       649,
+       30,
+       44
+      ],
+      [
+       "(4",
+       1456,
+       653,
+       27,
+       34
+      ],
+      [
+       "fF",
+       1493,
+       653,
+       26,
+       34
+      ],
+      [
+       "3%",
+       1528,
+       653,
+       34,
+       34
+      ]
+     ],
+     "text": "cultural transmission 3C (4 fF 3%",
+     "x0": 1105,
+     "x1": 1562,
+     "y0": 649,
+     "y1": 693,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1105,
+   "x1": 1562,
+   "y0": 649,
+   "y1": 693,
+   "kind": "body",
+   "cells": [
+    [
+     1105
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "cultural transmission 3C (4 fF 3%",
+   "size": 9.56,
+   "text": "cultural transmission 3C (4 fF 3%",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "complement",
+       256,
+       658,
+       179,
+       34
+      ],
+      [
+       "#hi%",
+       451,
+       655,
+       203,
+       34
+      ],
+      [
+       ",",
+       528,
+       650,
+       13,
+       51
+      ],
+      [
+       "#h",
+       553,
+       650,
+       31,
+       51
+      ],
+      [
+       "ES",
+       596,
+       655,
+       52,
+       34
+      ],
+      [
+       ",",
+       664,
+       679,
+       5,
+       9
+      ],
+      [
+       "#h",
+       685,
+       655,
+       25,
+       33
+      ],
+      [
+       "EBS",
+       715,
+       654,
+       109,
+       34
+      ]
+     ],
+     "text": "complement #hi% , #h ES , #h EBS",
+     "x0": 256,
+     "x1": 824,
+     "y0": 650,
+     "y1": 701,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 256,
+   "x1": 824,
+   "y0": 650,
+   "y1": 701,
+   "kind": "body",
+   "cells": [
+    [
+     256
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "complement #hi% , #h ES , #h EBS",
+   "size": 11.28,
+   "text": "complement #hi% , #h ES , #h EBS",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "complement",
+       256,
+       714,
+       179,
+       33
+      ],
+      [
+       "clause",
+       451,
+       713,
+       82,
+       26
+      ],
+      [
+       "#bis",
+       553,
+       710,
+       64,
+       34
+      ],
+      [
+       "MA]",
+       635,
+       705,
+       59,
+       47
+      ]
+     ],
+     "text": "complement clause #bis MA]",
+     "x0": 256,
+     "x1": 694,
+     "y0": 705,
+     "y1": 752,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 256,
+   "x1": 694,
+   "y0": 705,
+   "y1": 752,
+   "kind": "body",
+   "cells": [
+    [
+     256
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "complement clause #bis MA]",
+   "size": 10.54,
+   "text": "complement clause #bis MA]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "declarations",
+       1105,
+       712,
+       166,
+       26
+      ],
+      [
+       "‘",
+       1288,
+       723,
+       32,
+       19
+      ],
+      [
+       "4",
+       1326,
+       709,
+       33,
+       33
+      ]
+     ],
+     "text": "declarations ‘ 4",
+     "x0": 1105,
+     "x1": 1359,
+     "y0": 709,
+     "y1": 742,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1105,
+   "x1": 1359,
+   "y0": 709,
+   "y1": 742,
+   "kind": "body",
+   "cells": [
+    [
+     1105
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "declarations ‘ 4",
+   "size": 11.7,
+   "text": "declarations ‘ 4",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "P",
+       1217,
+       713,
+       3,
+       4
+      ],
+      [
+       "we",
+       1287,
+       709,
+       32,
+       12
+      ]
+     ],
+     "text": "P we",
+     "x0": 1217,
+     "x1": 1319,
+     "y0": 709,
+     "y1": 721,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1217,
+   "x1": 1319,
+   "y0": 709,
+   "y1": 721,
+   "kind": "body",
+   "cells": [
+    [
+     1217
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "P we",
+   "size": 10.52,
+   "text": "P we",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "deep",
+       1105,
+       768,
+       65,
+       34
+      ],
+      [
+       "dyslexia",
+       1186,
+       768,
+       110,
+       34
+      ],
+      [
+       "WRB",
+       1324,
+       760,
+       59,
+       47
+      ],
+      [
+       "AIBGE",
+       1394,
+       760,
+       103,
+       47
+      ]
+     ],
+     "text": "deep dyslexia WRB AIBGE",
+     "x0": 1105,
+     "x1": 1497,
+     "y0": 760,
+     "y1": 807,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1105,
+   "x1": 1497,
+   "y0": 760,
+   "y1": 807,
+   "kind": "body",
+   "cells": [
+    [
+     1105
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "deep dyslexia WRB AIBGE",
+   "size": 9.85,
+   "text": "deep dyslexia WRB AIBGE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "complement",
+       256,
+       769,
+       179,
+       34
+      ],
+      [
+       "phrase",
+       450,
+       769,
+       89,
+       34
+      ],
+      [
+       "#M&",
+       567,
+       766,
+       57,
+       34
+      ],
+      [
+       "kis",
+       634,
+       766,
+       69,
+       33
+      ]
+     ],
+     "text": "complement phrase #M& kis",
+     "x0": 256,
+     "x1": 703,
+     "y0": 766,
+     "y1": 803,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 256,
+   "x1": 703,
+   "y0": 766,
+   "y1": 803,
+   "kind": "body",
+   "cells": [
+    [
+     256
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "complement phrase #M& kis",
+   "size": 10.91,
+   "text": "complement phrase #M& kis",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "complementizer",
+       256,
+       826,
+       233,
+       33
+      ],
+      [
+       "*hMB",
+       510,
+       822,
+       60,
+       34
+      ],
+      [
+       "(KARST",
+       581,
+       817,
+       107,
+       47
+      ]
+     ],
+     "text": "complementizer *hMB (KARST",
+     "x0": 256,
+     "x1": 688,
+     "y0": 817,
+     "y1": 864,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 256,
+   "x1": 688,
+   "y0": 817,
+   "y1": 864,
+   "kind": "body",
+   "cells": [
+    [
+     256
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "complementizer *hMB (KARST",
+   "size": 9.36,
+   "text": "complementizer *hMB (KARST",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "deep",
+       1105,
+       825,
+       66,
+       33
+      ],
+      [
+       "structure",
+       1186,
+       832,
+       124,
+       18
+      ],
+      [
+       "(D-structure)",
+       1329,
+       823,
+       201,
+       32
+      ],
+      [
+       "REY",
+       1552,
+       820,
+       146,
+       34
+      ]
+     ],
+     "text": "deep structure (D-structure) REY",
+     "x0": 1105,
+     "x1": 1698,
+     "y0": 820,
+     "y1": 858,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1105,
+   "x1": 1698,
+   "y0": 820,
+   "y1": 858,
+   "kind": "body",
+   "cells": [
+    [
+     1105
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "deep structure (D-structure) REY",
+   "size": 12.61,
+   "text": "deep structure (D-structure) REY",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "complementarity",
+       257,
+       882,
+       243,
+       33
+      ],
+      [
+       "A",
+       525,
+       880,
+       16,
+       30
+      ],
+      [
+       "#h#",
+       553,
+       878,
+       108,
+       34
+      ],
+      [
+       "he",
+       633,
+       874,
+       36,
+       48
+      ],
+      [
+       "MRR",
+       668,
+       878,
+       107,
+       34
+      ]
+     ],
+     "text": "complementarity A #h# he MRR",
+     "x0": 257,
+     "x1": 775,
+     "y0": 874,
+     "y1": 922,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 775,
+   "y0": 874,
+   "y1": 922,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "complementarity A #h# he MRR",
+   "size": 11.18,
+   "text": "complementarity A #h# he MRR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "delete;",
+       1106,
+       880,
+       96,
+       31
+      ],
+      [
+       "deletion",
+       1222,
+       880,
+       114,
+       26
+      ],
+      [
+       "4",
+       1364,
+       877,
+       11,
+       34
+      ],
+      [
+       "HX",
+       1391,
+       877,
+       33,
+       34
+      ]
+     ],
+     "text": "delete; deletion 4 HX",
+     "x0": 1106,
+     "x1": 1424,
+     "y0": 877,
+     "y1": 911,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1106,
+   "x1": 1424,
+   "y0": 877,
+   "y1": 911,
+   "kind": "body",
+   "cells": [
+    [
+     1106
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "delete; deletion 4 HX",
+   "size": 10.53,
+   "text": "delete; deletion 4 HX",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "complementary",
+       257,
+       937,
+       223,
+       34
+      ],
+      [
+       "distribution",
+       495,
+       937,
+       164,
+       25
+      ],
+      [
+       "9.",
+       682,
+       929,
+       28,
+       46
+      ],
+      [
+       "#b4}",
+       713,
+       933,
+       108,
+       34
+      ],
+      [
+       "4",
+       789,
+       929,
+       36,
+       46
+      ]
+     ],
+     "text": "complementary distribution 9. #b4} 4",
+     "x0": 257,
+     "x1": 825,
+     "y0": 929,
+     "y1": 975,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 825,
+   "y0": 929,
+   "y1": 975,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "complementary distribution 9. #b4} 4",
+   "size": 10.71,
+   "text": "complementary distribution 9. #b4} 4",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "deletion",
+       1106,
+       936,
+       114,
+       26
+      ],
+      [
+       "rule",
+       1236,
+       936,
+       52,
+       25
+      ],
+      [
+       "@",
+       1318,
+       933,
+       15,
+       34
+      ],
+      [
+       "HARM",
+       1343,
+       933,
+       107,
+       34
+      ]
+     ],
+     "text": "deletion rule @ HARM",
+     "x0": 1106,
+     "x1": 1450,
+     "y0": 933,
+     "y1": 967,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1106,
+   "x1": 1450,
+   "y0": 933,
+   "y1": 967,
+   "kind": "body",
+   "cells": [
+    [
+     1106
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "deletion rule @ HARM",
+   "size": 10.34,
+   "text": "deletion rule @ HARM",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "complex",
+       256,
+       993,
+       123,
+       33
+      ],
+      [
+       "symbol",
+       394,
+       993,
+       102,
+       33
+      ],
+      [
+       "#2",
+       510,
+       985,
+       27,
+       45
+      ],
+      [
+       "2844-5",
+       550,
+       989,
+       108,
+       34
+      ]
+     ],
+     "text": "complex symbol #2 2844-5",
+     "x0": 256,
+     "x1": 658,
+     "y0": 985,
+     "y1": 1030,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 256,
+   "x1": 658,
+   "y0": 985,
+   "y1": 1030,
+   "kind": "body",
+   "cells": [
+    [
+     256
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "complex symbol #2 2844-5",
+   "size": 10.41,
+   "text": "complex symbol #2 2844-5",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "denotative",
+       1106,
+       992,
+       148,
+       25
+      ],
+      [
+       "#RmN",
+       1270,
+       989,
+       70,
+       33
+      ],
+      [
+       "SE",
+       1346,
+       988,
+       33,
+       34
+      ],
+      [
+       "LAY",
+       1384,
+       989,
+       69,
+       33
+      ]
+     ],
+     "text": "denotative #RmN SE LAY",
+     "x0": 1106,
+     "x1": 1453,
+     "y0": 988,
+     "y1": 1022,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1106,
+   "x1": 1453,
+   "y0": 988,
+   "y1": 1022,
+   "kind": "body",
+   "cells": [
+    [
+     1106
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "denotative #RmN SE LAY",
+   "size": 9.12,
+   "text": "denotative #RmN SE LAY",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "componential",
+       257,
+       1048,
+       196,
+       34
+      ],
+      [
+       "analysis",
+       468,
+       1048,
+       104,
+       33
+      ],
+      [
+       "HU4}4}",
+       587,
+       1045,
+       148,
+       34
+      ],
+      [
+       "8",
+       706,
+       1041,
+       31,
+       45
+      ]
+     ],
+     "text": "componential analysis HU4}4} 8",
+     "x0": 257,
+     "x1": 737,
+     "y0": 1041,
+     "y1": 1086,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 737,
+   "y0": 1041,
+   "y1": 1086,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "componential analysis HU4}4} 8",
+   "size": 10.24,
+   "text": "componential analysis HU4}4} 8",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "dental",
+       1106,
+       1048,
+       85,
+       25
+      ],
+      [
+       "fy",
+       1206,
+       1044,
+       33,
+       34
+      ],
+      [
+       "=F",
+       1243,
+       1045,
+       34,
+       33
+      ]
+     ],
+     "text": "dental fy =F",
+     "x0": 1106,
+     "x1": 1277,
+     "y0": 1044,
+     "y1": 1078,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1106,
+   "x1": 1277,
+   "y0": 1044,
+   "y1": 1078,
+   "kind": "body",
+   "cells": [
+    [
+     1106
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "dental fy =F",
+   "size": 10.52,
+   "text": "dental fy =F",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "derivational",
+       1106,
+       1103,
+       166,
+       26
+      ],
+      [
+       "morpheme",
+       1288,
+       1103,
+       157,
+       33
+      ],
+      [
+       "JR4+i8#",
+       1461,
+       1099,
+       146,
+       34
+      ]
+     ],
+     "text": "derivational morpheme JR4+i8#",
+     "x0": 1106,
+     "x1": 1607,
+     "y0": 1099,
+     "y1": 1136,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1106,
+   "x1": 1607,
+   "y0": 1099,
+   "y1": 1136,
+   "kind": "body",
+   "cells": [
+    [
+     1106
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "derivational morpheme JR4+i8#",
+   "size": 10.99,
+   "text": "derivational morpheme JR4+i8#",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "components",
+       257,
+       1111,
+       175,
+       26
+      ],
+      [
+       "of",
+       447,
+       1104,
+       33,
+       25
+      ],
+      [
+       "meaning",
+       489,
+       1105,
+       124,
+       32
+      ],
+      [
+       "&",
+       628,
+       1100,
+       33,
+       34
+      ],
+      [
+       "C4}",
+       665,
+       1101,
+       33,
+       32
+      ],
+      [
+       "6",
+       704,
+       1100,
+       70,
+       34
+      ]
+     ],
+     "text": "components of meaning & C4} 6",
+     "x0": 257,
+     "x1": 774,
+     "y0": 1100,
+     "y1": 1137,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 774,
+   "y0": 1100,
+   "y1": 1137,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "components of meaning & C4} 6",
+   "size": 11.05,
+   "text": "components of meaning & C4} 6",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "descriptive",
+       1106,
+       1159,
+       151,
+       33
+      ],
+      [
+       "adequacy",
+       1272,
+       1159,
+       133,
+       33
+      ],
+      [
+       "ti",
+       1416,
+       1151,
+       37,
+       46
+      ],
+      [
+       "@id",
+       1508,
+       1151,
+       54,
+       46
+      ],
+      [
+       "tt",
+       1577,
+       1156,
+       28,
+       32
+      ]
+     ],
+     "text": "descriptive adequacy ti @id tt",
+     "x0": 1106,
+     "x1": 1605,
+     "y0": 1151,
+     "y1": 1197,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1106,
+   "x1": 1605,
+   "y0": 1151,
+   "y1": 1197,
+   "kind": "body",
+   "cells": [
+    [
+     1106
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "descriptive adequacy ti @id tt",
+   "size": 11.84,
+   "text": "descriptive adequacy ti @id tt",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "compound",
+       257,
+       1160,
+       156,
+       33
+      ],
+      [
+       "words",
+       428,
+       1159,
+       86,
+       26
+      ],
+      [
+       "4",
+       530,
+       1156,
+       22,
+       34
+      ],
+      [
+       "4",
+       575,
+       1155,
+       16,
+       35
+      ],
+      [
+       "iA]",
+       604,
+       1155,
+       34,
+       35
+      ]
+     ],
+     "text": "compound words 4 4 iA]",
+     "x0": 257,
+     "x1": 638,
+     "y0": 1155,
+     "y1": 1193,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 638,
+   "y0": 1155,
+   "y1": 1193,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "compound words 4 4 iA]",
+   "size": 10.82,
+   "text": "compound words 4 4 iA]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "descriptive",
+       1106,
+       1214,
+       151,
+       33
+      ],
+      [
+       "function",
+       1273,
+       1214,
+       119,
+       25
+      ],
+      [
+       "fi",
+       1408,
+       1206,
+       34,
+       46
+      ],
+      [
+       "TE",
+       1489,
+       1210,
+       66,
+       34
+      ]
+     ],
+     "text": "descriptive function fi TE",
+     "x0": 1106,
+     "x1": 1555,
+     "y0": 1206,
+     "y1": 1252,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1106,
+   "x1": 1555,
+   "y0": 1206,
+   "y1": 1252,
+   "kind": "body",
+   "cells": [
+    [
+     1106
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "descriptive function fi TE",
+   "size": 12.38,
+   "text": "descriptive function fi TE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "comprehensible",
+       257,
+       1214,
+       225,
+       34
+      ],
+      [
+       "input",
+       497,
+       1216,
+       75,
+       32
+      ],
+      [
+       "A]",
+       593,
+       1207,
+       24,
+       48
+      ],
+      [
+       "#2",
+       625,
+       1211,
+       71,
+       33
+      ],
+      [
+       "Ai",
+       703,
+       1211,
+       183,
+       33
+      ],
+      [
+       "&",
+       785,
+       1207,
+       12,
+       48
+      ],
+      [
+       "fA",
+       813,
+       1211,
+       73,
+       33
+      ]
+     ],
+     "text": "comprehensible input A] #2 Ai & fA",
+     "x0": 257,
+     "x1": 886,
+     "y0": 1207,
+     "y1": 1255,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 886,
+   "y0": 1207,
+   "y1": 1255,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "comprehensible input A] #2 Ai & fA",
+   "size": 12.09,
+   "text": "comprehensible input A] #2 Ai & fA",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "descriptive",
+       1106,
+       1270,
+       151,
+       33
+      ],
+      [
+       "linguistics",
+       1272,
+       1270,
+       139,
+       33
+      ],
+      [
+       "#i5",
+       1426,
+       1266,
+       185,
+       33
+      ],
+      [
+       "if",
+       1499,
+       1262,
+       31,
+       45
+      ],
+      [
+       "5",
+       1548,
+       1262,
+       12,
+       45
+      ],
+      [
+       "°F",
+       1574,
+       1262,
+       38,
+       45
+      ]
+     ],
+     "text": "descriptive linguistics #i5 if 5 °F",
+     "x0": 1106,
+     "x1": 1612,
+     "y0": 1262,
+     "y1": 1307,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1106,
+   "x1": 1612,
+   "y0": 1262,
+   "y1": 1307,
+   "kind": "body",
+   "cells": [
+    [
+     1106
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "descriptive linguistics #i5 if 5 °F",
+   "size": 10.98,
+   "text": "descriptive linguistics #i5 if 5 °F",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Computerized",
+       257,
+       1271,
+       207,
+       33
+      ],
+      [
+       "Axial",
+       486,
+       1270,
+       74,
+       25
+      ],
+      [
+       "Tomography",
+       582,
+       1270,
+       189,
+       33
+      ],
+      [
+       "(CT",
+       796,
+       1270,
+       73,
+       31
+      ],
+      [
+       "scanning",
+       891,
+       1271,
+       124,
+       32
+      ],
+      [
+       "or",
+       1037,
+       1279,
+       30,
+       16
+      ]
+     ],
+     "text": "Computerized Axial Tomography (CT scanning or",
+     "x0": 257,
+     "x1": 1067,
+     "y0": 1270,
+     "y1": 1304,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 1067,
+   "y0": 1270,
+   "y1": 1304,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Computerized Axial Tomography (CT scanning or",
+   "size": 11.33,
+   "text": "Computerized Axial Tomography (CT scanning or",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "CAT)",
+       296,
+       1324,
+       90,
+       33
+      ],
+      [
+       "14S",
+       411,
+       1322,
+       58,
+       35
+      ],
+      [
+       "OL",
+       486,
+       1318,
+       32,
+       53
+      ],
+      [
+       "(C4",
+       526,
+       1318,
+       49,
+       53
+      ],
+      [
+       "[el",
+       596,
+       1318,
+       28,
+       53
+      ],
+      [
+       "fs",
+       636,
+       1318,
+       31,
+       53
+      ],
+      [
+       "A",
+       680,
+       1324,
+       23,
+       31
+      ],
+      [
+       "X",
+       718,
+       1327,
+       26,
+       24
+      ],
+      [
+       "AER",
+       757,
+       1322,
+       185,
+       34
+      ]
+     ],
+     "text": "CAT) 14S OL (C4 [el fs A X AER",
+     "x0": 296,
+     "x1": 942,
+     "y0": 1318,
+     "y1": 1371,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 296,
+   "x1": 942,
+   "y0": 1318,
+   "y1": 1371,
+   "kind": "body",
+   "cells": [
+    [
+     296
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "CAT) 14S OL (C4 [el fs A X AER",
+   "size": 13.16,
+   "text": "CAT) 14S OL (C4 [el fs A X AER",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "design",
+       1107,
+       1325,
+       88,
+       34
+      ],
+      [
+       "features",
+       1210,
+       1325,
+       107,
+       26
+      ],
+      [
+       "1}.",
+       1336,
+       1318,
+       32,
+       46
+      ],
+      [
+       "I/F",
+       1372,
+       1322,
+       107,
+       34
+      ],
+      [
+       "(iE",
+       1448,
+       1318,
+       35,
+       46
+      ]
+     ],
+     "text": "design features 1}. I/F (iE",
+     "x0": 1107,
+     "x1": 1483,
+     "y0": 1318,
+     "y1": 1364,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1107,
+   "x1": 1483,
+   "y0": 1318,
+   "y1": 1364,
+   "kind": "body",
+   "cells": [
+    [
+     1107
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "design features 1}. I/F (iE",
+   "size": 10.27,
+   "text": "design features 1}. I/F (iE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "determiner",
+       1106,
+       1381,
+       158,
+       25
+      ],
+      [
+       "Bf",
+       1278,
+       1373,
+       28,
+       46
+      ],
+      [
+       "7",
+       1320,
+       1373,
+       12,
+       46
+      ],
+      [
+       "ial",
+       1351,
+       1373,
+       31,
+       46
+      ],
+      [
+       ";",
+       1397,
+       1392,
+       6,
+       19
+      ],
+      [
+       "BRE",
+       1416,
+       1373,
+       62,
+       46
+      ],
+      [
+       "HAP",
+       1493,
+       1373,
+       66,
+       46
+      ]
+     ],
+     "text": "determiner Bf 7 ial ; BRE HAP",
+     "x0": 1106,
+     "x1": 1559,
+     "y0": 1373,
+     "y1": 1419,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1106,
+   "x1": 1559,
+   "y0": 1373,
+   "y1": 1419,
+   "kind": "body",
+   "cells": [
+    [
+     1106
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "determiner Bf 7 ial ; BRE HAP",
+   "size": 10.25,
+   "text": "determiner Bf 7 ial ; BRE HAP",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "conative",
+       257,
+       1382,
+       119,
+       25
+      ],
+      [
+       "function",
+       392,
+       1381,
+       120,
+       26
+      ],
+      [
+       "ZTARE",
+       528,
+       1377,
+       146,
+       34
+      ]
+     ],
+     "text": "conative function ZTARE",
+     "x0": 257,
+     "x1": 674,
+     "y0": 1377,
+     "y1": 1411,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 674,
+   "y0": 1377,
+   "y1": 1411,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "conative function ZTARE",
+   "size": 11.34,
+   "text": "conative function ZTARE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "diachronic",
+       1107,
+       1436,
+       149,
+       26
+      ],
+      [
+       "linguistics",
+       1272,
+       1436,
+       138,
+       34
+      ],
+      [
+       "Ai",
+       1451,
+       1433,
+       76,
+       33
+      ],
+      [
+       "Bt",
+       1549,
+       1433,
+       61,
+       34
+      ]
+     ],
+     "text": "diachronic linguistics Ai Bt",
+     "x0": 1107,
+     "x1": 1610,
+     "y0": 1433,
+     "y1": 1470,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1107,
+   "x1": 1610,
+   "y0": 1433,
+   "y1": 1470,
+   "kind": "body",
+   "cells": [
+    [
+     1107
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "diachronic linguistics Ai Bt",
+   "size": 12.96,
+   "text": "diachronic linguistics Ai Bt",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "concept",
+       257,
+       1444,
+       113,
+       26
+      ],
+      [
+       "HE",
+       385,
+       1434,
+       71,
+       33
+      ]
+     ],
+     "text": "concept HE",
+     "x0": 257,
+     "x1": 456,
+     "y0": 1434,
+     "y1": 1470,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 456,
+   "y0": 1434,
+   "y1": 1470,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "concept HE",
+   "size": 10.52,
+   "text": "concept HE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "dialect",
+       1107,
+       1492,
+       91,
+       26
+      ],
+      [
+       "77",
+       1227,
+       1485,
+       23,
+       44
+      ],
+      [
+       "3",
+       1264,
+       1489,
+       20,
+       34
+      ]
+     ],
+     "text": "dialect 77 3",
+     "x0": 1107,
+     "x1": 1284,
+     "y0": 1485,
+     "y1": 1529,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1107,
+   "x1": 1284,
+   "y0": 1485,
+   "y1": 1529,
+   "kind": "body",
+   "cells": [
+    [
+     1107
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "dialect 77 3",
+   "size": 10.52,
+   "text": "dialect 77 3",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "connotative",
+       258,
+       1494,
+       168,
+       24
+      ],
+      [
+       "Hei",
+       443,
+       1489,
+       69,
+       34
+      ],
+      [
+       "LAY",
+       558,
+       1490,
+       67,
+       32
+      ]
+     ],
+     "text": "connotative Hei LAY",
+     "x0": 258,
+     "x1": 625,
+     "y0": 1489,
+     "y1": 1523,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 625,
+   "y0": 1489,
+   "y1": 1523,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "connotative Hei LAY",
+   "size": 12.03,
+   "text": "connotative Hei LAY",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "dialectal",
+       1107,
+       1548,
+       114,
+       26
+      ],
+      [
+       "synonym",
+       1235,
+       1557,
+       130,
+       24
+      ],
+      [
+       "77",
+       1384,
+       1540,
+       31,
+       45
+      ],
+      [
+       "=",
+       1425,
+       1544,
+       12,
+       34
+      ],
+      [
+       "IA",
+       1459,
+       1545,
+       30,
+       34
+      ],
+      [
+       "XZ",
+       1504,
+       1540,
+       16,
+       45
+      ],
+      [
+       "ial",
+       1530,
+       1545,
+       35,
+       33
+      ]
+     ],
+     "text": "dialectal synonym 77 = IA XZ ial",
+     "x0": 1107,
+     "x1": 1565,
+     "y0": 1540,
+     "y1": 1585,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1107,
+   "x1": 1565,
+   "y0": 1540,
+   "y1": 1585,
+   "kind": "body",
+   "cells": [
+    [
+     1107
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "dialectal synonym 77 = IA XZ ial",
+   "size": 9.63,
+   "text": "dialectal synonym 77 = IA XZ ial",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "consonant",
+       258,
+       1555,
+       145,
+       19
+      ],
+      [
+       "#4=",
+       418,
+       1545,
+       72,
+       34
+      ]
+     ],
+     "text": "consonant #4=",
+     "x0": 258,
+     "x1": 490,
+     "y0": 1545,
+     "y1": 1579,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 490,
+   "y0": 1545,
+   "y1": 1579,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "consonant #4=",
+   "size": 11.23,
+   "text": "consonant #4=",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "dichotic",
+       1107,
+       1604,
+       114,
+       26
+      ],
+      [
+       "listening",
+       1236,
+       1604,
+       120,
+       34
+      ],
+      [
+       "study",
+       1370,
+       1604,
+       74,
+       34
+      ],
+      [
+       "3%",
+       1467,
+       1596,
+       27,
+       46
+      ],
+      [
+       "EE",
+       1505,
+       1596,
+       24,
+       46
+      ],
+      [
+       "4}",
+       1536,
+       1596,
+       31,
+       46
+      ],
+      [
+       "UFR",
+       1574,
+       1601,
+       109,
+       33
+      ]
+     ],
+     "text": "dichotic listening study 3% EE 4} UFR",
+     "x0": 1107,
+     "x1": 1683,
+     "y0": 1596,
+     "y1": 1642,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1107,
+   "x1": 1683,
+   "y0": 1596,
+   "y1": 1642,
+   "kind": "body",
+   "cells": [
+    [
+     1107
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "dichotic listening study 3% EE 4} UFR",
+   "size": 10.35,
+   "text": "dichotic listening study 3% EE 4} UFR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "constatives",
+       258,
+       1606,
+       152,
+       24
+      ],
+      [
+       "JRA",
+       433,
+       1597,
+       56,
+       44
+      ],
+      [
+       "BiB",
+       510,
+       1601,
+       63,
+       34
+      ]
+     ],
+     "text": "constatives JRA BiB",
+     "x0": 258,
+     "x1": 573,
+     "y0": 1597,
+     "y1": 1641,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 573,
+   "y0": 1597,
+   "y1": 1641,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "constatives JRA BiB",
+   "size": 10.74,
+   "text": "constatives JRA BiB",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "diglossia",
+       1107,
+       1660,
+       116,
+       33
+      ],
+      [
+       "Mi",
+       1240,
+       1657,
+       85,
+       34
+      ],
+      [
+       ",",
+       1319,
+       1651,
+       14,
+       50
+      ],
+      [
+       "WH",
+       1335,
+       1656,
+       105,
+       34
+      ],
+      [
+       "til",
+       1407,
+       1651,
+       38,
+       50
+      ]
+     ],
+     "text": "diglossia Mi , WH til",
+     "x0": 1107,
+     "x1": 1445,
+     "y0": 1651,
+     "y1": 1701,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1107,
+   "x1": 1445,
+   "y0": 1651,
+   "y1": 1701,
+   "kind": "body",
+   "cells": [
+    [
+     1107
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "diglossia Mi , WH til",
+   "size": 11.33,
+   "text": "diglossia Mi , WH til",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "constituent",
+       258,
+       1661,
+       158,
+       25
+      ],
+      [
+       "(",
+       434,
+       1660,
+       9,
+       31
+      ],
+      [
+       "24",
+       455,
+       1653,
+       27,
+       44
+      ],
+      [
+       "#4)",
+       492,
+       1657,
+       50,
+       34
+      ],
+      [
+       "B&4P",
+       552,
+       1657,
+       71,
+       33
+      ]
+     ],
+     "text": "constituent ( 24 #4) B&4P",
+     "x0": 258,
+     "x1": 623,
+     "y0": 1653,
+     "y1": 1697,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 623,
+   "y0": 1653,
+   "y1": 1697,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "constituent ( 24 #4) B&4P",
+   "size": 9.82,
+   "text": "constituent ( 24 #4) B&4P",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "constituent",
+       258,
+       1717,
+       158,
+       25
+      ],
+      [
+       "structure",
+       431,
+       1724,
+       124,
+       18
+      ],
+      [
+       "AY4}24",
+       571,
+       1712,
+       146,
+       35
+      ],
+      [
+       "#9",
+       687,
+       1708,
+       33,
+       43
+      ]
+     ],
+     "text": "constituent structure AY4}24 #9",
+     "x0": 258,
+     "x1": 720,
+     "y0": 1708,
+     "y1": 1751,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 720,
+   "y0": 1708,
+   "y1": 1751,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "constituent structure AY4}24 #9",
+   "size": 10.05,
+   "text": "constituent structure AY4}24 #9",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "diphthong",
+       1107,
+       1716,
+       149,
+       34
+      ],
+      [
+       "#",
+       1283,
+       1712,
+       20,
+       35
+      ],
+      [
+       "470",
+       1309,
+       1712,
+       108,
+       35
+      ]
+     ],
+     "text": "diphthong # 470",
+     "x0": 1107,
+     "x1": 1417,
+     "y0": 1712,
+     "y1": 1750,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1107,
+   "x1": 1417,
+   "y0": 1712,
+   "y1": 1750,
+   "kind": "body",
+   "cells": [
+    [
+     1107
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "diphthong # 470",
+   "size": 13.43,
+   "text": "diphthong # 470",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "constraints",
+       258,
+       1774,
+       150,
+       24
+      ],
+      [
+       "#i]24",
+       424,
+       1769,
+       71,
+       34
+      ]
+     ],
+     "text": "constraints #i]24",
+     "x0": 258,
+     "x1": 495,
+     "y0": 1769,
+     "y1": 1803,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 495,
+   "y0": 1769,
+   "y1": 1803,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "constraints #i]24",
+   "size": 10.06,
+   "text": "constraints #i]24",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "directives",
+       1108,
+       1773,
+       133,
+       25
+      ],
+      [
+       "#§42E",
+       1256,
+       1769,
+       109,
+       34
+      ]
+     ],
+     "text": "directives #§42E",
+     "x0": 1108,
+     "x1": 1365,
+     "y0": 1769,
+     "y1": 1803,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1365,
+   "y0": 1769,
+   "y1": 1803,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "directives #§42E",
+   "size": 10.82,
+   "text": "directives #§42E",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "discontinuous",
+       1108,
+       1828,
+       197,
+       26
+      ],
+      [
+       "constituent",
+       1320,
+       1829,
+       158,
+       25
+      ],
+      [
+       "4Fi4",
+       1494,
+       1824,
+       186,
+       34
+      ],
+      [
+       "2",
+       1572,
+       1820,
+       20,
+       45
+      ],
+      [
+       "ALS}",
+       1614,
+       1824,
+       66,
+       34
+      ]
+     ],
+     "text": "discontinuous constituent 4Fi4 2 ALS}",
+     "x0": 1108,
+     "x1": 1680,
+     "y0": 1820,
+     "y1": 1865,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1680,
+   "y0": 1820,
+   "y1": 1865,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "discontinuous constituent 4Fi4 2 ALS}",
+   "size": 10.38,
+   "text": "discontinuous constituent 4Fi4 2 ALS}",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "construction",
+       258,
+       1829,
+       178,
+       25
+      ],
+      [
+       "444",
+       452,
+       1824,
+       71,
+       35
+      ]
+     ],
+     "text": "construction 444",
+     "x0": 258,
+     "x1": 523,
+     "y0": 1824,
+     "y1": 1859,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 523,
+   "y0": 1824,
+   "y1": 1859,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "construction 444",
+   "size": 11.24,
+   "text": "construction 444",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "content",
+       258,
+       1891,
+       109,
+       19
+      ],
+      [
+       "word",
+       381,
+       1884,
+       76,
+       26
+      ],
+      [
+       "Cia]",
+       472,
+       1880,
+       71,
+       34
+      ]
+     ],
+     "text": "content word Cia]",
+     "x0": 258,
+     "x1": 543,
+     "y0": 1880,
+     "y1": 1914,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 543,
+   "y0": 1880,
+   "y1": 1914,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "content word Cia]",
+   "size": 11.21,
+   "text": "content word Cia]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "discourse",
+       1108,
+       1884,
+       128,
+       25
+      ],
+      [
+       "accents",
+       1252,
+       1891,
+       100,
+       18
+      ],
+      [
+       "i",
+       1368,
+       1881,
+       72,
+       33
+      ],
+      [
+       "OF",
+       1448,
+       1881,
+       66,
+       33
+      ]
+     ],
+     "text": "discourse accents i OF",
+     "x0": 1108,
+     "x1": 1514,
+     "y0": 1881,
+     "y1": 1914,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1514,
+   "y0": 1881,
+   "y1": 1914,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "discourse accents i OF",
+   "size": 12.78,
+   "text": "discourse accents i OF",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "context",
+       258,
+       1947,
+       108,
+       18
+      ],
+      [
+       "193%;",
+       379,
+       1936,
+       88,
+       34
+      ],
+      [
+       "/",
+       491,
+       1938,
+       16,
+       31
+      ],
+      [
+       "F3¢",
+       513,
+       1937,
+       71,
+       32
+      ]
+     ],
+     "text": "context 193%; / F3¢",
+     "x0": 258,
+     "x1": 584,
+     "y0": 1936,
+     "y1": 1970,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 584,
+   "y0": 1936,
+   "y1": 1970,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "context 193%; / F3¢",
+   "size": 11.38,
+   "text": "context 193%; / F3¢",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "discourse",
+       1108,
+       1940,
+       129,
+       25
+      ],
+      [
+       "community",
+       1253,
+       1941,
+       166,
+       32
+      ],
+      [
+       "WiB#t",
+       1433,
+       1937,
+       147,
+       33
+      ]
+     ],
+     "text": "discourse community WiB#t",
+     "x0": 1108,
+     "x1": 1580,
+     "y0": 1937,
+     "y1": 1973,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1580,
+   "y0": 1937,
+   "y1": 1973,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "discourse community WiB#t",
+   "size": 11.66,
+   "text": "discourse community WiB#t",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "contradiction",
+       259,
+       1995,
+       189,
+       26
+      ],
+      [
+       "#47",
+       491,
+       1988,
+       72,
+       45
+      ],
+      [
+       "SAY",
+       588,
+       1988,
+       57,
+       45
+      ],
+      [
+       "ULE",
+       660,
+       1988,
+       64,
+       45
+      ]
+     ],
+     "text": "contradiction #47 SAY ULE",
+     "x0": 259,
+     "x1": 724,
+     "y0": 1988,
+     "y1": 2033,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 724,
+   "y0": 1988,
+   "y1": 2033,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "contradiction #47 SAY ULE",
+   "size": 11.51,
+   "text": "contradiction #47 SAY ULE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "discovering",
+       1108,
+       1996,
+       163,
+       33
+      ],
+      [
+       "procedures",
+       1285,
+       1996,
+       156,
+       33
+      ],
+      [
+       "7",
+       1460,
+       1993,
+       19,
+       32
+      ],
+      [
+       "FU",
+       1501,
+       1988,
+       23,
+       45
+      ],
+      [
+       "FEF",
+       1532,
+       1992,
+       71,
+       35
+      ]
+     ],
+     "text": "discovering procedures 7 FU FEF",
+     "x0": 1108,
+     "x1": 1603,
+     "y0": 1988,
+     "y1": 2033,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1603,
+   "y0": 1988,
+   "y1": 2033,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "discovering procedures 7 FU FEF",
+   "size": 10.37,
+   "text": "discovering procedures 7 FU FEF",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "displacement",
+       1108,
+       2052,
+       185,
+       33
+      ],
+      [
+       "AV3Z",
+       1308,
+       2049,
+       33,
+       32
+      ],
+      [
+       "At",
+       1387,
+       2048,
+       28,
+       34
+      ],
+      [
+       "2s",
+       1426,
+       2044,
+       23,
+       46
+      ],
+      [
+       "BR",
+       1460,
+       2044,
+       24,
+       46
+      ],
+      [
+       "tl)",
+       1498,
+       2044,
+       32,
+       46
+      ],
+      [
+       "AY",
+       1541,
+       2044,
+       23,
+       46
+      ],
+      [
+       "PTE",
+       1572,
+       2048,
+       71,
+       34
+      ]
+     ],
+     "text": "displacement AV3Z At 2s BR tl) AY PTE",
+     "x0": 1108,
+     "x1": 1643,
+     "y0": 2044,
+     "y1": 2090,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1643,
+   "y0": 2044,
+   "y1": 2090,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "displacement AV3Z At 2s BR tl) AY PTE",
+   "size": 8.98,
+   "text": "displacement AV3Z At 2s BR tl) AY PTE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Contrastive",
+       259,
+       2052,
+       164,
+       25
+      ],
+      [
+       "Analysis",
+       438,
+       2051,
+       114,
+       34
+      ],
+      [
+       "Xf",
+       568,
+       2048,
+       34,
+       34
+      ],
+      [
+       "LE4}4T",
+       609,
+       2048,
+       106,
+       34
+      ]
+     ],
+     "text": "Contrastive Analysis Xf LE4}4T",
+     "x0": 259,
+     "x1": 715,
+     "y0": 2048,
+     "y1": 2085,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 715,
+   "y0": 2048,
+   "y1": 2085,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Contrastive Analysis Xf LE4}4T",
+   "size": 9.79,
+   "text": "Contrastive Analysis Xf LE4}4T",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "conventional",
+       259,
+       2108,
+       186,
+       26
+      ],
+      [
+       "implicature",
+       460,
+       2108,
+       160,
+       33
+      ],
+      [
+       "MAE",
+       636,
+       2104,
+       108,
+       34
+      ],
+      [
+       "XL",
+       752,
+       2105,
+       30,
+       31
+      ]
+     ],
+     "text": "conventional implicature MAE XL",
+     "x0": 259,
+     "x1": 782,
+     "y0": 2104,
+     "y1": 2141,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 782,
+   "y0": 2104,
+   "y1": 2141,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "conventional implicature MAE XL",
+   "size": 10.59,
+   "text": "conventional implicature MAE XL",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "distinctive",
+       1108,
+       2108,
+       144,
+       25
+      ],
+      [
+       "features",
+       1267,
+       2107,
+       107,
+       26
+      ],
+      [
+       "X",
+       1400,
+       2107,
+       16,
+       29
+      ],
+      [
+       "HI",
+       1434,
+       2104,
+       26,
+       35
+      ],
+      [
+       "PEAS",
+       1505,
+       2105,
+       31,
+       33
+      ],
+      [
+       "FETE",
+       1541,
+       2104,
+       72,
+       34
+      ]
+     ],
+     "text": "distinctive features X HI PEAS FETE",
+     "x0": 1108,
+     "x1": 1613,
+     "y0": 2104,
+     "y1": 2139,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1613,
+   "y0": 2104,
+   "y1": 2139,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "distinctive features X HI PEAS FETE",
+   "size": 9.44,
+   "text": "distinctive features X HI PEAS FETE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "distribution",
+       1109,
+       2164,
+       163,
+       25
+      ],
+      [
+       "4}",
+       1288,
+       2160,
+       34,
+       34
+      ],
+      [
+       "45",
+       1328,
+       2156,
+       34,
+       44
+      ]
+     ],
+     "text": "distribution 4} 45",
+     "x0": 1109,
+     "x1": 1362,
+     "y0": 2156,
+     "y1": 2200,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1362,
+   "y0": 2156,
+   "y1": 2200,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "distribution 4} 45",
+   "size": 10.13,
+   "text": "distribution 4} 45",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "conversational",
+       259,
+       2163,
+       205,
+       26
+      ],
+      [
+       "implicature",
+       478,
+       2163,
+       161,
+       34
+      ],
+      [
+       "Bis",
+       655,
+       2160,
+       145,
+       34
+      ]
+     ],
+     "text": "conversational implicature Bis",
+     "x0": 259,
+     "x1": 800,
+     "y0": 2160,
+     "y1": 2197,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 800,
+   "y0": 2160,
+   "y1": 2197,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "conversational implicature Bis",
+   "size": 12.57,
+   "text": "conversational implicature Bis",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "double",
+       1108,
+       2220,
+       97,
+       25
+      ],
+      [
+       "articulation",
+       1221,
+       2220,
+       161,
+       25
+      ],
+      [
+       "XL#i4}>",
+       1398,
+       2216,
+       146,
+       34
+      ],
+      [
+       "45",
+       1513,
+       2212,
+       36,
+       42
+      ]
+     ],
+     "text": "double articulation XL#i4}> 45",
+     "x0": 1108,
+     "x1": 1549,
+     "y0": 2212,
+     "y1": 2254,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1549,
+   "y0": 2212,
+   "y1": 2254,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "double articulation XL#i4}> 45",
+   "size": 9.88,
+   "text": "double articulation XL#i4}> 45",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "co-operative",
+       259,
+       2221,
+       179,
+       32
+      ],
+      [
+       "principle",
+       454,
+       2219,
+       124,
+       34
+      ],
+      [
+       "S/F",
+       594,
+       2215,
+       70,
+       35
+      ],
+      [
+       "RM",
+       671,
+       2216,
+       68,
+       34
+      ]
+     ],
+     "text": "co-operative principle S/F RM",
+     "x0": 259,
+     "x1": 739,
+     "y0": 2215,
+     "y1": 2253,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 739,
+   "y0": 2215,
+   "y1": 2253,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "co-operative principle S/F RM",
+   "size": 11.13,
+   "text": "co-operative principle S/F RM",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "coordinating",
+       259,
+       2275,
+       183,
+       33
+      ],
+      [
+       "endocentric",
+       456,
+       2275,
+       168,
+       25
+      ],
+      [
+       "construction",
+       640,
+       2276,
+       178,
+       24
+      ],
+      [
+       "#5",
+       832,
+       2272,
+       70,
+       34
+      ],
+      [
+       "fa]",
+       911,
+       2267,
+       29,
+       45
+      ],
+      [
+       "24",
+       946,
+       2271,
+       72,
+       35
+      ],
+      [
+       "#4",
+       1036,
+       2283,
+       13,
+       15
+      ]
+     ],
+     "text": "coordinating endocentric construction #5 fa] 24 #4",
+     "x0": 259,
+     "x1": 1049,
+     "y0": 2267,
+     "y1": 2312,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 1049,
+   "y0": 2267,
+   "y1": 2312,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "coordinating endocentric construction #5 fa] 24 #4",
+   "size": 11.07,
+   "text": "coordinating endocentric construction #5 fa] 24 #4",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "downgraded",
+       1109,
+       2275,
+       177,
+       33
+      ],
+      [
+       "predication",
+       1301,
+       2275,
+       161,
+       34
+      ],
+      [
+       "EASA",
+       1478,
+       2272,
+       222,
+       34
+      ],
+      [
+       "IB",
+       1591,
+       2268,
+       32,
+       46
+      ],
+      [
+       "TY",
+       1653,
+       2268,
+       50,
+       46
+      ]
+     ],
+     "text": "downgraded predication EASA IB TY",
+     "x0": 1109,
+     "x1": 1703,
+     "y0": 2268,
+     "y1": 2314,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1703,
+   "y0": 2268,
+   "y1": 2314,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "downgraded predication EASA IB TY",
+   "size": 10.97,
+   "text": "downgraded predication EASA IB TY",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "coordinate",
+       259,
+       2330,
+       151,
+       26
+      ],
+      [
+       "structure",
+       426,
+       2338,
+       124,
+       18
+      ],
+      [
+       "Ff",
+       566,
+       2322,
+       27,
+       45
+      ],
+      [
+       "51]",
+       607,
+       2322,
+       31,
+       45
+      ],
+      [
+       "24",
+       645,
+       2327,
+       23,
+       30
+      ]
+     ],
+     "text": "coordinate structure Ff 51] 24",
+     "x0": 259,
+     "x1": 668,
+     "y0": 2322,
+     "y1": 2367,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 668,
+   "y0": 2322,
+   "y1": 2367,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "coordinate structure Ff 51] 24",
+   "size": 9.73,
+   "text": "coordinate structure Ff 51] 24",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "duality",
+       1109,
+       2331,
+       95,
+       33
+      ],
+      [
+       "of",
+       1218,
+       2331,
+       33,
+       25
+      ],
+      [
+       "structure",
+       1258,
+       2338,
+       124,
+       18
+      ],
+      [
+       "(or",
+       1399,
+       2330,
+       50,
+       31
+      ],
+      [
+       "double",
+       1462,
+       2331,
+       97,
+       25
+      ],
+      [
+       "articulation)",
+       1572,
+       2330,
+       178,
+       32
+      ],
+      [
+       "XLHiZ44#4",
+       1770,
+       2328,
+       147,
+       33
+      ]
+     ],
+     "text": "duality of structure (or double articulation) XLHiZ44#4",
+     "x0": 1109,
+     "x1": 1917,
+     "y0": 2328,
+     "y1": 2364,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "coordination",
+       259,
+       2386,
+       183,
+       25
+      ],
+      [
+       "#£4I]",
+       459,
+       2383,
+       69,
+       33
+      ],
+      [
+       ",",
+       541,
+       2407,
+       4,
+       9
+      ],
+      [
+       "FF",
+       559,
+       2378,
+       26,
+       44
+      ],
+      [
+       "9)",
+       596,
+       2383,
+       26,
+       32
+      ],
+      [
+       "KK",
+       628,
+       2383,
+       70,
+       33
+      ]
+     ],
+     "text": "coordination #£4I] , FF 9) KK",
+     "x0": 259,
+     "x1": 698,
+     "y0": 2378,
+     "y1": 2422,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1917,
+   "y0": 2328,
+   "y1": 2422,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ],
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "duality of structure (or double articulation) XLHiZ44#4 coordination #£4I] , FF 9) KK",
+   "size": 10.3,
+   "text": "duality of structure (or double articulation) XLHiZ44#4 coordination #£4I] , FF 9) KK",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "dysgraphia",
+       1109,
+       2386,
+       149,
+       34
+      ],
+      [
+       "35",
+       1275,
+       2383,
+       69,
+       33
+      ],
+      [
+       "fl",
+       1351,
+       2384,
+       30,
+       32
+      ],
+      [
+       "HE",
+       1387,
+       2384,
+       33,
+       32
+      ]
+     ],
+     "text": "dysgraphia 35 fl HE",
+     "x0": 1109,
+     "x1": 1420,
+     "y0": 2383,
+     "y1": 2420,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1420,
+   "y0": 2383,
+   "y1": 2420,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "dysgraphia 35 fl HE",
+   "size": 10.93,
+   "text": "dysgraphia 35 fl HE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "coordination",
+       259,
+       2441,
+       184,
+       25
+      ],
+      [
+       "rule",
+       458,
+       2441,
+       54,
+       25
+      ],
+      [
+       "#-¥l",
+       534,
+       2434,
+       62,
+       43
+      ],
+      [
+       "ALM",
+       609,
+       2438,
+       64,
+       33
+      ]
+     ],
+     "text": "coordination rule #-¥l ALM",
+     "x0": 259,
+     "x1": 673,
+     "y0": 2434,
+     "y1": 2477,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 673,
+   "y0": 2434,
+   "y1": 2477,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "coordination rule #-¥l ALM",
+   "size": 10.51,
+   "text": "coordination rule #-¥l ALM",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "dyslexia",
+       1109,
+       2441,
+       110,
+       33
+      ],
+      [
+       "KiHE",
+       1236,
+       2438,
+       107,
+       34
+      ]
+     ],
+     "text": "dyslexia KiHE",
+     "x0": 1109,
+     "x1": 1343,
+     "y0": 2438,
+     "y1": 2474,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1343,
+   "y0": 2438,
+   "y1": 2474,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "dyslexia KiHE",
+   "size": 11.23,
+   "text": "dyslexia KiHE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "emotive",
+       1109,
+       2498,
+       115,
+       24
+      ],
+      [
+       "function",
+       1240,
+       2497,
+       119,
+       25
+      ],
+      [
+       "#¢",
+       1380,
+       2489,
+       26,
+       44
+      ],
+      [
+       "tf",
+       1416,
+       2493,
+       30,
+       34
+      ],
+      [
+       "2)",
+       1453,
+       2489,
+       26,
+       44
+      ],
+      [
+       "fE",
+       1488,
+       2494,
+       33,
+       33
+      ]
+     ],
+     "text": "emotive function #¢ tf 2) fE",
+     "x0": 1109,
+     "x1": 1521,
+     "y0": 2489,
+     "y1": 2533,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1521,
+   "y0": 2489,
+   "y1": 2533,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "emotive function #¢ tf 2) fE",
+   "size": 10.46,
+   "text": "emotive function #¢ tf 2) fE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "copy",
+       259,
+       2505,
+       69,
+       25
+      ],
+      [
+       "#5",
+       344,
+       2492,
+       70,
+       34
+      ]
+     ],
+     "text": "copy #5",
+     "x0": 259,
+     "x1": 414,
+     "y0": 2492,
+     "y1": 2530,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 414,
+   "y0": 2492,
+   "y1": 2530,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "copy #5",
+   "size": 10.52,
+   "text": "copy #5",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "cortex",
+       259,
+       2559,
+       89,
+       19
+      ],
+      [
+       "Api",
+       364,
+       2548,
+       108,
+       35
+      ],
+      [
+       "&",
+       450,
+       2544,
+       27,
+       45
+      ]
+     ],
+     "text": "cortex Api &",
+     "x0": 259,
+     "x1": 477,
+     "y0": 2544,
+     "y1": 2589,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 477,
+   "y0": 2544,
+   "y1": 2589,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "cortex Api &",
+   "size": 10.52,
+   "text": "cortex Api &",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "emotive",
+       1109,
+       2554,
+       115,
+       24
+      ],
+      [
+       "meaning",
+       1240,
+       2554,
+       123,
+       32
+      ],
+      [
+       "7H",
+       1378,
+       2549,
+       109,
+       34
+      ],
+      [
+       "ML",
+       1492,
+       2550,
+       33,
+       32
+      ]
+     ],
+     "text": "emotive meaning 7H ML",
+     "x0": 1109,
+     "x1": 1525,
+     "y0": 2549,
+     "y1": 2586,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1525,
+   "y0": 2549,
+   "y1": 2586,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "emotive meaning 7H ML",
+   "size": 11.66,
+   "text": "emotive meaning 7H ML",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "corpus",
+       259,
+       2616,
+       93,
+       25
+      ],
+      [
+       "(if",
+       371,
+       2604,
+       189,
+       35
+      ],
+      [
+       "a)",
+       439,
+       2600,
+       44,
+       48
+      ],
+      [
+       "RM",
+       503,
+       2604,
+       57,
+       35
+      ]
+     ],
+     "text": "corpus (if a) RM",
+     "x0": 259,
+     "x1": 560,
+     "y0": 2600,
+     "y1": 2648,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 560,
+   "y0": 2600,
+   "y1": 2648,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "corpus (if a) RM",
+   "size": 12.77,
+   "text": "corpus (if a) RM",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "endocentric",
+       1109,
+       2608,
+       168,
+       26
+      ],
+      [
+       "construction",
+       1293,
+       2609,
+       178,
+       25
+      ],
+      [
+       "[a]",
+       1489,
+       2605,
+       29,
+       34
+      ],
+      [
+       ".>24*4",
+       1524,
+       2605,
+       109,
+       34
+      ],
+      [
+       ";",
+       1642,
+       2620,
+       7,
+       20
+      ],
+      [
+       "AL",
+       1659,
+       2605,
+       29,
+       34
+      ],
+      [
+       "Zag",
+       1694,
+       2605,
+       109,
+       34
+      ]
+     ],
+     "text": "endocentric construction [a] .>24*4 ; AL Zag",
+     "x0": 1109,
+     "x1": 1803,
+     "y0": 2605,
+     "y1": 2640,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1803,
+   "y0": 2605,
+   "y1": 2640,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "endocentric construction [a] .>24*4 ; AL Zag",
+   "size": 10.83,
+   "text": "endocentric construction [a] .>24*4 ; AL Zag",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "corpus",
+       259,
+       2672,
+       93,
+       25
+      ],
+      [
+       "callosum",
+       368,
+       2663,
+       124,
+       25
+      ],
+      [
+       "PF",
+       511,
+       2655,
+       32,
+       46
+      ],
+      [
+       "AK(K",
+       545,
+       2659,
+       72,
+       35
+      ]
+     ],
+     "text": "corpus callosum PF AK(K",
+     "x0": 259,
+     "x1": 617,
+     "y0": 2655,
+     "y1": 2701,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 617,
+   "y0": 2655,
+   "y1": 2701,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "corpus callosum PF AK(K",
+   "size": 9.56,
+   "text": "corpus callosum PF AK(K",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "entailment",
+       1109,
+       2664,
+       151,
+       25
+      ],
+      [
+       "&",
+       1288,
+       2661,
+       15,
+       33
+      ],
+      [
+       "XZ",
+       1315,
+       2662,
+       31,
+       32
+      ]
+     ],
+     "text": "entailment & XZ",
+     "x0": 1109,
+     "x1": 1346,
+     "y0": 2661,
+     "y1": 2694,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1346,
+   "y0": 2661,
+   "y1": 2694,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "entailment & XZ",
+   "size": 9.85,
+   "text": "entailment & XZ",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Error",
+       1109,
+       2721,
+       77,
+       25
+      ],
+      [
+       "Analysis",
+       1200,
+       2720,
+       113,
+       33
+      ],
+      [
+       "fix",
+       1329,
+       2717,
+       111,
+       34
+      ],
+      [
+       "4}",
+       1409,
+       2713,
+       26,
+       44
+      ],
+      [
+       "#T",
+       1443,
+       2717,
+       33,
+       34
+      ]
+     ],
+     "text": "Error Analysis fix 4} #T",
+     "x0": 1109,
+     "x1": 1476,
+     "y0": 2713,
+     "y1": 2757,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1476,
+   "y0": 2713,
+   "y1": 2757,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Error Analysis fix 4} #T",
+   "size": 10.62,
+   "text": "Error Analysis fix 4} #T",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "creativity",
+       259,
+       2720,
+       132,
+       32
+      ],
+      [
+       "@UEE",
+       406,
+       2715,
+       109,
+       35
+      ]
+     ],
+     "text": "creativity @UEE",
+     "x0": 259,
+     "x1": 515,
+     "y0": 2715,
+     "y1": 2752,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 515,
+   "y0": 2715,
+   "y1": 2752,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "creativity @UEE",
+   "size": 10.55,
+   "text": "creativity @UEE",
+   "nlines": 1
+  }
+ ]
+}

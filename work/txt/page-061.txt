@@ -1,0 +1,51 @@
+176
+
+12.2.4
+
+callosum is severed, the hemispheres cannot communicate with each
+other. The experiments that investigate the effects of surgically severing
+the corpus callosum on cognition are referred to as split brain studies.
+
+When the brain is split surgically, the information from the left side of
+the body is received only by the right side of the brain and vice versa.
+
+Experiments with human split brain patients showed that messages sent
+to the two sides of the brain resulted in different responses. If an apple is
+put in the left hand of a split-brain human and his vision is cut off, he
+cannot describe the object. This is because the speech-control centre is
+in the left hemisphere in most people, and the image from the left visual
+field is sent only to the nght hemisphere. The right hemisphere, which
+receives information from the left hand, is able to distinguish the apple
+from other objects, but it can neither put this into words nor transfer
+the information across the severed corpus callosum to the left brain. If
+the apple is put in the right hand, the patient can easily describe it in
+words, because the right hand is directly connected to the left
+hemisphere, which is responsible for language.
+
+Aphasia
+
+Aphasia comes from Greek aphatos meaning “ speechless”. It refers to
+language loss or disorders due to the lesions in the brain areas specialized
+for language, which can be caused by a stroke, a tumour, or other
+brain injury. The study of aphasia is by far the most important tool in
+the investigation of the relationship between language and the brain. By
+studying the aphasic symptoms, neurolinguists can identify the major
+components of language in the brain. The amount and type of aphasic
+symptoms that a patient displays largely depend on how much the brain
+is damaged and where it is damaged. There are many different types of
+aphasia. In the following, we will describe some of the more important
+
+ones.
+
+1) Broca’s aphasia
+
+As indicated in the section 12.2.3.1, the bottom rear portion of
+the frontal lobe ( Broca’s area) is responsible for the articulation of
+speech. Thus, damage to parts of the brain in front of the central sulcus
+will cause non-fluent aphasia. Patients who suffer from non-fluent
+aphasia show slow, short meaningful speech production with great
+effort. The most severe form of non-fluent aphasia is global aphasia,
+
+suffering from which patients will be extremely limited in their ability to
+
+A New Concise Course in Linguistics for Students of English

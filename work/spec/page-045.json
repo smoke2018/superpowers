@@ -1,0 +1,1625 @@
+{
+ "page": 45,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 645,
+ "right_margin": 1956,
+ "body_size": 13.27,
+ "leading": 62.0,
+ "gap_med": 19.0,
+ "banners": [
+  {
+   "text": "Se 11.2 Connections between",
+   "x0": 681,
+   "x1": 1646,
+   "y0": 2205,
+   "y1": 2328,
+   "bar": [
+    588,
+    2220,
+    1956,
+    2504
+   ]
+  },
+  {
+   "text": "i",
+   "x0": 666,
+   "x1": 672,
+   "y0": 2286,
+   "y1": 2310,
+   "bar": [
+    588,
+    2220,
+    1956,
+    2504
+   ]
+  },
+  {
+   "text": "first language acquisition and",
+   "x0": 1093,
+   "x1": 1870,
+   "y0": 2332,
+   "y1": 2387,
+   "bar": [
+    588,
+    2220,
+    1956,
+    2504
+   ]
+  },
+  {
+   "text": "second language acquisition",
+   "x0": 1094,
+   "x1": 1845,
+   "y0": 2424,
+   "y1": 2478,
+   "bar": [
+    588,
+    2220,
+    1956,
+    2504
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 11 Second Language Acquisition | 155",
+   "x0": 1312,
+   "x1": 2054,
+   "y0": 2937,
+   "y1": 2980
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "ql",
+       409,
+       369,
+       125,
+       258
+      ],
+      [
+       "SECOND",
+       734,
+       453,
+       507,
+       102
+      ],
+      [
+       "LANGUAGE",
+       1289,
+       455,
+       667,
+       99
+      ]
+     ],
+     "text": "ql SECOND LANGUAGE",
+     "x0": 409,
+     "x1": 1956,
+     "y0": 369,
+     "y1": 627,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 409,
+   "x1": 1956,
+   "y0": 369,
+   "y1": 627,
+   "kind": "body",
+   "cells": [
+    [
+     409,
+     734
+    ]
+   ],
+   "col2_x": 734,
+   "style": "table",
+   "num": null,
+   "title": "ql SECOND LANGUAGE",
+   "size": 13.27,
+   "text": "ql SECOND LANGUAGE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "ACQUISITION",
+       730,
+       611,
+       784,
+       121
+      ]
+     ],
+     "text": "ACQUISITION",
+     "x0": 730,
+     "x1": 1514,
+     "y0": 611,
+     "y1": 732,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 730,
+   "x1": 1514,
+   "y0": 611,
+   "y1": 732,
+   "kind": "body",
+   "cells": [
+    [
+     730
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "ACQUISITION",
+   "size": 13.27,
+   "text": "ACQUISITION",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "11.1",
+       875,
+       1044,
+       104,
+       48
+      ],
+      [
+       "Introduction",
+       1059,
+       1043,
+       305,
+       50
+      ]
+     ],
+     "text": "11.1 Introduction",
+     "x0": 875,
+     "x1": 1364,
+     "y0": 1043,
+     "y1": 1093,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 875,
+   "x1": 1364,
+   "y0": 1043,
+   "y1": 1093,
+   "kind": "heading",
+   "cells": [
+    [
+     875
+    ]
+   ],
+   "style": "heading",
+   "num": "11.1",
+   "title": "Introduction",
+   "size": 18.65,
+   "text": "11.1 Introduction",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Second",
+       645,
+       1267,
+       147,
+       32
+      ],
+      [
+       "language",
+       810,
+       1267,
+       182,
+       42
+      ],
+      [
+       "acquisition",
+       1009,
+       1267,
+       222,
+       42
+      ],
+      [
+       "(SLA)",
+       1249,
+       1268,
+       124,
+       38
+      ],
+      [
+       ",",
+       1391,
+       1294,
+       7,
+       12
+      ],
+      [
+       "formally",
+       1420,
+       1267,
+       148,
+       41
+      ],
+      [
+       "established",
+       1586,
+       1267,
+       190,
+       31
+      ],
+      [
+       "itself",
+       1792,
+       1266,
+       88,
+       32
+      ],
+      [
+       "as",
+       1888,
+       1279,
+       30,
+       19
+      ],
+      [
+       "a",
+       1934,
+       1279,
+       16,
+       19
+      ]
+     ],
+     "text": "Second language acquisition (SLA) , formally established itself as a",
+     "x0": 645,
+     "x1": 1950,
+     "y0": 1266,
+     "y1": 1309,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "discipline",
+       644,
+       1330,
+       168,
+       41
+      ],
+      [
+       "around",
+       833,
+       1329,
+       127,
+       31
+      ],
+      [
+       "the",
+       977,
+       1329,
+       54,
+       31
+      ],
+      [
+       "1970s,",
+       1049,
+       1330,
+       121,
+       38
+      ],
+      [
+       "refers",
+       1194,
+       1329,
+       94,
+       31
+      ],
+      [
+       "to",
+       1306,
+       1338,
+       34,
+       22
+      ],
+      [
+       "the",
+       1358,
+       1329,
+       54,
+       31
+      ],
+      [
+       "systematic",
+       1429,
+       1330,
+       180,
+       40
+      ],
+      [
+       "study",
+       1626,
+       1329,
+       94,
+       41
+      ],
+      [
+       "of",
+       1737,
+       1328,
+       42,
+       32
+      ],
+      [
+       "how",
+       1788,
+       1328,
+       80,
+       32
+      ],
+      [
+       "one",
+       1885,
+       1340,
+       65,
+       20
+      ]
+     ],
+     "text": "discipline around the 1970s, refers to the systematic study of how one",
+     "x0": 644,
+     "x1": 1950,
+     "y0": 1328,
+     "y1": 1371,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "person",
+       643,
+       1402,
+       120,
+       30
+      ],
+      [
+       "acquires",
+       782,
+       1392,
+       144,
+       40
+      ],
+      [
+       "a",
+       950,
+       1402,
+       15,
+       20
+      ],
+      [
+       "second",
+       988,
+       1391,
+       123,
+       31
+      ],
+      [
+       "language",
+       1134,
+       1390,
+       156,
+       42
+      ],
+      [
+       "subsequent",
+       1313,
+       1390,
+       198,
+       42
+      ],
+      [
+       "to",
+       1535,
+       1399,
+       33,
+       22
+      ],
+      [
+       "his",
+       1593,
+       1390,
+       47,
+       31
+      ],
+      [
+       "native",
+       1664,
+       1392,
+       106,
+       29
+      ],
+      [
+       "language",
+       1794,
+       1390,
+       156,
+       41
+      ]
+     ],
+     "text": "person acquires a second language subsequent to his native language",
+     "x0": 643,
+     "x1": 1950,
+     "y0": 1390,
+     "y1": 1432,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "(NL",
+       648,
+       1450,
+       86,
+       40
+      ],
+      [
+       "or",
+       765,
+       1463,
+       38,
+       20
+      ],
+      [
+       "L1).",
+       834,
+       1450,
+       91,
+       40
+      ],
+      [
+       "Here",
+       969,
+       1453,
+       89,
+       30
+      ],
+      [
+       "the",
+       1090,
+       1452,
+       55,
+       31
+      ],
+      [
+       "“second”",
+       1179,
+       1448,
+       183,
+       35
+      ],
+      [
+       "language",
+       1399,
+       1451,
+       157,
+       42
+      ],
+      [
+       "is",
+       1588,
+       1452,
+       23,
+       30
+      ],
+      [
+       "not",
+       1643,
+       1460,
+       59,
+       22
+      ],
+      [
+       "opposite",
+       1733,
+       1452,
+       151,
+       41
+      ],
+      [
+       "to",
+       1916,
+       1460,
+       34,
+       22
+      ]
+     ],
+     "text": "(NL or L1). Here the “second” language is not opposite to",
+     "x0": 648,
+     "x1": 1950,
+     "y0": 1448,
+     "y1": 1493,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“foreign”",
+       646,
+       1510,
+       182,
+       44
+      ],
+      [
+       "language.",
+       861,
+       1513,
+       168,
+       41
+      ],
+      [
+       "Whether",
+       1069,
+       1512,
+       163,
+       32
+      ],
+      [
+       "the",
+       1260,
+       1512,
+       54,
+       32
+      ],
+      [
+       "target",
+       1343,
+       1519,
+       118,
+       35
+      ],
+      [
+       "language",
+       1488,
+       1513,
+       181,
+       41
+      ],
+      [
+       "(TL)",
+       1702,
+       1511,
+       109,
+       39
+      ],
+      [
+       "to",
+       1848,
+       1522,
+       33,
+       22
+      ],
+      [
+       "be",
+       1910,
+       1513,
+       40,
+       31
+      ]
+     ],
+     "text": "“foreign” language. Whether the target language (TL) to be",
+     "x0": 646,
+     "x1": 1950,
+     "y0": 1510,
+     "y1": 1554,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learnt",
+       644,
+       1574,
+       101,
+       32
+      ],
+      [
+       "is",
+       773,
+       1575,
+       23,
+       30
+      ],
+      [
+       "called",
+       829,
+       1574,
+       101,
+       31
+      ],
+      [
+       "a",
+       961,
+       1586,
+       15,
+       19
+      ],
+      [
+       "second",
+       1009,
+       1573,
+       139,
+       32
+      ],
+      [
+       "language",
+       1178,
+       1574,
+       183,
+       41
+      ],
+      [
+       "(SL",
+       1397,
+       1572,
+       76,
+       40
+      ],
+      [
+       "or",
+       1506,
+       1585,
+       38,
+       20
+      ],
+      [
+       "L2)",
+       1575,
+       1572,
+       73,
+       40
+      ],
+      [
+       "or",
+       1689,
+       1585,
+       38,
+       20
+      ],
+      [
+       "a",
+       1758,
+       1585,
+       16,
+       20
+      ],
+      [
+       "foreign",
+       1806,
+       1573,
+       145,
+       42
+      ]
+     ],
+     "text": "learnt is called a second language (SL or L2) or a foreign",
+     "x0": 644,
+     "x1": 1951,
+     "y0": 1572,
+     "y1": 1615,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       643,
+       1635,
+       183,
+       42
+      ],
+      [
+       "(FL)",
+       850,
+       1633,
+       92,
+       41
+      ],
+      [
+       "depends",
+       970,
+       1635,
+       145,
+       42
+      ],
+      [
+       "on",
+       1135,
+       1647,
+       44,
+       19
+      ],
+      [
+       "its",
+       1199,
+       1636,
+       36,
+       30
+      ],
+      [
+       "status",
+       1255,
+       1643,
+       94,
+       24
+      ],
+      [
+       "as",
+       1368,
+       1647,
+       29,
+       19
+      ],
+      [
+       "a",
+       1416,
+       1647,
+       16,
+       19
+      ],
+      [
+       "second",
+       1451,
+       1635,
+       123,
+       31
+      ],
+      [
+       "language",
+       1592,
+       1635,
+       156,
+       42
+      ],
+      [
+       "or",
+       1768,
+       1647,
+       38,
+       20
+      ],
+      [
+       "foreign",
+       1824,
+       1635,
+       126,
+       42
+      ]
+     ],
+     "text": "language (FL) depends on its status as a second language or foreign",
+     "x0": 643,
+     "x1": 1950,
+     "y0": 1633,
+     "y1": 1677,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       644,
+       1698,
+       158,
+       42
+      ],
+      [
+       "in",
+       834,
+       1699,
+       34,
+       30
+      ],
+      [
+       "the",
+       904,
+       1698,
+       53,
+       31
+      ],
+      [
+       "country.",
+       994,
+       1707,
+       150,
+       32
+      ],
+      [
+       "Although",
+       1192,
+       1697,
+       172,
+       42
+      ],
+      [
+       "second",
+       1399,
+       1698,
+       123,
+       31
+      ],
+      [
+       "language",
+       1556,
+       1698,
+       157,
+       41
+      ],
+      [
+       "learning",
+       1748,
+       1698,
+       145,
+       41
+      ],
+      [
+       "is",
+       1928,
+       1699,
+       23,
+       30
+      ]
+     ],
+     "text": "language in the country. Although second language learning is",
+     "x0": 644,
+     "x1": 1951,
+     "y0": 1697,
+     "y1": 1740,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "different",
+       645,
+       1759,
+       152,
+       32
+      ],
+      [
+       "from",
+       816,
+       1759,
+       87,
+       32
+      ],
+      [
+       "foreign",
+       922,
+       1759,
+       128,
+       42
+      ],
+      [
+       "language",
+       1067,
+       1760,
+       157,
+       41
+      ],
+      [
+       "learning",
+       1242,
+       1759,
+       146,
+       42
+      ],
+      [
+       "in",
+       1405,
+       1761,
+       33,
+       29
+      ],
+      [
+       "many",
+       1457,
+       1771,
+       98,
+       30
+      ],
+      [
+       "aspects,",
+       1573,
+       1768,
+       138,
+       33
+      ],
+      [
+       "people",
+       1736,
+       1760,
+       118,
+       41
+      ],
+      [
+       "tend",
+       1874,
+       1760,
+       78,
+       31
+      ]
+     ],
+     "text": "different from foreign language learning in many aspects, people tend",
+     "x0": 645,
+     "x1": 1952,
+     "y0": 1759,
+     "y1": 1801,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       646,
+       1830,
+       34,
+       23
+      ],
+      [
+       "treat",
+       703,
+       1830,
+       79,
+       22
+      ],
+      [
+       "them",
+       808,
+       1821,
+       92,
+       32
+      ],
+      [
+       "equal",
+       926,
+       1821,
+       93,
+       42
+      ],
+      [
+       "and",
+       1045,
+       1821,
+       64,
+       31
+      ],
+      [
+       "apply",
+       1134,
+       1821,
+       95,
+       42
+      ],
+      [
+       "second",
+       1255,
+       1821,
+       123,
+       31
+      ],
+      [
+       "language",
+       1403,
+       1821,
+       157,
+       41
+      ],
+      [
+       "acquisition",
+       1587,
+       1822,
+       193,
+       41
+      ],
+      [
+       "research",
+       1807,
+       1821,
+       145,
+       32
+      ]
+     ],
+     "text": "to treat them equal and apply second language acquisition research",
+     "x0": 646,
+     "x1": 1952,
+     "y0": 1821,
+     "y1": 1863,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "results",
+       646,
+       1883,
+       109,
+       32
+      ],
+      [
+       "to",
+       782,
+       1892,
+       34,
+       23
+      ],
+      [
+       "foreign",
+       847,
+       1883,
+       126,
+       42
+      ],
+      [
+       "language",
+       1004,
+       1883,
+       156,
+       42
+      ],
+      [
+       "learning",
+       1190,
+       1883,
+       145,
+       41
+      ],
+      [
+       "and",
+       1364,
+       1883,
+       62,
+       32
+      ],
+      [
+       "teaching",
+       1456,
+       1883,
+       152,
+       42
+      ],
+      [
+       "as",
+       1629,
+       1895,
+       37,
+       20
+      ],
+      [
+       "well.",
+       1696,
+       1883,
+       85,
+       32
+      ],
+      [
+       "In",
+       1825,
+       1885,
+       35,
+       29
+      ],
+      [
+       "this",
+       1892,
+       1883,
+       60,
+       32
+      ]
+     ],
+     "text": "results to foreign language learning and teaching as well. In this",
+     "x0": 646,
+     "x1": 1952,
+     "y0": 1883,
+     "y1": 1925,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "chapter",
+       646,
+       1944,
+       133,
+       42
+      ],
+      [
+       "some",
+       797,
+       1956,
+       92,
+       20
+      ],
+      [
+       "key",
+       907,
+       1944,
+       63,
+       42
+      ],
+      [
+       "notions",
+       986,
+       1946,
+       132,
+       30
+      ],
+      [
+       "and",
+       1135,
+       1944,
+       64,
+       32
+      ],
+      [
+       "models",
+       1215,
+       1944,
+       126,
+       32
+      ],
+      [
+       "will",
+       1358,
+       1944,
+       66,
+       32
+      ],
+      [
+       "be",
+       1440,
+       1944,
+       40,
+       32
+      ],
+      [
+       "introduced",
+       1498,
+       1944,
+       197,
+       32
+      ],
+      [
+       "and",
+       1711,
+       1945,
+       64,
+       31
+      ],
+      [
+       "discussed",
+       1791,
+       1945,
+       161,
+       31
+      ]
+     ],
+     "text": "chapter some key notions and models will be introduced and discussed",
+     "x0": 646,
+     "x1": 1952,
+     "y0": 1944,
+     "y1": 1986,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       646,
+       2014,
+       35,
+       23
+      ],
+      [
+       "shed",
+       700,
+       2006,
+       80,
+       31
+      ],
+      [
+       "some",
+       798,
+       2017,
+       93,
+       20
+      ],
+      [
+       "light",
+       910,
+       2005,
+       80,
+       42
+      ],
+      [
+       "on",
+       1010,
+       2017,
+       45,
+       20
+      ],
+      [
+       "second/",
+       1074,
+       2006,
+       145,
+       31
+      ],
+      [
+       "foreign",
+       1224,
+       2005,
+       128,
+       42
+      ],
+      [
+       "language",
+       1370,
+       2006,
+       157,
+       41
+      ],
+      [
+       "learning",
+       1546,
+       2006,
+       146,
+       41
+      ],
+      [
+       "in",
+       1710,
+       2007,
+       33,
+       30
+      ],
+      [
+       "general.",
+       1763,
+       2006,
+       138,
+       41
+      ]
+     ],
+     "text": "to shed some light on second/ foreign language learning in general.",
+     "x0": 646,
+     "x1": 1901,
+     "y0": 2005,
+     "y1": 2047,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 645,
+   "x1": 1952,
+   "y0": 1266,
+   "y1": 2047,
+   "kind": "body",
+   "cells": [
+    [
+     645
+    ],
+    [
+     644
+    ],
+    [
+     643
+    ],
+    [
+     648
+    ],
+    [
+     646
+    ],
+    [
+     644
+    ],
+    [
+     643
+    ],
+    [
+     644
+    ],
+    [
+     645
+    ],
+    [
+     646
+    ],
+    [
+     646
+    ],
+    [
+     646
+    ],
+    [
+     646
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Second language acquisition (SLA) , formally established itself as a discipline around the 1970s, refers to the systematic study of how one person acquires a second language subsequent to his native language (NL or L1). Here the “second” language is not opposite to “foreign” language. Whether the target language (TL) to be learnt is called a second language (SL or L2) or a foreign language (FL) depends on its status as a second language or foreign language in the country. Although second language learning is different from foreign language learning in many aspects, people tend to treat them equal and apply second language acquisition research results to foreign language learning and teaching as well. In this chapter some key notions and models will be introduced and discussed to shed some light on second/ foreign language learning in general.",
+   "size": 13.27,
+   "text": "Second language acquisition (SLA) , formally established itself as a discipline around the 1970s, refers to the systematic study of how one person acquires a second language subsequent to his native language (NL or L1). Here the “second” language is not opposite to “foreign” language. Whether the target language (TL) to be learnt is called a second language (SL or L2) or a foreign language (FL) depends on its status as a second language or foreign language in the country. Although second language learning is different from foreign language learning in many aspects, people tend to treat them equal and apply second language acquisition research results to foreign language learning and teaching as well. In this chapter some key notions and models will be introduced and discussed to shed some light on second/ foreign language learning in general.",
+   "nlines": 13
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       648,
+       2632,
+       73,
+       31
+      ],
+      [
+       "studies",
+       759,
+       2632,
+       119,
+       31
+      ],
+      [
+       "on",
+       920,
+       2643,
+       44,
+       20
+      ],
+      [
+       "the",
+       1007,
+       2632,
+       54,
+       31
+      ],
+      [
+       "first",
+       1103,
+       2632,
+       65,
+       31
+      ],
+      [
+       "language",
+       1209,
+       2632,
+       156,
+       41
+      ],
+      [
+       "acquisition",
+       1407,
+       2633,
+       193,
+       41
+      ],
+      [
+       "have",
+       1642,
+       2632,
+       82,
+       32
+      ],
+      [
+       "influenced",
+       1766,
+       2632,
+       188,
+       32
+      ]
+     ],
+     "text": "The studies on the first language acquisition have influenced",
+     "x0": 648,
+     "x1": 1954,
+     "y0": 2632,
+     "y1": 2674,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "enormously",
+       649,
+       2693,
+       212,
+       41
+      ],
+      [
+       "those",
+       902,
+       2693,
+       92,
+       31
+      ],
+      [
+       "on",
+       1034,
+       2704,
+       44,
+       20
+      ],
+      [
+       "the",
+       1118,
+       2693,
+       55,
+       31
+      ],
+      [
+       "second",
+       1213,
+       2694,
+       123,
+       30
+      ],
+      [
+       "language",
+       1374,
+       2693,
+       157,
+       42
+      ],
+      [
+       "acquisition",
+       1571,
+       2695,
+       193,
+       40
+      ],
+      [
+       "at",
+       1804,
+       2703,
+       29,
+       22
+      ],
+      [
+       "both",
+       1872,
+       2694,
+       82,
+       31
+      ]
+     ],
+     "text": "enormously those on the second language acquisition at both",
+     "x0": 649,
+     "x1": 1954,
+     "y0": 2693,
+     "y1": 2735,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "theoretical",
+       649,
+       2754,
+       189,
+       31
+      ],
+      [
+       "and",
+       861,
+       2754,
+       63,
+       31
+      ],
+      [
+       "practical",
+       947,
+       2754,
+       149,
+       42
+      ],
+      [
+       "levels.",
+       1119,
+       2754,
+       107,
+       31
+      ],
+      [
+       "Theoretically,",
+       1263,
+       2754,
+       257,
+       42
+      ],
+      [
+       "the",
+       1550,
+       2755,
+       54,
+       31
+      ],
+      [
+       "new",
+       1628,
+       2766,
+       76,
+       20
+      ],
+      [
+       "findings",
+       1728,
+       2755,
+       140,
+       42
+      ],
+      [
+       "and",
+       1892,
+       2756,
+       63,
+       30
+      ]
+     ],
+     "text": "theoretical and practical levels. Theoretically, the new findings and",
+     "x0": 649,
+     "x1": 1955,
+     "y0": 2754,
+     "y1": 2797,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 1955,
+   "y0": 2632,
+   "y1": 2797,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ],
+    [
+     649
+    ],
+    [
+     649
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The studies on the first language acquisition have influenced enormously those on the second language acquisition at both theoretical and practical levels. Theoretically, the new findings and",
+   "size": 13.27,
+   "text": "The studies on the first language acquisition have influenced enormously those on the second language acquisition at both theoretical and practical levels. Theoretically, the new findings and",
+   "nlines": 3
+  }
+ ]
+}

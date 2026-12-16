@@ -1,0 +1,3638 @@
+{
+ "page": 65,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1865,
+ "body_size": 12.88,
+ "leading": 60,
+ "gap_med": 19,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 216,
+   "x1": 907,
+   "y0": 2883,
+   "y1": 2917
+  },
+  {
+   "text": "180",
+   "x0": 92,
+   "x1": 158,
+   "y0": 2895,
+   "y1": 2922
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Victoria",
+       637,
+       275,
+       140,
+       29
+      ],
+      [
+       "Fromkin",
+       814,
+       273,
+       151,
+       31
+      ],
+      [
+       "and",
+       1003,
+       273,
+       61,
+       31
+      ],
+      [
+       "others",
+       1103,
+       273,
+       105,
+       31
+      ],
+      [
+       "studied",
+       1246,
+       273,
+       124,
+       30
+      ],
+      [
+       "such",
+       1408,
+       272,
+       77,
+       31
+      ],
+      [
+       "errors",
+       1524,
+       284,
+       100,
+       19
+      ],
+      [
+       "and_",
+       1662,
+       272,
+       62,
+       31
+      ],
+      [
+       "other",
+       1762,
+       272,
+       93,
+       30
+      ]
+     ],
+     "text": "Victoria Fromkin and others studied such errors and_ other",
+     "x0": 637,
+     "x1": 1855,
+     "y0": 272,
+     "y1": 304,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "spontaneous",
+       545,
+       342,
+       214,
+       32
+      ],
+      [
+       "slips",
+       780,
+       334,
+       70,
+       40
+      ],
+      [
+       "of",
+       875,
+       333,
+       42,
+       31
+      ],
+      [
+       "the",
+       935,
+       333,
+       53,
+       31
+      ],
+      [
+       "tongue",
+       1015,
+       341,
+       121,
+       32
+      ],
+      [
+       "and",
+       1162,
+       333,
+       62,
+       30
+      ],
+      [
+       "found",
+       1249,
+       332,
+       103,
+       32
+      ],
+      [
+       "that",
+       1378,
+       332,
+       65,
+       31
+      ],
+      [
+       "these",
+       1469,
+       332,
+       86,
+       31
+      ],
+      [
+       "types",
+       1582,
+       341,
+       87,
+       32
+      ],
+      [
+       "of",
+       1695,
+       332,
+       41,
+       31
+      ],
+      [
+       "errors",
+       1755,
+       343,
+       100,
+       19
+      ]
+     ],
+     "text": "spontaneous slips of the tongue and found that these types of errors",
+     "x0": 545,
+     "x1": 1855,
+     "y0": 332,
+     "y1": 374,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "occur",
+       546,
+       405,
+       98,
+       19
+      ],
+      [
+       "with",
+       662,
+       394,
+       79,
+       30
+      ],
+      [
+       "a",
+       765,
+       405,
+       14,
+       18
+      ],
+      [
+       "number",
+       803,
+       393,
+       138,
+       31
+      ],
+      [
+       "of",
+       963,
+       392,
+       41,
+       31
+      ],
+      [
+       "linguistic",
+       1019,
+       392,
+       156,
+       41
+      ],
+      [
+       "units.",
+       1199,
+       394,
+       93,
+       29
+      ],
+      [
+       "In",
+       1328,
+       394,
+       35,
+       29
+      ],
+      [
+       "some",
+       1386,
+       403,
+       90,
+       20
+      ],
+      [
+       "cases,",
+       1500,
+       403,
+       98,
+       26
+      ],
+      [
+       "phonological",
+       1627,
+       392,
+       228,
+       40
+      ]
+     ],
+     "text": "occur with a number of linguistic units. In some cases, phonological",
+     "x0": 546,
+     "x1": 1855,
+     "y0": 392,
+     "y1": 433,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "segments",
+       545,
+       462,
+       158,
+       32
+      ],
+      [
+       "or",
+       722,
+       465,
+       36,
+       19
+      ],
+      [
+       "features",
+       776,
+       453,
+       131,
+       31
+      ],
+      [
+       "are",
+       926,
+       465,
+       50,
+       19
+      ],
+      [
+       "involved",
+       995,
+       453,
+       153,
+       31
+      ],
+      [
+       "as",
+       1165,
+       464,
+       29,
+       19
+      ],
+      [
+       "in",
+       1212,
+       454,
+       30,
+       29
+      ],
+      [
+       "12-1,",
+       1264,
+       454,
+       118,
+       36
+      ],
+      [
+       "12—2",
+       1408,
+       454,
+       99,
+       29
+      ],
+      [
+       "and",
+       1528,
+       453,
+       62,
+       30
+      ],
+      [
+       "12-3,",
+       1609,
+       453,
+       118,
+       36
+      ],
+      [
+       "but",
+       1751,
+       452,
+       57,
+       31
+      ],
+      [
+       "at",
+       1826,
+       461,
+       29,
+       22
+      ]
+     ],
+     "text": "segments or features are involved as in 12-1, 12—2 and 12-3, but at",
+     "x0": 545,
+     "x1": 1855,
+     "y0": 452,
+     "y1": 494,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "other",
+       546,
+       514,
+       93,
+       30
+      ],
+      [
+       "times",
+       657,
+       515,
+       90,
+       29
+      ],
+      [
+       "it",
+       764,
+       515,
+       23,
+       29
+      ],
+      [
+       "may",
+       804,
+       525,
+       72,
+       28
+      ],
+      [
+       "involve",
+       893,
+       513,
+       129,
+       31
+      ],
+      [
+       "whole",
+       1039,
+       513,
+       108,
+       31
+      ],
+      [
+       "words",
+       1164,
+       513,
+       106,
+       31
+      ],
+      [
+       "or",
+       1287,
+       524,
+       37,
+       20
+      ],
+      [
+       "even",
+       1341,
+       524,
+       80,
+       20
+      ],
+      [
+       "phrases",
+       1439,
+       513,
+       122,
+       40
+      ],
+      [
+       "as",
+       1579,
+       524,
+       28,
+       19
+      ],
+      [
+       "in",
+       1624,
+       514,
+       32,
+       29
+      ],
+      [
+       "12",
+       1675,
+       514,
+       38,
+       29
+      ],
+      [
+       "—4",
+       1725,
+       514,
+       49,
+       29
+      ],
+      [
+       "and",
+       1794,
+       513,
+       62,
+       30
+      ]
+     ],
+     "text": "other times it may involve whole words or even phrases as in 12 —4 and",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 513,
+     "y1": 553,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "12-5.",
+       547,
+       575,
+       112,
+       29
+      ],
+      [
+       "The",
+       704,
+       574,
+       71,
+       30
+      ],
+      [
+       "interesting",
+       808,
+       575,
+       184,
+       39
+      ],
+      [
+       "findings",
+       1023,
+       573,
+       137,
+       41
+      ],
+      [
+       "about",
+       1192,
+       573,
+       98,
+       31
+      ],
+      [
+       "such",
+       1322,
+       573,
+       78,
+       31
+      ],
+      [
+       "errors",
+       1432,
+       585,
+       99,
+       19
+      ],
+      [
+       "are",
+       1564,
+       585,
+       50,
+       18
+      ],
+      [
+       "as",
+       1646,
+       584,
+       29,
+       19
+      ],
+      [
+       "follows.",
+       1707,
+       573,
+       136,
+       30
+      ]
+     ],
+     "text": "12-5. The interesting findings about such errors are as follows.",
+     "x0": 547,
+     "x1": 1843,
+     "y0": 573,
+     "y1": 614,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Phonological",
+       547,
+       634,
+       229,
+       41
+      ],
+      [
+       "errors",
+       804,
+       645,
+       99,
+       20
+      ],
+      [
+       "primarily",
+       934,
+       634,
+       159,
+       40
+      ],
+      [
+       "occur",
+       1125,
+       645,
+       98,
+       19
+      ],
+      [
+       "in",
+       1254,
+       635,
+       32,
+       29
+      ],
+      [
+       "content",
+       1318,
+       642,
+       132,
+       22
+      ],
+      [
+       "words,",
+       1481,
+       634,
+       123,
+       37
+      ],
+      [
+       "and",
+       1641,
+       634,
+       61,
+       30
+      ],
+      [
+       "not",
+       1734,
+       642,
+       58,
+       22
+      ],
+      [
+       "in",
+       1823,
+       635,
+       32,
+       29
+      ]
+     ],
+     "text": "Phonological errors primarily occur in content words, and not in",
+     "x0": 547,
+     "x1": 1855,
+     "y0": 634,
+     "y1": 675,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "grammatical",
+       546,
+       694,
+       252,
+       41
+      ],
+      [
+       "morphemes",
+       834,
+       694,
+       234,
+       40
+      ],
+      [
+       "(such",
+       1110,
+       693,
+       110,
+       39
+      ],
+      [
+       "as",
+       1259,
+       705,
+       29,
+       19
+      ],
+      [
+       "-s",
+       1328,
+       705,
+       25,
+       20
+      ],
+      [
+       "or",
+       1391,
+       705,
+       36,
+       19
+      ],
+      [
+       "-ed",
+       1467,
+       694,
+       48,
+       30
+      ],
+      [
+       "which",
+       1552,
+       694,
+       108,
+       30
+      ],
+      [
+       "expresses",
+       1699,
+       705,
+       157,
+       29
+      ]
+     ],
+     "text": "grammatical morphemes (such as -s or -ed which expresses",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 693,
+     "y1": 735,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "grammatical",
+       546,
+       755,
+       211,
+       40
+      ],
+      [
+       "function",
+       778,
+       754,
+       146,
+       31
+      ],
+      [
+       "of",
+       949,
+       754,
+       41,
+       31
+      ],
+      [
+       "plurality",
+       1007,
+       754,
+       144,
+       41
+      ],
+      [
+       "and",
+       1176,
+       754,
+       60,
+       31
+      ],
+      [
+       "past",
+       1261,
+       763,
+       65,
+       32
+      ],
+      [
+       "tense);",
+       1351,
+       752,
+       134,
+       40
+      ],
+      [
+       "words",
+       1515,
+       754,
+       106,
+       31
+      ],
+      [
+       "and",
+       1646,
+       754,
+       60,
+       31
+      ],
+      [
+       "lexical",
+       1730,
+       754,
+       126,
+       31
+      ]
+     ],
+     "text": "grammatical function of plurality and past tense); words and lexical",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 752,
+     "y1": 795,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "morphemes",
+       546,
+       816,
+       234,
+       41
+      ],
+      [
+       "(used",
+       803,
+       814,
+       100,
+       40
+      ],
+      [
+       "for",
+       922,
+       816,
+       49,
+       31
+      ],
+      [
+       "the",
+       989,
+       816,
+       53,
+       31
+      ],
+      [
+       "construction",
+       1062,
+       817,
+       218,
+       30
+      ],
+      [
+       "of",
+       1298,
+       815,
+       40,
+       32
+      ],
+      [
+       "new",
+       1350,
+       827,
+       73,
+       20
+      ],
+      [
+       "words,",
+       1441,
+       816,
+       122,
+       37
+      ],
+      [
+       "such",
+       1587,
+       816,
+       77,
+       31
+      ],
+      [
+       "as",
+       1682,
+       827,
+       28,
+       20
+      ],
+      [
+       "black",
+       1729,
+       816,
+       78,
+       31
+      ],
+      [
+       "in",
+       1824,
+       817,
+       32,
+       29
+      ]
+     ],
+     "text": "morphemes (used for the construction of new words, such as black in",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 814,
+     "y1": 857,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       547,
+       876,
+       53,
+       31
+      ],
+      [
+       "compound",
+       618,
+       877,
+       190,
+       40
+      ],
+      [
+       "blackbird",
+       825,
+       875,
+       140,
+       32
+      ],
+      [
+       "and",
+       978,
+       877,
+       62,
+       30
+      ],
+      [
+       "-ship",
+       1057,
+       876,
+       76,
+       41
+      ],
+      [
+       "in",
+       1148,
+       878,
+       33,
+       29
+      ],
+      [
+       "friendship)",
+       1187,
+       875,
+       180,
+       42
+      ],
+      [
+       "may",
+       1391,
+       888,
+       72,
+       29
+      ],
+      [
+       "be",
+       1478,
+       876,
+       40,
+       31
+      ],
+      [
+       "interchanged,",
+       1534,
+       877,
+       244,
+       40
+      ],
+      [
+       "but",
+       1799,
+       876,
+       57,
+       31
+      ]
+     ],
+     "text": "the compound blackbird and -ship in friendship) may be interchanged, but",
+     "x0": 547,
+     "x1": 1856,
+     "y0": 875,
+     "y1": 917,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "grammatical",
+       547,
+       937,
+       212,
+       40
+      ],
+      [
+       "morphemes",
+       780,
+       937,
+       206,
+       40
+      ],
+      [
+       "may",
+       1010,
+       948,
+       73,
+       29
+      ],
+      [
+       "not",
+       1107,
+       945,
+       58,
+       22
+      ],
+      [
+       "be;",
+       1188,
+       937,
+       57,
+       38
+      ],
+      [
+       "the",
+       1276,
+       937,
+       53,
+       31
+      ],
+      [
+       "intonation",
+       1355,
+       938,
+       179,
+       29
+      ],
+      [
+       "contour",
+       1560,
+       945,
+       139,
+       22
+      ],
+      [
+       "remains",
+       1723,
+       938,
+       133,
+       30
+      ]
+     ],
+     "text": "grammatical morphemes may not be; the intonation contour remains",
+     "x0": 547,
+     "x1": 1856,
+     "y0": 937,
+     "y1": 977,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "unchanged",
+       547,
+       998,
+       191,
+       40
+      ],
+      [
+       "as",
+       764,
+       1009,
+       29,
+       19
+      ],
+      [
+       "in",
+       819,
+       999,
+       32,
+       29
+      ],
+      [
+       "the",
+       879,
+       998,
+       53,
+       30
+      ],
+      [
+       "intended",
+       958,
+       998,
+       154,
+       30
+      ],
+      [
+       "utterances,",
+       1139,
+       1006,
+       191,
+       28
+      ],
+      [
+       "even",
+       1363,
+       1009,
+       80,
+       19
+      ],
+      [
+       "when",
+       1470,
+       998,
+       98,
+       30
+      ],
+      [
+       "the",
+       1595,
+       998,
+       53,
+       30
+      ],
+      [
+       "words",
+       1674,
+       998,
+       106,
+       30
+      ],
+      [
+       "are",
+       1806,
+       1009,
+       50,
+       19
+      ]
+     ],
+     "text": "unchanged as in the intended utterances, even when the words are",
+     "x0": 547,
+     "x1": 1856,
+     "y0": 998,
+     "y1": 1038,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "disordered.",
+       547,
+       1057,
+       193,
+       31
+      ]
+     ],
+     "text": "disordered.",
+     "x0": 547,
+     "x1": 740,
+     "y0": 1057,
+     "y1": 1088,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 637,
+   "x1": 1856,
+   "y0": 272,
+   "y1": 1088,
+   "kind": "body",
+   "cells": [
+    [
+     637
+    ],
+    [
+     545
+    ],
+    [
+     546
+    ],
+    [
+     545
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Victoria Fromkin and others studied such errors and_ other spontaneous slips of the tongue and found that these types of errors occur with a number of linguistic units. In some cases, phonological segments or features are involved as in 12-1, 12—2 and 12-3, but at other times it may involve whole words or even phrases as in 12 —4 and 12-5. The interesting findings about such errors are as follows. Phonological errors primarily occur in content words, and not in grammatical morphemes (such as -s or -ed which expresses grammatical function of plurality and past tense); words and lexical morphemes (used for the construction of new words, such as black in the compound blackbird and -ship in friendship) may be interchanged, but grammatical morphemes may not be; the intonation contour remains unchanged as in the intended utterances, even when the words are disordered.",
+   "size": 12.88,
+   "text": "Victoria Fromkin and others studied such errors and_ other spontaneous slips of the tongue and found that these types of errors occur with a number of linguistic units. In some cases, phonological segments or features are involved as in 12-1, 12—2 and 12-3, but at other times it may involve whole words or even phrases as in 12 —4 and 12-5. The interesting findings about such errors are as follows. Phonological errors primarily occur in content words, and not in grammatical morphemes (such as -s or -ed which expresses grammatical function of plurality and past tense); words and lexical morphemes (used for the construction of new words, such as black in the compound blackbird and -ship in friendship) may be interchanged, but grammatical morphemes may not be; the intonation contour remains unchanged as in the intended utterances, even when the words are disordered.",
+   "nlines": 14
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "As",
+       639,
+       1118,
+       42,
+       29
+      ],
+      [
+       "a",
+       700,
+       1128,
+       15,
+       20
+      ],
+      [
+       "general",
+       734,
+       1118,
+       125,
+       40
+      ],
+      [
+       "rule,",
+       878,
+       1117,
+       83,
+       38
+      ],
+      [
+       "errors",
+       986,
+       1128,
+       99,
+       19
+      ],
+      [
+       "tend",
+       1106,
+       1117,
+       75,
+       30
+      ],
+      [
+       "to",
+       1201,
+       1126,
+       34,
+       22
+      ],
+      [
+       "occur",
+       1255,
+       1128,
+       98,
+       20
+      ],
+      [
+       "at",
+       1373,
+       1125,
+       28,
+       23
+      ],
+      [
+       "only",
+       1421,
+       1117,
+       75,
+       40
+      ],
+      [
+       "one",
+       1517,
+       1128,
+       63,
+       19
+      ],
+      [
+       "linguistic",
+       1600,
+       1117,
+       156,
+       41
+      ],
+      [
+       "level",
+       1776,
+       1117,
+       80,
+       31
+      ]
+     ],
+     "text": "As a general rule, errors tend to occur at only one linguistic level",
+     "x0": 639,
+     "x1": 1856,
+     "y0": 1117,
+     "y1": 1158,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "per",
+       547,
+       1188,
+       56,
+       30
+      ],
+      [
+       "utterance.",
+       623,
+       1186,
+       172,
+       22
+      ],
+      [
+       "That",
+       823,
+       1178,
+       83,
+       30
+      ],
+      [
+       "is,",
+       922,
+       1179,
+       40,
+       36
+      ],
+      [
+       "when",
+       984,
+       1177,
+       96,
+       31
+      ],
+      [
+       "a",
+       1099,
+       1189,
+       14,
+       19
+      ],
+      [
+       "person",
+       1131,
+       1189,
+       113,
+       29
+      ],
+      [
+       "clearly",
+       1263,
+       1177,
+       111,
+       41
+      ],
+      [
+       "says",
+       1390,
+       1189,
+       64,
+       28
+      ],
+      [
+       "the",
+       1472,
+       1177,
+       52,
+       31
+      ],
+      [
+       "wrong",
+       1542,
+       1189,
+       114,
+       29
+      ],
+      [
+       "word,",
+       1672,
+       1178,
+       109,
+       36
+      ],
+      [
+       "the",
+       1803,
+       1178,
+       53,
+       30
+      ]
+     ],
+     "text": "per utterance. That is, when a person clearly says the wrong word, the",
+     "x0": 547,
+     "x1": 1856,
+     "y0": 1177,
+     "y1": 1218,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sentence",
+       547,
+       1246,
+       149,
+       22
+      ],
+      [
+       "is",
+       720,
+       1239,
+       23,
+       29
+      ],
+      [
+       "syntactically,",
+       769,
+       1237,
+       227,
+       41
+      ],
+      [
+       "prosodically,",
+       1028,
+       1237,
+       227,
+       41
+      ],
+      [
+       "and",
+       1287,
+       1238,
+       62,
+       30
+      ],
+      [
+       "phonologically",
+       1376,
+       1238,
+       259,
+       40
+      ],
+      [
+       "intact.",
+       1662,
+       1239,
+       106,
+       29
+      ],
+      [
+       "All",
+       1808,
+       1238,
+       48,
+       30
+      ]
+     ],
+     "text": "sentence is syntactically, prosodically, and phonologically intact. All",
+     "x0": 547,
+     "x1": 1856,
+     "y0": 1237,
+     "y1": 1278,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "these",
+       548,
+       1298,
+       86,
+       30
+      ],
+      [
+       "slips",
+       658,
+       1298,
+       69,
+       40
+      ],
+      [
+       "of",
+       756,
+       1298,
+       40,
+       30
+      ],
+      [
+       "the",
+       817,
+       1298,
+       53,
+       31
+      ],
+      [
+       "tongue",
+       898,
+       1307,
+       121,
+       31
+      ],
+      [
+       "provide",
+       1048,
+       1298,
+       134,
+       41
+      ],
+      [
+       "evidence",
+       1210,
+       1298,
+       154,
+       31
+      ],
+      [
+       "that",
+       1393,
+       1298,
+       65,
+       31
+      ],
+      [
+       "a",
+       1485,
+       1309,
+       15,
+       19
+      ],
+      [
+       "sentence",
+       1528,
+       1307,
+       149,
+       22
+      ],
+      [
+       "must",
+       1706,
+       1307,
+       84,
+       22
+      ],
+      [
+       "be",
+       1817,
+       1298,
+       40,
+       31
+      ]
+     ],
+     "text": "these slips of the tongue provide evidence that a sentence must be",
+     "x0": 548,
+     "x1": 1857,
+     "y0": 1298,
+     "y1": 1339,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "planned",
+       548,
+       1359,
+       137,
+       40
+      ],
+      [
+       "before",
+       707,
+       1359,
+       111,
+       30
+      ],
+      [
+       "it",
+       845,
+       1360,
+       22,
+       29
+      ],
+      [
+       "is",
+       894,
+       1360,
+       22,
+       29
+      ],
+      [
+       "produced.",
+       943,
+       1359,
+       177,
+       40
+      ],
+      [
+       "They",
+       1159,
+       1359,
+       94,
+       40
+      ],
+      [
+       "also",
+       1279,
+       1359,
+       63,
+       30
+      ],
+      [
+       "provide",
+       1369,
+       1359,
+       133,
+       40
+      ],
+      [
+       "evidence",
+       1530,
+       1359,
+       154,
+       30
+      ],
+      [
+       "that",
+       1712,
+       1359,
+       65,
+       31
+      ],
+      [
+       "the",
+       1804,
+       1359,
+       53,
+       31
+      ]
+     ],
+     "text": "planned before it is produced. They also provide evidence that the",
+     "x0": 548,
+     "x1": 1857,
+     "y0": 1359,
+     "y1": 1399,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "morpheme,",
+       548,
+       1419,
+       209,
+       40
+      ],
+      [
+       "rather",
+       782,
+       1419,
+       102,
+       30
+      ],
+      [
+       "than",
+       902,
+       1419,
+       74,
+       30
+      ],
+      [
+       "the",
+       996,
+       1419,
+       53,
+       30
+      ],
+      [
+       "word,",
+       1067,
+       1419,
+       110,
+       37
+      ],
+      [
+       "is",
+       1201,
+       1420,
+       22,
+       29
+      ],
+      [
+       "the",
+       1242,
+       1419,
+       53,
+       30
+      ],
+      [
+       "fundamental",
+       1313,
+       1418,
+       217,
+       31
+      ],
+      [
+       "building",
+       1548,
+       1419,
+       145,
+       40
+      ],
+      [
+       "block",
+       1710,
+       1419,
+       96,
+       30
+      ],
+      [
+       "of",
+       1825,
+       1419,
+       40,
+       30
+      ]
+     ],
+     "text": "morpheme, rather than the word, is the fundamental building block of",
+     "x0": 548,
+     "x1": 1865,
+     "y0": 1418,
+     "y1": 1459,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English",
+       548,
+       1478,
+       127,
+       41
+      ],
+      [
+       "sentence",
+       692,
+       1487,
+       149,
+       22
+      ],
+      [
+       "production.",
+       857,
+       1478,
+       206,
+       41
+      ],
+      [
+       "The",
+       1091,
+       1478,
+       71,
+       31
+      ],
+      [
+       "most",
+       1178,
+       1488,
+       84,
+       21
+      ],
+      [
+       "common",
+       1278,
+       1490,
+       157,
+       19
+      ],
+      [
+       "explanation",
+       1451,
+       1479,
+       202,
+       39
+      ],
+      [
+       "for",
+       1669,
+       1478,
+       49,
+       31
+      ],
+      [
+       "these",
+       1733,
+       1479,
+       86,
+       30
+      ],
+      [
+       "is",
+       1835,
+       1480,
+       23,
+       29
+      ]
+     ],
+     "text": "English sentence production. The most common explanation for these is",
+     "x0": 548,
+     "x1": 1858,
+     "y0": 1478,
+     "y1": 1519,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       548,
+       1539,
+       66,
+       30
+      ],
+      [
+       "we",
+       630,
+       1550,
+       51,
+       19
+      ],
+      [
+       "produce",
+       697,
+       1539,
+       143,
+       40
+      ],
+      [
+       "speech",
+       857,
+       1538,
+       115,
+       41
+      ],
+      [
+       "through",
+       990,
+       1539,
+       140,
+       40
+      ],
+      [
+       "a",
+       1132,
+       1534,
+       17,
+       49
+      ],
+      [
+       "series",
+       1178,
+       1540,
+       91,
+       29
+      ],
+      [
+       "of",
+       1286,
+       1538,
+       40,
+       31
+      ],
+      [
+       "separate",
+       1336,
+       1547,
+       135,
+       32
+      ],
+      [
+       "stages,",
+       1488,
+       1547,
+       114,
+       32
+      ],
+      [
+       "each",
+       1625,
+       1539,
+       76,
+       30
+      ],
+      [
+       "devoted",
+       1718,
+       1539,
+       140,
+       30
+      ]
+     ],
+     "text": "that we produce speech through a series of separate stages, each devoted",
+     "x0": 548,
+     "x1": 1858,
+     "y0": 1534,
+     "y1": 1583,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       549,
+       1606,
+       33,
+       23
+      ],
+      [
+       "a",
+       601,
+       1610,
+       15,
+       19
+      ],
+      [
+       "single",
+       635,
+       1599,
+       97,
+       40
+      ],
+      [
+       "level",
+       750,
+       1598,
+       81,
+       31
+      ],
+      [
+       "of",
+       850,
+       1598,
+       40,
+       31
+      ],
+      [
+       "linguistic",
+       901,
+       1598,
+       156,
+       41
+      ],
+      [
+       "analysis.",
+       1077,
+       1598,
+       136,
+       41
+      ]
+     ],
+     "text": "to a single level of linguistic analysis.",
+     "x0": 549,
+     "x1": 1213,
+     "y0": 1598,
+     "y1": 1639,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 639,
+   "x1": 1865,
+   "y0": 1117,
+   "y1": 1639,
+   "kind": "body",
+   "cells": [
+    [
+     639
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "As a general rule, errors tend to occur at only one linguistic level per utterance. That is, when a person clearly says the wrong word, the sentence is syntactically, prosodically, and phonologically intact. All these slips of the tongue provide evidence that a sentence must be planned before it is produced. They also provide evidence that the morpheme, rather than the word, is the fundamental building block of English sentence production. The most common explanation for these is that we produce speech through a series of separate stages, each devoted to a single level of linguistic analysis.",
+   "size": 12.5,
+   "text": "As a general rule, errors tend to occur at only one linguistic level per utterance. That is, when a person clearly says the wrong word, the sentence is syntactically, prosodically, and phonologically intact. All these slips of the tongue provide evidence that a sentence must be planned before it is produced. They also provide evidence that the morpheme, rather than the word, is the fundamental building block of English sentence production. The most common explanation for these is that we produce speech through a series of separate stages, each devoted to a single level of linguistic analysis.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.3.2.2",
+       360,
+       1715,
+       168,
+       28
+      ]
+     ],
+     "text": "12.3.2.2",
+     "x0": 360,
+     "x1": 528,
+     "y0": 1715,
+     "y1": 1743,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Experimental",
+       558,
+       1714,
+       254,
+       38
+      ],
+      [
+       "methods",
+       830,
+       1715,
+       162,
+       29
+      ]
+     ],
+     "text": "Experimental methods",
+     "x0": 558,
+     "x1": 992,
+     "y0": 1714,
+     "y1": 1752,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 360,
+   "x1": 992,
+   "y0": 1715,
+   "y1": 1752,
+   "kind": "heading",
+   "num_x0": 360,
+   "title_x0": 558,
+   "merged_num": true,
+   "cells": [
+    [
+     360
+    ],
+    [
+     558
+    ]
+   ],
+   "style": "heading",
+   "num": "12.3.2.2",
+   "title": "Experimental methods",
+   "size": 12.72,
+   "text": "12.3.2.2 Experimental methods",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Though",
+       549,
+       1806,
+       142,
+       41
+      ],
+      [
+       "slips",
+       718,
+       1806,
+       69,
+       40
+      ],
+      [
+       "of",
+       818,
+       1806,
+       40,
+       30
+      ],
+      [
+       "the",
+       881,
+       1806,
+       53,
+       31
+      ],
+      [
+       "tongue",
+       965,
+       1814,
+       121,
+       32
+      ],
+      [
+       "provide",
+       1116,
+       1806,
+       134,
+       40
+      ],
+      [
+       "rich",
+       1280,
+       1806,
+       67,
+       31
+      ],
+      [
+       "information",
+       1377,
+       1806,
+       207,
+       31
+      ],
+      [
+       "about",
+       1615,
+       1806,
+       98,
+       31
+      ],
+      [
+       "speech",
+       1743,
+       1807,
+       114,
+       40
+      ]
+     ],
+     "text": "Though slips of the tongue provide rich information about speech",
+     "x0": 549,
+     "x1": 1857,
+     "y0": 1806,
+     "y1": 1847,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "production,",
+       549,
+       1866,
+       212,
+       41
+      ],
+      [
+       "they",
+       787,
+       1866,
+       74,
+       40
+      ],
+      [
+       "are",
+       884,
+       1877,
+       50,
+       20
+      ],
+      [
+       "naturally",
+       958,
+       1866,
+       150,
+       40
+      ],
+      [
+       "occurring",
+       1132,
+       1868,
+       170,
+       38
+      ],
+      [
+       "events.",
+       1323,
+       1875,
+       119,
+       22
+      ],
+      [
+       "Researchers",
+       1479,
+       1866,
+       209,
+       31
+      ],
+      [
+       "have",
+       1711,
+       1866,
+       79,
+       31
+      ],
+      [
+       "no",
+       1815,
+       1878,
+       43,
+       19
+      ]
+     ],
+     "text": "production, they are naturally occurring events. Researchers have no",
+     "x0": 549,
+     "x1": 1858,
+     "y0": 1866,
+     "y1": 1907,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "control",
+       549,
+       1927,
+       125,
+       30
+      ],
+      [
+       "over",
+       694,
+       1938,
+       78,
+       19
+      ],
+      [
+       "when",
+       789,
+       1926,
+       97,
+       31
+      ],
+      [
+       "and",
+       906,
+       1927,
+       61,
+       30
+      ],
+      [
+       "where",
+       986,
+       1926,
+       110,
+       31
+      ],
+      [
+       "they",
+       1117,
+       1927,
+       75,
+       40
+      ],
+      [
+       "will",
+       1212,
+       1927,
+       64,
+       30
+      ],
+      [
+       "occur",
+       1297,
+       1938,
+       99,
+       20
+      ],
+      [
+       "and",
+       1415,
+       1927,
+       62,
+       31
+      ],
+      [
+       "have",
+       1497,
+       1927,
+       79,
+       31
+      ],
+      [
+       "simply",
+       1597,
+       1927,
+       113,
+       41
+      ],
+      [
+       "to",
+       1731,
+       1936,
+       33,
+       22
+      ],
+      [
+       "wait",
+       1785,
+       1928,
+       74,
+       30
+      ]
+     ],
+     "text": "control over when and where they will occur and have simply to wait",
+     "x0": 549,
+     "x1": 1859,
+     "y0": 1926,
+     "y1": 1968,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "for",
+       549,
+       1987,
+       50,
+       31
+      ],
+      [
+       "them.",
+       631,
+       1988,
+       99,
+       30
+      ],
+      [
+       "Thus,",
+       779,
+       1988,
+       106,
+       38
+      ],
+      [
+       "researchers",
+       928,
+       1988,
+       188,
+       31
+      ],
+      [
+       "have",
+       1153,
+       1988,
+       79,
+       31
+      ],
+      [
+       "to",
+       1270,
+       1997,
+       33,
+       22
+      ],
+      [
+       "devise",
+       1340,
+       1988,
+       106,
+       31
+      ],
+      [
+       "special",
+       1482,
+       1988,
+       112,
+       40
+      ],
+      [
+       "experimental",
+       1632,
+       1988,
+       227,
+       41
+      ]
+     ],
+     "text": "for them. Thus, researchers have to devise special experimental",
+     "x0": 549,
+     "x1": 1859,
+     "y0": 1987,
+     "y1": 2029,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "methods",
+       549,
+       2048,
+       149,
+       31
+      ],
+      [
+       "by",
+       716,
+       2048,
+       43,
+       41
+      ],
+      [
+       "which",
+       774,
+       2048,
+       109,
+       31
+      ],
+      [
+       "they",
+       900,
+       2048,
+       74,
+       41
+      ],
+      [
+       "can",
+       991,
+       2060,
+       57,
+       19
+      ],
+      [
+       "control",
+       1065,
+       2048,
+       125,
+       31
+      ],
+      [
+       "the",
+       1207,
+       2048,
+       53,
+       31
+      ],
+      [
+       "circumstances",
+       1277,
+       2050,
+       241,
+       29
+      ],
+      [
+       "in",
+       1534,
+       2050,
+       30,
+       29
+      ],
+      [
+       "which",
+       1582,
+       2048,
+       109,
+       31
+      ],
+      [
+       "language",
+       1707,
+       2048,
+       152,
+       41
+      ]
+     ],
+     "text": "methods by which they can control the circumstances in which language",
+     "x0": 549,
+     "x1": 1859,
+     "y0": 2048,
+     "y1": 2089,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       550,
+       2110,
+       22,
+       29
+      ],
+      [
+       "processed.",
+       588,
+       2109,
+       177,
+       40
+      ],
+      [
+       "These",
+       794,
+       2109,
+       104,
+       31
+      ],
+      [
+       "methods",
+       915,
+       2109,
+       148,
+       31
+      ],
+      [
+       "include",
+       1080,
+       2109,
+       127,
+       31
+      ],
+      [
+       "lexical",
+       1222,
+       2109,
+       125,
+       31
+      ],
+      [
+       "decision",
+       1364,
+       2109,
+       161,
+       31
+      ],
+      [
+       "and",
+       1542,
+       2110,
+       61,
+       30
+      ],
+      [
+       "priming",
+       1618,
+       2110,
+       161,
+       40
+      ],
+      [
+       "that",
+       1795,
+       2110,
+       64,
+       30
+      ]
+     ],
+     "text": "is processed. These methods include lexical decision and priming that",
+     "x0": 550,
+     "x1": 1859,
+     "y0": 2109,
+     "y1": 2150,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       550,
+       2181,
+       50,
+       19
+      ],
+      [
+       "used",
+       618,
+       2170,
+       76,
+       30
+      ],
+      [
+       "to",
+       713,
+       2178,
+       34,
+       22
+      ],
+      [
+       "study",
+       766,
+       2170,
+       91,
+       39
+      ],
+      [
+       "how",
+       876,
+       2170,
+       78,
+       30
+      ],
+      [
+       "words",
+       972,
+       2170,
+       106,
+       30
+      ],
+      [
+       "are",
+       1097,
+       2181,
+       50,
+       19
+      ],
+      [
+       "organized,",
+       1166,
+       2170,
+       187,
+       40
+      ],
+      [
+       "assessed",
+       1377,
+       2170,
+       132,
+       30
+      ],
+      [
+       "and",
+       1527,
+       2170,
+       61,
+       30
+      ],
+      [
+       "represented",
+       1606,
+       2171,
+       202,
+       40
+      ],
+      [
+       "in",
+       1827,
+       2172,
+       33,
+       28
+      ]
+     ],
+     "text": "are used to study how words are organized, assessed and represented in",
+     "x0": 550,
+     "x1": 1860,
+     "y0": 2170,
+     "y1": 2211,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       550,
+       2230,
+       53,
+       30
+      ],
+      [
+       "mind,",
+       637,
+       2230,
+       107,
+       37
+      ],
+      [
+       "and",
+       784,
+       2230,
+       62,
+       30
+      ],
+      [
+       "timed-reading",
+       878,
+       2230,
+       284,
+       40
+      ],
+      [
+       "experiment",
+       1194,
+       2231,
+       226,
+       39
+      ],
+      [
+       "and",
+       1453,
+       2231,
+       61,
+       30
+      ],
+      [
+       "eye",
+       1547,
+       2241,
+       64,
+       29
+      ],
+      [
+       "movement",
+       1644,
+       2237,
+       215,
+       24
+      ]
+     ],
+     "text": "the mind, and timed-reading experiment and eye movement",
+     "x0": 550,
+     "x1": 1859,
+     "y0": 2230,
+     "y1": 2270,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "experiment",
+       550,
+       2290,
+       226,
+       40
+      ],
+      [
+       "that",
+       795,
+       2290,
+       65,
+       31
+      ],
+      [
+       "are",
+       878,
+       2301,
+       49,
+       19
+      ],
+      [
+       "used",
+       947,
+       2290,
+       76,
+       31
+      ],
+      [
+       "to",
+       1042,
+       2298,
+       34,
+       22
+      ],
+      [
+       "study",
+       1095,
+       2290,
+       91,
+       40
+      ],
+      [
+       "how",
+       1205,
+       2290,
+       78,
+       31
+      ],
+      [
+       "sentences",
+       1301,
+       2299,
+       162,
+       22
+      ],
+      [
+       "are",
+       1482,
+       2302,
+       50,
+       19
+      ],
+      [
+       "processed.",
+       1550,
+       2291,
+       177,
+       40
+      ]
+     ],
+     "text": "experiment that are used to study how sentences are processed.",
+     "x0": 550,
+     "x1": 1727,
+     "y0": 2290,
+     "y1": 2331,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 549,
+   "x1": 1860,
+   "y0": 1806,
+   "y1": 2331,
+   "kind": "body",
+   "cells": [
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     550
+    ],
+    [
+     550
+    ],
+    [
+     550
+    ],
+    [
+     550
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Though slips of the tongue provide rich information about speech production, they are naturally occurring events. Researchers have no control over when and where they will occur and have simply to wait for them. Thus, researchers have to devise special experimental methods by which they can control the circumstances in which language is processed. These methods include lexical decision and priming that are used to study how words are organized, assessed and represented in the mind, and timed-reading experiment and eye movement experiment that are used to study how sentences are processed.",
+   "size": 13.26,
+   "text": "Though slips of the tongue provide rich information about speech production, they are naturally occurring events. Researchers have no control over when and where they will occur and have simply to wait for them. Thus, researchers have to devise special experimental methods by which they can control the circumstances in which language is processed. These methods include lexical decision and priming that are used to study how words are organized, assessed and represented in the mind, and timed-reading experiment and eye movement experiment that are used to study how sentences are processed.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Lexical",
+       642,
+       2350,
+       140,
+       30
+      ],
+      [
+       "Decision.",
+       800,
+       2351,
+       186,
+       30
+      ],
+      [
+       "Lexical",
+       1016,
+       2350,
+       122,
+       31
+      ],
+      [
+       "decision",
+       1157,
+       2351,
+       141,
+       30
+      ],
+      [
+       "task",
+       1318,
+       2350,
+       64,
+       31
+      ],
+      [
+       "is",
+       1400,
+       2352,
+       23,
+       29
+      ],
+      [
+       "a",
+       1450,
+       2362,
+       6,
+       19
+      ],
+      [
+       "procedure",
+       1477,
+       2351,
+       178,
+       40
+      ],
+      [
+       "often",
+       1675,
+       2351,
+       88,
+       30
+      ],
+      [
+       "used",
+       1784,
+       2352,
+       76,
+       29
+      ]
+     ],
+     "text": "Lexical Decision. Lexical decision task is a procedure often used",
+     "x0": 642,
+     "x1": 1860,
+     "y0": 2350,
+     "y1": 2391,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       550,
+       2411,
+       32,
+       29
+      ],
+      [
+       "psycholinguistics",
+       601,
+       2410,
+       293,
+       41
+      ],
+      [
+       "to",
+       916,
+       2419,
+       33,
+       22
+      ],
+      [
+       "measure",
+       971,
+       2422,
+       141,
+       19
+      ],
+      [
+       "how",
+       1136,
+       2411,
+       77,
+       30
+      ],
+      [
+       "quickly",
+       1235,
+       2411,
+       128,
+       40
+      ],
+      [
+       "participants",
+       1384,
+       2412,
+       199,
+       39
+      ],
+      [
+       "classify",
+       1605,
+       2411,
+       117,
+       41
+      ],
+      [
+       "stimuli",
+       1743,
+       2412,
+       117,
+       30
+      ]
+     ],
+     "text": "in psycholinguistics to measure how quickly participants classify stimuli",
+     "x0": 550,
+     "x1": 1860,
+     "y0": 2410,
+     "y1": 2452,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "as",
+       551,
+       2482,
+       28,
+       19
+      ],
+      [
+       "words",
+       596,
+       2471,
+       107,
+       30
+      ],
+      [
+       "or",
+       724,
+       2482,
+       37,
+       19
+      ],
+      [
+       "non-words.",
+       782,
+       2471,
+       202,
+       31
+      ],
+      [
+       "In",
+       1020,
+       2473,
+       35,
+       29
+      ],
+      [
+       "this",
+       1077,
+       2471,
+       59,
+       31
+      ],
+      [
+       "task,",
+       1159,
+       2471,
+       80,
+       38
+      ],
+      [
+       "a",
+       1267,
+       2483,
+       15,
+       19
+      ],
+      [
+       "participant",
+       1304,
+       2473,
+       184,
+       39
+      ],
+      [
+       "is",
+       1510,
+       2473,
+       23,
+       29
+      ],
+      [
+       "presented",
+       1555,
+       2472,
+       166,
+       40
+      ],
+      [
+       "with",
+       1744,
+       2472,
+       77,
+       31
+      ],
+      [
+       "a",
+       1845,
+       2484,
+       14,
+       19
+      ]
+     ],
+     "text": "as words or non-words. In this task, a participant is presented with a",
+     "x0": 551,
+     "x1": 1859,
+     "y0": 2471,
+     "y1": 2512,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "string",
+       550,
+       2532,
+       97,
+       39
+      ],
+      [
+       "of",
+       665,
+       2531,
+       40,
+       31
+      ],
+      [
+       "letters",
+       716,
+       2531,
+       103,
+       31
+      ],
+      [
+       "or",
+       838,
+       2543,
+       37,
+       19
+      ],
+      [
+       "sounds",
+       892,
+       2531,
+       117,
+       31
+      ],
+      [
+       "and",
+       1027,
+       2532,
+       61,
+       30
+      ],
+      [
+       "is",
+       1106,
+       2533,
+       22,
+       29
+      ],
+      [
+       "required",
+       1146,
+       2532,
+       146,
+       40
+      ],
+      [
+       "to",
+       1311,
+       2541,
+       32,
+       22
+      ],
+      [
+       "decide",
+       1361,
+       2532,
+       112,
+       31
+      ],
+      [
+       "whether",
+       1491,
+       2532,
+       146,
+       31
+      ],
+      [
+       "the",
+       1655,
+       2532,
+       52,
+       31
+      ],
+      [
+       "string",
+       1724,
+       2534,
+       97,
+       39
+      ],
+      [
+       "is",
+       1837,
+       2534,
+       23,
+       30
+      ]
+     ],
+     "text": "string of letters or sounds and is required to decide whether the string is",
+     "x0": 550,
+     "x1": 1860,
+     "y0": 2531,
+     "y1": 2573,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       550,
+       2602,
+       16,
+       19
+      ],
+      [
+       "word",
+       584,
+       2592,
+       93,
+       30
+      ],
+      [
+       "or",
+       696,
+       2603,
+       37,
+       19
+      ],
+      [
+       "not.",
+       751,
+       2600,
+       67,
+       22
+      ],
+      [
+       "The",
+       851,
+       2592,
+       71,
+       30
+      ],
+      [
+       "stimuli",
+       943,
+       2592,
+       117,
+       30
+      ],
+      [
+       "in",
+       1080,
+       2593,
+       32,
+       29
+      ],
+      [
+       "this",
+       1135,
+       2592,
+       58,
+       30
+      ],
+      [
+       "kind",
+       1214,
+       2592,
+       78,
+       30
+      ],
+      [
+       "of",
+       1312,
+       2592,
+       41,
+       30
+      ],
+      [
+       "task",
+       1367,
+       2592,
+       64,
+       30
+      ],
+      [
+       "are",
+       1452,
+       2604,
+       50,
+       19
+      ],
+      [
+       "presented",
+       1523,
+       2593,
+       166,
+       40
+      ],
+      [
+       "one",
+       1711,
+       2604,
+       63,
+       19
+      ],
+      [
+       "at",
+       1795,
+       2601,
+       29,
+       22
+      ],
+      [
+       "a",
+       1845,
+       2604,
+       14,
+       19
+      ]
+     ],
+     "text": "a word or not. The stimuli in this kind of task are presented one at a",
+     "x0": 550,
+     "x1": 1859,
+     "y0": 2592,
+     "y1": 2633,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "time.",
+       551,
+       2652,
+       88,
+       29
+      ],
+      [
+       "When",
+       670,
+       2651,
+       109,
+       31
+      ],
+      [
+       "the",
+       804,
+       2651,
+       52,
+       31
+      ],
+      [
+       "stimulus",
+       880,
+       2652,
+       143,
+       30
+      ],
+      [
+       "is",
+       1046,
+       2653,
+       23,
+       29
+      ],
+      [
+       "presented,",
+       1092,
+       2652,
+       184,
+       40
+      ],
+      [
+       "the",
+       1307,
+       2652,
+       52,
+       31
+      ],
+      [
+       "participants",
+       1384,
+       2654,
+       197,
+       39
+      ],
+      [
+       "must",
+       1606,
+       2661,
+       83,
+       22
+      ],
+      [
+       "judge",
+       1706,
+       2653,
+       101,
+       40
+      ],
+      [
+       "as",
+       1832,
+       2665,
+       28,
+       19
+      ]
+     ],
+     "text": "time. When the stimulus is presented, the participants must judge as",
+     "x0": 551,
+     "x1": 1860,
+     "y0": 2651,
+     "y1": 2693,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "quickly",
+       551,
+       2711,
+       129,
+       40
+      ],
+      [
+       "as",
+       698,
+       2723,
+       29,
+       19
+      ],
+      [
+       "possible",
+       750,
+       2712,
+       134,
+       40
+      ],
+      [
+       "whether",
+       908,
+       2712,
+       146,
+       30
+      ],
+      [
+       "it",
+       1076,
+       2713,
+       23,
+       29
+      ],
+      [
+       "is",
+       1122,
+       2713,
+       22,
+       29
+      ],
+      [
+       "a",
+       1176,
+       2723,
+       7,
+       19
+      ],
+      [
+       "word",
+       1206,
+       2712,
+       93,
+       30
+      ],
+      [
+       "or",
+       1322,
+       2723,
+       36,
+       19
+      ],
+      [
+       "nonword",
+       1381,
+       2713,
+       163,
+       30
+      ],
+      [
+       "either",
+       1567,
+       2713,
+       100,
+       30
+      ],
+      [
+       "by",
+       1689,
+       2713,
+       42,
+       40
+      ],
+      [
+       "saying",
+       1754,
+       2714,
+       108,
+       39
+      ]
+     ],
+     "text": "quickly as possible whether it is a word or nonword either by saying",
+     "x0": 551,
+     "x1": 1862,
+     "y0": 2711,
+     "y1": 2753,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 642,
+   "x1": 1862,
+   "y0": 2350,
+   "y1": 2753,
+   "kind": "body",
+   "cells": [
+    [
+     642
+    ],
+    [
+     550
+    ],
+    [
+     551
+    ],
+    [
+     550
+    ],
+    [
+     550
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Lexical Decision. Lexical decision task is a procedure often used in psycholinguistics to measure how quickly participants classify stimuli as words or non-words. In this task, a participant is presented with a string of letters or sounds and is required to decide whether the string is a word or not. The stimuli in this kind of task are presented one at a time. When the stimulus is presented, the participants must judge as quickly as possible whether it is a word or nonword either by saying",
+   "size": 12.88,
+   "text": "Lexical Decision. Lexical decision task is a procedure often used in psycholinguistics to measure how quickly participants classify stimuli as words or non-words. In this task, a participant is presented with a string of letters or sounds and is required to decide whether the string is a word or not. The stimuli in this kind of task are presented one at a time. When the stimulus is presented, the participants must judge as quickly as possible whether it is a word or nonword either by saying",
+   "nlines": 7
+  }
+ ]
+}

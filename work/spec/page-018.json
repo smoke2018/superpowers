@@ -1,0 +1,1809 @@
+{
+ "page": 18,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 300,
+ "right_margin": 1795,
+ "body_size": 11.98,
+ "leading": 60,
+ "gap_med": 22.0,
+ "banners": [
+  {
+   "text": "FOR FURTHER READING:",
+   "x0": 439,
+   "x1": 985,
+   "y0": 1291,
+   "y1": 1334,
+   "bar": [
+    28,
+    1262,
+    1072,
+    1356
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "124 | A New Concise Course in Linguistics for Students of English",
+   "x0": 90,
+   "x1": 904,
+   "y0": 2901,
+   "y1": 2943
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "REVISION",
+       436,
+       405,
+       217,
+       44
+      ],
+      [
+       "EXERCISES:",
+       678,
+       405,
+       248,
+       43
+      ]
+     ],
+     "text": "REVISION EXERCISES:",
+     "x0": 436,
+     "x1": 926,
+     "y0": 405,
+     "y1": 449,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 436,
+   "x1": 926,
+   "y0": 405,
+   "y1": 449,
+   "kind": "body",
+   "cells": [
+    [
+     436
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "REVISION EXERCISES:",
+   "size": 13.22,
+   "text": "REVISION EXERCISES:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "1.",
+       304,
+       541,
+       29,
+       27
+      ],
+      [
+       "How",
+       356,
+       541,
+       74,
+       27
+      ],
+      [
+       "is",
+       449,
+       539,
+       21,
+       29
+      ],
+      [
+       "language",
+       489,
+       539,
+       145,
+       37
+      ],
+      [
+       "related",
+       650,
+       537,
+       103,
+       31
+      ],
+      [
+       "to",
+       771,
+       544,
+       33,
+       24
+      ],
+      [
+       "society?",
+       822,
+       538,
+       128,
+       37
+      ]
+     ],
+     "text": "1. How is language related to society?",
+     "x0": 304,
+     "x1": 950,
+     "y0": 537,
+     "y1": 576,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 304,
+   "x1": 950,
+   "y0": 537,
+   "y1": 576,
+   "kind": "body",
+   "cells": [
+    [
+     304
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "1. How is language related to society?",
+   "size": 12.03,
+   "text": "1. How is language related to society?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2.",
+       302,
+       601,
+       31,
+       27
+      ],
+      [
+       "Explain",
+       356,
+       599,
+       110,
+       37
+      ],
+      [
+       "with",
+       482,
+       599,
+       72,
+       29
+      ],
+      [
+       "an",
+       572,
+       608,
+       35,
+       20
+      ],
+      [
+       "example",
+       624,
+       598,
+       129,
+       37
+      ],
+      [
+       "that",
+       768,
+       598,
+       64,
+       29
+      ],
+      [
+       "the",
+       846,
+       598,
+       52,
+       29
+      ],
+      [
+       "evaluation",
+       913,
+       598,
+       159,
+       30
+      ],
+      [
+       "of",
+       1090,
+       598,
+       36,
+       29
+      ],
+      [
+       "language",
+       1139,
+       598,
+       145,
+       37
+      ],
+      [
+       "is",
+       1300,
+       598,
+       20,
+       29
+      ],
+      [
+       "social",
+       1339,
+       598,
+       87,
+       29
+      ],
+      [
+       "rather",
+       1443,
+       598,
+       94,
+       29
+      ],
+      [
+       "than",
+       1551,
+       598,
+       71,
+       29
+      ],
+      [
+       "linguistic.",
+       1640,
+       598,
+       153,
+       37
+      ]
+     ],
+     "text": "2. Explain with an example that the evaluation of language is social rather than linguistic.",
+     "x0": 302,
+     "x1": 1793,
+     "y0": 598,
+     "y1": 636,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 302,
+   "x1": 1793,
+   "y0": 598,
+   "y1": 636,
+   "kind": "body",
+   "cells": [
+    [
+     302
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "2. Explain with an example that the evaluation of language is social rather than linguistic.",
+   "size": 11.98,
+   "text": "2. Explain with an example that the evaluation of language is social rather than linguistic.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "3.",
+       302,
+       661,
+       32,
+       27
+      ],
+      [
+       "What",
+       356,
+       659,
+       86,
+       29
+      ],
+      [
+       "are",
+       465,
+       668,
+       47,
+       20
+      ],
+      [
+       "the",
+       534,
+       658,
+       52,
+       30
+      ],
+      [
+       "main",
+       608,
+       659,
+       74,
+       29
+      ],
+      [
+       "social",
+       708,
+       658,
+       87,
+       30
+      ],
+      [
+       "dialects",
+       819,
+       658,
+       116,
+       30
+      ],
+      [
+       "discussed",
+       961,
+       658,
+       155,
+       30
+      ],
+      [
+       "in",
+       1142,
+       658,
+       26,
+       29
+      ],
+      [
+       "this",
+       1193,
+       658,
+       58,
+       29
+      ],
+      [
+       "chapter?",
+       1276,
+       658,
+       138,
+       37
+      ],
+      [
+       "How",
+       1438,
+       659,
+       74,
+       29
+      ],
+      [
+       "do",
+       1537,
+       658,
+       41,
+       30
+      ],
+      [
+       "they",
+       1603,
+       658,
+       69,
+       38
+      ],
+      [
+       "jointly",
+       1690,
+       658,
+       102,
+       38
+      ]
+     ],
+     "text": "3. What are the main social dialects discussed in this chapter? How do they jointly",
+     "x0": 302,
+     "x1": 1792,
+     "y0": 658,
+     "y1": 696,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 302,
+   "x1": 1792,
+   "y0": 658,
+   "y1": 696,
+   "kind": "body",
+   "cells": [
+    [
+     302
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "3. What are the main social dialects discussed in this chapter? How do they jointly",
+   "size": 11.98,
+   "text": "3. What are the main social dialects discussed in this chapter? How do they jointly",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "determine",
+       356,
+       719,
+       159,
+       30
+      ],
+      [
+       "idiolect?",
+       531,
+       719,
+       132,
+       29
+      ]
+     ],
+     "text": "determine idiolect?",
+     "x0": 356,
+     "x1": 663,
+     "y0": 719,
+     "y1": 749,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 356,
+   "x1": 663,
+   "y0": 719,
+   "y1": 749,
+   "kind": "body",
+   "cells": [
+    [
+     356
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "determine idiolect?",
+   "size": 11.34,
+   "text": "determine idiolect?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "4.",
+       302,
+       781,
+       32,
+       27
+      ],
+      [
+       "In",
+       357,
+       781,
+       30,
+       27
+      ],
+      [
+       "what",
+       404,
+       779,
+       83,
+       29
+      ],
+      [
+       "sense",
+       503,
+       788,
+       90,
+       20
+      ],
+      [
+       "is",
+       609,
+       779,
+       21,
+       29
+      ],
+      [
+       "the",
+       648,
+       779,
+       52,
+       29
+      ],
+      [
+       "standard",
+       715,
+       778,
+       139,
+       30
+      ],
+      [
+       "dialect",
+       873,
+       778,
+       101,
+       30
+      ],
+      [
+       "a",
+       990,
+       788,
+       16,
+       20
+      ],
+      [
+       "special",
+       1022,
+       778,
+       105,
+       38
+      ],
+      [
+       "variety",
+       1142,
+       779,
+       104,
+       37
+      ],
+      [
+       "of",
+       1262,
+       778,
+       36,
+       30
+      ],
+      [
+       "language?",
+       1312,
+       778,
+       163,
+       38
+      ]
+     ],
+     "text": "4. In what sense is the standard dialect a special variety of language?",
+     "x0": 302,
+     "x1": 1475,
+     "y0": 778,
+     "y1": 816,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 302,
+   "x1": 1475,
+   "y0": 778,
+   "y1": 816,
+   "kind": "body",
+   "cells": [
+    [
+     302
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "4. In what sense is the standard dialect a special variety of language?",
+   "size": 12.11,
+   "text": "4. In what sense is the standard dialect a special variety of language?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "5.",
+       304,
+       841,
+       30,
+       28
+      ],
+      [
+       "What",
+       356,
+       839,
+       85,
+       30
+      ],
+      [
+       "is",
+       458,
+       840,
+       21,
+       28
+      ],
+      [
+       "register",
+       499,
+       839,
+       119,
+       37
+      ],
+      [
+       "as",
+       633,
+       848,
+       31,
+       20
+      ],
+      [
+       "used",
+       683,
+       839,
+       74,
+       29
+      ],
+      [
+       "by",
+       776,
+       839,
+       37,
+       37
+      ],
+      [
+       "Halliday?",
+       830,
+       839,
+       140,
+       37
+      ],
+      [
+       "Illustrate",
+       986,
+       839,
+       140,
+       29
+      ],
+      [
+       "it",
+       1142,
+       839,
+       19,
+       29
+      ],
+      [
+       "with",
+       1176,
+       838,
+       71,
+       30
+      ],
+      [
+       "an",
+       1266,
+       848,
+       35,
+       20
+      ],
+      [
+       "example",
+       1320,
+       839,
+       128,
+       37
+      ],
+      [
+       "of",
+       1464,
+       839,
+       36,
+       29
+      ],
+      [
+       "your",
+       1512,
+       848,
+       75,
+       28
+      ],
+      [
+       "own.",
+       1602,
+       848,
+       83,
+       20
+      ]
+     ],
+     "text": "5. What is register as used by Halliday? Illustrate it with an example of your own.",
+     "x0": 304,
+     "x1": 1685,
+     "y0": 838,
+     "y1": 876,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 304,
+   "x1": 1685,
+   "y0": 838,
+   "y1": 876,
+   "kind": "body",
+   "cells": [
+    [
+     304
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "5. What is register as used by Halliday? Illustrate it with an example of your own.",
+   "size": 11.98,
+   "text": "5. What is register as used by Halliday? Illustrate it with an example of your own.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "6.",
+       303,
+       901,
+       31,
+       27
+      ],
+      [
+       "What",
+       356,
+       899,
+       85,
+       29
+      ],
+      [
+       "linguistic",
+       458,
+       899,
+       142,
+       37
+      ],
+      [
+       "features",
+       616,
+       899,
+       126,
+       29
+      ],
+      [
+       "of",
+       760,
+       898,
+       36,
+       30
+      ],
+      [
+       "Black",
+       809,
+       899,
+       81,
+       29
+      ],
+      [
+       "English",
+       909,
+       898,
+       115,
+       37
+      ],
+      [
+       "do",
+       1041,
+       898,
+       40,
+       30
+      ],
+      [
+       "you",
+       1096,
+       908,
+       58,
+       28
+      ],
+      [
+       "know?",
+       1173,
+       898,
+       112,
+       30
+      ],
+      [
+       "Do",
+       1300,
+       900,
+       44,
+       28
+      ],
+      [
+       "you",
+       1359,
+       908,
+       57,
+       27
+      ],
+      [
+       "think",
+       1434,
+       898,
+       83,
+       30
+      ],
+      [
+       "Black",
+       1536,
+       899,
+       81,
+       29
+      ],
+      [
+       "English",
+       1636,
+       899,
+       115,
+       37
+      ],
+      [
+       "is",
+       1769,
+       899,
+       21,
+       29
+      ]
+     ],
+     "text": "6. What linguistic features of Black English do you know? Do you think Black English is",
+     "x0": 303,
+     "x1": 1790,
+     "y0": 898,
+     "y1": 936,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 303,
+   "x1": 1790,
+   "y0": 898,
+   "y1": 936,
+   "kind": "body",
+   "cells": [
+    [
+     303
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "6. What linguistic features of Black English do you know? Do you think Black English is",
+   "size": 11.98,
+   "text": "6. What linguistic features of Black English do you know? Do you think Black English is",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "illogical",
+       357,
+       959,
+       116,
+       37
+      ],
+      [
+       "and",
+       490,
+       958,
+       56,
+       30
+      ],
+      [
+       "an",
+       565,
+       968,
+       35,
+       20
+      ],
+      [
+       "inferior",
+       620,
+       958,
+       114,
+       30
+      ],
+      [
+       "variety",
+       748,
+       958,
+       104,
+       37
+      ],
+      [
+       "of",
+       867,
+       958,
+       37,
+       30
+      ],
+      [
+       "English?",
+       918,
+       958,
+       137,
+       37
+      ],
+      [
+       "Why",
+       1068,
+       958,
+       74,
+       37
+      ],
+      [
+       "(not)?",
+       1158,
+       959,
+       90,
+       35
+      ]
+     ],
+     "text": "illogical and an inferior variety of English? Why (not)?",
+     "x0": 357,
+     "x1": 1248,
+     "y0": 958,
+     "y1": 996,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 357,
+   "x1": 1248,
+   "y0": 958,
+   "y1": 996,
+   "kind": "body",
+   "cells": [
+    [
+     357
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "illogical and an inferior variety of English? Why (not)?",
+   "size": 11.45,
+   "text": "illogical and an inferior variety of English? Why (not)?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "7.",
+       304,
+       1020,
+       31,
+       28
+      ],
+      [
+       "What",
+       356,
+       1019,
+       86,
+       28
+      ],
+      [
+       "peculiar",
+       459,
+       1018,
+       122,
+       37
+      ],
+      [
+       "features",
+       597,
+       1018,
+       126,
+       29
+      ],
+      [
+       "does",
+       741,
+       1018,
+       74,
+       29
+      ],
+      [
+       "pidgin",
+       834,
+       1018,
+       99,
+       37
+      ],
+      [
+       "have?",
+       952,
+       1018,
+       90,
+       29
+      ]
+     ],
+     "text": "7. What peculiar features does pidgin have?",
+     "x0": 304,
+     "x1": 1042,
+     "y0": 1018,
+     "y1": 1055,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 304,
+   "x1": 1042,
+   "y0": 1018,
+   "y1": 1055,
+   "kind": "body",
+   "cells": [
+    [
+     304
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "7. What peculiar features does pidgin have?",
+   "size": 11.96,
+   "text": "7. What peculiar features does pidgin have?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.",
+       304,
+       1080,
+       31,
+       27
+      ],
+      [
+       "How",
+       358,
+       1080,
+       74,
+       27
+      ],
+      [
+       "do",
+       450,
+       1078,
+       40,
+       29
+      ],
+      [
+       "bilingualism",
+       508,
+       1078,
+       190,
+       37
+      ],
+      [
+       "and",
+       715,
+       1077,
+       57,
+       30
+      ],
+      [
+       "diglossia",
+       791,
+       1077,
+       139,
+       37
+      ],
+      [
+       "differ,",
+       947,
+       1077,
+       94,
+       35
+      ],
+      [
+       "and",
+       1056,
+       1077,
+       56,
+       29
+      ],
+      [
+       "what",
+       1129,
+       1077,
+       83,
+       30
+      ],
+      [
+       "do",
+       1228,
+       1077,
+       41,
+       30
+      ],
+      [
+       "they",
+       1286,
+       1077,
+       70,
+       38
+      ],
+      [
+       "have",
+       1371,
+       1077,
+       73,
+       30
+      ],
+      [
+       "in",
+       1460,
+       1078,
+       25,
+       28
+      ],
+      [
+       "common?",
+       1504,
+       1079,
+       161,
+       28
+      ]
+     ],
+     "text": "8. How do bilingualism and diglossia differ, and what do they have in common?",
+     "x0": 304,
+     "x1": 1665,
+     "y0": 1077,
+     "y1": 1115,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 304,
+   "x1": 1665,
+   "y0": 1077,
+   "y1": 1115,
+   "kind": "body",
+   "cells": [
+    [
+     304
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "8. How do bilingualism and diglossia differ, and what do they have in common?",
+   "size": 12.03,
+   "text": "8. How do bilingualism and diglossia differ, and what do they have in common?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Hudson,",
+       308,
+       1424,
+       137,
+       34
+      ],
+      [
+       "R.",
+       461,
+       1426,
+       29,
+       27
+      ],
+      [
+       "A.",
+       503,
+       1426,
+       32,
+       28
+      ],
+      [
+       "Chapter",
+       550,
+       1424,
+       124,
+       37
+      ],
+      [
+       "2,",
+       688,
+       1426,
+       30,
+       31
+      ],
+      [
+       "Varieties",
+       732,
+       1425,
+       130,
+       29
+      ],
+      [
+       "of",
+       881,
+       1424,
+       36,
+       30
+      ],
+      [
+       "Language,",
+       931,
+       1426,
+       163,
+       35
+      ],
+      [
+       "in",
+       1109,
+       1424,
+       26,
+       29
+      ],
+      [
+       "Sociolinguistics.",
+       1152,
+       1424,
+       258,
+       38
+      ],
+      [
+       "Cambridge:",
+       1425,
+       1425,
+       181,
+       37
+      ],
+      [
+       "Cambridge",
+       1622,
+       1425,
+       173,
+       37
+      ]
+     ],
+     "text": "Hudson, R. A. Chapter 2, Varieties of Language, in Sociolinguistics. Cambridge: Cambridge",
+     "x0": 308,
+     "x1": 1795,
+     "y0": 1424,
+     "y1": 1462,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 308,
+   "x1": 1795,
+   "y0": 1424,
+   "y1": 1462,
+   "kind": "body",
+   "cells": [
+    [
+     308
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Hudson, R. A. Chapter 2, Varieties of Language, in Sociolinguistics. Cambridge: Cambridge",
+   "size": 11.98,
+   "text": "Hudson, R. A. Chapter 2, Varieties of Language, in Sociolinguistics. Cambridge: Cambridge",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "University",
+       391,
+       1485,
+       158,
+       37
+      ],
+      [
+       "Press,",
+       566,
+       1486,
+       88,
+       32
+      ],
+      [
+       "1980.",
+       670,
+       1486,
+       93,
+       28
+      ]
+     ],
+     "text": "University Press, 1980.",
+     "x0": 391,
+     "x1": 763,
+     "y0": 1485,
+     "y1": 1522,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 391,
+   "x1": 763,
+   "y0": 1485,
+   "y1": 1522,
+   "kind": "body",
+   "cells": [
+    [
+     391
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "University Press, 1980.",
+   "size": 11.32,
+   "text": "University Press, 1980.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Trudgill,",
+       306,
+       1544,
+       134,
+       38
+      ],
+      [
+       "P.",
+       456,
+       1547,
+       24,
+       27
+      ],
+      [
+       "Chapter",
+       496,
+       1545,
+       125,
+       37
+      ],
+      [
+       "2,",
+       638,
+       1546,
+       30,
+       33
+      ],
+      [
+       "Language",
+       688,
+       1547,
+       153,
+       35
+      ],
+      [
+       "and",
+       860,
+       1545,
+       56,
+       29
+      ],
+      [
+       "Social",
+       939,
+       1545,
+       87,
+       30
+      ],
+      [
+       "Class,",
+       1046,
+       1545,
+       90,
+       34
+      ],
+      [
+       "in",
+       1155,
+       1545,
+       25,
+       29
+      ],
+      [
+       "Sociolinguistics:",
+       1201,
+       1545,
+       257,
+       38
+      ],
+      [
+       "An",
+       1473,
+       1548,
+       41,
+       27
+      ],
+      [
+       "introduction",
+       1539,
+       1546,
+       197,
+       30
+      ],
+      [
+       "to",
+       1760,
+       1551,
+       29,
+       25
+      ]
+     ],
+     "text": "Trudgill, P. Chapter 2, Language and Social Class, in Sociolinguistics: An introduction to",
+     "x0": 306,
+     "x1": 1789,
+     "y0": 1544,
+     "y1": 1583,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 306,
+   "x1": 1789,
+   "y0": 1544,
+   "y1": 1583,
+   "kind": "body",
+   "cells": [
+    [
+     306
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Trudgill, P. Chapter 2, Language and Social Class, in Sociolinguistics: An introduction to",
+   "size": 11.98,
+   "text": "Trudgill, P. Chapter 2, Language and Social Class, in Sociolinguistics: An introduction to",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Language",
+       390,
+       1607,
+       152,
+       35
+      ],
+      [
+       "and",
+       560,
+       1605,
+       57,
+       29
+      ],
+      [
+       "Society.",
+       635,
+       1606,
+       121,
+       36
+      ],
+      [
+       "Penguin",
+       772,
+       1605,
+       124,
+       37
+      ],
+      [
+       "Books",
+       916,
+       1605,
+       99,
+       30
+      ],
+      [
+       "Ltd,",
+       1035,
+       1605,
+       59,
+       34
+      ],
+      [
+       "1974.",
+       1110,
+       1607,
+       92,
+       28
+      ]
+     ],
+     "text": "Language and Society. Penguin Books Ltd, 1974.",
+     "x0": 390,
+     "x1": 1202,
+     "y0": 1605,
+     "y1": 1642,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 390,
+   "x1": 1202,
+   "y0": 1605,
+   "y1": 1642,
+   "kind": "body",
+   "cells": [
+    [
+     390
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Language and Society. Penguin Books Ltd, 1974.",
+   "size": 11.61,
+   "text": "Language and Society. Penguin Books Ltd, 1974.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Wardhaugh,",
+       307,
+       1665,
+       198,
+       37
+      ],
+      [
+       "R.",
+       522,
+       1667,
+       28,
+       27
+      ],
+      [
+       "Chapter",
+       565,
+       1665,
+       125,
+       37
+      ],
+      [
+       "2,",
+       704,
+       1666,
+       30,
+       32
+      ],
+      [
+       "Language,",
+       752,
+       1667,
+       162,
+       35
+      ],
+      [
+       "Dialects,",
+       932,
+       1665,
+       131,
+       33
+      ],
+      [
+       "and",
+       1079,
+       1665,
+       57,
+       30
+      ],
+      [
+       "Varieties,",
+       1155,
+       1665,
+       142,
+       34
+      ],
+      [
+       "and",
+       1315,
+       1665,
+       57,
+       30
+      ],
+      [
+       "Chapter",
+       1392,
+       1666,
+       125,
+       37
+      ],
+      [
+       "6,",
+       1532,
+       1668,
+       31,
+       31
+      ],
+      [
+       "Regional",
+       1582,
+       1666,
+       134,
+       37
+      ],
+      [
+       "and",
+       1735,
+       1666,
+       57,
+       30
+      ]
+     ],
+     "text": "Wardhaugh, R. Chapter 2, Language, Dialects, and Varieties, and Chapter 6, Regional and",
+     "x0": 307,
+     "x1": 1792,
+     "y0": 1665,
+     "y1": 1703,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 307,
+   "x1": 1792,
+   "y0": 1665,
+   "y1": 1703,
+   "kind": "body",
+   "cells": [
+    [
+     307
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Wardhaugh, R. Chapter 2, Language, Dialects, and Varieties, and Chapter 6, Regional and",
+   "size": 11.98,
+   "text": "Wardhaugh, R. Chapter 2, Language, Dialects, and Varieties, and Chapter 6, Regional and",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Social",
+       392,
+       1725,
+       87,
+       30
+      ],
+      [
+       "Variation,",
+       501,
+       1725,
+       151,
+       34
+      ],
+      [
+       "in",
+       681,
+       1725,
+       25,
+       29
+      ],
+      [
+       "An",
+       734,
+       1727,
+       41,
+       27
+      ],
+      [
+       "Introduction",
+       808,
+       1725,
+       202,
+       30
+      ],
+      [
+       "to",
+       1044,
+       1730,
+       29,
+       25
+      ],
+      [
+       "Sociolinguistics",
+       1106,
+       1726,
+       243,
+       36
+      ],
+      [
+       "(3rd",
+       1383,
+       1726,
+       68,
+       35
+      ],
+      [
+       "edition).",
+       1483,
+       1726,
+       135,
+       36
+      ],
+      [
+       "Blackwell",
+       1647,
+       1726,
+       147,
+       30
+      ]
+     ],
+     "text": "Social Variation, in An Introduction to Sociolinguistics (3rd edition). Blackwell",
+     "x0": 392,
+     "x1": 1794,
+     "y0": 1725,
+     "y1": 1762,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Publishers,",
+       392,
+       1785,
+       170,
+       34
+      ],
+      [
+       "1998.",
+       578,
+       1786,
+       93,
+       29
+      ]
+     ],
+     "text": "Publishers, 1998.",
+     "x0": 392,
+     "x1": 671,
+     "y0": 1785,
+     "y1": 1819,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 392,
+   "x1": 1794,
+   "y0": 1725,
+   "y1": 1819,
+   "kind": "body",
+   "cells": [
+    [
+     392
+    ],
+    [
+     392
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Social Variation, in An Introduction to Sociolinguistics (3rd edition). Blackwell Publishers, 1998.",
+   "size": 11.46,
+   "text": "Social Variation, in An Introduction to Sociolinguistics (3rd edition). Blackwell Publishers, 1998.",
+   "nlines": 2
+  }
+ ]
+}

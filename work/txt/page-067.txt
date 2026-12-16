@@ -1,0 +1,48 @@
+184
+
+12.3.3.1
+
+structure , and sentence structure also play a role in language processing.
+In the following, we will show how these concepts and principles are
+
+used in language processing.
+
+Phonetics and Phonology
+
+The study of slips of the tongue has shown that errors people make in
+spontaneous speech often involve a phonological feature or segments as
+shown in 12.3.2.1. The phonemic unit of representation also plays a
+central role in psycholinguistic models of speech processing, such as
+cohort model, which was first proposed by William Marlsen-Wilson
+in the late 1980s. According to the model, when a person hears speech
+segments or phonemes real-time, each speech segment activates every
+possible word in the lexicon that begins with that segment, and as more
+segments enter the ear, more words are ruled out since they no longer
+match the input. This process continues until only one word is left that
+still matches the input. For example, the procedures of recognizing the
+word candle may be as follows. When the hearer hears the first two
+phonemes /K/ and /#/, he or she would activate the word candle,
+along with numerous other words such as candy, can and cattle. Once
+the phoneme /N/ is added, cattle would be kicked out; as the phoneme
+/d/ is added, can would be kicked out; and this process would
+continue until the recognition point, the final /l/ of candle, were
+reached. The recognition point need not always be the final phoneme
+of the word; the recognition point of slander, for example, occurs at
+the /d/ (since no other English words begin with “ sland-” ) and the
+recognition point for the Chinese word hudban ( partner) occurs at the
+huob-.
+
+The above example shows that the phoneme rather than the
+syllable seems to be the fundamental unit of auditory word recognition.
+However, evidence also shows that the syllable plays an important role
+in speech perception. The following experiment shows that subjects
+were significantly faster at identifying syllable targets than at identifying
+single segment targets both for words and non-words. In the
+experiment, subjects were presented with disyllabic words and disyllable
+non-words and asked to judge whether a particular target unit was in the
+stimulus. The target units were either syllables or segments. It was
+concluded that syllable identification was faster because, in normal
+auditory analysis, subjects first break down stimuli into syllables and then
+into individual segments as the situation demands.
+
+A New Concise Course in Linguistics for Students of English

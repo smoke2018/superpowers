@@ -1,0 +1,3186 @@
+{
+ "page": 25,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1920,
+ "body_size": 12.99,
+ "leading": 60.0,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 9 Language and Culture",
+   "x0": 1400,
+   "x1": 1899,
+   "y0": 2899,
+   "y1": 2933
+  },
+  {
+   "text": "131",
+   "x0": 1953,
+   "x1": 2014,
+   "y0": 2906,
+   "y1": 2934
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "picked",
+       605,
+       279,
+       115,
+       41
+      ],
+      [
+       "up",
+       740,
+       290,
+       43,
+       30
+      ],
+      [
+       "again",
+       810,
+       281,
+       88,
+       39
+      ],
+      [
+       "to",
+       926,
+       288,
+       33,
+       22
+      ],
+      [
+       "replace",
+       987,
+       280,
+       121,
+       40
+      ],
+      [
+       "“",
+       1137,
+       277,
+       15,
+       11
+      ],
+      [
+       "Tongzhi”",
+       1170,
+       276,
+       158,
+       44
+      ],
+      [
+       "with",
+       1360,
+       278,
+       80,
+       32
+      ],
+      [
+       "the",
+       1467,
+       279,
+       54,
+       31
+      ],
+      [
+       "changes",
+       1549,
+       279,
+       134,
+       41
+      ],
+      [
+       "in",
+       1710,
+       280,
+       34,
+       30
+      ],
+      [
+       "society.",
+       1770,
+       280,
+       129,
+       40
+      ]
+     ],
+     "text": "picked up again to replace “ Tongzhi” with the changes in society.",
+     "x0": 605,
+     "x1": 1899,
+     "y0": 276,
+     "y1": 320,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Meanwhile",
+       606,
+       338,
+       234,
+       33
+      ],
+      [
+       "“",
+       818,
+       332,
+       19,
+       53
+      ],
+      [
+       "shifu”",
+       853,
+       337,
+       99,
+       44
+      ],
+      [
+       "(literally",
+       989,
+       337,
+       155,
+       43
+      ],
+      [
+       "means",
+       1170,
+       351,
+       107,
+       20
+      ],
+      [
+       "“master",
+       1305,
+       338,
+       143,
+       33
+      ],
+      [
+       "worker”)",
+       1472,
+       336,
+       179,
+       41
+      ],
+      [
+       "is",
+       1685,
+       341,
+       23,
+       29
+      ],
+      [
+       "frequently",
+       1734,
+       339,
+       178,
+       41
+      ]
+     ],
+     "text": "Meanwhile “ shifu” (literally means “master worker”) is frequently",
+     "x0": 606,
+     "x1": 1912,
+     "y0": 332,
+     "y1": 385,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "used",
+       606,
+       400,
+       76,
+       31
+      ],
+      [
+       "to",
+       713,
+       408,
+       34,
+       23
+      ],
+      [
+       "show",
+       782,
+       400,
+       92,
+       31
+      ],
+      [
+       "respect",
+       909,
+       408,
+       120,
+       32
+      ],
+      [
+       "for",
+       1064,
+       400,
+       50,
+       31
+      ],
+      [
+       "strangers.",
+       1148,
+       408,
+       160,
+       32
+      ],
+      [
+       "English",
+       1355,
+       400,
+       129,
+       40
+      ],
+      [
+       "speakers,",
+       1520,
+       400,
+       158,
+       40
+      ],
+      [
+       "on",
+       1720,
+       410,
+       44,
+       20
+      ],
+      [
+       "similar",
+       1799,
+       399,
+       114,
+       31
+      ]
+     ],
+     "text": "used to show respect for strangers. English speakers, on similar",
+     "x0": 606,
+     "x1": 1913,
+     "y0": 399,
+     "y1": 440,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "occasions,",
+       606,
+       461,
+       178,
+       36
+      ],
+      [
+       "would",
+       808,
+       459,
+       112,
+       32
+      ],
+      [
+       "use",
+       937,
+       471,
+       54,
+       19
+      ],
+      [
+       "“",
+       1012,
+       458,
+       16,
+       11
+      ],
+      [
+       "Sir”",
+       1039,
+       457,
+       64,
+       34
+      ],
+      [
+       "or",
+       1128,
+       471,
+       36,
+       19
+      ],
+      [
+       "“Madam”.",
+       1184,
+       457,
+       187,
+       33
+      ]
+     ],
+     "text": "occasions, would use “ Sir” or “Madam”.",
+     "x0": 606,
+     "x1": 1371,
+     "y0": 457,
+     "y1": 497,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 605,
+   "x1": 1913,
+   "y0": 276,
+   "y1": 497,
+   "kind": "body",
+   "cells": [
+    [
+     605
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "picked up again to replace “ Tongzhi” with the changes in society. Meanwhile “ shifu” (literally means “master worker”) is frequently used to show respect for strangers. English speakers, on similar occasions, would use “ Sir” or “Madam”.",
+   "size": 13.13,
+   "text": "picked up again to replace “ Tongzhi” with the changes in society. Meanwhile “ shifu” (literally means “master worker”) is frequently used to show respect for strangers. English speakers, on similar occasions, would use “ Sir” or “Madam”.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       698,
+       519,
+       70,
+       31
+      ],
+      [
+       "extension",
+       793,
+       521,
+       167,
+       29
+      ],
+      [
+       "of",
+       987,
+       519,
+       40,
+       31
+      ],
+      [
+       "kinship",
+       1046,
+       519,
+       142,
+       40
+      ],
+      [
+       "terms",
+       1216,
+       525,
+       111,
+       25
+      ],
+      [
+       "is",
+       1354,
+       520,
+       23,
+       30
+      ],
+      [
+       "another",
+       1405,
+       519,
+       134,
+       31
+      ],
+      [
+       "feature",
+       1566,
+       519,
+       117,
+       31
+      ],
+      [
+       "of",
+       1711,
+       518,
+       41,
+       31
+      ],
+      [
+       "Chinese",
+       1773,
+       519,
+       139,
+       31
+      ]
+     ],
+     "text": "The extension of kinship terms is another feature of Chinese",
+     "x0": 698,
+     "x1": 1912,
+     "y0": 518,
+     "y1": 559,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "culture.",
+       606,
+       579,
+       132,
+       31
+      ],
+      [
+       "Terms",
+       769,
+       581,
+       111,
+       28
+      ],
+      [
+       "such",
+       901,
+       579,
+       77,
+       30
+      ],
+      [
+       "as",
+       999,
+       590,
+       29,
+       20
+      ],
+      [
+       "“uncle,",
+       1051,
+       576,
+       122,
+       40
+      ],
+      [
+       "aunt,",
+       1200,
+       585,
+       87,
+       31
+      ],
+      [
+       "grandpa,",
+       1308,
+       578,
+       146,
+       41
+      ],
+      [
+       "and",
+       1482,
+       578,
+       59,
+       31
+      ],
+      [
+       "granny”",
+       1554,
+       576,
+       135,
+       43
+      ],
+      [
+       "are",
+       1716,
+       590,
+       49,
+       19
+      ],
+      [
+       "used",
+       1787,
+       578,
+       77,
+       31
+      ],
+      [
+       "as",
+       1884,
+       589,
+       29,
+       20
+      ]
+     ],
+     "text": "culture. Terms such as “uncle, aunt, grandpa, and granny” are used as",
+     "x0": 606,
+     "x1": 1913,
+     "y0": 576,
+     "y1": 619,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "honorific",
+       606,
+       638,
+       159,
+       31
+      ],
+      [
+       "titles",
+       785,
+       638,
+       78,
+       31
+      ],
+      [
+       "for",
+       884,
+       638,
+       50,
+       31
+      ],
+      [
+       "senior",
+       955,
+       640,
+       106,
+       29
+      ],
+      [
+       "people",
+       1082,
+       638,
+       116,
+       41
+      ],
+      [
+       "or",
+       1222,
+       649,
+       36,
+       20
+      ],
+      [
+       "strangers,",
+       1280,
+       646,
+       168,
+       33
+      ],
+      [
+       "as",
+       1477,
+       649,
+       29,
+       20
+      ],
+      [
+       "in",
+       1529,
+       639,
+       33,
+       29
+      ],
+      [
+       "“",
+       1587,
+       636,
+       16,
+       11
+      ],
+      [
+       "Granny",
+       1619,
+       639,
+       123,
+       39
+      ],
+      [
+       "Li”",
+       1765,
+       635,
+       58,
+       33
+      ],
+      [
+       "and",
+       1852,
+       638,
+       62,
+       31
+      ]
+     ],
+     "text": "honorific titles for senior people or strangers, as in “ Granny Li” and",
+     "x0": 606,
+     "x1": 1914,
+     "y0": 635,
+     "y1": 679,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“Uncle",
+       608,
+       696,
+       118,
+       34
+      ],
+      [
+       "Zhang”.",
+       744,
+       696,
+       142,
+       43
+      ],
+      [
+       "Native",
+       916,
+       699,
+       116,
+       30
+      ],
+      [
+       "speakers",
+       1049,
+       698,
+       141,
+       41
+      ],
+      [
+       "of",
+       1208,
+       698,
+       40,
+       31
+      ],
+      [
+       "English",
+       1256,
+       698,
+       129,
+       41
+      ],
+      [
+       "would",
+       1400,
+       698,
+       112,
+       31
+      ],
+      [
+       "be",
+       1528,
+       698,
+       40,
+       31
+      ],
+      [
+       "puzzled",
+       1584,
+       698,
+       134,
+       41
+      ],
+      [
+       "if",
+       1734,
+       697,
+       29,
+       31
+      ],
+      [
+       "they",
+       1772,
+       697,
+       76,
+       41
+      ],
+      [
+       "are",
+       1864,
+       709,
+       49,
+       20
+      ]
+     ],
+     "text": "“Uncle Zhang”. Native speakers of English would be puzzled if they are",
+     "x0": 608,
+     "x1": 1913,
+     "y0": 696,
+     "y1": 739,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "addressed",
+       606,
+       758,
+       165,
+       31
+      ],
+      [
+       "in",
+       786,
+       759,
+       33,
+       30
+      ],
+      [
+       "this",
+       835,
+       758,
+       59,
+       31
+      ],
+      [
+       "way",
+       909,
+       770,
+       71,
+       28
+      ],
+      [
+       "by",
+       994,
+       758,
+       43,
+       40
+      ],
+      [
+       "people",
+       1051,
+       758,
+       117,
+       41
+      ],
+      [
+       "outside",
+       1184,
+       758,
+       124,
+       31
+      ],
+      [
+       "the",
+       1324,
+       758,
+       53,
+       31
+      ],
+      [
+       "immediate",
+       1392,
+       758,
+       184,
+       31
+      ],
+      [
+       "family.",
+       1592,
+       757,
+       118,
+       41
+      ],
+      [
+       "Similarly,",
+       1738,
+       758,
+       170,
+       40
+      ]
+     ],
+     "text": "addressed in this way by people outside the immediate family. Similarly,",
+     "x0": 606,
+     "x1": 1908,
+     "y0": 757,
+     "y1": 799,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       607,
+       818,
+       53,
+       30
+      ],
+      [
+       "use",
+       679,
+       829,
+       53,
+       19
+      ],
+      [
+       "of",
+       752,
+       818,
+       40,
+       30
+      ],
+      [
+       "respectful",
+       805,
+       818,
+       166,
+       40
+      ],
+      [
+       "titles",
+       992,
+       818,
+       79,
+       30
+      ],
+      [
+       "—Chairman",
+       1090,
+       818,
+       210,
+       31
+      ],
+      [
+       "Jiang,",
+       1311,
+       819,
+       105,
+       39
+      ],
+      [
+       "Premier",
+       1443,
+       819,
+       122,
+       29
+      ],
+      [
+       "Zhou,",
+       1584,
+       817,
+       104,
+       38
+      ],
+      [
+       "Director",
+       1715,
+       819,
+       127,
+       29
+      ],
+      [
+       "Ma",
+       1859,
+       819,
+       55,
+       29
+      ]
+     ],
+     "text": "the use of respectful titles —Chairman Jiang, Premier Zhou, Director Ma",
+     "x0": 607,
+     "x1": 1914,
+     "y0": 817,
+     "y1": 858,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "—",
+       606,
+       893,
+       44,
+       3
+      ],
+      [
+       "to",
+       674,
+       886,
+       32,
+       22
+      ],
+      [
+       "indicate",
+       735,
+       877,
+       136,
+       31
+      ],
+      [
+       "a",
+       899,
+       889,
+       16,
+       19
+      ],
+      [
+       "person’s",
+       942,
+       878,
+       141,
+       40
+      ],
+      [
+       "status",
+       1111,
+       885,
+       92,
+       23
+      ],
+      [
+       "is",
+       1230,
+       879,
+       24,
+       29
+      ],
+      [
+       "typical",
+       1282,
+       877,
+       113,
+       41
+      ],
+      [
+       "of",
+       1424,
+       877,
+       40,
+       31
+      ],
+      [
+       "Chinese",
+       1486,
+       877,
+       140,
+       31
+      ],
+      [
+       "culture.",
+       1656,
+       877,
+       131,
+       31
+      ],
+      [
+       "Such",
+       1829,
+       877,
+       85,
+       31
+      ]
+     ],
+     "text": "— to indicate a person’s status is typical of Chinese culture. Such",
+     "x0": 606,
+     "x1": 1914,
+     "y0": 877,
+     "y1": 918,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "practice,",
+       606,
+       938,
+       153,
+       40
+      ],
+      [
+       "however,",
+       784,
+       937,
+       170,
+       38
+      ],
+      [
+       "is",
+       978,
+       938,
+       23,
+       30
+      ],
+      [
+       "less",
+       1018,
+       936,
+       57,
+       32
+      ],
+      [
+       "common",
+       1093,
+       948,
+       159,
+       20
+      ],
+      [
+       "in",
+       1269,
+       938,
+       32,
+       29
+      ],
+      [
+       "English-speaking",
+       1320,
+       936,
+       297,
+       42
+      ],
+      [
+       "cultures.",
+       1634,
+       937,
+       146,
+       31
+      ]
+     ],
+     "text": "practice, however, is less common in English-speaking cultures.",
+     "x0": 606,
+     "x1": 1780,
+     "y0": 936,
+     "y1": 978,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 698,
+   "x1": 1914,
+   "y0": 518,
+   "y1": 978,
+   "kind": "body",
+   "cells": [
+    [
+     698
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     608
+    ],
+    [
+     606
+    ],
+    [
+     607
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The extension of kinship terms is another feature of Chinese culture. Terms such as “uncle, aunt, grandpa, and granny” are used as honorific titles for senior people or strangers, as in “ Granny Li” and “Uncle Zhang”. Native speakers of English would be puzzled if they are addressed in this way by people outside the immediate family. Similarly, the use of respectful titles —Chairman Jiang, Premier Zhou, Director Ma — to indicate a person’s status is typical of Chinese culture. Such practice, however, is less common in English-speaking cultures.",
+   "size": 12.99,
+   "text": "The extension of kinship terms is another feature of Chinese culture. Terms such as “uncle, aunt, grandpa, and granny” are used as honorific titles for senior people or strangers, as in “ Granny Li” and “Uncle Zhang”. Native speakers of English would be puzzled if they are addressed in this way by people outside the immediate family. Similarly, the use of respectful titles —Chairman Jiang, Premier Zhou, Director Ma — to indicate a person’s status is typical of Chinese culture. Such practice, however, is less common in English-speaking cultures.",
+   "nlines": 8
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "9.5.2",
+       414,
+       1118,
+       127,
+       32
+      ]
+     ],
+     "text": "9.5.2",
+     "x0": 414,
+     "x1": 541,
+     "y0": 1118,
+     "y1": 1150,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Gratitude",
+       599,
+       1113,
+       191,
+       37
+      ],
+      [
+       "and",
+       811,
+       1113,
+       78,
+       37
+      ],
+      [
+       "compliments",
+       907,
+       1112,
+       265,
+       47
+      ]
+     ],
+     "text": "Gratitude and compliments",
+     "x0": 599,
+     "x1": 1172,
+     "y0": 1112,
+     "y1": 1159,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 414,
+   "x1": 1172,
+   "y0": 1118,
+   "y1": 1159,
+   "kind": "heading",
+   "num_x0": 414,
+   "title_x0": 599,
+   "merged_num": true,
+   "cells": [
+    [
+     414
+    ],
+    [
+     599
+    ]
+   ],
+   "style": "heading",
+   "num": "9.5.2",
+   "title": "Gratitude and compliments",
+   "size": 13.82,
+   "text": "9.5.2 Gratitude and compliments",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Cultural",
+       608,
+       1249,
+       144,
+       31
+      ],
+      [
+       "differences",
+       787,
+       1249,
+       186,
+       31
+      ],
+      [
+       "are",
+       1012,
+       1261,
+       50,
+       19
+      ],
+      [
+       "also",
+       1101,
+       1249,
+       62,
+       32
+      ],
+      [
+       "evident",
+       1204,
+       1250,
+       129,
+       30
+      ],
+      [
+       "in",
+       1371,
+       1251,
+       33,
+       29
+      ],
+      [
+       "the",
+       1444,
+       1249,
+       53,
+       31
+      ],
+      [
+       "ways",
+       1536,
+       1261,
+       84,
+       29
+      ],
+      [
+       "gratitude",
+       1660,
+       1250,
+       154,
+       40
+      ],
+      [
+       "and",
+       1854,
+       1250,
+       61,
+       30
+      ]
+     ],
+     "text": "Cultural differences are also evident in the ways gratitude and",
+     "x0": 608,
+     "x1": 1915,
+     "y0": 1249,
+     "y1": 1290,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "compliments",
+       608,
+       1309,
+       225,
+       41
+      ],
+      [
+       "are",
+       851,
+       1320,
+       50,
+       20
+      ],
+      [
+       "expressed.",
+       920,
+       1309,
+       176,
+       41
+      ],
+      [
+       "It",
+       1128,
+       1311,
+       24,
+       29
+      ],
+      [
+       "is",
+       1171,
+       1311,
+       22,
+       29
+      ],
+      [
+       "noted",
+       1212,
+       1309,
+       100,
+       31
+      ],
+      [
+       "that",
+       1331,
+       1309,
+       65,
+       31
+      ],
+      [
+       "people",
+       1415,
+       1310,
+       116,
+       40
+      ],
+      [
+       "in",
+       1550,
+       1311,
+       34,
+       29
+      ],
+      [
+       "the",
+       1604,
+       1310,
+       52,
+       30
+      ],
+      [
+       "West",
+       1675,
+       1311,
+       91,
+       29
+      ],
+      [
+       "tend",
+       1786,
+       1310,
+       76,
+       30
+      ],
+      [
+       "to",
+       1882,
+       1318,
+       33,
+       22
+      ]
+     ],
+     "text": "compliments are expressed. It is noted that people in the West tend to",
+     "x0": 608,
+     "x1": 1915,
+     "y0": 1309,
+     "y1": 1350,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "verbalize",
+       608,
+       1369,
+       153,
+       31
+      ],
+      [
+       "their",
+       792,
+       1369,
+       81,
+       31
+      ],
+      [
+       "gratitude",
+       901,
+       1369,
+       154,
+       40
+      ],
+      [
+       "and",
+       1085,
+       1369,
+       61,
+       31
+      ],
+      [
+       "compliments",
+       1176,
+       1369,
+       225,
+       40
+      ],
+      [
+       "more",
+       1430,
+       1380,
+       92,
+       20
+      ],
+      [
+       "often",
+       1552,
+       1369,
+       88,
+       31
+      ],
+      [
+       "than",
+       1670,
+       1369,
+       74,
+       31
+      ],
+      [
+       "Chinese",
+       1775,
+       1369,
+       140,
+       31
+      ]
+     ],
+     "text": "verbalize their gratitude and compliments more often than Chinese",
+     "x0": 608,
+     "x1": 1915,
+     "y0": 1369,
+     "y1": 1409,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speakers",
+       608,
+       1428,
+       141,
+       41
+      ],
+      [
+       "do",
+       768,
+       1428,
+       43,
+       31
+      ],
+      [
+       "and",
+       830,
+       1428,
+       61,
+       31
+      ],
+      [
+       "that",
+       910,
+       1428,
+       65,
+       31
+      ],
+      [
+       "they",
+       993,
+       1429,
+       76,
+       40
+      ],
+      [
+       "tend",
+       1088,
+       1429,
+       76,
+       31
+      ],
+      [
+       "to",
+       1184,
+       1437,
+       33,
+       22
+      ],
+      [
+       "accept",
+       1238,
+       1437,
+       109,
+       32
+      ],
+      [
+       "thanks",
+       1366,
+       1428,
+       112,
+       31
+      ],
+      [
+       "and",
+       1498,
+       1429,
+       62,
+       30
+      ],
+      [
+       "compliments",
+       1580,
+       1429,
+       224,
+       40
+      ],
+      [
+       "more",
+       1824,
+       1440,
+       92,
+       20
+      ]
+     ],
+     "text": "speakers do and that they tend to accept thanks and compliments more",
+     "x0": 608,
+     "x1": 1916,
+     "y0": 1428,
+     "y1": 1469,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "directly",
+       608,
+       1488,
+       130,
+       40
+      ],
+      [
+       "and",
+       757,
+       1488,
+       61,
+       31
+      ],
+      [
+       "frankly",
+       836,
+       1488,
+       121,
+       41
+      ],
+      [
+       "than",
+       976,
+       1488,
+       74,
+       31
+      ],
+      [
+       "Chinese",
+       1069,
+       1488,
+       140,
+       31
+      ],
+      [
+       "do.",
+       1228,
+       1488,
+       54,
+       31
+      ]
+     ],
+     "text": "directly and frankly than Chinese do.",
+     "x0": 608,
+     "x1": 1282,
+     "y0": 1488,
+     "y1": 1529,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 608,
+   "x1": 1916,
+   "y0": 1249,
+   "y1": 1529,
+   "kind": "body",
+   "cells": [
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Cultural differences are also evident in the ways gratitude and compliments are expressed. It is noted that people in the West tend to verbalize their gratitude and compliments more often than Chinese speakers do and that they tend to accept thanks and compliments more directly and frankly than Chinese do.",
+   "size": 12.91,
+   "text": "Cultural differences are also evident in the ways gratitude and compliments are expressed. It is noted that people in the West tend to verbalize their gratitude and compliments more often than Chinese speakers do and that they tend to accept thanks and compliments more directly and frankly than Chinese do.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "When",
+       700,
+       1548,
+       110,
+       31
+      ],
+      [
+       "a",
+       814,
+       1544,
+       21,
+       49
+      ],
+      [
+       "native",
+       864,
+       1549,
+       105,
+       30
+      ],
+      [
+       "English",
+       990,
+       1548,
+       129,
+       41
+      ],
+      [
+       "speaker",
+       1140,
+       1548,
+       130,
+       41
+      ],
+      [
+       "expresses",
+       1291,
+       1559,
+       157,
+       30
+      ],
+      [
+       "his",
+       1470,
+       1548,
+       46,
+       31
+      ],
+      [
+       "gratitude,",
+       1538,
+       1549,
+       172,
+       40
+      ],
+      [
+       "a",
+       1738,
+       1560,
+       15,
+       19
+      ],
+      [
+       "Chinese",
+       1776,
+       1549,
+       140,
+       31
+      ]
+     ],
+     "text": "When a native English speaker expresses his gratitude, a Chinese",
+     "x0": 700,
+     "x1": 1916,
+     "y0": 1544,
+     "y1": 1593,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speaker",
+       608,
+       1608,
+       129,
+       40
+      ],
+      [
+       "may",
+       760,
+       1619,
+       72,
+       29
+      ],
+      [
+       "feel",
+       861,
+       1607,
+       59,
+       31
+      ],
+      [
+       "embarrassed",
+       950,
+       1608,
+       210,
+       30
+      ],
+      [
+       "and",
+       1188,
+       1608,
+       62,
+       30
+      ],
+      [
+       "will",
+       1278,
+       1608,
+       66,
+       30
+      ],
+      [
+       "sometimes",
+       1371,
+       1609,
+       184,
+       30
+      ],
+      [
+       "say",
+       1584,
+       1619,
+       50,
+       29
+      ],
+      [
+       "“no,",
+       1665,
+       1606,
+       85,
+       41
+      ],
+      [
+       "no”",
+       1786,
+       1606,
+       62,
+       33
+      ],
+      [
+       "in",
+       1884,
+       1610,
+       33,
+       29
+      ]
+     ],
+     "text": "speaker may feel embarrassed and will sometimes say “no, no” in",
+     "x0": 608,
+     "x1": 1917,
+     "y0": 1606,
+     "y1": 1648,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "respond",
+       608,
+       1667,
+       138,
+       41
+      ],
+      [
+       "to",
+       779,
+       1675,
+       34,
+       23
+      ],
+      [
+       "whatever",
+       849,
+       1667,
+       163,
+       31
+      ],
+      [
+       "expressions",
+       1048,
+       1669,
+       194,
+       39
+      ],
+      [
+       "of",
+       1279,
+       1667,
+       41,
+       32
+      ],
+      [
+       "gratitude.",
+       1349,
+       1668,
+       165,
+       40
+      ],
+      [
+       "However,",
+       1564,
+       1669,
+       182,
+       36
+      ],
+      [
+       "English",
+       1788,
+       1668,
+       129,
+       41
+      ]
+     ],
+     "text": "respond to whatever expressions of gratitude. However, English",
+     "x0": 608,
+     "x1": 1917,
+     "y0": 1667,
+     "y1": 1709,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speakers,",
+       608,
+       1727,
+       159,
+       40
+      ],
+      [
+       "in",
+       791,
+       1728,
+       33,
+       29
+      ],
+      [
+       "a",
+       841,
+       1738,
+       15,
+       19
+      ],
+      [
+       "similar",
+       875,
+       1727,
+       114,
+       30
+      ],
+      [
+       "situation,",
+       1006,
+       1728,
+       164,
+       37
+      ],
+      [
+       "will",
+       1194,
+       1727,
+       65,
+       30
+      ],
+      [
+       "say",
+       1276,
+       1738,
+       52,
+       29
+      ],
+      [
+       "something",
+       1345,
+       1727,
+       183,
+       40
+      ],
+      [
+       "like",
+       1544,
+       1727,
+       63,
+       31
+      ],
+      [
+       "“I’m",
+       1627,
+       1725,
+       81,
+       33
+      ],
+      [
+       "glad",
+       1721,
+       1728,
+       70,
+       40
+      ],
+      [
+       "to",
+       1809,
+       1735,
+       26,
+       23
+      ],
+      [
+       "hear",
+       1853,
+       1728,
+       67,
+       30
+      ]
+     ],
+     "text": "speakers, in a similar situation, will say something like “I’m glad to hear",
+     "x0": 608,
+     "x1": 1920,
+     "y0": 1725,
+     "y1": 1768,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "it”",
+       610,
+       1783,
+       40,
+       33
+      ],
+      [
+       "or",
+       675,
+       1797,
+       37,
+       20
+      ],
+      [
+       "“I’m",
+       731,
+       1784,
+       81,
+       32
+      ],
+      [
+       "glad",
+       823,
+       1786,
+       70,
+       40
+      ],
+      [
+       "to",
+       909,
+       1793,
+       25,
+       23
+      ],
+      [
+       "be",
+       951,
+       1786,
+       32,
+       31
+      ],
+      [
+       "of",
+       998,
+       1786,
+       35,
+       41
+      ],
+      [
+       "help”",
+       1040,
+       1784,
+       84,
+       43
+      ],
+      [
+       "to",
+       1147,
+       1795,
+       33,
+       22
+      ],
+      [
+       "acknowledge",
+       1196,
+       1786,
+       231,
+       41
+      ],
+      [
+       "and",
+       1443,
+       1786,
+       62,
+       31
+      ],
+      [
+       "accept",
+       1520,
+       1795,
+       110,
+       32
+      ],
+      [
+       "the",
+       1646,
+       1787,
+       53,
+       30
+      ],
+      [
+       "thanks.",
+       1716,
+       1787,
+       121,
+       30
+      ],
+      [
+       "To",
+       1865,
+       1788,
+       51,
+       29
+      ]
+     ],
+     "text": "it” or “I’m glad to be of help” to acknowledge and accept the thanks. To",
+     "x0": 610,
+     "x1": 1916,
+     "y0": 1783,
+     "y1": 1827,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "native",
+       609,
+       1847,
+       103,
+       29
+      ],
+      [
+       "speakers",
+       738,
+       1846,
+       142,
+       40
+      ],
+      [
+       "of",
+       910,
+       1845,
+       41,
+       31
+      ],
+      [
+       "Chinese,",
+       974,
+       1846,
+       157,
+       38
+      ],
+      [
+       "expressions",
+       1167,
+       1848,
+       195,
+       38
+      ],
+      [
+       "like",
+       1392,
+       1846,
+       62,
+       31
+      ],
+      [
+       "“",
+       1486,
+       1844,
+       16,
+       11
+      ],
+      [
+       "Not",
+       1518,
+       1848,
+       63,
+       29
+      ],
+      [
+       "at",
+       1609,
+       1854,
+       30,
+       23
+      ],
+      [
+       "all”",
+       1667,
+       1844,
+       63,
+       33
+      ],
+      [
+       "or",
+       1767,
+       1858,
+       37,
+       19
+      ],
+      [
+       "“",
+       1835,
+       1845,
+       16,
+       11
+      ],
+      [
+       "It’s",
+       1868,
+       1848,
+       50,
+       29
+      ]
+     ],
+     "text": "native speakers of Chinese, expressions like “ Not at all” or “ It’s",
+     "x0": 609,
+     "x1": 1918,
+     "y0": 1844,
+     "y1": 1886,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "nothing”",
+       610,
+       1903,
+       139,
+       43
+      ],
+      [
+       ",",
+       769,
+       1932,
+       3,
+       12
+      ],
+      [
+       "which",
+       802,
+       1906,
+       109,
+       31
+      ],
+      [
+       "are",
+       936,
+       1917,
+       50,
+       20
+      ],
+      [
+       "actually",
+       1011,
+       1906,
+       131,
+       41
+      ],
+      [
+       "used",
+       1168,
+       1906,
+       77,
+       31
+      ],
+      [
+       "by",
+       1268,
+       1906,
+       43,
+       41
+      ],
+      [
+       "English",
+       1335,
+       1906,
+       127,
+       41
+      ],
+      [
+       "native",
+       1488,
+       1908,
+       104,
+       29
+      ],
+      [
+       "speakers",
+       1617,
+       1907,
+       142,
+       41
+      ],
+      [
+       "to",
+       1785,
+       1915,
+       33,
+       22
+      ],
+      [
+       "turn",
+       1845,
+       1916,
+       72,
+       22
+      ]
+     ],
+     "text": "nothing” , which are actually used by English native speakers to turn",
+     "x0": 610,
+     "x1": 1917,
+     "y0": 1903,
+     "y1": 1948,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "down",
+       609,
+       1966,
+       99,
+       31
+      ],
+      [
+       "thanks,",
+       728,
+       1966,
+       127,
+       38
+      ],
+      [
+       "may",
+       880,
+       1978,
+       72,
+       29
+      ],
+      [
+       "cause",
+       971,
+       1978,
+       90,
+       19
+      ],
+      [
+       "misunderstanding",
+       1079,
+       1966,
+       310,
+       41
+      ],
+      [
+       "sometimes.",
+       1405,
+       1968,
+       194,
+       30
+      ]
+     ],
+     "text": "down thanks, may cause misunderstanding sometimes.",
+     "x0": 609,
+     "x1": 1599,
+     "y0": 1966,
+     "y1": 2007,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 700,
+   "x1": 1920,
+   "y0": 1544,
+   "y1": 2007,
+   "kind": "body",
+   "cells": [
+    [
+     700
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     610
+    ],
+    [
+     609
+    ],
+    [
+     610
+    ],
+    [
+     609
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "When a native English speaker expresses his gratitude, a Chinese speaker may feel embarrassed and will sometimes say “no, no” in respond to whatever expressions of gratitude. However, English speakers, in a similar situation, will say something like “I’m glad to hear it” or “I’m glad to be of help” to acknowledge and accept the thanks. To native speakers of Chinese, expressions like “ Not at all” or “ It’s nothing” , which are actually used by English native speakers to turn down thanks, may cause misunderstanding sometimes.",
+   "size": 12.83,
+   "text": "When a native English speaker expresses his gratitude, a Chinese speaker may feel embarrassed and will sometimes say “no, no” in respond to whatever expressions of gratitude. However, English speakers, in a similar situation, will say something like “I’m glad to hear it” or “I’m glad to be of help” to acknowledge and accept the thanks. To native speakers of Chinese, expressions like “ Not at all” or “ It’s nothing” , which are actually used by English native speakers to turn down thanks, may cause misunderstanding sometimes.",
+   "nlines": 8
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Similarly",
+       701,
+       2026,
+       153,
+       40
+      ],
+      [
+       ",",
+       872,
+       2052,
+       1,
+       11
+      ],
+      [
+       "many",
+       894,
+       2037,
+       96,
+       29
+      ],
+      [
+       "native",
+       1005,
+       2028,
+       104,
+       28
+      ],
+      [
+       "Chinese",
+       1126,
+       2026,
+       140,
+       31
+      ],
+      [
+       "speakers",
+       1281,
+       2026,
+       142,
+       41
+      ],
+      [
+       "will",
+       1438,
+       2026,
+       66,
+       31
+      ],
+      [
+       "feel",
+       1518,
+       2026,
+       60,
+       31
+      ],
+      [
+       "embarrassed",
+       1595,
+       2027,
+       210,
+       31
+      ],
+      [
+       "when",
+       1819,
+       2027,
+       99,
+       30
+      ]
+     ],
+     "text": "Similarly , many native Chinese speakers will feel embarrassed when",
+     "x0": 701,
+     "x1": 1918,
+     "y0": 2026,
+     "y1": 2067,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "they",
+       610,
+       2085,
+       74,
+       41
+      ],
+      [
+       "hear",
+       702,
+       2085,
+       74,
+       31
+      ],
+      [
+       "compliments",
+       795,
+       2085,
+       225,
+       41
+      ],
+      [
+       "like",
+       1041,
+       2085,
+       62,
+       31
+      ],
+      [
+       "“",
+       1127,
+       2084,
+       16,
+       11
+      ],
+      [
+       "You",
+       1159,
+       2088,
+       60,
+       28
+      ],
+      [
+       "speak",
+       1240,
+       2086,
+       87,
+       40
+      ],
+      [
+       "excellent",
+       1349,
+       2086,
+       133,
+       31
+      ],
+      [
+       "English”",
+       1502,
+       2084,
+       142,
+       43
+      ],
+      [
+       "or",
+       1672,
+       2098,
+       37,
+       19
+      ],
+      [
+       "“",
+       1732,
+       2085,
+       16,
+       11
+      ],
+      [
+       "You",
+       1764,
+       2088,
+       60,
+       29
+      ],
+      [
+       "have",
+       1848,
+       2087,
+       71,
+       30
+      ]
+     ],
+     "text": "they hear compliments like “ You speak excellent English” or “ You have",
+     "x0": 610,
+     "x1": 1919,
+     "y0": 2084,
+     "y1": 2127,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "acquired",
+       610,
+       2145,
+       127,
+       40
+      ],
+      [
+       "a",
+       768,
+       2157,
+       16,
+       18
+      ],
+      [
+       "native",
+       821,
+       2147,
+       94,
+       29
+      ],
+      [
+       "English",
+       950,
+       2145,
+       118,
+       41
+      ],
+      [
+       "speaker",
+       1103,
+       2146,
+       117,
+       40
+      ],
+      [
+       "accent”.",
+       1254,
+       2143,
+       135,
+       33
+      ],
+      [
+       "To",
+       1438,
+       2148,
+       51,
+       28
+      ],
+      [
+       "show",
+       1526,
+       2146,
+       92,
+       31
+      ],
+      [
+       "their",
+       1654,
+       2146,
+       82,
+       31
+      ],
+      [
+       "modesty",
+       1770,
+       2147,
+       148,
+       40
+      ]
+     ],
+     "text": "acquired a native English speaker accent”. To show their modesty",
+     "x0": 610,
+     "x1": 1918,
+     "y0": 2143,
+     "y1": 2187,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "suggesting",
+       609,
+       2206,
+       180,
+       40
+      ],
+      [
+       "that",
+       807,
+       2205,
+       65,
+       31
+      ],
+      [
+       "they",
+       890,
+       2205,
+       75,
+       41
+      ],
+      [
+       "do",
+       984,
+       2205,
+       42,
+       31
+      ],
+      [
+       "not",
+       1046,
+       2213,
+       58,
+       23
+      ],
+      [
+       "deserve",
+       1122,
+       2206,
+       129,
+       30
+      ],
+      [
+       "a",
+       1271,
+       2217,
+       15,
+       20
+      ],
+      [
+       "compliment,",
+       1306,
+       2206,
+       229,
+       41
+      ],
+      [
+       "they",
+       1561,
+       2206,
+       75,
+       41
+      ],
+      [
+       "tend",
+       1656,
+       2206,
+       76,
+       31
+      ],
+      [
+       "to",
+       1752,
+       2215,
+       33,
+       22
+      ],
+      [
+       "use",
+       1805,
+       2218,
+       54,
+       19
+      ],
+      [
+       "an",
+       1879,
+       2218,
+       39,
+       19
+      ]
+     ],
+     "text": "suggesting that they do not deserve a compliment, they tend to use an",
+     "x0": 609,
+     "x1": 1918,
+     "y0": 2205,
+     "y1": 2247,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "emphatic",
+       610,
+       2265,
+       158,
+       42
+      ],
+      [
+       "“no”.",
+       791,
+       2263,
+       103,
+       33
+      ],
+      [
+       "English",
+       926,
+       2265,
+       130,
+       42
+      ],
+      [
+       "speaking",
+       1076,
+       2266,
+       151,
+       41
+      ],
+      [
+       "people,",
+       1247,
+       2266,
+       133,
+       41
+      ],
+      [
+       "unlike",
+       1408,
+       2266,
+       108,
+       32
+      ],
+      [
+       "Chinese,",
+       1538,
+       2267,
+       157,
+       39
+      ],
+      [
+       "will",
+       1723,
+       2267,
+       64,
+       31
+      ],
+      [
+       "accept",
+       1809,
+       2276,
+       109,
+       32
+      ]
+     ],
+     "text": "emphatic “no”. English speaking people, unlike Chinese, will accept",
+     "x0": 610,
+     "x1": 1918,
+     "y0": 2263,
+     "y1": 2308,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "compliments",
+       610,
+       2326,
+       224,
+       41
+      ],
+      [
+       "by",
+       852,
+       2326,
+       42,
+       41
+      ],
+      [
+       "giving",
+       913,
+       2327,
+       109,
+       40
+      ],
+      [
+       "a",
+       1040,
+       2338,
+       16,
+       19
+      ],
+      [
+       "positive",
+       1076,
+       2328,
+       135,
+       39
+      ],
+      [
+       "response",
+       1232,
+       2337,
+       148,
+       31
+      ],
+      [
+       "like",
+       1401,
+       2327,
+       63,
+       31
+      ],
+      [
+       "“",
+       1488,
+       2325,
+       15,
+       11
+      ],
+      [
+       "Thank",
+       1519,
+       2327,
+       105,
+       31
+      ],
+      [
+       "you”",
+       1644,
+       2325,
+       79,
+       43
+      ],
+      [
+       ",",
+       1739,
+       2354,
+       7,
+       11
+      ],
+      [
+       "for",
+       1773,
+       2327,
+       49,
+       32
+      ],
+      [
+       "they",
+       1843,
+       2328,
+       75,
+       40
+      ]
+     ],
+     "text": "compliments by giving a positive response like “ Thank you” , for they",
+     "x0": 610,
+     "x1": 1918,
+     "y0": 2325,
+     "y1": 2368,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "believe",
+       609,
+       2386,
+       122,
+       31
+      ],
+      [
+       "that",
+       758,
+       2386,
+       65,
+       31
+      ],
+      [
+       "the",
+       853,
+       2386,
+       53,
+       31
+      ],
+      [
+       "compliment",
+       938,
+       2387,
+       212,
+       40
+      ],
+      [
+       "is",
+       1180,
+       2388,
+       23,
+       30
+      ],
+      [
+       "sincere,",
+       1233,
+       2388,
+       137,
+       38
+      ],
+      [
+       "and",
+       1407,
+       2387,
+       62,
+       31
+      ],
+      [
+       "that",
+       1499,
+       2387,
+       65,
+       31
+      ],
+      [
+       "the",
+       1595,
+       2387,
+       53,
+       31
+      ],
+      [
+       "praise",
+       1678,
+       2389,
+       98,
+       39
+      ],
+      [
+       "is",
+       1807,
+       2389,
+       23,
+       30
+      ],
+      [
+       "not",
+       1861,
+       2397,
+       57,
+       22
+      ]
+     ],
+     "text": "believe that the compliment is sincere, and that the praise is not",
+     "x0": 609,
+     "x1": 1918,
+     "y0": 2386,
+     "y1": 2428,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "unworthy",
+       610,
+       2446,
+       174,
+       40
+      ],
+      [
+       "achievement.",
+       806,
+       2446,
+       233,
+       31
+      ],
+      [
+       "Therefore,",
+       1078,
+       2446,
+       194,
+       39
+      ],
+      [
+       "they",
+       1305,
+       2447,
+       75,
+       40
+      ],
+      [
+       "think",
+       1407,
+       2447,
+       92,
+       31
+      ],
+      [
+       "it",
+       1525,
+       2449,
+       23,
+       29
+      ],
+      [
+       "is",
+       1574,
+       2449,
+       23,
+       29
+      ],
+      [
+       "inappropriate",
+       1624,
+       2448,
+       232,
+       40
+      ],
+      [
+       "to",
+       1884,
+       2456,
+       33,
+       22
+      ]
+     ],
+     "text": "unworthy achievement. Therefore, they think it is inappropriate to",
+     "x0": 610,
+     "x1": 1917,
+     "y0": 2446,
+     "y1": 2488,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "show",
+       610,
+       2506,
+       92,
+       30
+      ],
+      [
+       "false",
+       720,
+       2506,
+       70,
+       30
+      ],
+      [
+       "humility,",
+       809,
+       2506,
+       165,
+       40
+      ],
+      [
+       "or",
+       999,
+       2517,
+       36,
+       20
+      ],
+      [
+       "pretended",
+       1052,
+       2507,
+       178,
+       40
+      ],
+      [
+       "modesty.",
+       1247,
+       2507,
+       157,
+       40
+      ]
+     ],
+     "text": "show false humility, or pretended modesty.",
+     "x0": 610,
+     "x1": 1404,
+     "y0": 2506,
+     "y1": 2547,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 701,
+   "x1": 1919,
+   "y0": 2026,
+   "y1": 2547,
+   "kind": "body",
+   "cells": [
+    [
+     701
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     609
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     609
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Similarly , many native Chinese speakers will feel embarrassed when they hear compliments like “ You speak excellent English” or “ You have acquired a native English speaker accent”. To show their modesty suggesting that they do not deserve a compliment, they tend to use an emphatic “no”. English speaking people, unlike Chinese, will accept compliments by giving a positive response like “ Thank you” , for they believe that the compliment is sincere, and that the praise is not unworthy achievement. Therefore, they think it is inappropriate to show false humility, or pretended modesty.",
+   "size": 13.03,
+   "text": "Similarly , many native Chinese speakers will feel embarrassed when they hear compliments like “ You speak excellent English” or “ You have acquired a native English speaker accent”. To show their modesty suggesting that they do not deserve a compliment, they tend to use an emphatic “no”. English speaking people, unlike Chinese, will accept compliments by giving a positive response like “ Thank you” , for they believe that the compliment is sincere, and that the praise is not unworthy achievement. Therefore, they think it is inappropriate to show false humility, or pretended modesty.",
+   "nlines": 9
+  }
+ ]
+}

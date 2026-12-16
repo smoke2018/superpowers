@@ -1,0 +1,3260 @@
+{
+ "page": 42,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1872,
+ "body_size": 13.72,
+ "leading": 57.5,
+ "gap_med": 16,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 222,
+   "x1": 913,
+   "y0": 2895,
+   "y1": 2930
+  },
+  {
+   "text": "152",
+   "x0": 100,
+   "x1": 163,
+   "y0": 2896,
+   "y1": 2924
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "contexts.",
+       555,
+       284,
+       154,
+       23
+      ]
+     ],
+     "text": "contexts.",
+     "x0": 555,
+     "x1": 709,
+     "y0": 284,
+     "y1": 307,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 555,
+   "x1": 709,
+   "y0": 284,
+   "y1": 307,
+   "kind": "body",
+   "cells": [
+    [
+     555
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "contexts.",
+   "size": 13.72,
+   "text": "contexts.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "With",
+       645,
+       334,
+       91,
+       30
+      ],
+      [
+       "their",
+       755,
+       333,
+       81,
+       32
+      ],
+      [
+       "increasing",
+       852,
+       334,
+       175,
+       40
+      ],
+      [
+       "mastery",
+       1042,
+       342,
+       134,
+       31
+      ],
+      [
+       "of",
+       1193,
+       333,
+       41,
+       31
+      ],
+      [
+       "grammatical",
+       1243,
+       333,
+       213,
+       41
+      ],
+      [
+       "morphemes,",
+       1473,
+       333,
+       223,
+       40
+      ],
+      [
+       "children",
+       1719,
+       332,
+       142,
+       31
+      ]
+     ],
+     "text": "With their increasing mastery of grammatical morphemes, children",
+     "x0": 645,
+     "x1": 1861,
+     "y0": 332,
+     "y1": 374,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       555,
+       402,
+       49,
+       19
+      ],
+      [
+       "also",
+       623,
+       390,
+       62,
+       31
+      ],
+      [
+       "improving",
+       709,
+       392,
+       184,
+       39
+      ],
+      [
+       "their",
+       916,
+       391,
+       81,
+       30
+      ],
+      [
+       "ability",
+       1020,
+       390,
+       106,
+       40
+      ],
+      [
+       "to",
+       1149,
+       399,
+       34,
+       22
+      ],
+      [
+       "carry",
+       1207,
+       401,
+       86,
+       29
+      ],
+      [
+       "out",
+       1317,
+       398,
+       57,
+       23
+      ],
+      [
+       "“transformations”",
+       1400,
+       387,
+       321,
+       34
+      ],
+      [
+       "of",
+       1751,
+       389,
+       40,
+       31
+      ],
+      [
+       "the",
+       1808,
+       389,
+       53,
+       31
+      ]
+     ],
+     "text": "are also improving their ability to carry out “transformations” of the",
+     "x0": 555,
+     "x1": 1861,
+     "y0": 387,
+     "y1": 431,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "basic",
+       554,
+       448,
+       82,
+       31
+      ],
+      [
+       "sentence",
+       655,
+       456,
+       149,
+       23
+      ],
+      [
+       "structure",
+       820,
+       456,
+       153,
+       23
+      ],
+      [
+       "so",
+       989,
+       459,
+       35,
+       20
+      ],
+      [
+       "as",
+       1040,
+       459,
+       29,
+       19
+      ],
+      [
+       "to",
+       1087,
+       456,
+       33,
+       22
+      ],
+      [
+       "produce",
+       1136,
+       448,
+       144,
+       40
+      ],
+      [
+       "more",
+       1296,
+       459,
+       91,
+       19
+      ],
+      [
+       "complex",
+       1405,
+       447,
+       149,
+       41
+      ],
+      [
+       "utterances.",
+       1571,
+       456,
+       185,
+       22
+      ],
+      [
+       "This",
+       1785,
+       447,
+       77,
+       31
+      ]
+     ],
+     "text": "basic sentence structure so as to produce more complex utterances. This",
+     "x0": 554,
+     "x1": 1862,
+     "y0": 447,
+     "y1": 488,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "grammatical",
+       555,
+       505,
+       212,
+       41
+      ],
+      [
+       "development",
+       785,
+       505,
+       229,
+       41
+      ],
+      [
+       "is",
+       1032,
+       506,
+       23,
+       30
+      ],
+      [
+       "partly",
+       1076,
+       505,
+       99,
+       41
+      ],
+      [
+       "a",
+       1196,
+       516,
+       16,
+       20
+      ],
+      [
+       "matter",
+       1233,
+       513,
+       113,
+       23
+      ],
+      [
+       "of",
+       1367,
+       504,
+       41,
+       32
+      ],
+      [
+       "growing",
+       1422,
+       506,
+       148,
+       39
+      ],
+      [
+       "“",
+       1592,
+       504,
+       16,
+       10
+      ],
+      [
+       "competence”",
+       1620,
+       501,
+       236,
+       44
+      ]
+     ],
+     "text": "grammatical development is partly a matter of growing “ competence”",
+     "x0": 555,
+     "x1": 1856,
+     "y0": 501,
+     "y1": 546,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "(in",
+       559,
+       561,
+       59,
+       40
+      ],
+      [
+       "the",
+       651,
+       563,
+       53,
+       31
+      ],
+      [
+       "sense",
+       736,
+       574,
+       88,
+       20
+      ],
+      [
+       "of",
+       857,
+       563,
+       41,
+       30
+      ],
+      [
+       "underlying",
+       924,
+       562,
+       190,
+       41
+      ],
+      [
+       "knowledge",
+       1145,
+       562,
+       194,
+       41
+      ],
+      [
+       ")",
+       1356,
+       561,
+       11,
+       37
+      ],
+      [
+       "and",
+       1408,
+       563,
+       62,
+       30
+      ],
+      [
+       "partly",
+       1502,
+       563,
+       99,
+       40
+      ],
+      [
+       "a",
+       1634,
+       574,
+       16,
+       19
+      ],
+      [
+       "matter",
+       1683,
+       571,
+       113,
+       22
+      ],
+      [
+       "of",
+       1829,
+       562,
+       40,
+       31
+      ]
+     ],
+     "text": "(in the sense of underlying knowledge ) and partly a matter of",
+     "x0": 559,
+     "x1": 1869,
+     "y0": 561,
+     "y1": 603,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "increasing",
+       555,
+       621,
+       175,
+       39
+      ],
+      [
+       "“performance”",
+       787,
+       617,
+       267,
+       43
+      ],
+      [
+       "capacity.",
+       1118,
+       621,
+       149,
+       39
+      ],
+      [
+       "Some",
+       1337,
+       620,
+       98,
+       30
+      ],
+      [
+       "subtle",
+       1492,
+       619,
+       100,
+       31
+      ],
+      [
+       "grammatical",
+       1650,
+       619,
+       213,
+       41
+      ]
+     ],
+     "text": "increasing “performance” capacity. Some subtle grammatical",
+     "x0": 555,
+     "x1": 1863,
+     "y0": 617,
+     "y1": 660,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "distinctions",
+       556,
+       677,
+       196,
+       31
+      ],
+      [
+       "may",
+       770,
+       688,
+       72,
+       29
+      ],
+      [
+       "not",
+       861,
+       686,
+       57,
+       22
+      ],
+      [
+       "be",
+       936,
+       677,
+       40,
+       31
+      ],
+      [
+       "mastered",
+       995,
+       677,
+       155,
+       31
+      ],
+      [
+       "much",
+       1167,
+       676,
+       99,
+       31
+      ],
+      [
+       "before",
+       1284,
+       676,
+       110,
+       31
+      ],
+      [
+       "the",
+       1414,
+       677,
+       53,
+       30
+      ],
+      [
+       "age",
+       1485,
+       688,
+       56,
+       29
+      ],
+      [
+       "of",
+       1561,
+       676,
+       40,
+       31
+      ],
+      [
+       "ten.",
+       1613,
+       685,
+       63,
+       22
+      ]
+     ],
+     "text": "distinctions may not be mastered much before the age of ten.",
+     "x0": 556,
+     "x1": 1676,
+     "y0": 676,
+     "y1": 717,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 645,
+   "x1": 1869,
+   "y0": 332,
+   "y1": 717,
+   "kind": "body",
+   "cells": [
+    [
+     645
+    ],
+    [
+     555
+    ],
+    [
+     554
+    ],
+    [
+     555
+    ],
+    [
+     559
+    ],
+    [
+     555
+    ],
+    [
+     556
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "With their increasing mastery of grammatical morphemes, children are also improving their ability to carry out “transformations” of the basic sentence structure so as to produce more complex utterances. This grammatical development is partly a matter of growing “ competence” (in the sense of underlying knowledge ) and partly a matter of increasing “performance” capacity. Some subtle grammatical distinctions may not be mastered much before the age of ten.",
+   "size": 13.06,
+   "text": "With their increasing mastery of grammatical morphemes, children are also improving their ability to carry out “transformations” of the basic sentence structure so as to produce more complex utterances. This grammatical development is partly a matter of growing “ competence” (in the sense of underlying knowledge ) and partly a matter of increasing “performance” capacity. Some subtle grammatical distinctions may not be mastered much before the age of ten.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "10.5.",
+       369,
+       859,
+       149,
+       32
+      ],
+      [
+       "4",
+       494,
+       855,
+       26,
+       50
+      ]
+     ],
+     "text": "10.5. 4",
+     "x0": 369,
+     "x1": 520,
+     "y0": 855,
+     "y1": 905,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 369,
+   "x1": 520,
+   "y0": 855,
+   "y1": 905,
+   "kind": "heading",
+   "cells": [
+    [
+     369
+    ]
+   ],
+   "style": "heading",
+   "num": "10.5.",
+   "title": "4",
+   "size": 15.59,
+   "text": "10.5. 4",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Pragmatic",
+       559,
+       855,
+       209,
+       46
+      ],
+      [
+       "development",
+       785,
+       855,
+       268,
+       45
+      ]
+     ],
+     "text": "Pragmatic development",
+     "x0": 559,
+     "x1": 1053,
+     "y0": 855,
+     "y1": 901,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 559,
+   "x1": 1053,
+   "y0": 855,
+   "y1": 901,
+   "kind": "body",
+   "cells": [
+    [
+     559
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Pragmatic development",
+   "size": 14.82,
+   "text": "Pragmatic development",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "While",
+       555,
+       988,
+       109,
+       31
+      ],
+      [
+       "they",
+       684,
+       988,
+       74,
+       41
+      ],
+      [
+       "are",
+       780,
+       1000,
+       50,
+       19
+      ],
+      [
+       "acquiring",
+       853,
+       990,
+       165,
+       39
+      ],
+      [
+       "morpho-syntax",
+       1038,
+       988,
+       267,
+       41
+      ],
+      [
+       "and",
+       1329,
+       989,
+       61,
+       30
+      ],
+      [
+       "vocabulary,",
+       1411,
+       989,
+       208,
+       40
+      ],
+      [
+       "children",
+       1648,
+       989,
+       142,
+       30
+      ],
+      [
+       "are",
+       1813,
+       1000,
+       50,
+       19
+      ]
+     ],
+     "text": "While they are acquiring morpho-syntax and vocabulary, children are",
+     "x0": 555,
+     "x1": 1863,
+     "y0": 988,
+     "y1": 1029,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "also",
+       556,
+       1046,
+       62,
+       30
+      ],
+      [
+       "learning",
+       634,
+       1046,
+       142,
+       40
+      ],
+      [
+       "the",
+       791,
+       1046,
+       52,
+       30
+      ],
+      [
+       "pragmatic",
+       859,
+       1047,
+       170,
+       39
+      ],
+      [
+       "knowledge",
+       1046,
+       1045,
+       193,
+       41
+      ],
+      [
+       "of",
+       1255,
+       1045,
+       41,
+       31
+      ],
+      [
+       "that",
+       1305,
+       1046,
+       64,
+       30
+      ],
+      [
+       "language,",
+       1384,
+       1046,
+       169,
+       40
+      ],
+      [
+       "or",
+       1575,
+       1057,
+       37,
+       19
+      ],
+      [
+       "how",
+       1627,
+       1046,
+       78,
+       30
+      ],
+      [
+       "to",
+       1720,
+       1054,
+       34,
+       22
+      ],
+      [
+       "speak",
+       1770,
+       1046,
+       94,
+       40
+      ]
+     ],
+     "text": "also learning the pragmatic knowledge of that language, or how to speak",
+     "x0": 556,
+     "x1": 1864,
+     "y0": 1045,
+     "y1": 1086,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       557,
+       1111,
+       33,
+       22
+      ],
+      [
+       "others",
+       610,
+       1103,
+       105,
+       31
+      ],
+      [
+       "in",
+       736,
+       1104,
+       32,
+       29
+      ],
+      [
+       "an",
+       791,
+       1114,
+       39,
+       20
+      ],
+      [
+       "appropriate",
+       851,
+       1104,
+       197,
+       40
+      ],
+      [
+       "manner.",
+       1071,
+       1114,
+       142,
+       20
+      ],
+      [
+       "These",
+       1248,
+       1103,
+       104,
+       31
+      ],
+      [
+       "include,",
+       1375,
+       1103,
+       145,
+       37
+      ],
+      [
+       "for",
+       1548,
+       1103,
+       49,
+       31
+      ],
+      [
+       "example,",
+       1619,
+       1103,
+       163,
+       41
+      ],
+      [
+       "the",
+       1811,
+       1103,
+       52,
+       31
+      ]
+     ],
+     "text": "to others in an appropriate manner. These include, for example, the",
+     "x0": 557,
+     "x1": 1863,
+     "y0": 1103,
+     "y1": 1144,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "greeting",
+       557,
+       1161,
+       143,
+       39
+      ],
+      [
+       "forms",
+       722,
+       1159,
+       97,
+       31
+      ],
+      [
+       "to",
+       847,
+       1168,
+       33,
+       22
+      ],
+      [
+       "be",
+       908,
+       1160,
+       40,
+       30
+      ],
+      [
+       "used,",
+       977,
+       1160,
+       93,
+       37
+      ],
+      [
+       "the",
+       1104,
+       1160,
+       53,
+       30
+      ],
+      [
+       "taboo",
+       1186,
+       1160,
+       111,
+       30
+      ],
+      [
+       "words,",
+       1325,
+       1160,
+       137,
+       38
+      ],
+      [
+       "the",
+       1496,
+       1160,
+       53,
+       31
+      ],
+      [
+       "polite",
+       1578,
+       1160,
+       98,
+       40
+      ],
+      [
+       "forms",
+       1704,
+       1160,
+       98,
+       31
+      ],
+      [
+       "of",
+       1831,
+       1160,
+       40,
+       31
+      ]
+     ],
+     "text": "greeting forms to be used, the taboo words, the polite forms of",
+     "x0": 557,
+     "x1": 1871,
+     "y0": 1159,
+     "y1": 1200,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "address",
+       557,
+       1216,
+       121,
+       31
+      ],
+      [
+       "and",
+       696,
+       1216,
+       62,
+       31
+      ],
+      [
+       "the",
+       775,
+       1216,
+       52,
+       31
+      ],
+      [
+       "various",
+       844,
+       1218,
+       124,
+       29
+      ],
+      [
+       "styles",
+       984,
+       1216,
+       90,
+       41
+      ],
+      [
+       "appropriate",
+       1091,
+       1218,
+       197,
+       40
+      ],
+      [
+       "to",
+       1306,
+       1225,
+       33,
+       22
+      ],
+      [
+       "different",
+       1357,
+       1216,
+       147,
+       32
+      ],
+      [
+       "speech",
+       1520,
+       1217,
+       115,
+       41
+      ],
+      [
+       "situations",
+       1652,
+       1218,
+       161,
+       30
+      ],
+      [
+       "of",
+       1831,
+       1217,
+       40,
+       31
+      ]
+     ],
+     "text": "address and the various styles appropriate to different speech situations of",
+     "x0": 557,
+     "x1": 1871,
+     "y0": 1216,
+     "y1": 1258,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "his",
+       557,
+       1274,
+       46,
+       30
+      ],
+      [
+       "community.",
+       622,
+       1275,
+       213,
+       39
+      ]
+     ],
+     "text": "his community.",
+     "x0": 557,
+     "x1": 835,
+     "y0": 1274,
+     "y1": 1314,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 555,
+   "x1": 1871,
+   "y0": 988,
+   "y1": 1314,
+   "kind": "body",
+   "cells": [
+    [
+     555
+    ],
+    [
+     556
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "While they are acquiring morpho-syntax and vocabulary, children are also learning the pragmatic knowledge of that language, or how to speak to others in an appropriate manner. These include, for example, the greeting forms to be used, the taboo words, the polite forms of address and the various styles appropriate to different speech situations of his community.",
+   "size": 12.69,
+   "text": "While they are acquiring morpho-syntax and vocabulary, children are also learning the pragmatic knowledge of that language, or how to speak to others in an appropriate manner. These include, for example, the greeting forms to be used, the taboo words, the polite forms of address and the various styles appropriate to different speech situations of his community.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "One",
+       650,
+       1332,
+       76,
+       30
+      ],
+      [
+       "important",
+       744,
+       1332,
+       173,
+       40
+      ],
+      [
+       "aspect",
+       935,
+       1340,
+       104,
+       32
+      ],
+      [
+       "is",
+       1057,
+       1332,
+       22,
+       30
+      ],
+      [
+       "gender.",
+       1098,
+       1332,
+       129,
+       40
+      ],
+      [
+       "By",
+       1257,
+       1333,
+       50,
+       39
+      ],
+      [
+       "the",
+       1325,
+       1331,
+       53,
+       31
+      ],
+      [
+       "age",
+       1397,
+       1343,
+       55,
+       29
+      ],
+      [
+       "of",
+       1472,
+       1331,
+       40,
+       31
+      ],
+      [
+       "three,",
+       1523,
+       1332,
+       105,
+       37
+      ],
+      [
+       "a",
+       1653,
+       1343,
+       15,
+       19
+      ],
+      [
+       "child",
+       1688,
+       1332,
+       85,
+       31
+      ],
+      [
+       "may",
+       1792,
+       1343,
+       73,
+       29
+      ]
+     ],
+     "text": "One important aspect is gender. By the age of three, a child may",
+     "x0": 650,
+     "x1": 1865,
+     "y0": 1331,
+     "y1": 1372,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "vary",
+       556,
+       1399,
+       75,
+       29
+      ],
+      [
+       "his",
+       649,
+       1388,
+       46,
+       30
+      ],
+      [
+       "speech",
+       710,
+       1388,
+       116,
+       41
+      ],
+      [
+       "style",
+       841,
+       1388,
+       76,
+       40
+      ],
+      [
+       "when",
+       933,
+       1388,
+       98,
+       31
+      ],
+      [
+       "he",
+       1047,
+       1388,
+       40,
+       31
+      ],
+      [
+       "starts",
+       1103,
+       1396,
+       84,
+       23
+      ],
+      [
+       "imitating",
+       1202,
+       1389,
+       158,
+       40
+      ],
+      [
+       "certain",
+       1375,
+       1390,
+       116,
+       29
+      ],
+      [
+       "roles.",
+       1508,
+       1389,
+       90,
+       30
+      ],
+      [
+       "For",
+       1628,
+       1390,
+       60,
+       29
+      ],
+      [
+       "instance,",
+       1702,
+       1390,
+       156,
+       37
+      ]
+     ],
+     "text": "vary his speech style when he starts imitating certain roles. For instance,",
+     "x0": 556,
+     "x1": 1858,
+     "y0": 1388,
+     "y1": 1429,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       557,
+       1457,
+       16,
+       19
+      ],
+      [
+       "boy",
+       590,
+       1445,
+       66,
+       40
+      ],
+      [
+       "may",
+       677,
+       1457,
+       72,
+       29
+      ],
+      [
+       "show",
+       771,
+       1445,
+       91,
+       31
+      ],
+      [
+       "he",
+       885,
+       1445,
+       40,
+       31
+      ],
+      [
+       "is",
+       948,
+       1447,
+       23,
+       29
+      ],
+      [
+       "being",
+       993,
+       1445,
+       97,
+       41
+      ],
+      [
+       "an",
+       1112,
+       1457,
+       39,
+       19
+      ],
+      [
+       "adult",
+       1173,
+       1445,
+       85,
+       31
+      ],
+      [
+       "by",
+       1280,
+       1445,
+       42,
+       41
+      ],
+      [
+       "saying",
+       1344,
+       1447,
+       108,
+       39
+      ],
+      [
+       "to",
+       1474,
+       1454,
+       33,
+       22
+      ],
+      [
+       "younger",
+       1530,
+       1457,
+       147,
+       30
+      ],
+      [
+       "children,",
+       1699,
+       1446,
+       159,
+       37
+      ]
+     ],
+     "text": "a boy may show he is being an adult by saying to younger children,",
+     "x0": 557,
+     "x1": 1858,
+     "y0": 1445,
+     "y1": 1487,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“Come",
+       559,
+       1500,
+       121,
+       33
+      ],
+      [
+       "to",
+       698,
+       1510,
+       27,
+       23
+      ],
+      [
+       "dadda,",
+       744,
+       1502,
+       109,
+       37
+      ],
+      [
+       "there’s",
+       881,
+       1502,
+       98,
+       31
+      ],
+      [
+       "a",
+       1000,
+       1514,
+       16,
+       19
+      ],
+      [
+       "good",
+       1031,
+       1503,
+       76,
+       40
+      ],
+      [
+       "girl”",
+       1120,
+       1500,
+       75,
+       43
+      ],
+      [
+       "etc.",
+       1223,
+       1512,
+       60,
+       21
+      ],
+      [
+       "This",
+       1316,
+       1503,
+       76,
+       30
+      ],
+      [
+       "shows",
+       1413,
+       1503,
+       105,
+       30
+      ],
+      [
+       "the",
+       1539,
+       1503,
+       53,
+       30
+      ],
+      [
+       "child",
+       1614,
+       1503,
+       85,
+       31
+      ],
+      [
+       "is",
+       1720,
+       1505,
+       22,
+       29
+      ],
+      [
+       "aware",
+       1763,
+       1515,
+       101,
+       19
+      ]
+     ],
+     "text": "“Come to dadda, there’s a good girl” etc. This shows the child is aware",
+     "x0": 559,
+     "x1": 1864,
+     "y0": 1500,
+     "y1": 1543,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       558,
+       1558,
+       65,
+       31
+      ],
+      [
+       "certain",
+       641,
+       1560,
+       115,
+       29
+      ],
+      [
+       "ways",
+       778,
+       1570,
+       83,
+       29
+      ],
+      [
+       "of",
+       883,
+       1559,
+       41,
+       30
+      ],
+      [
+       "speaking",
+       938,
+       1559,
+       150,
+       40
+      ],
+      [
+       "are",
+       1109,
+       1570,
+       50,
+       20
+      ],
+      [
+       "appropriate",
+       1180,
+       1561,
+       198,
+       39
+      ],
+      [
+       "to",
+       1401,
+       1568,
+       33,
+       22
+      ],
+      [
+       "special",
+       1456,
+       1560,
+       112,
+       40
+      ],
+      [
+       "roles.",
+       1590,
+       1560,
+       90,
+       30
+      ],
+      [
+       "Besides,",
+       1714,
+       1560,
+       144,
+       37
+      ]
+     ],
+     "text": "that certain ways of speaking are appropriate to special roles. Besides,",
+     "x0": 558,
+     "x1": 1858,
+     "y0": 1558,
+     "y1": 1600,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "gender",
+       557,
+       1616,
+       120,
+       40
+      ],
+      [
+       "differences",
+       705,
+       1616,
+       185,
+       31
+      ],
+      [
+       "can",
+       919,
+       1627,
+       57,
+       20
+      ],
+      [
+       "also",
+       1006,
+       1616,
+       62,
+       31
+      ],
+      [
+       "be",
+       1096,
+       1616,
+       40,
+       31
+      ],
+      [
+       "found",
+       1165,
+       1616,
+       103,
+       31
+      ],
+      [
+       "in",
+       1296,
+       1618,
+       32,
+       29
+      ],
+      [
+       "the",
+       1358,
+       1616,
+       52,
+       31
+      ],
+      [
+       "topics",
+       1440,
+       1618,
+       100,
+       39
+      ],
+      [
+       "and",
+       1569,
+       1617,
+       61,
+       31
+      ],
+      [
+       "quantity",
+       1659,
+       1618,
+       143,
+       40
+      ],
+      [
+       "of",
+       1832,
+       1617,
+       40,
+       31
+      ]
+     ],
+     "text": "gender differences can also be found in the topics and quantity of",
+     "x0": 557,
+     "x1": 1872,
+     "y0": 1616,
+     "y1": 1658,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "children",
+       558,
+       1672,
+       142,
+       31
+      ],
+      [
+       "talk.",
+       719,
+       1673,
+       71,
+       31
+      ]
+     ],
+     "text": "children talk.",
+     "x0": 558,
+     "x1": 790,
+     "y0": 1672,
+     "y1": 1704,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 650,
+   "x1": 1872,
+   "y0": 1331,
+   "y1": 1704,
+   "kind": "body",
+   "cells": [
+    [
+     650
+    ],
+    [
+     556
+    ],
+    [
+     557
+    ],
+    [
+     559
+    ],
+    [
+     558
+    ],
+    [
+     557
+    ],
+    [
+     558
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "One important aspect is gender. By the age of three, a child may vary his speech style when he starts imitating certain roles. For instance, a boy may show he is being an adult by saying to younger children, “Come to dadda, there’s a good girl” etc. This shows the child is aware that certain ways of speaking are appropriate to special roles. Besides, gender differences can also be found in the topics and quantity of children talk.",
+   "size": 12.49,
+   "text": "One important aspect is gender. By the age of three, a child may vary his speech style when he starts imitating certain roles. For instance, a boy may show he is being an adult by saying to younger children, “Come to dadda, there’s a good girl” etc. This shows the child is aware that certain ways of speaking are appropriate to special roles. Besides, gender differences can also be found in the topics and quantity of children talk.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Politeness",
+       649,
+       1730,
+       171,
+       32
+      ],
+      [
+       "is",
+       840,
+       1732,
+       22,
+       29
+      ],
+      [
+       "one",
+       888,
+       1742,
+       62,
+       20
+      ],
+      [
+       "of",
+       976,
+       1731,
+       40,
+       31
+      ],
+      [
+       "the",
+       1034,
+       1731,
+       53,
+       31
+      ],
+      [
+       "few",
+       1112,
+       1731,
+       64,
+       31
+      ],
+      [
+       "aspects",
+       1199,
+       1740,
+       117,
+       32
+      ],
+      [
+       "of",
+       1342,
+       1731,
+       40,
+       31
+      ],
+      [
+       "speech",
+       1399,
+       1732,
+       116,
+       40
+      ],
+      [
+       "that",
+       1541,
+       1732,
+       64,
+       31
+      ],
+      [
+       "are",
+       1630,
+       1744,
+       49,
+       19
+      ],
+      [
+       "explicitly",
+       1705,
+       1732,
+       159,
+       41
+      ]
+     ],
+     "text": "Politeness is one of the few aspects of speech that are explicitly",
+     "x0": 649,
+     "x1": 1864,
+     "y0": 1730,
+     "y1": 1773,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "taught",
+       558,
+       1788,
+       109,
+       40
+      ],
+      [
+       "by",
+       685,
+       1788,
+       42,
+       40
+      ],
+      [
+       "adults.",
+       751,
+       1788,
+       108,
+       31
+      ],
+      [
+       "Approximately",
+       895,
+       1788,
+       263,
+       41
+      ],
+      [
+       "at",
+       1182,
+       1797,
+       28,
+       22
+      ],
+      [
+       "the",
+       1235,
+       1788,
+       53,
+       31
+      ],
+      [
+       "age",
+       1312,
+       1800,
+       56,
+       29
+      ],
+      [
+       "of",
+       1393,
+       1789,
+       40,
+       30
+      ],
+      [
+       "three",
+       1451,
+       1789,
+       87,
+       30
+      ],
+      [
+       "or",
+       1563,
+       1800,
+       37,
+       19
+      ],
+      [
+       "four,",
+       1624,
+       1789,
+       88,
+       38
+      ],
+      [
+       "parents",
+       1742,
+       1798,
+       123,
+       32
+      ]
+     ],
+     "text": "taught by adults. Approximately at the age of three or four, parents",
+     "x0": 558,
+     "x1": 1865,
+     "y0": 1788,
+     "y1": 1830,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "begin",
+       557,
+       1844,
+       96,
+       41
+      ],
+      [
+       "to",
+       672,
+       1854,
+       33,
+       21
+      ],
+      [
+       "introduce",
+       724,
+       1845,
+       168,
+       30
+      ],
+      [
+       "comments",
+       912,
+       1854,
+       180,
+       22
+      ],
+      [
+       "which",
+       1112,
+       1845,
+       110,
+       31
+      ],
+      [
+       "focus",
+       1242,
+       1845,
+       89,
+       31
+      ],
+      [
+       "attention",
+       1352,
+       1847,
+       154,
+       29
+      ],
+      [
+       "on",
+       1528,
+       1857,
+       43,
+       19
+      ],
+      [
+       "the",
+       1592,
+       1846,
+       54,
+       31
+      ],
+      [
+       "appropriate",
+       1667,
+       1848,
+       197,
+       39
+      ]
+     ],
+     "text": "begin to introduce comments which focus attention on the appropriate",
+     "x0": 557,
+     "x1": 1864,
+     "y0": 1844,
+     "y1": 1887,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "use",
+       558,
+       1912,
+       53,
+       19
+      ],
+      [
+       "of",
+       633,
+       1901,
+       39,
+       30
+      ],
+      [
+       "language.",
+       690,
+       1901,
+       162,
+       40
+      ],
+      [
+       "They",
+       889,
+       1901,
+       93,
+       40
+      ],
+      [
+       "say",
+       1006,
+       1913,
+       50,
+       28
+      ],
+      [
+       "constantly",
+       1082,
+       1902,
+       174,
+       40
+      ],
+      [
+       "“",
+       1283,
+       1900,
+       16,
+       11
+      ],
+      [
+       "Don’t",
+       1312,
+       1904,
+       98,
+       29
+      ],
+      [
+       "talk",
+       1434,
+       1902,
+       57,
+       31
+      ],
+      [
+       "when",
+       1516,
+       1903,
+       82,
+       30
+      ],
+      [
+       "I’m",
+       1624,
+       1904,
+       55,
+       29
+      ],
+      [
+       "talking”",
+       1706,
+       1900,
+       130,
+       43
+      ],
+      [
+       ",",
+       1852,
+       1929,
+       7,
+       12
+      ]
+     ],
+     "text": "use of language. They say constantly “ Don’t talk when I’m talking” ,",
+     "x0": 558,
+     "x1": 1859,
+     "y0": 1900,
+     "y1": 1943,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“Don’t",
+       560,
+       1955,
+       123,
+       33
+      ],
+      [
+       "shout",
+       700,
+       1958,
+       84,
+       30
+      ],
+      [
+       "at",
+       805,
+       1966,
+       29,
+       22
+      ],
+      [
+       "the",
+       856,
+       1959,
+       45,
+       30
+      ],
+      [
+       "table,”",
+       923,
+       1956,
+       114,
+       40
+      ],
+      [
+       "etc.",
+       1066,
+       1967,
+       59,
+       22
+      ],
+      [
+       "A",
+       1160,
+       1960,
+       29,
+       29
+      ],
+      [
+       "typical",
+       1212,
+       1959,
+       113,
+       40
+      ],
+      [
+       "example",
+       1348,
+       1959,
+       144,
+       40
+      ],
+      [
+       "is",
+       1515,
+       1961,
+       23,
+       29
+      ],
+      [
+       "that",
+       1561,
+       1960,
+       65,
+       30
+      ],
+      [
+       "hundreds",
+       1648,
+       1960,
+       161,
+       30
+      ],
+      [
+       "of",
+       1832,
+       1960,
+       40,
+       31
+      ]
+     ],
+     "text": "“Don’t shout at the table,” etc. A typical example is that hundreds of",
+     "x0": 560,
+     "x1": 1872,
+     "y0": 1955,
+     "y1": 1999,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "times",
+       558,
+       2016,
+       90,
+       29
+      ],
+      [
+       "parents",
+       667,
+       2023,
+       122,
+       32
+      ],
+      [
+       "remind",
+       808,
+       2015,
+       125,
+       30
+      ],
+      [
+       "children",
+       951,
+       2015,
+       142,
+       31
+      ],
+      [
+       "to",
+       1112,
+       2024,
+       33,
+       22
+      ],
+      [
+       "say",
+       1164,
+       2027,
+       50,
+       29
+      ],
+      [
+       "please",
+       1230,
+       2016,
+       95,
+       40
+      ],
+      [
+       "and",
+       1342,
+       2016,
+       61,
+       31
+      ],
+      [
+       "thank",
+       1423,
+       2016,
+       89,
+       30
+      ],
+      [
+       "you:",
+       1531,
+       2028,
+       72,
+       28
+      ]
+     ],
+     "text": "times parents remind children to say please and thank you:",
+     "x0": 558,
+     "x1": 1603,
+     "y0": 2015,
+     "y1": 2056,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1872,
+   "y0": 1730,
+   "y1": 2056,
+   "kind": "body",
+   "cells": [
+    [
+     649
+    ],
+    [
+     558
+    ],
+    [
+     557
+    ],
+    [
+     558
+    ],
+    [
+     560
+    ],
+    [
+     558
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Politeness is one of the few aspects of speech that are explicitly taught by adults. Approximately at the age of three or four, parents begin to introduce comments which focus attention on the appropriate use of language. They say constantly “ Don’t talk when I’m talking” , “Don’t shout at the table,” etc. A typical example is that hundreds of times parents remind children to say please and thank you:",
+   "size": 12.65,
+   "text": "Politeness is one of the few aspects of speech that are explicitly taught by adults. Approximately at the age of three or four, parents begin to introduce comments which focus attention on the appropriate use of language. They say constantly “ Don’t talk when I’m talking” , “Don’t shout at the table,” etc. A typical example is that hundreds of times parents remind children to say please and thank you:",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(10-10)",
+       653,
+       2093,
+       169,
+       40
+      ],
+      [
+       "Child:",
+       857,
+       2095,
+       119,
+       31
+      ],
+      [
+       "Can",
+       1026,
+       2097,
+       70,
+       30
+      ],
+      [
+       "I",
+       1116,
+       2097,
+       10,
+       29
+      ],
+      [
+       "have",
+       1146,
+       2096,
+       79,
+       31
+      ],
+      [
+       "a",
+       1245,
+       2108,
+       15,
+       19
+      ],
+      [
+       "cake?",
+       1279,
+       2096,
+       98,
+       36
+      ]
+     ],
+     "text": "(10-10) Child: Can I have a cake?",
+     "x0": 653,
+     "x1": 1377,
+     "y0": 2093,
+     "y1": 2133,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 653,
+   "x1": 1377,
+   "y0": 2093,
+   "y1": 2133,
+   "kind": "example",
+   "cells": [
+    [
+     653,
+     822
+    ]
+   ],
+   "style": "example",
+   "num": "10-10",
+   "title": "Child: Can I have a cake?",
+   "size": 15.17,
+   "text": "(10-10) Child: Can I have a cake?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Parent:",
+       855,
+       2154,
+       143,
+       30
+      ],
+      [
+       "What",
+       1024,
+       2153,
+       99,
+       31
+      ],
+      [
+       "do",
+       1141,
+       2153,
+       42,
+       31
+      ],
+      [
+       "you",
+       1202,
+       2165,
+       65,
+       29
+      ],
+      [
+       "say?",
+       1287,
+       2157,
+       71,
+       37
+      ]
+     ],
+     "text": "Parent: What do you say?",
+     "x0": 855,
+     "x1": 1358,
+     "y0": 2153,
+     "y1": 2194,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 855,
+   "x1": 1358,
+   "y0": 2153,
+   "y1": 2194,
+   "kind": "body",
+   "cells": [
+    [
+     855
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Parent: What do you say?",
+   "size": 13.9,
+   "text": "Parent: What do you say?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Child:",
+       857,
+       2210,
+       119,
+       31
+      ],
+      [
+       "Please.",
+       1025,
+       2211,
+       114,
+       31
+      ]
+     ],
+     "text": "Child: Please.",
+     "x0": 857,
+     "x1": 1139,
+     "y0": 2210,
+     "y1": 2242,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 857,
+   "x1": 1139,
+   "y0": 2210,
+   "y1": 2242,
+   "kind": "body",
+   "cells": [
+    [
+     857
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Child: Please.",
+   "size": 14.42,
+   "text": "Child: Please.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Parent:",
+       856,
+       2269,
+       142,
+       30
+      ],
+      [
+       "Yes.",
+       1024,
+       2270,
+       74,
+       29
+      ]
+     ],
+     "text": "Parent: Yes.",
+     "x0": 856,
+     "x1": 1098,
+     "y0": 2269,
+     "y1": 2299,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 856,
+   "x1": 1098,
+   "y0": 2269,
+   "y1": 2299,
+   "kind": "body",
+   "cells": [
+    [
+     856
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Parent: Yes.",
+   "size": 13.72,
+   "text": "Parent: Yes.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(10-11)",
+       654,
+       2345,
+       168,
+       41
+      ],
+      [
+       "Parent:",
+       856,
+       2350,
+       142,
+       30
+      ],
+      [
+       "Here’s",
+       1026,
+       2349,
+       111,
+       31
+      ],
+      [
+       "an",
+       1156,
+       2361,
+       39,
+       19
+      ],
+      [
+       "ice-cream.",
+       1213,
+       2350,
+       182,
+       30
+      ]
+     ],
+     "text": "(10-11) Parent: Here’s an ice-cream.",
+     "x0": 654,
+     "x1": 1395,
+     "y0": 2345,
+     "y1": 2386,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 654,
+   "x1": 1395,
+   "y0": 2345,
+   "y1": 2386,
+   "kind": "example",
+   "cells": [
+    [
+     654,
+     822
+    ]
+   ],
+   "style": "example",
+   "num": "10-11",
+   "title": "Parent: Here’s an ice-cream.",
+   "size": 14.38,
+   "text": "(10-11) Parent: Here’s an ice-cream.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(Child",
+       860,
+       2404,
+       122,
+       40
+      ],
+      [
+       "accepts",
+       1000,
+       2415,
+       122,
+       32
+      ],
+      [
+       "it.",
+       1140,
+       2408,
+       34,
+       29
+      ],
+      [
+       ")",
+       1193,
+       2404,
+       12,
+       40
+      ]
+     ],
+     "text": "(Child accepts it. )",
+     "x0": 860,
+     "x1": 1205,
+     "y0": 2404,
+     "y1": 2447,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 860,
+   "x1": 1205,
+   "y0": 2404,
+   "y1": 2447,
+   "kind": "body",
+   "cells": [
+    [
+     860
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "(Child accepts it. )",
+   "size": 13.26,
+   "text": "(Child accepts it. )",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Parent:",
+       856,
+       2464,
+       142,
+       30
+      ],
+      [
+       "What",
+       1025,
+       2464,
+       98,
+       31
+      ],
+      [
+       "do",
+       1141,
+       2464,
+       43,
+       30
+      ],
+      [
+       "you",
+       1202,
+       2475,
+       66,
+       29
+      ],
+      [
+       "say?",
+       1287,
+       2467,
+       72,
+       37
+      ]
+     ],
+     "text": "Parent: What do you say?",
+     "x0": 856,
+     "x1": 1359,
+     "y0": 2464,
+     "y1": 2504,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 856,
+   "x1": 1359,
+   "y0": 2464,
+   "y1": 2504,
+   "kind": "body",
+   "cells": [
+    [
+     856
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Parent: What do you say?",
+   "size": 13.9,
+   "text": "Parent: What do you say?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Child:",
+       857,
+       2520,
+       119,
+       31
+      ],
+      [
+       "Thank",
+       1025,
+       2521,
+       116,
+       31
+      ],
+      [
+       "you.",
+       1157,
+       2533,
+       77,
+       29
+      ]
+     ],
+     "text": "Child: Thank you.",
+     "x0": 857,
+     "x1": 1234,
+     "y0": 2520,
+     "y1": 2562,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 857,
+   "x1": 1234,
+   "y0": 2520,
+   "y1": 2562,
+   "kind": "body",
+   "cells": [
+    [
+     857
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Child: Thank you.",
+   "size": 14.66,
+   "text": "Child: Thank you.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Parent:",
+       856,
+       2579,
+       142,
+       30
+      ],
+      [
+       "That’s",
+       1025,
+       2578,
+       108,
+       31
+      ],
+      [
+       "right.",
+       1151,
+       2578,
+       92,
+       41
+      ]
+     ],
+     "text": "Parent: That’s right.",
+     "x0": 856,
+     "x1": 1243,
+     "y0": 2578,
+     "y1": 2619,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 856,
+   "x1": 1243,
+   "y0": 2578,
+   "y1": 2619,
+   "kind": "body",
+   "cells": [
+    [
+     856
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Parent: That’s right.",
+   "size": 13.69,
+   "text": "Parent: That’s right.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Gradually",
+       559,
+       2657,
+       169,
+       40
+      ],
+      [
+       "the",
+       746,
+       2657,
+       53,
+       31
+      ],
+      [
+       "child",
+       818,
+       2658,
+       85,
+       30
+      ],
+      [
+       "learns",
+       921,
+       2658,
+       98,
+       31
+      ],
+      [
+       "the",
+       1040,
+       2658,
+       53,
+       31
+      ],
+      [
+       "intention",
+       1113,
+       2660,
+       159,
+       29
+      ],
+      [
+       "beneath",
+       1293,
+       2659,
+       137,
+       31
+      ],
+      [
+       "the",
+       1451,
+       2659,
+       53,
+       31
+      ],
+      [
+       "linguistic",
+       1525,
+       2659,
+       155,
+       41
+      ],
+      [
+       "form.",
+       1702,
+       2660,
+       94,
+       31
+      ],
+      [
+       "In",
+       1830,
+       2662,
+       35,
+       29
+      ]
+     ],
+     "text": "Gradually the child learns the intention beneath the linguistic form. In",
+     "x0": 559,
+     "x1": 1865,
+     "y0": 2657,
+     "y1": 2700,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "other",
+       558,
+       2714,
+       93,
+       30
+      ],
+      [
+       "words,",
+       668,
+       2715,
+       123,
+       37
+      ],
+      [
+       "he",
+       815,
+       2715,
+       40,
+       30
+      ],
+      [
+       "has",
+       874,
+       2715,
+       52,
+       30
+      ],
+      [
+       "to",
+       945,
+       2723,
+       34,
+       23
+      ],
+      [
+       "learn",
+       997,
+       2715,
+       85,
+       31
+      ],
+      [
+       "to",
+       1100,
+       2724,
+       34,
+       22
+      ],
+      [
+       "“read",
+       1154,
+       2714,
+       99,
+       32
+      ],
+      [
+       "between",
+       1270,
+       2716,
+       150,
+       31
+      ],
+      [
+       "the",
+       1438,
+       2716,
+       53,
+       31
+      ],
+      [
+       "lines”.",
+       1510,
+       2714,
+       114,
+       33
+      ],
+      [
+       "Look",
+       1656,
+       2717,
+       92,
+       30
+      ],
+      [
+       "at",
+       1766,
+       2726,
+       29,
+       21
+      ],
+      [
+       "the",
+       1813,
+       2718,
+       53,
+       30
+      ]
+     ],
+     "text": "other words, he has to learn to “read between the lines”. Look at the",
+     "x0": 558,
+     "x1": 1866,
+     "y0": 2714,
+     "y1": 2752,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 559,
+   "x1": 1866,
+   "y0": 2657,
+   "y1": 2752,
+   "kind": "body",
+   "cells": [
+    [
+     559
+    ],
+    [
+     558
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Gradually the child learns the intention beneath the linguistic form. In other words, he has to learn to “read between the lines”. Look at the",
+   "size": 13.72,
+   "text": "Gradually the child learns the intention beneath the linguistic form. In other words, he has to learn to “read between the lines”. Look at the",
+   "nlines": 2
+  }
+ ]
+}

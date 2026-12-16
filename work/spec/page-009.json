@@ -1,0 +1,3357 @@
+{
+ "page": 9,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1931,
+ "body_size": 12.75,
+ "leading": 61.5,
+ "gap_med": 20,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 8 Language and Society",
+   "x0": 1409,
+   "x1": 1903,
+   "y0": 2898,
+   "y1": 2932
+  },
+  {
+   "text": "113",
+   "x0": 1958,
+   "x1": 2022,
+   "y0": 2902,
+   "y1": 2930
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "communication",
+       614,
+       280,
+       276,
+       30
+      ],
+      [
+       "in",
+       909,
+       280,
+       32,
+       29
+      ],
+      [
+       "the",
+       960,
+       278,
+       54,
+       32
+      ],
+      [
+       "old",
+       1033,
+       279,
+       55,
+       30
+      ],
+      [
+       "days",
+       1107,
+       278,
+       72,
+       41
+      ],
+      [
+       "when",
+       1200,
+       278,
+       97,
+       31
+      ],
+      [
+       "travel",
+       1317,
+       278,
+       96,
+       31
+      ],
+      [
+       "was",
+       1432,
+       290,
+       62,
+       19
+      ],
+      [
+       "difficult",
+       1515,
+       278,
+       133,
+       31
+      ],
+      [
+       "and",
+       1668,
+       279,
+       62,
+       30
+      ],
+      [
+       "there",
+       1751,
+       278,
+       87,
+       31
+      ],
+      [
+       "was",
+       1858,
+       290,
+       63,
+       19
+      ]
+     ],
+     "text": "communication in the old days when travel was difficult and there was",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 278,
+     "y1": 319,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "little",
+       613,
+       340,
+       76,
+       31
+      ],
+      [
+       "communication",
+       707,
+       342,
+       277,
+       29
+      ],
+      [
+       "between",
+       1000,
+       340,
+       150,
+       31
+      ],
+      [
+       "rural",
+       1166,
+       340,
+       79,
+       31
+      ],
+      [
+       "communities",
+       1262,
+       341,
+       226,
+       30
+      ],
+      [
+       "separated",
+       1504,
+       340,
+       160,
+       40
+      ],
+      [
+       "by",
+       1679,
+       340,
+       43,
+       40
+      ],
+      [
+       "some",
+       1737,
+       351,
+       90,
+       19
+      ],
+      [
+       "kind",
+       1844,
+       340,
+       78,
+       30
+      ]
+     ],
+     "text": "little communication between rural communities separated by some kind",
+     "x0": 613,
+     "x1": 1922,
+     "y0": 340,
+     "y1": 380,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       614,
+       401,
+       40,
+       31
+      ],
+      [
+       "geographical",
+       665,
+       401,
+       220,
+       41
+      ],
+      [
+       "barrier.",
+       907,
+       401,
+       125,
+       31
+      ],
+      [
+       "In",
+       1068,
+       403,
+       36,
+       28
+      ],
+      [
+       "most",
+       1126,
+       409,
+       84,
+       22
+      ],
+      [
+       "cases,",
+       1232,
+       412,
+       98,
+       26
+      ],
+      [
+       "however,",
+       1358,
+       401,
+       171,
+       38
+      ],
+      [
+       "the",
+       1558,
+       401,
+       52,
+       30
+      ],
+      [
+       "regional",
+       1633,
+       400,
+       141,
+       41
+      ],
+      [
+       "dialects",
+       1796,
+       401,
+       125,
+       30
+      ]
+     ],
+     "text": "of geographical barrier. In most cases, however, the regional dialects",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 400,
+     "y1": 442,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "spoken",
+       613,
+       462,
+       123,
+       41
+      ],
+      [
+       "in",
+       757,
+       464,
+       32,
+       29
+      ],
+      [
+       "two",
+       815,
+       471,
+       66,
+       22
+      ],
+      [
+       "neighbouring",
+       908,
+       462,
+       237,
+       41
+      ],
+      [
+       "areas",
+       1168,
+       473,
+       82,
+       19
+      ],
+      [
+       "are",
+       1275,
+       473,
+       49,
+       19
+      ],
+      [
+       "mutually",
+       1349,
+       462,
+       154,
+       40
+      ],
+      [
+       "intelligible",
+       1528,
+       461,
+       183,
+       41
+      ],
+      [
+       "to",
+       1737,
+       470,
+       33,
+       22
+      ],
+      [
+       "a",
+       1796,
+       473,
+       15,
+       19
+      ],
+      [
+       "great",
+       1837,
+       470,
+       84,
+       32
+      ]
+     ],
+     "text": "spoken in two neighbouring areas are mutually intelligible to a great",
+     "x0": 613,
+     "x1": 1921,
+     "y0": 461,
+     "y1": 503,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "extent,",
+       614,
+       532,
+       125,
+       29
+      ],
+      [
+       "and",
+       766,
+       523,
+       62,
+       31
+      ],
+      [
+       "the",
+       854,
+       523,
+       53,
+       31
+      ],
+      [
+       "change",
+       934,
+       523,
+       122,
+       41
+      ],
+      [
+       "from",
+       1082,
+       523,
+       84,
+       30
+      ],
+      [
+       "one",
+       1192,
+       534,
+       64,
+       20
+      ],
+      [
+       "dialect",
+       1282,
+       523,
+       112,
+       31
+      ],
+      [
+       "to",
+       1420,
+       531,
+       34,
+       23
+      ],
+      [
+       "another",
+       1480,
+       523,
+       134,
+       31
+      ],
+      [
+       "is",
+       1639,
+       525,
+       23,
+       29
+      ],
+      [
+       "very",
+       1688,
+       534,
+       76,
+       29
+      ],
+      [
+       "often",
+       1791,
+       523,
+       88,
+       31
+      ],
+      [
+       "a",
+       1906,
+       535,
+       14,
+       19
+      ]
+     ],
+     "text": "extent, and the change from one dialect to another is very often a",
+     "x0": 614,
+     "x1": 1920,
+     "y0": 523,
+     "y1": 564,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "gradual,",
+       614,
+       584,
+       142,
+       41
+      ],
+      [
+       "rather",
+       781,
+       584,
+       102,
+       31
+      ],
+      [
+       "than",
+       905,
+       585,
+       74,
+       30
+      ],
+      [
+       "an",
+       1001,
+       596,
+       38,
+       19
+      ],
+      [
+       "abrupt",
+       1061,
+       584,
+       112,
+       41
+      ],
+      [
+       "process.",
+       1194,
+       595,
+       135,
+       30
+      ],
+      [
+       "Although",
+       1362,
+       584,
+       168,
+       41
+      ],
+      [
+       "geographical",
+       1551,
+       584,
+       221,
+       41
+      ],
+      [
+       "barriers",
+       1792,
+       584,
+       129,
+       31
+      ]
+     ],
+     "text": "gradual, rather than an abrupt process. Although geographical barriers",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 584,
+     "y1": 625,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       614,
+       657,
+       50,
+       20
+      ],
+      [
+       "the",
+       683,
+       646,
+       53,
+       31
+      ],
+      [
+       "major",
+       755,
+       647,
+       101,
+       40
+      ],
+      [
+       "sources",
+       873,
+       657,
+       126,
+       20
+      ],
+      [
+       "of",
+       1018,
+       645,
+       40,
+       32
+      ],
+      [
+       "regional",
+       1069,
+       646,
+       140,
+       41
+      ],
+      [
+       "variation",
+       1226,
+       647,
+       154,
+       30
+      ],
+      [
+       "of",
+       1398,
+       645,
+       40,
+       32
+      ],
+      [
+       "language,",
+       1449,
+       646,
+       170,
+       40
+      ],
+      [
+       "loyalty",
+       1643,
+       646,
+       117,
+       40
+      ],
+      [
+       "to",
+       1779,
+       654,
+       34,
+       23
+      ],
+      [
+       "one’s",
+       1833,
+       646,
+       88,
+       31
+      ]
+     ],
+     "text": "are the major sources of regional variation of language, loyalty to one’s",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 645,
+     "y1": 687,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "native",
+       614,
+       709,
+       104,
+       29
+      ],
+      [
+       "speech",
+       739,
+       707,
+       116,
+       41
+      ],
+      [
+       "and",
+       880,
+       708,
+       62,
+       30
+      ],
+      [
+       "physical",
+       967,
+       707,
+       137,
+       41
+      ],
+      [
+       "and",
+       1129,
+       707,
+       62,
+       31
+      ],
+      [
+       "psychological",
+       1216,
+       707,
+       235,
+       41
+      ],
+      [
+       "resistance",
+       1476,
+       709,
+       163,
+       29
+      ],
+      [
+       "to",
+       1665,
+       716,
+       33,
+       22
+      ],
+      [
+       "change",
+       1725,
+       707,
+       120,
+       41
+      ],
+      [
+       "are",
+       1871,
+       719,
+       50,
+       20
+      ]
+     ],
+     "text": "native speech and physical and psychological resistance to change are",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 707,
+     "y1": 748,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "among",
+       614,
+       780,
+       120,
+       29
+      ],
+      [
+       "other",
+       751,
+       768,
+       93,
+       31
+      ],
+      [
+       "reasons",
+       862,
+       780,
+       124,
+       19
+      ],
+      [
+       "of",
+       1004,
+       768,
+       41,
+       31
+      ],
+      [
+       "such",
+       1055,
+       768,
+       78,
+       31
+      ],
+      [
+       "variations.",
+       1150,
+       770,
+       177,
+       29
+      ]
+     ],
+     "text": "among other reasons of such variations.",
+     "x0": 614,
+     "x1": 1327,
+     "y0": 768,
+     "y1": 809,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 614,
+   "x1": 1922,
+   "y0": 278,
+   "y1": 809,
+   "kind": "body",
+   "cells": [
+    [
+     614
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "communication in the old days when travel was difficult and there was little communication between rural communities separated by some kind of geographical barrier. In most cases, however, the regional dialects spoken in two neighbouring areas are mutually intelligible to a great extent, and the change from one dialect to another is very often a gradual, rather than an abrupt process. Although geographical barriers are the major sources of regional variation of language, loyalty to one’s native speech and physical and psychological resistance to change are among other reasons of such variations.",
+   "size": 12.75,
+   "text": "communication in the old days when travel was difficult and there was little communication between rural communities separated by some kind of geographical barrier. In most cases, however, the regional dialects spoken in two neighbouring areas are mutually intelligible to a great extent, and the change from one dialect to another is very often a gradual, rather than an abrupt process. Although geographical barriers are the major sources of regional variation of language, loyalty to one’s native speech and physical and psychological resistance to change are among other reasons of such variations.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       708,
+       831,
+       35,
+       29
+      ],
+      [
+       "the",
+       761,
+       830,
+       54,
+       31
+      ],
+      [
+       "present",
+       832,
+       838,
+       125,
+       32
+      ],
+      [
+       "day,",
+       974,
+       830,
+       75,
+       40
+      ],
+      [
+       "as",
+       1072,
+       841,
+       28,
+       19
+      ],
+      [
+       "there",
+       1118,
+       829,
+       87,
+       31
+      ],
+      [
+       "is",
+       1222,
+       831,
+       23,
+       29
+      ],
+      [
+       "a",
+       1270,
+       841,
+       7,
+       20
+      ],
+      [
+       "marked",
+       1294,
+       830,
+       131,
+       31
+      ],
+      [
+       "increase",
+       1441,
+       831,
+       137,
+       30
+      ],
+      [
+       "in",
+       1595,
+       831,
+       32,
+       29
+      ],
+      [
+       "communication",
+       1645,
+       832,
+       275,
+       29
+      ]
+     ],
+     "text": "In the present day, as there is a marked increase in communication",
+     "x0": 708,
+     "x1": 1920,
+     "y0": 829,
+     "y1": 870,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brought",
+       614,
+       891,
+       140,
+       41
+      ],
+      [
+       "about",
+       779,
+       891,
+       98,
+       31
+      ],
+      [
+       "by",
+       906,
+       891,
+       42,
+       41
+      ],
+      [
+       "mass",
+       977,
+       902,
+       78,
+       20
+      ],
+      [
+       "media",
+       1085,
+       891,
+       103,
+       31
+      ],
+      [
+       "and",
+       1218,
+       891,
+       62,
+       31
+      ],
+      [
+       "by",
+       1308,
+       891,
+       43,
+       41
+      ],
+      [
+       "the",
+       1380,
+       891,
+       53,
+       31
+      ],
+      [
+       "development",
+       1463,
+       891,
+       228,
+       41
+      ],
+      [
+       "of",
+       1722,
+       891,
+       40,
+       32
+      ],
+      [
+       "modern",
+       1784,
+       892,
+       137,
+       31
+      ]
+     ],
+     "text": "brought about by mass media and by the development of modern",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 891,
+     "y1": 932,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "transport",
+       615,
+       961,
+       154,
+       32
+      ],
+      [
+       "and",
+       787,
+       953,
+       61,
+       31
+      ],
+      [
+       "communications,",
+       867,
+       954,
+       307,
+       37
+      ],
+      [
+       "the",
+       1198,
+       953,
+       54,
+       31
+      ],
+      [
+       "stability",
+       1270,
+       953,
+       132,
+       40
+      ],
+      [
+       "of",
+       1421,
+       953,
+       40,
+       31
+      ],
+      [
+       "local",
+       1472,
+       953,
+       79,
+       31
+      ],
+      [
+       "dialects",
+       1569,
+       954,
+       125,
+       30
+      ],
+      [
+       "seems",
+       1712,
+       965,
+       100,
+       19
+      ],
+      [
+       "to",
+       1830,
+       962,
+       33,
+       22
+      ],
+      [
+       "be",
+       1881,
+       954,
+       40,
+       30
+      ]
+     ],
+     "text": "transport and communications, the stability of local dialects seems to be",
+     "x0": 615,
+     "x1": 1921,
+     "y0": 953,
+     "y1": 993,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "decreasing.",
+       615,
+       1014,
+       191,
+       41
+      ],
+      [
+       "Young",
+       835,
+       1016,
+       124,
+       39
+      ],
+      [
+       "people",
+       977,
+       1014,
+       116,
+       41
+      ],
+      [
+       "are",
+       1114,
+       1026,
+       50,
+       19
+      ],
+      [
+       "less",
+       1185,
+       1014,
+       56,
+       31
+      ],
+      [
+       "likely",
+       1262,
+       1014,
+       95,
+       41
+      ],
+      [
+       "to",
+       1379,
+       1023,
+       33,
+       22
+      ],
+      [
+       "speak",
+       1433,
+       1014,
+       95,
+       41
+      ],
+      [
+       "their",
+       1549,
+       1015,
+       81,
+       31
+      ],
+      [
+       "local",
+       1650,
+       1015,
+       80,
+       31
+      ],
+      [
+       "dialect",
+       1752,
+       1015,
+       112,
+       31
+      ],
+      [
+       "all",
+       1885,
+       1015,
+       37,
+       31
+      ]
+     ],
+     "text": "decreasing. Young people are less likely to speak their local dialect all",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 1014,
+     "y1": 1055,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       615,
+       1076,
+       53,
+       31
+      ],
+      [
+       "time",
+       688,
+       1077,
+       77,
+       29
+      ],
+      [
+       "and",
+       782,
+       1076,
+       62,
+       31
+      ],
+      [
+       "are",
+       860,
+       1087,
+       50,
+       20
+      ],
+      [
+       "more",
+       927,
+       1087,
+       91,
+       20
+      ],
+      [
+       "likely",
+       1034,
+       1076,
+       95,
+       40
+      ],
+      [
+       "to",
+       1146,
+       1085,
+       33,
+       22
+      ],
+      [
+       "be",
+       1196,
+       1076,
+       40,
+       31
+      ],
+      [
+       "influenced",
+       1253,
+       1076,
+       184,
+       31
+      ],
+      [
+       "by",
+       1451,
+       1076,
+       43,
+       41
+      ],
+      [
+       "the",
+       1511,
+       1076,
+       53,
+       31
+      ],
+      [
+       "language",
+       1581,
+       1076,
+       152,
+       41
+      ],
+      [
+       "spoken",
+       1750,
+       1077,
+       122,
+       40
+      ],
+      [
+       "in",
+       1889,
+       1078,
+       32,
+       29
+      ]
+     ],
+     "text": "the time and are more likely to be influenced by the language spoken in",
+     "x0": 615,
+     "x1": 1921,
+     "y0": 1076,
+     "y1": 1117,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "town",
+       616,
+       1146,
+       90,
+       22
+      ],
+      [
+       "and",
+       737,
+       1138,
+       63,
+       30
+      ],
+      [
+       "on",
+       836,
+       1149,
+       44,
+       19
+      ],
+      [
+       "radio",
+       916,
+       1138,
+       87,
+       30
+      ],
+      [
+       "and",
+       1040,
+       1138,
+       61,
+       30
+      ],
+      [
+       "TV.",
+       1137,
+       1139,
+       71,
+       29
+      ],
+      [
+       "This",
+       1256,
+       1137,
+       76,
+       32
+      ],
+      [
+       "results",
+       1369,
+       1138,
+       106,
+       31
+      ],
+      [
+       "in",
+       1511,
+       1139,
+       33,
+       29
+      ],
+      [
+       "the",
+       1580,
+       1138,
+       53,
+       31
+      ],
+      [
+       "decreasing",
+       1671,
+       1138,
+       182,
+       41
+      ],
+      [
+       "of",
+       1889,
+       1138,
+       40,
+       31
+      ]
+     ],
+     "text": "town and on radio and TV. This results in the decreasing of",
+     "x0": 616,
+     "x1": 1929,
+     "y0": 1137,
+     "y1": 1179,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "geographical",
+       615,
+       1199,
+       220,
+       40
+      ],
+      [
+       "variation",
+       853,
+       1200,
+       152,
+       29
+      ],
+      [
+       "in",
+       1024,
+       1200,
+       33,
+       29
+      ],
+      [
+       "language.",
+       1075,
+       1199,
+       163,
+       40
+      ]
+     ],
+     "text": "geographical variation in language.",
+     "x0": 615,
+     "x1": 1238,
+     "y0": 1199,
+     "y1": 1239,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 708,
+   "x1": 1929,
+   "y0": 829,
+   "y1": 1239,
+   "kind": "body",
+   "cells": [
+    [
+     708
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     616
+    ],
+    [
+     615
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In the present day, as there is a marked increase in communication brought about by mass media and by the development of modern transport and communications, the stability of local dialects seems to be decreasing. Young people are less likely to speak their local dialect all the time and are more likely to be influenced by the language spoken in town and on radio and TV. This results in the decreasing of geographical variation in language.",
+   "size": 12.54,
+   "text": "In the present day, as there is a marked increase in communication brought about by mass media and by the development of modern transport and communications, the stability of local dialects seems to be decreasing. Young people are less likely to speak their local dialect all the time and are more likely to be influenced by the language spoken in town and on radio and TV. This results in the decreasing of geographical variation in language.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.2.1.2",
+       421,
+       1320,
+       148,
+       28
+      ]
+     ],
+     "text": "8.2.1.2",
+     "x0": 421,
+     "x1": 569,
+     "y0": 1320,
+     "y1": 1348,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Sociolect",
+       615,
+       1318,
+       170,
+       30
+      ]
+     ],
+     "text": "Sociolect",
+     "x0": 615,
+     "x1": 785,
+     "y0": 1318,
+     "y1": 1348,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 421,
+   "x1": 785,
+   "y0": 1320,
+   "y1": 1348,
+   "kind": "heading",
+   "num_x0": 421,
+   "title_x0": 615,
+   "merged_num": true,
+   "cells": [
+    [
+     421
+    ],
+    [
+     615
+    ]
+   ],
+   "style": "heading",
+   "num": "8.2.1.2",
+   "title": "Sociolect",
+   "size": 12.79,
+   "text": "8.2.1.2 Sociolect",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Just",
+       609,
+       1402,
+       68,
+       39
+      ],
+      [
+       "as",
+       695,
+       1412,
+       29,
+       19
+      ],
+      [
+       "regional",
+       748,
+       1400,
+       140,
+       41
+      ],
+      [
+       "dialect",
+       911,
+       1400,
+       112,
+       31
+      ],
+      [
+       "is",
+       1046,
+       1402,
+       22,
+       29
+      ],
+      [
+       "associated",
+       1092,
+       1401,
+       169,
+       30
+      ],
+      [
+       "with",
+       1284,
+       1400,
+       79,
+       31
+      ],
+      [
+       "separation",
+       1386,
+       1403,
+       174,
+       38
+      ],
+      [
+       "caused",
+       1584,
+       1401,
+       113,
+       31
+      ],
+      [
+       "by",
+       1720,
+       1401,
+       42,
+       41
+      ],
+      [
+       "physical",
+       1785,
+       1401,
+       137,
+       41
+      ]
+     ],
+     "text": "Just as regional dialect is associated with separation caused by physical",
+     "x0": 609,
+     "x1": 1922,
+     "y0": 1400,
+     "y1": 1442,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "conditions,",
+       616,
+       1462,
+       198,
+       38
+      ],
+      [
+       "social",
+       840,
+       1462,
+       93,
+       31
+      ],
+      [
+       "dialect",
+       957,
+       1462,
+       112,
+       31
+      ],
+      [
+       "has",
+       1093,
+       1462,
+       51,
+       31
+      ],
+      [
+       "to",
+       1169,
+       1470,
+       33,
+       23
+      ],
+      [
+       "do",
+       1227,
+       1462,
+       42,
+       31
+      ],
+      [
+       "with",
+       1294,
+       1462,
+       79,
+       31
+      ],
+      [
+       "separation",
+       1397,
+       1464,
+       175,
+       39
+      ],
+      [
+       "brought",
+       1595,
+       1462,
+       140,
+       41
+      ],
+      [
+       "about",
+       1759,
+       1463,
+       98,
+       31
+      ],
+      [
+       "by",
+       1880,
+       1463,
+       42,
+       41
+      ]
+     ],
+     "text": "conditions, social dialect has to do with separation brought about by",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 1462,
+     "y1": 1504,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "different",
+       616,
+       1523,
+       147,
+       31
+      ],
+      [
+       "social",
+       779,
+       1523,
+       94,
+       31
+      ],
+      [
+       "conditions.",
+       889,
+       1524,
+       192,
+       30
+      ],
+      [
+       "Social-class",
+       1110,
+       1523,
+       191,
+       31
+      ],
+      [
+       "dialect,",
+       1317,
+       1524,
+       129,
+       37
+      ],
+      [
+       "or",
+       1468,
+       1535,
+       37,
+       19
+      ],
+      [
+       "sociolect,",
+       1520,
+       1524,
+       168,
+       37
+      ],
+      [
+       "refers",
+       1710,
+       1524,
+       92,
+       31
+      ],
+      [
+       "to",
+       1819,
+       1533,
+       33,
+       22
+      ],
+      [
+       "the",
+       1869,
+       1525,
+       53,
+       30
+      ]
+     ],
+     "text": "different social conditions. Social-class dialect, or sociolect, refers to the",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 1523,
+     "y1": 1561,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "linguistic",
+       616,
+       1584,
+       155,
+       41
+      ],
+      [
+       "variety",
+       791,
+       1586,
+       118,
+       38
+      ],
+      [
+       "characteristic",
+       933,
+       1584,
+       224,
+       31
+      ],
+      [
+       "of",
+       1182,
+       1584,
+       40,
+       31
+      ],
+      [
+       "a",
+       1238,
+       1596,
+       15,
+       19
+      ],
+      [
+       "particular",
+       1276,
+       1584,
+       164,
+       41
+      ],
+      [
+       "social",
+       1463,
+       1585,
+       93,
+       31
+      ],
+      [
+       "class.",
+       1580,
+       1585,
+       82,
+       31
+      ],
+      [
+       "Two",
+       1698,
+       1587,
+       84,
+       29
+      ],
+      [
+       "people",
+       1806,
+       1586,
+       116,
+       40
+      ]
+     ],
+     "text": "linguistic variety characteristic of a particular social class. Two people",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 1584,
+     "y1": 1626,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "who",
+       616,
+       1646,
+       77,
+       30
+      ],
+      [
+       "were",
+       712,
+       1657,
+       86,
+       19
+      ],
+      [
+       "born",
+       821,
+       1645,
+       82,
+       31
+      ],
+      [
+       "and",
+       927,
+       1646,
+       61,
+       30
+      ],
+      [
+       "brought",
+       1010,
+       1645,
+       141,
+       41
+      ],
+      [
+       "up",
+       1174,
+       1657,
+       42,
+       29
+      ],
+      [
+       "in",
+       1240,
+       1647,
+       33,
+       29
+      ],
+      [
+       "the",
+       1298,
+       1646,
+       53,
+       30
+      ],
+      [
+       "same",
+       1375,
+       1657,
+       83,
+       20
+      ],
+      [
+       "geographical",
+       1482,
+       1646,
+       220,
+       41
+      ],
+      [
+       "region",
+       1726,
+       1648,
+       111,
+       39
+      ],
+      [
+       "and",
+       1862,
+       1648,
+       60,
+       30
+      ]
+     ],
+     "text": "who were born and brought up in the same geographical region and",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 1645,
+     "y1": 1687,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speak",
+       616,
+       1707,
+       94,
+       40
+      ],
+      [
+       "the",
+       736,
+       1707,
+       53,
+       30
+      ],
+      [
+       "same",
+       819,
+       1718,
+       84,
+       19
+      ],
+      [
+       "regional",
+       934,
+       1707,
+       140,
+       40
+      ],
+      [
+       "dialect",
+       1104,
+       1707,
+       112,
+       31
+      ],
+      [
+       "may",
+       1245,
+       1718,
+       73,
+       29
+      ],
+      [
+       "speak",
+       1348,
+       1707,
+       94,
+       41
+      ],
+      [
+       "differently",
+       1472,
+       1707,
+       178,
+       41
+      ],
+      [
+       "because",
+       1680,
+       1707,
+       132,
+       31
+      ],
+      [
+       "of",
+       1844,
+       1708,
+       39,
+       30
+      ],
+      [
+       "a",
+       1907,
+       1720,
+       16,
+       19
+      ]
+     ],
+     "text": "speak the same regional dialect may speak differently because of a",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 1707,
+     "y1": 1748,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "number",
+       616,
+       1768,
+       138,
+       31
+      ],
+      [
+       "of",
+       778,
+       1768,
+       40,
+       31
+      ],
+      [
+       "social",
+       838,
+       1768,
+       93,
+       31
+      ],
+      [
+       "factors.",
+       959,
+       1768,
+       122,
+       31
+      ],
+      [
+       "Consciously",
+       1121,
+       1768,
+       212,
+       40
+      ],
+      [
+       "or",
+       1362,
+       1780,
+       36,
+       19
+      ],
+      [
+       "unconsciously,",
+       1425,
+       1769,
+       262,
+       40
+      ],
+      [
+       "their",
+       1722,
+       1769,
+       81,
+       31
+      ],
+      [
+       "social",
+       1829,
+       1770,
+       93,
+       30
+      ]
+     ],
+     "text": "number of social factors. Consciously or unconsciously, their social",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 1768,
+     "y1": 1809,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "backgrounds",
+       616,
+       1829,
+       221,
+       41
+      ],
+      [
+       "influence",
+       857,
+       1829,
+       160,
+       31
+      ],
+      [
+       "their",
+       1035,
+       1829,
+       80,
+       31
+      ],
+      [
+       "choice",
+       1131,
+       1829,
+       113,
+       31
+      ],
+      [
+       "of",
+       1261,
+       1830,
+       40,
+       30
+      ],
+      [
+       "linguistic",
+       1310,
+       1830,
+       155,
+       40
+      ],
+      [
+       "forms,",
+       1483,
+       1830,
+       113,
+       38
+      ],
+      [
+       "and",
+       1619,
+       1831,
+       61,
+       30
+      ],
+      [
+       "the",
+       1697,
+       1830,
+       53,
+       31
+      ],
+      [
+       "linguistic",
+       1766,
+       1831,
+       156,
+       40
+      ]
+     ],
+     "text": "backgrounds influence their choice of linguistic forms, and the linguistic",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 1829,
+     "y1": 1871,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "feature",
+       616,
+       1890,
+       118,
+       31
+      ],
+      [
+       "of",
+       752,
+       1890,
+       40,
+       31
+      ],
+      [
+       "the",
+       802,
+       1891,
+       52,
+       30
+      ],
+      [
+       "language",
+       870,
+       1891,
+       153,
+       40
+      ],
+      [
+       "they",
+       1040,
+       1891,
+       74,
+       40
+      ],
+      [
+       "use",
+       1130,
+       1902,
+       53,
+       20
+      ],
+      [
+       "reveal",
+       1200,
+       1891,
+       102,
+       31
+      ],
+      [
+       "their",
+       1318,
+       1891,
+       81,
+       31
+      ],
+      [
+       "identities.",
+       1413,
+       1891,
+       167,
+       31
+      ],
+      [
+       "When",
+       1608,
+       1892,
+       110,
+       31
+      ],
+      [
+       "we",
+       1734,
+       1904,
+       50,
+       19
+      ],
+      [
+       "look",
+       1800,
+       1892,
+       78,
+       31
+      ],
+      [
+       "at",
+       1894,
+       1901,
+       29,
+       22
+      ]
+     ],
+     "text": "feature of the language they use reveal their identities. When we look at",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 1890,
+     "y1": 1931,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       617,
+       1952,
+       52,
+       31
+      ],
+      [
+       "language",
+       688,
+       1952,
+       152,
+       41
+      ],
+      [
+       "used",
+       860,
+       1952,
+       76,
+       31
+      ],
+      [
+       "by",
+       956,
+       1952,
+       43,
+       41
+      ],
+      [
+       "two",
+       1020,
+       1961,
+       67,
+       22
+      ],
+      [
+       "speakers",
+       1108,
+       1952,
+       142,
+       41
+      ],
+      [
+       "A",
+       1271,
+       1954,
+       29,
+       29
+      ],
+      [
+       "and",
+       1321,
+       1953,
+       61,
+       31
+      ],
+      [
+       "B,",
+       1402,
+       1954,
+       44,
+       37
+      ],
+      [
+       "we",
+       1473,
+       1964,
+       51,
+       20
+      ],
+      [
+       "can",
+       1546,
+       1964,
+       57,
+       20
+      ],
+      [
+       "estimate",
+       1625,
+       1955,
+       140,
+       29
+      ],
+      [
+       "roughly",
+       1787,
+       1954,
+       136,
+       41
+      ]
+     ],
+     "text": "the language used by two speakers A and B, we can estimate roughly",
+     "x0": 617,
+     "x1": 1923,
+     "y0": 1952,
+     "y1": 1995,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "their",
+       617,
+       2014,
+       81,
+       31
+      ],
+      [
+       "relative",
+       715,
+       2014,
+       126,
+       31
+      ],
+      [
+       "social",
+       860,
+       2014,
+       94,
+       31
+      ],
+      [
+       "status:",
+       972,
+       2022,
+       108,
+       28
+      ]
+     ],
+     "text": "their relative social status:",
+     "x0": 617,
+     "x1": 1080,
+     "y0": 2014,
+     "y1": 2050,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 609,
+   "x1": 1923,
+   "y0": 1400,
+   "y1": 2050,
+   "kind": "body",
+   "cells": [
+    [
+     609
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     617
+    ],
+    [
+     617
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Just as regional dialect is associated with separation caused by physical conditions, social dialect has to do with separation brought about by different social conditions. Social-class dialect, or sociolect, refers to the linguistic variety characteristic of a particular social class. Two people who were born and brought up in the same geographical region and speak the same regional dialect may speak differently because of a number of social factors. Consciously or unconsciously, their social backgrounds influence their choice of linguistic forms, and the linguistic feature of the language they use reveal their identities. When we look at the language used by two speakers A and B, we can estimate roughly their relative social status:",
+   "size": 12.56,
+   "text": "Just as regional dialect is associated with separation caused by physical conditions, social dialect has to do with separation brought about by different social conditions. Social-class dialect, or sociolect, refers to the linguistic variety characteristic of a particular social class. Two people who were born and brought up in the same geographical region and speak the same regional dialect may speak differently because of a number of social factors. Consciously or unconsciously, their social backgrounds influence their choice of linguistic forms, and the linguistic feature of the language they use reveal their identities. When we look at the language used by two speakers A and B, we can estimate roughly their relative social status:",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(8-1)",
+       713,
+       2096,
+       124,
+       40
+      ],
+      [
+       "Speaker",
+       871,
+       2099,
+       137,
+       40
+      ],
+      [
+       "A",
+       1024,
+       2100,
+       30,
+       29
+      ],
+      [
+       "Speaker",
+       1469,
+       2099,
+       137,
+       41
+      ],
+      [
+       "B",
+       1624,
+       2101,
+       25,
+       29
+      ]
+     ],
+     "text": "(8-1) Speaker A Speaker B",
+     "x0": 713,
+     "x1": 1649,
+     "y0": 2096,
+     "y1": 2140,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 713,
+   "x1": 1649,
+   "y0": 2096,
+   "y1": 2140,
+   "kind": "example",
+   "cells": [
+    [
+     713,
+     837,
+     1469
+    ]
+   ],
+   "style": "example",
+   "num": "8-1",
+   "title": "Speaker A Speaker B",
+   "size": 24.55,
+   "text": "(8-1) Speaker A Speaker B",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "I",
+       872,
+       2162,
+       10,
+       28
+      ],
+      [
+       "did",
+       902,
+       2160,
+       54,
+       31
+      ],
+      [
+       "it",
+       975,
+       2162,
+       22,
+       29
+      ],
+      [
+       "yesterday.",
+       1014,
+       2160,
+       172,
+       40
+      ],
+      [
+       "I",
+       1470,
+       2162,
+       10,
+       29
+      ],
+      [
+       "done",
+       1500,
+       2161,
+       86,
+       31
+      ],
+      [
+       "it",
+       1604,
+       2162,
+       24,
+       30
+      ],
+      [
+       "yesterday.",
+       1644,
+       2162,
+       173,
+       40
+      ]
+     ],
+     "text": "I did it yesterday. I done it yesterday.",
+     "x0": 872,
+     "x1": 1817,
+     "y0": 2160,
+     "y1": 2202,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 872,
+   "x1": 1817,
+   "y0": 2160,
+   "y1": 2202,
+   "kind": "body",
+   "cells": [
+    [
+     872,
+     1470
+    ]
+   ],
+   "col2_x": 1470,
+   "style": "table",
+   "num": null,
+   "title": "I did it yesterday. I done it yesterday.",
+   "size": 18.0,
+   "text": "I did it yesterday. I done it yesterday.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "He",
+       872,
+       2223,
+       51,
+       30
+      ],
+      [
+       "hasn’t",
+       942,
+       2222,
+       100,
+       31
+      ],
+      [
+       "got",
+       1060,
+       2231,
+       56,
+       32
+      ],
+      [
+       "it.",
+       1134,
+       2223,
+       33,
+       30
+      ],
+      [
+       "He",
+       1470,
+       2224,
+       52,
+       30
+      ],
+      [
+       "ain’t",
+       1540,
+       2223,
+       75,
+       31
+      ],
+      [
+       "got",
+       1633,
+       2232,
+       56,
+       32
+      ],
+      [
+       "it.",
+       1707,
+       2225,
+       33,
+       29
+      ]
+     ],
+     "text": "He hasn’t got it. He ain’t got it.",
+     "x0": 872,
+     "x1": 1740,
+     "y0": 2222,
+     "y1": 2264,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 872,
+   "x1": 1740,
+   "y0": 2222,
+   "y1": 2264,
+   "kind": "body",
+   "cells": [
+    [
+     872,
+     1470
+    ]
+   ],
+   "col2_x": 1470,
+   "style": "table",
+   "num": null,
+   "title": "He hasn’t got it. He ain’t got it.",
+   "size": 19.68,
+   "text": "He hasn’t got it. He ain’t got it.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "It",
+       872,
+       2285,
+       25,
+       30
+      ],
+      [
+       "was",
+       915,
+       2295,
+       62,
+       20
+      ],
+      [
+       "she",
+       996,
+       2284,
+       53,
+       31
+      ],
+      [
+       "that",
+       1069,
+       2284,
+       64,
+       31
+      ],
+      [
+       "said",
+       1151,
+       2284,
+       63,
+       31
+      ],
+      [
+       "it.",
+       1232,
+       2286,
+       33,
+       29
+      ],
+      [
+       "It",
+       1470,
+       2286,
+       25,
+       29
+      ],
+      [
+       "was",
+       1513,
+       2296,
+       62,
+       20
+      ],
+      [
+       "her",
+       1594,
+       2285,
+       57,
+       31
+      ],
+      [
+       "what",
+       1668,
+       2285,
+       86,
+       31
+      ],
+      [
+       "said",
+       1772,
+       2286,
+       63,
+       30
+      ],
+      [
+       "it.",
+       1853,
+       2287,
+       33,
+       29
+      ]
+     ],
+     "text": "It was she that said it. It was her what said it.",
+     "x0": 872,
+     "x1": 1886,
+     "y0": 2284,
+     "y1": 2316,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 872,
+   "x1": 1886,
+   "y0": 2284,
+   "y1": 2316,
+   "kind": "body",
+   "cells": [
+    [
+     872,
+     1470
+    ]
+   ],
+   "col2_x": 1470,
+   "style": "table",
+   "num": null,
+   "title": "It was she that said it. It was her what said it.",
+   "size": 16.03,
+   "text": "It was she that said it. It was her what said it.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Many",
+       710,
+       2373,
+       102,
+       38
+      ],
+      [
+       "sociolinguists",
+       829,
+       2371,
+       230,
+       41
+      ],
+      [
+       "have",
+       1075,
+       2371,
+       79,
+       31
+      ],
+      [
+       "made",
+       1171,
+       2371,
+       92,
+       31
+      ],
+      [
+       "investigations",
+       1280,
+       2373,
+       233,
+       39
+      ],
+      [
+       "to",
+       1530,
+       2380,
+       34,
+       23
+      ],
+      [
+       "obtain",
+       1580,
+       2372,
+       108,
+       31
+      ],
+      [
+       "evidence",
+       1705,
+       2373,
+       154,
+       30
+      ],
+      [
+       "for",
+       1875,
+       2373,
+       50,
+       31
+      ]
+     ],
+     "text": "Many sociolinguists have made investigations to obtain evidence for",
+     "x0": 710,
+     "x1": 1925,
+     "y0": 2371,
+     "y1": 2412,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       618,
+       2432,
+       53,
+       30
+      ],
+      [
+       "correlation",
+       693,
+       2432,
+       189,
+       30
+      ],
+      [
+       "between",
+       904,
+       2432,
+       149,
+       31
+      ],
+      [
+       "certain",
+       1078,
+       2434,
+       116,
+       29
+      ],
+      [
+       "phonetic",
+       1218,
+       2432,
+       153,
+       41
+      ],
+      [
+       "features",
+       1395,
+       2433,
+       132,
+       30
+      ],
+      [
+       "and",
+       1551,
+       2433,
+       61,
+       31
+      ],
+      [
+       "social",
+       1636,
+       2433,
+       94,
+       31
+      ],
+      [
+       "variables.",
+       1753,
+       2433,
+       158,
+       31
+      ]
+     ],
+     "text": "the correlation between certain phonetic features and social variables.",
+     "x0": 618,
+     "x1": 1911,
+     "y0": 2432,
+     "y1": 2473,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "For",
+       619,
+       2495,
+       60,
+       28
+      ],
+      [
+       "example,",
+       697,
+       2493,
+       162,
+       40
+      ],
+      [
+       "a",
+       890,
+       2505,
+       14,
+       19
+      ],
+      [
+       "study",
+       929,
+       2493,
+       92,
+       40
+      ],
+      [
+       "of",
+       1046,
+       2493,
+       40,
+       31
+      ],
+      [
+       "the",
+       1103,
+       2493,
+       53,
+       31
+      ],
+      [
+       "percentage",
+       1180,
+       2502,
+       189,
+       32
+      ],
+      [
+       "of",
+       1394,
+       2494,
+       40,
+       30
+      ],
+      [
+       "-n’",
+       1453,
+       2495,
+       46,
+       29
+      ],
+      [
+       "as",
+       1523,
+       2506,
+       29,
+       19
+      ],
+      [
+       "opposed",
+       1577,
+       2495,
+       145,
+       40
+      ],
+      [
+       "to",
+       1747,
+       2504,
+       32,
+       21
+      ],
+      [
+       "-ing",
+       1806,
+       2497,
+       62,
+       38
+      ],
+      [
+       "in",
+       1891,
+       2496,
+       32,
+       29
+      ]
+     ],
+     "text": "For example, a study of the percentage of -n’ as opposed to -ing in",
+     "x0": 619,
+     "x1": 1923,
+     "y0": 2493,
+     "y1": 2535,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“walking”,",
+       620,
+       2552,
+       216,
+       42
+      ],
+      [
+       "“running”,",
+       874,
+       2552,
+       222,
+       43
+      ],
+      [
+       "etc.",
+       1133,
+       2563,
+       59,
+       22
+      ],
+      [
+       "was",
+       1235,
+       2566,
+       63,
+       19
+      ],
+      [
+       "once",
+       1330,
+       2566,
+       81,
+       19
+      ],
+      [
+       "made",
+       1443,
+       2555,
+       93,
+       31
+      ],
+      [
+       "among",
+       1568,
+       2566,
+       119,
+       30
+      ],
+      [
+       "speakers",
+       1718,
+       2556,
+       141,
+       40
+      ],
+      [
+       "of",
+       1891,
+       2556,
+       40,
+       31
+      ]
+     ],
+     "text": "“walking”, “running”, etc. was once made among speakers of",
+     "x0": 620,
+     "x1": 1931,
+     "y0": 2552,
+     "y1": 2596,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "different",
+       619,
+       2615,
+       146,
+       31
+      ],
+      [
+       "social",
+       793,
+       2615,
+       94,
+       31
+      ],
+      [
+       "classes",
+       919,
+       2616,
+       105,
+       30
+      ],
+      [
+       "in",
+       1056,
+       2617,
+       33,
+       29
+      ],
+      [
+       "Norwich",
+       1122,
+       2615,
+       158,
+       31
+      ],
+      [
+       "in",
+       1312,
+       2617,
+       32,
+       29
+      ],
+      [
+       "England.",
+       1376,
+       2616,
+       154,
+       40
+      ],
+      [
+       "The",
+       1575,
+       2617,
+       71,
+       30
+      ],
+      [
+       "result",
+       1679,
+       2617,
+       93,
+       30
+      ],
+      [
+       "of",
+       1805,
+       2617,
+       40,
+       31
+      ],
+      [
+       "the",
+       1871,
+       2617,
+       53,
+       31
+      ]
+     ],
+     "text": "different social classes in Norwich in England. The result of the",
+     "x0": 619,
+     "x1": 1924,
+     "y0": 2615,
+     "y1": 2656,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "investigation",
+       619,
+       2677,
+       221,
+       40
+      ],
+      [
+       "is",
+       858,
+       2677,
+       23,
+       30
+      ],
+      [
+       "summarized",
+       899,
+       2677,
+       211,
+       30
+      ],
+      [
+       "as",
+       1127,
+       2688,
+       29,
+       19
+      ],
+      [
+       "follows;",
+       1174,
+       2676,
+       142,
+       36
+      ]
+     ],
+     "text": "investigation is summarized as follows;",
+     "x0": 619,
+     "x1": 1316,
+     "y0": 2676,
+     "y1": 2717,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 710,
+   "x1": 1931,
+   "y0": 2371,
+   "y1": 2717,
+   "kind": "body",
+   "cells": [
+    [
+     710
+    ],
+    [
+     618
+    ],
+    [
+     619
+    ],
+    [
+     620
+    ],
+    [
+     619
+    ],
+    [
+     619
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Many sociolinguists have made investigations to obtain evidence for the correlation between certain phonetic features and social variables. For example, a study of the percentage of -n’ as opposed to -ing in “walking”, “running”, etc. was once made among speakers of different social classes in Norwich in England. The result of the investigation is summarized as follows;",
+   "size": 12.5,
+   "text": "Many sociolinguists have made investigations to obtain evidence for the correlation between certain phonetic features and social variables. For example, a study of the percentage of -n’ as opposed to -ing in “walking”, “running”, etc. was once made among speakers of different social classes in Norwich in England. The result of the investigation is summarized as follows;",
+   "nlines": 6
+  }
+ ]
+}

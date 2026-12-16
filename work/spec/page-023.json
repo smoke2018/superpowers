@@ -1,0 +1,3339 @@
+{
+ "page": 23,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 600,
+ "right_margin": 1921,
+ "body_size": 12.86,
+ "leading": 60,
+ "gap_med": 19,
+ "banners": [
+  {
+   "text": "Linguistic evidence of cultural differences",
+   "x0": 634,
+   "x1": 1719,
+   "y0": 1882,
+   "y1": 1936,
+   "bar": [
+    28,
+    1854,
+    1801,
+    1965
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 9 Language and Culture",
+   "x0": 1404,
+   "x1": 1903,
+   "y0": 2886,
+   "y1": 2919
+  },
+  {
+   "text": "129",
+   "x0": 1955,
+   "x1": 2020,
+   "y0": 2888,
+   "y1": 2917
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "categories",
+       603,
+       266,
+       170,
+       39
+      ],
+      [
+       "provided",
+       791,
+       264,
+       157,
+       41
+      ],
+      [
+       "by",
+       966,
+       264,
+       42,
+       40
+      ],
+      [
+       "their",
+       1027,
+       264,
+       81,
+       31
+      ],
+      [
+       "different",
+       1125,
+       264,
+       147,
+       31
+      ],
+      [
+       "codes",
+       1291,
+       264,
+       95,
+       30
+      ],
+      [
+       "in",
+       1404,
+       265,
+       33,
+       29
+      ],
+      [
+       "their",
+       1456,
+       263,
+       81,
+       31
+      ],
+      [
+       "culture.",
+       1555,
+       263,
+       132,
+       31
+      ]
+     ],
+     "text": "categories provided by their different codes in their culture.",
+     "x0": 603,
+     "x1": 1687,
+     "y0": 263,
+     "y1": 305,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 603,
+   "x1": 1687,
+   "y0": 263,
+   "y1": 305,
+   "kind": "body",
+   "cells": [
+    [
+     603
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "categories provided by their different codes in their culture.",
+   "size": 12.94,
+   "text": "categories provided by their different codes in their culture.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Here",
+       694,
+       326,
+       88,
+       29
+      ],
+      [
+       "is",
+       802,
+       326,
+       23,
+       29
+      ],
+      [
+       "an",
+       848,
+       336,
+       40,
+       19
+      ],
+      [
+       "example.",
+       911,
+       324,
+       155,
+       41
+      ],
+      [
+       "English-speaking",
+       1102,
+       324,
+       297,
+       41
+      ],
+      [
+       "culture",
+       1422,
+       323,
+       121,
+       32
+      ],
+      [
+       "tends",
+       1568,
+       324,
+       89,
+       31
+      ],
+      [
+       "to",
+       1682,
+       332,
+       33,
+       23
+      ],
+      [
+       "teache",
+       1740,
+       323,
+       110,
+       31
+      ],
+      [
+       "its",
+       1874,
+       325,
+       36,
+       29
+      ]
+     ],
+     "text": "Here is an example. English-speaking culture tends to teache its",
+     "x0": 694,
+     "x1": 1910,
+     "y0": 323,
+     "y1": 365,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "people",
+       602,
+       385,
+       115,
+       41
+      ],
+      [
+       "to",
+       737,
+       393,
+       34,
+       23
+      ],
+      [
+       "name",
+       794,
+       396,
+       94,
+       20
+      ],
+      [
+       "what",
+       911,
+       384,
+       86,
+       32
+      ],
+      [
+       "is",
+       1020,
+       386,
+       24,
+       29
+      ],
+      [
+       "practical,",
+       1067,
+       384,
+       161,
+       41
+      ],
+      [
+       "useful",
+       1258,
+       384,
+       100,
+       31
+      ],
+      [
+       "and",
+       1382,
+       384,
+       62,
+       31
+      ],
+      [
+       "important.",
+       1466,
+       386,
+       184,
+       39
+      ],
+      [
+       "In",
+       1687,
+       386,
+       36,
+       28
+      ],
+      [
+       "a",
+       1746,
+       396,
+       16,
+       19
+      ],
+      [
+       "general",
+       1785,
+       384,
+       125,
+       41
+      ]
+     ],
+     "text": "people to name what is practical, useful and important. In a general",
+     "x0": 602,
+     "x1": 1910,
+     "y0": 384,
+     "y1": 426,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sense,",
+       602,
+       457,
+       105,
+       27
+      ],
+      [
+       "the",
+       740,
+       445,
+       53,
+       31
+      ],
+      [
+       "important",
+       824,
+       447,
+       174,
+       39
+      ],
+      [
+       "things",
+       1030,
+       445,
+       102,
+       40
+      ],
+      [
+       "take",
+       1165,
+       445,
+       69,
+       31
+      ],
+      [
+       "on",
+       1267,
+       456,
+       45,
+       19
+      ],
+      [
+       "specific",
+       1343,
+       444,
+       126,
+       41
+      ],
+      [
+       "names",
+       1502,
+       456,
+       107,
+       19
+      ],
+      [
+       "while",
+       1641,
+       444,
+       96,
+       31
+      ],
+      [
+       "the",
+       1770,
+       444,
+       53,
+       31
+      ],
+      [
+       "less",
+       1855,
+       444,
+       55,
+       31
+      ]
+     ],
+     "text": "sense, the important things take on specific names while the less",
+     "x0": 602,
+     "x1": 1910,
+     "y0": 444,
+     "y1": 486,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "important",
+       602,
+       507,
+       174,
+       39
+      ],
+      [
+       "things",
+       798,
+       505,
+       103,
+       40
+      ],
+      [
+       "have",
+       928,
+       505,
+       79,
+       31
+      ],
+      [
+       "general",
+       1034,
+       504,
+       125,
+       41
+      ],
+      [
+       "names",
+       1186,
+       515,
+       107,
+       20
+      ],
+      [
+       "that",
+       1320,
+       504,
+       64,
+       31
+      ],
+      [
+       "must",
+       1410,
+       512,
+       84,
+       23
+      ],
+      [
+       "be",
+       1520,
+       504,
+       40,
+       31
+      ],
+      [
+       "modified",
+       1587,
+       504,
+       157,
+       31
+      ],
+      [
+       "through",
+       1770,
+       504,
+       141,
+       41
+      ]
+     ],
+     "text": "important things have general names that must be modified through",
+     "x0": 602,
+     "x1": 1911,
+     "y0": 504,
+     "y1": 546,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "additional",
+       603,
+       565,
+       171,
+       32
+      ],
+      [
+       "words",
+       791,
+       565,
+       106,
+       31
+      ],
+      [
+       "to",
+       916,
+       573,
+       34,
+       23
+      ],
+      [
+       "become",
+       968,
+       565,
+       137,
+       31
+      ],
+      [
+       "specific.",
+       1124,
+       565,
+       138,
+       40
+      ],
+      [
+       "A",
+       1292,
+       566,
+       29,
+       29
+      ],
+      [
+       "good",
+       1340,
+       565,
+       88,
+       40
+      ],
+      [
+       "illustration",
+       1446,
+       564,
+       184,
+       32
+      ],
+      [
+       "of",
+       1649,
+       564,
+       40,
+       31
+      ],
+      [
+       "this",
+       1701,
+       564,
+       59,
+       31
+      ],
+      [
+       "point",
+       1777,
+       566,
+       93,
+       39
+      ],
+      [
+       "is",
+       1888,
+       566,
+       23,
+       30
+      ]
+     ],
+     "text": "additional words to become specific. A good illustration of this point is",
+     "x0": 603,
+     "x1": 1911,
+     "y0": 564,
+     "y1": 605,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       603,
+       626,
+       53,
+       31
+      ],
+      [
+       "word",
+       675,
+       626,
+       93,
+       31
+      ],
+      [
+       "snow",
+       785,
+       637,
+       81,
+       20
+      ],
+      [
+       "in",
+       881,
+       627,
+       34,
+       29
+      ],
+      [
+       "Eskimo",
+       932,
+       625,
+       130,
+       31
+      ],
+      [
+       "and",
+       1081,
+       625,
+       62,
+       31
+      ],
+      [
+       "English.",
+       1160,
+       625,
+       139,
+       41
+      ]
+     ],
+     "text": "the word snow in Eskimo and English.",
+     "x0": 603,
+     "x1": 1299,
+     "y0": 625,
+     "y1": 666,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 694,
+   "x1": 1911,
+   "y0": 323,
+   "y1": 666,
+   "kind": "body",
+   "cells": [
+    [
+     694
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Here is an example. English-speaking culture tends to teache its people to name what is practical, useful and important. In a general sense, the important things take on specific names while the less important things have general names that must be modified through additional words to become specific. A good illustration of this point is the word snow in Eskimo and English.",
+   "size": 12.78,
+   "text": "Here is an example. English-speaking culture tends to teache its people to name what is practical, useful and important. In a general sense, the important things take on specific names while the less important things have general names that must be modified through additional words to become specific. A good illustration of this point is the word snow in Eskimo and English.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       695,
+       686,
+       71,
+       31
+      ],
+      [
+       "Eskimos",
+       785,
+       685,
+       145,
+       32
+      ],
+      [
+       "have",
+       953,
+       686,
+       80,
+       31
+      ],
+      [
+       "countless",
+       1057,
+       686,
+       156,
+       30
+      ],
+      [
+       "words",
+       1237,
+       686,
+       105,
+       30
+      ],
+      [
+       "for",
+       1366,
+       685,
+       49,
+       31
+      ],
+      [
+       "snow.",
+       1438,
+       697,
+       102,
+       19
+      ],
+      [
+       "For",
+       1577,
+       687,
+       60,
+       29
+      ],
+      [
+       "them",
+       1661,
+       686,
+       89,
+       30
+      ],
+      [
+       "snow",
+       1773,
+       697,
+       92,
+       19
+      ],
+      [
+       "is",
+       1888,
+       687,
+       23,
+       29
+      ]
+     ],
+     "text": "The Eskimos have countless words for snow. For them snow is",
+     "x0": 695,
+     "x1": 1911,
+     "y0": 685,
+     "y1": 717,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "extremely",
+       604,
+       746,
+       174,
+       41
+      ],
+      [
+       "important",
+       796,
+       747,
+       173,
+       40
+      ],
+      [
+       "and",
+       986,
+       746,
+       62,
+       30
+      ],
+      [
+       "so",
+       1066,
+       757,
+       34,
+       19
+      ],
+      [
+       "crucial",
+       1120,
+       745,
+       114,
+       32
+      ],
+      [
+       "to",
+       1253,
+       754,
+       34,
+       22
+      ],
+      [
+       "life",
+       1306,
+       745,
+       52,
+       31
+      ],
+      [
+       "that",
+       1378,
+       745,
+       65,
+       31
+      ],
+      [
+       "each",
+       1463,
+       745,
+       78,
+       32
+      ],
+      [
+       "of",
+       1561,
+       745,
+       40,
+       31
+      ],
+      [
+       "its",
+       1614,
+       747,
+       36,
+       30
+      ],
+      [
+       "various",
+       1670,
+       747,
+       124,
+       30
+      ],
+      [
+       "forms",
+       1814,
+       745,
+       97,
+       32
+      ]
+     ],
+     "text": "extremely important and so crucial to life that each of its various forms",
+     "x0": 604,
+     "x1": 1911,
+     "y0": 745,
+     "y1": 787,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       603,
+       807,
+       62,
+       30
+      ],
+      [
+       "conditions",
+       683,
+       806,
+       182,
+       31
+      ],
+      [
+       "is",
+       883,
+       808,
+       23,
+       29
+      ],
+      [
+       "named.",
+       927,
+       806,
+       126,
+       31
+      ],
+      [
+       "In",
+       1087,
+       808,
+       35,
+       29
+      ],
+      [
+       "English-speaking",
+       1142,
+       806,
+       297,
+       41
+      ],
+      [
+       "cultures,",
+       1459,
+       806,
+       152,
+       37
+      ],
+      [
+       "snow",
+       1637,
+       817,
+       92,
+       20
+      ],
+      [
+       "is",
+       1749,
+       808,
+       23,
+       29
+      ],
+      [
+       "far",
+       1792,
+       806,
+       44,
+       30
+      ],
+      [
+       "less",
+       1856,
+       806,
+       56,
+       30
+      ]
+     ],
+     "text": "and conditions is named. In English-speaking cultures, snow is far less",
+     "x0": 603,
+     "x1": 1912,
+     "y0": 806,
+     "y1": 847,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "important",
+       603,
+       868,
+       173,
+       38
+      ],
+      [
+       "and",
+       795,
+       866,
+       63,
+       31
+      ],
+      [
+       "the",
+       880,
+       866,
+       53,
+       30
+      ],
+      [
+       "simple",
+       956,
+       866,
+       111,
+       40
+      ],
+      [
+       "word",
+       1090,
+       866,
+       94,
+       30
+      ],
+      [
+       "snow",
+       1206,
+       877,
+       81,
+       19
+      ],
+      [
+       "usually",
+       1307,
+       866,
+       118,
+       40
+      ],
+      [
+       "suffices",
+       1448,
+       865,
+       123,
+       31
+      ],
+      [
+       "the",
+       1596,
+       866,
+       53,
+       30
+      ],
+      [
+       "need.",
+       1673,
+       866,
+       93,
+       30
+      ],
+      [
+       "When",
+       1802,
+       866,
+       110,
+       30
+      ]
+     ],
+     "text": "important and the simple word snow usually suffices the need. When",
+     "x0": 603,
+     "x1": 1912,
+     "y0": 865,
+     "y1": 906,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "some",
+       604,
+       937,
+       89,
+       19
+      ],
+      [
+       "needs",
+       716,
+       925,
+       96,
+       31
+      ],
+      [
+       "become",
+       838,
+       925,
+       138,
+       31
+      ],
+      [
+       "more",
+       1002,
+       936,
+       92,
+       20
+      ],
+      [
+       "specific,",
+       1120,
+       925,
+       144,
+       40
+      ],
+      [
+       "however,",
+       1297,
+       925,
+       171,
+       37
+      ],
+      [
+       "longer",
+       1499,
+       925,
+       113,
+       40
+      ],
+      [
+       "phrases",
+       1638,
+       925,
+       123,
+       40
+      ],
+      [
+       "can",
+       1788,
+       936,
+       57,
+       19
+      ],
+      [
+       "be",
+       1871,
+       925,
+       41,
+       31
+      ]
+     ],
+     "text": "some needs become more specific, however, longer phrases can be",
+     "x0": 604,
+     "x1": 1912,
+     "y0": 925,
+     "y1": 965,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "made",
+       604,
+       985,
+       92,
+       31
+      ],
+      [
+       "up",
+       716,
+       996,
+       42,
+       30
+      ],
+      [
+       "to",
+       779,
+       994,
+       34,
+       22
+      ],
+      [
+       "meet",
+       835,
+       994,
+       86,
+       22
+      ],
+      [
+       "these",
+       943,
+       985,
+       86,
+       31
+      ],
+      [
+       "needs:",
+       1052,
+       985,
+       113,
+       36
+      ],
+      [
+       "“com",
+       1194,
+       984,
+       90,
+       32
+      ],
+      [
+       "snow”,",
+       1305,
+       982,
+       125,
+       42
+      ],
+      [
+       "“fine",
+       1460,
+       983,
+       84,
+       42
+      ],
+      [
+       "powder",
+       1562,
+       985,
+       117,
+       41
+      ],
+      [
+       "snow”",
+       1698,
+       982,
+       102,
+       34
+      ],
+      [
+       ",",
+       1816,
+       1011,
+       7,
+       12
+      ],
+      [
+       "and",
+       1851,
+       985,
+       61,
+       31
+      ]
+     ],
+     "text": "made up to meet these needs: “com snow”, “fine powder snow” , and",
+     "x0": 604,
+     "x1": 1912,
+     "y0": 982,
+     "y1": 1026,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“drifting",
+       606,
+       1044,
+       138,
+       42
+      ],
+      [
+       "snow”.",
+       770,
+       1043,
+       121,
+       33
+      ],
+      [
+       "Once",
+       933,
+       1046,
+       96,
+       30
+      ],
+      [
+       "again",
+       1059,
+       1046,
+       89,
+       40
+      ],
+      [
+       "this",
+       1177,
+       1045,
+       59,
+       31
+      ],
+      [
+       "proves",
+       1264,
+       1056,
+       114,
+       30
+      ],
+      [
+       "that",
+       1408,
+       1045,
+       64,
+       31
+      ],
+      [
+       "there",
+       1502,
+       1045,
+       88,
+       31
+      ],
+      [
+       "is",
+       1619,
+       1046,
+       23,
+       30
+      ],
+      [
+       "a",
+       1671,
+       1056,
+       15,
+       20
+      ],
+      [
+       "connection",
+       1716,
+       1047,
+       196,
+       29
+      ]
+     ],
+     "text": "“drifting snow”. Once again this proves that there is a connection",
+     "x0": 606,
+     "x1": 1912,
+     "y0": 1043,
+     "y1": 1086,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "between",
+       604,
+       1106,
+       149,
+       30
+      ],
+      [
+       "the",
+       773,
+       1105,
+       53,
+       31
+      ],
+      [
+       "words",
+       851,
+       1105,
+       107,
+       31
+      ],
+      [
+       "a",
+       983,
+       1117,
+       15,
+       19
+      ],
+      [
+       "culture",
+       1023,
+       1105,
+       121,
+       31
+      ],
+      [
+       "selects",
+       1169,
+       1105,
+       107,
+       31
+      ],
+      [
+       "and",
+       1302,
+       1105,
+       61,
+       31
+      ],
+      [
+       "the",
+       1388,
+       1105,
+       53,
+       31
+      ],
+      [
+       "ideas",
+       1466,
+       1105,
+       83,
+       31
+      ],
+      [
+       "and",
+       1574,
+       1105,
+       62,
+       31
+      ],
+      [
+       "things",
+       1661,
+       1105,
+       103,
+       41
+      ],
+      [
+       "of",
+       1789,
+       1105,
+       40,
+       31
+      ],
+      [
+       "that",
+       1848,
+       1105,
+       64,
+       31
+      ]
+     ],
+     "text": "between the words a culture selects and the ideas and things of that",
+     "x0": 604,
+     "x1": 1912,
+     "y0": 1105,
+     "y1": 1146,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "culture.",
+       605,
+       1165,
+       132,
+       31
+      ],
+      [
+       "In",
+       784,
+       1167,
+       35,
+       29
+      ],
+      [
+       "short,",
+       855,
+       1165,
+       103,
+       38
+      ],
+      [
+       "each",
+       1001,
+       1165,
+       77,
+       31
+      ],
+      [
+       "culture",
+       1116,
+       1165,
+       120,
+       31
+      ],
+      [
+       "presents",
+       1273,
+       1174,
+       139,
+       32
+      ],
+      [
+       "to",
+       1449,
+       1173,
+       33,
+       23
+      ],
+      [
+       "its",
+       1520,
+       1166,
+       36,
+       30
+      ],
+      [
+       "members,",
+       1593,
+       1165,
+       177,
+       38
+      ],
+      [
+       "either",
+       1814,
+       1165,
+       100,
+       31
+      ]
+     ],
+     "text": "culture. In short, each culture presents to its members, either",
+     "x0": 605,
+     "x1": 1914,
+     "y0": 1165,
+     "y1": 1206,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "consciously",
+       605,
+       1226,
+       199,
+       40
+      ],
+      [
+       "or",
+       826,
+       1237,
+       37,
+       19
+      ],
+      [
+       "subconsciously",
+       886,
+       1226,
+       258,
+       40
+      ],
+      [
+       "through",
+       1170,
+       1225,
+       141,
+       41
+      ],
+      [
+       "words,",
+       1335,
+       1226,
+       123,
+       38
+      ],
+      [
+       "the",
+       1489,
+       1226,
+       53,
+       30
+      ],
+      [
+       "ideas",
+       1568,
+       1226,
+       82,
+       30
+      ],
+      [
+       "and",
+       1676,
+       1226,
+       61,
+       30
+      ],
+      [
+       "concepts",
+       1762,
+       1234,
+       151,
+       32
+      ]
+     ],
+     "text": "consciously or subconsciously through words, the ideas and concepts",
+     "x0": 605,
+     "x1": 1913,
+     "y0": 1225,
+     "y1": 1266,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       605,
+       1286,
+       65,
+       31
+      ],
+      [
+       "the",
+       689,
+       1286,
+       53,
+       31
+      ],
+      [
+       "culture",
+       760,
+       1286,
+       122,
+       31
+      ],
+      [
+       "transmits",
+       901,
+       1287,
+       153,
+       30
+      ],
+      [
+       "from",
+       1072,
+       1286,
+       85,
+       30
+      ],
+      [
+       "generation",
+       1175,
+       1287,
+       185,
+       39
+      ],
+      [
+       "to",
+       1379,
+       1294,
+       33,
+       22
+      ],
+      [
+       "generation.",
+       1431,
+       1287,
+       197,
+       39
+      ]
+     ],
+     "text": "that the culture transmits from generation to generation.",
+     "x0": 605,
+     "x1": 1628,
+     "y0": 1286,
+     "y1": 1326,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 695,
+   "x1": 1914,
+   "y0": 685,
+   "y1": 1326,
+   "kind": "body",
+   "cells": [
+    [
+     695
+    ],
+    [
+     604
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     604
+    ],
+    [
+     604
+    ],
+    [
+     606
+    ],
+    [
+     604
+    ],
+    [
+     605
+    ],
+    [
+     605
+    ],
+    [
+     605
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The Eskimos have countless words for snow. For them snow is extremely important and so crucial to life that each of its various forms and conditions is named. In English-speaking cultures, snow is far less important and the simple word snow usually suffices the need. When some needs become more specific, however, longer phrases can be made up to meet these needs: “com snow”, “fine powder snow” , and “drifting snow”. Once again this proves that there is a connection between the words a culture selects and the ideas and things of that culture. In short, each culture presents to its members, either consciously or subconsciously through words, the ideas and concepts that the culture transmits from generation to generation.",
+   "size": 13.01,
+   "text": "The Eskimos have countless words for snow. For them snow is extremely important and so crucial to life that each of its various forms and conditions is named. In English-speaking cultures, snow is far less important and the simple word snow usually suffices the need. When some needs become more specific, however, longer phrases can be made up to meet these needs: “com snow”, “fine powder snow” , and “drifting snow”. Once again this proves that there is a connection between the words a culture selects and the ideas and things of that culture. In short, each culture presents to its members, either consciously or subconsciously through words, the ideas and concepts that the culture transmits from generation to generation.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "To",
+       697,
+       1348,
+       52,
+       29
+      ],
+      [
+       "conclude",
+       768,
+       1346,
+       158,
+       31
+      ],
+      [
+       "this",
+       949,
+       1346,
+       59,
+       31
+      ],
+      [
+       "section,",
+       1031,
+       1347,
+       138,
+       37
+      ],
+      [
+       "the",
+       1198,
+       1346,
+       53,
+       31
+      ],
+      [
+       "study",
+       1274,
+       1346,
+       93,
+       40
+      ],
+      [
+       "of",
+       1389,
+       1345,
+       40,
+       32
+      ],
+      [
+       "the",
+       1445,
+       1345,
+       53,
+       32
+      ],
+      [
+       "linguistic",
+       1521,
+       1346,
+       157,
+       41
+      ],
+      [
+       "relativity",
+       1702,
+       1346,
+       153,
+       40
+      ],
+      [
+       "or",
+       1878,
+       1357,
+       37,
+       19
+      ]
+     ],
+     "text": "To conclude this section, the study of the linguistic relativity or",
+     "x0": 697,
+     "x1": 1915,
+     "y0": 1345,
+     "y1": 1387,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "SWH",
+       606,
+       1408,
+       99,
+       30
+      ],
+      [
+       "has",
+       725,
+       1406,
+       52,
+       31
+      ],
+      [
+       "shed",
+       795,
+       1406,
+       77,
+       31
+      ],
+      [
+       "two",
+       891,
+       1415,
+       66,
+       22
+      ],
+      [
+       "important",
+       976,
+       1408,
+       173,
+       39
+      ],
+      [
+       "insights;",
+       1166,
+       1406,
+       146,
+       40
+      ]
+     ],
+     "text": "SWH has shed two important insights;",
+     "x0": 606,
+     "x1": 1312,
+     "y0": 1406,
+     "y1": 1447,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 697,
+   "x1": 1915,
+   "y0": 1345,
+   "y1": 1447,
+   "kind": "body",
+   "cells": [
+    [
+     697
+    ],
+    [
+     606
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "To conclude this section, the study of the linguistic relativity or SWH has shed two important insights;",
+   "size": 13.01,
+   "text": "To conclude this section, the study of the linguistic relativity or SWH has shed two important insights;",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "i.",
+       605,
+       1468,
+       20,
+       29
+      ],
+      [
+       "There",
+       674,
+       1466,
+       89,
+       31
+      ],
+      [
+       "is",
+       792,
+       1468,
+       21,
+       29
+      ],
+      [
+       "nowadays",
+       843,
+       1466,
+       152,
+       41
+      ],
+      [
+       "recognition",
+       1025,
+       1468,
+       163,
+       38
+      ],
+      [
+       "that",
+       1220,
+       1466,
+       60,
+       30
+      ],
+      [
+       "language,",
+       1308,
+       1466,
+       152,
+       40
+      ],
+      [
+       "as",
+       1496,
+       1477,
+       30,
+       19
+      ],
+      [
+       "code,",
+       1555,
+       1466,
+       80,
+       38
+      ],
+      [
+       "reflects",
+       1672,
+       1466,
+       98,
+       40
+      ],
+      [
+       "cultural",
+       1799,
+       1466,
+       117,
+       31
+      ]
+     ],
+     "text": "i. There is nowadays recognition that language, as code, reflects cultural",
+     "x0": 605,
+     "x1": 1916,
+     "y0": 1466,
+     "y1": 1507,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 605,
+   "x1": 1916,
+   "y0": 1466,
+   "y1": 1507,
+   "kind": "body",
+   "cells": [
+    [
+     605
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "i. There is nowadays recognition that language, as code, reflects cultural",
+   "size": 12.86,
+   "text": "i. There is nowadays recognition that language, as code, reflects cultural",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "preoccupations",
+       667,
+       1528,
+       225,
+       39
+      ],
+      [
+       "and",
+       910,
+       1526,
+       59,
+       31
+      ],
+      [
+       "constrains",
+       985,
+       1528,
+       151,
+       29
+      ],
+      [
+       "the",
+       1155,
+       1526,
+       44,
+       31
+      ],
+      [
+       "way",
+       1217,
+       1538,
+       64,
+       29
+      ],
+      [
+       "people",
+       1295,
+       1526,
+       101,
+       41
+      ],
+      [
+       "think.",
+       1414,
+       1526,
+       91,
+       31
+      ]
+     ],
+     "text": "preoccupations and constrains the way people think.",
+     "x0": 667,
+     "x1": 1505,
+     "y0": 1526,
+     "y1": 1567,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 667,
+   "x1": 1505,
+   "y0": 1526,
+   "y1": 1567,
+   "kind": "body",
+   "cells": [
+    [
+     667
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "preoccupations and constrains the way people think.",
+   "size": 11.38,
+   "text": "preoccupations and constrains the way people think.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "ii.",
+       606,
+       1588,
+       31,
+       29
+      ],
+      [
+       "More",
+       676,
+       1588,
+       83,
+       29
+      ],
+      [
+       "than",
+       777,
+       1586,
+       68,
+       31
+      ],
+      [
+       "in",
+       865,
+       1588,
+       28,
+       29
+      ],
+      [
+       "Whorf’s",
+       916,
+       1586,
+       124,
+       40
+      ],
+      [
+       "days,",
+       1059,
+       1586,
+       84,
+       40
+      ],
+      [
+       "however,",
+       1169,
+       1586,
+       141,
+       38
+      ],
+      [
+       "we",
+       1334,
+       1597,
+       42,
+       19
+      ],
+      [
+       "recognize",
+       1395,
+       1588,
+       142,
+       38
+      ],
+      [
+       "how",
+       1555,
+       1586,
+       65,
+       30
+      ],
+      [
+       "important",
+       1638,
+       1588,
+       151,
+       39
+      ],
+      [
+       "context",
+       1805,
+       1593,
+       112,
+       24
+      ]
+     ],
+     "text": "ii. More than in Whorf’s days, however, we recognize how important context",
+     "x0": 606,
+     "x1": 1917,
+     "y0": 1586,
+     "y1": 1627,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 606,
+   "x1": 1917,
+   "y0": 1586,
+   "y1": 1627,
+   "kind": "body",
+   "cells": [
+    [
+     606
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "ii. More than in Whorf’s days, however, we recognize how important context",
+   "size": 12.86,
+   "text": "ii. More than in Whorf’s days, however, we recognize how important context",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "is",
+       672,
+       1649,
+       22,
+       28
+      ],
+      [
+       "in",
+       713,
+       1648,
+       27,
+       29
+      ],
+      [
+       "complementing",
+       759,
+       1646,
+       233,
+       41
+      ],
+      [
+       "the",
+       1010,
+       1646,
+       45,
+       31
+      ],
+      [
+       "meanings",
+       1073,
+       1648,
+       145,
+       38
+      ],
+      [
+       "encoded",
+       1237,
+       1646,
+       121,
+       31
+      ],
+      [
+       "in",
+       1375,
+       1648,
+       28,
+       28
+      ],
+      [
+       "the",
+       1424,
+       1646,
+       45,
+       31
+      ],
+      [
+       "language.",
+       1487,
+       1646,
+       146,
+       40
+      ]
+     ],
+     "text": "is in complementing the meanings encoded in the language.",
+     "x0": 672,
+     "x1": 1633,
+     "y0": 1646,
+     "y1": 1687,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 672,
+   "x1": 1633,
+   "y0": 1646,
+   "y1": 1687,
+   "kind": "body",
+   "cells": [
+    [
+     672
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "is in complementing the meanings encoded in the language.",
+   "size": 11.41,
+   "text": "is in complementing the meanings encoded in the language.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Any",
+       608,
+       2104,
+       73,
+       40
+      ],
+      [
+       "linguistic",
+       728,
+       2103,
+       156,
+       41
+      ],
+      [
+       "sign",
+       936,
+       2104,
+       68,
+       40
+      ],
+      [
+       "may",
+       1054,
+       2114,
+       72,
+       29
+      ],
+      [
+       "simultaneously",
+       1177,
+       2103,
+       259,
+       40
+      ],
+      [
+       "have",
+       1488,
+       2103,
+       79,
+       30
+      ],
+      [
+       "a",
+       1619,
+       2114,
+       16,
+       19
+      ],
+      [
+       "denotative,",
+       1687,
+       2102,
+       224,
+       37
+      ]
+     ],
+     "text": "Any linguistic sign may simultaneously have a denotative,",
+     "x0": 608,
+     "x1": 1911,
+     "y0": 2102,
+     "y1": 2144,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "connotative,",
+       608,
+       2164,
+       251,
+       36
+      ],
+      [
+       "or",
+       883,
+       2175,
+       37,
+       19
+      ],
+      [
+       "iconic",
+       935,
+       2164,
+       119,
+       30
+      ],
+      [
+       "kind",
+       1072,
+       2163,
+       78,
+       31
+      ],
+      [
+       "of",
+       1166,
+       2163,
+       40,
+       30
+      ],
+      [
+       "meanings.",
+       1215,
+       2164,
+       173,
+       39
+      ],
+      [
+       "To",
+       1417,
+       2164,
+       52,
+       29
+      ],
+      [
+       "begin",
+       1485,
+       2163,
+       98,
+       40
+      ],
+      [
+       "with,",
+       1598,
+       2162,
+       80,
+       31
+      ],
+      [
+       "a",
+       1717,
+       2174,
+       16,
+       19
+      ],
+      [
+       "sign",
+       1749,
+       2164,
+       67,
+       39
+      ],
+      [
+       "has",
+       1833,
+       2162,
+       52,
+       31
+      ],
+      [
+       "a",
+       1902,
+       2174,
+       16,
+       19
+      ]
+     ],
+     "text": "connotative, or iconic kind of meanings. To begin with, a sign has a",
+     "x0": 608,
+     "x1": 1918,
+     "y0": 2162,
+     "y1": 2203,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meaning",
+       608,
+       2225,
+       151,
+       39
+      ],
+      [
+       "that",
+       778,
+       2224,
+       66,
+       30
+      ],
+      [
+       "is",
+       867,
+       2224,
+       23,
+       30
+      ],
+      [
+       "well",
+       914,
+       2223,
+       74,
+       31
+      ],
+      [
+       "explained",
+       1012,
+       2223,
+       166,
+       41
+      ],
+      [
+       "in",
+       1203,
+       2224,
+       33,
+       29
+      ],
+      [
+       "a",
+       1260,
+       2234,
+       16,
+       20
+      ],
+      [
+       "dictionary;",
+       1300,
+       2223,
+       193,
+       40
+      ],
+      [
+       "this",
+       1524,
+       2223,
+       59,
+       31
+      ],
+      [
+       "is",
+       1608,
+       2224,
+       22,
+       30
+      ],
+      [
+       "the",
+       1656,
+       2223,
+       53,
+       31
+      ],
+      [
+       "denotative",
+       1735,
+       2223,
+       182,
+       31
+      ]
+     ],
+     "text": "meaning that is well explained in a dictionary; this is the denotative",
+     "x0": 608,
+     "x1": 1917,
+     "y0": 2223,
+     "y1": 2264,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meaning.",
+       608,
+       2285,
+       161,
+       39
+      ],
+      [
+       "For",
+       801,
+       2285,
+       60,
+       29
+      ],
+      [
+       "example,",
+       876,
+       2283,
+       162,
+       41
+      ],
+      [
+       "“rose”",
+       1061,
+       2280,
+       103,
+       34
+      ],
+      [
+       "is",
+       1185,
+       2284,
+       24,
+       30
+      ],
+      [
+       "a",
+       1224,
+       2295,
+       16,
+       19
+      ],
+      [
+       "flower",
+       1256,
+       2283,
+       113,
+       31
+      ],
+      [
+       "that",
+       1384,
+       2283,
+       64,
+       31
+      ],
+      [
+       "has",
+       1464,
+       2283,
+       52,
+       31
+      ],
+      [
+       "a",
+       1532,
+       2295,
+       16,
+       19
+      ],
+      [
+       "pleasant",
+       1563,
+       2283,
+       137,
+       41
+      ],
+      [
+       "smell",
+       1715,
+       2283,
+       88,
+       31
+      ],
+      [
+       "and",
+       1818,
+       2283,
+       61,
+       31
+      ],
+      [
+       "is",
+       1895,
+       2284,
+       23,
+       30
+      ]
+     ],
+     "text": "meaning. For example, “rose” is a flower that has a pleasant smell and is",
+     "x0": 608,
+     "x1": 1918,
+     "y0": 2280,
+     "y1": 2324,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "usually",
+       610,
+       2344,
+       117,
+       40
+      ],
+      [
+       "red,",
+       745,
+       2344,
+       72,
+       37
+      ],
+      [
+       "pink,",
+       843,
+       2344,
+       95,
+       41
+      ],
+      [
+       "white,",
+       966,
+       2344,
+       116,
+       38
+      ],
+      [
+       "or",
+       1111,
+       2355,
+       37,
+       20
+      ],
+      [
+       "yellow,",
+       1168,
+       2344,
+       136,
+       40
+      ],
+      [
+       "etc.",
+       1333,
+       2352,
+       60,
+       23
+      ],
+      [
+       "On",
+       1429,
+       2345,
+       58,
+       30
+      ],
+      [
+       "most",
+       1509,
+       2352,
+       85,
+       23
+      ],
+      [
+       "occasions",
+       1617,
+       2345,
+       162,
+       30
+      ],
+      [
+       "“",
+       1803,
+       2343,
+       16,
+       10
+      ],
+      [
+       "rose”",
+       1833,
+       2341,
+       79,
+       34
+      ]
+     ],
+     "text": "usually red, pink, white, or yellow, etc. On most occasions “ rose”",
+     "x0": 610,
+     "x1": 1912,
+     "y0": 2341,
+     "y1": 2385,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "means",
+       609,
+       2416,
+       107,
+       19
+      ],
+      [
+       "more",
+       736,
+       2416,
+       91,
+       19
+      ],
+      [
+       "than",
+       843,
+       2404,
+       75,
+       31
+      ],
+      [
+       "a",
+       933,
+       2416,
+       16,
+       19
+      ],
+      [
+       "flower,",
+       964,
+       2404,
+       129,
+       38
+      ],
+      [
+       "it",
+       1114,
+       2406,
+       24,
+       29
+      ],
+      [
+       "triggers",
+       1153,
+       2406,
+       128,
+       39
+      ],
+      [
+       "many",
+       1296,
+       2416,
+       96,
+       28
+      ],
+      [
+       "associations",
+       1408,
+       2406,
+       198,
+       29
+      ],
+      [
+       "and",
+       1622,
+       2404,
+       62,
+       31
+      ],
+      [
+       "mostly",
+       1699,
+       2404,
+       116,
+       40
+      ],
+      [
+       "good",
+       1830,
+       2404,
+       89,
+       41
+      ]
+     ],
+     "text": "means more than a flower, it triggers many associations and mostly good",
+     "x0": 609,
+     "x1": 1919,
+     "y0": 2404,
+     "y1": 2445,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ones",
+       610,
+       2476,
+       77,
+       19
+      ],
+      [
+       "such",
+       705,
+       2464,
+       78,
+       31
+      ],
+      [
+       "as",
+       803,
+       2476,
+       29,
+       19
+      ],
+      [
+       "love,",
+       854,
+       2464,
+       90,
+       39
+      ],
+      [
+       "fragrance,",
+       973,
+       2464,
+       175,
+       41
+      ],
+      [
+       "passion,",
+       1176,
+       2465,
+       140,
+       40
+      ],
+      [
+       "beauty,",
+       1343,
+       2464,
+       133,
+       41
+      ],
+      [
+       "and",
+       1504,
+       2464,
+       62,
+       31
+      ],
+      [
+       "etc.",
+       1588,
+       2473,
+       60,
+       22
+      ],
+      [
+       "These",
+       1683,
+       2464,
+       104,
+       31
+      ],
+      [
+       "are",
+       1810,
+       2476,
+       50,
+       19
+      ],
+      [
+       "its",
+       1883,
+       2466,
+       36,
+       29
+      ]
+     ],
+     "text": "ones such as love, fragrance, passion, beauty, and etc. These are its",
+     "x0": 610,
+     "x1": 1919,
+     "y0": 2464,
+     "y1": 2505,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "connotations",
+       610,
+       2526,
+       225,
+       30
+      ],
+      [
+       "or",
+       852,
+       2536,
+       36,
+       20
+      ],
+      [
+       "connotative",
+       905,
+       2526,
+       205,
+       30
+      ],
+      [
+       "meanings.",
+       1128,
+       2526,
+       174,
+       39
+      ],
+      [
+       "Moreover,",
+       1330,
+       2527,
+       194,
+       36
+      ],
+      [
+       "the",
+       1547,
+       2525,
+       54,
+       31
+      ],
+      [
+       "word",
+       1618,
+       2525,
+       93,
+       31
+      ],
+      [
+       "“rose”",
+       1729,
+       2522,
+       104,
+       34
+      ],
+      [
+       "also",
+       1856,
+       2525,
+       62,
+       31
+      ]
+     ],
+     "text": "connotations or connotative meanings. Moreover, the word “rose” also",
+     "x0": 610,
+     "x1": 1918,
+     "y0": 2522,
+     "y1": 2565,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "invokes",
+       609,
+       2585,
+       133,
+       31
+      ],
+      [
+       "image",
+       758,
+       2587,
+       104,
+       39
+      ],
+      [
+       "(or",
+       882,
+       2584,
+       61,
+       39
+      ],
+      [
+       "icons)",
+       958,
+       2583,
+       109,
+       40
+      ],
+      [
+       "to",
+       1091,
+       2593,
+       33,
+       23
+      ],
+      [
+       "people.",
+       1141,
+       2585,
+       127,
+       41
+      ],
+      [
+       "The",
+       1296,
+       2585,
+       72,
+       31
+      ],
+      [
+       "famous",
+       1384,
+       2585,
+       124,
+       31
+      ],
+      [
+       "line",
+       1523,
+       2585,
+       64,
+       31
+      ],
+      [
+       "“",
+       1606,
+       2584,
+       16,
+       10
+      ],
+      [
+       "My",
+       1632,
+       2587,
+       57,
+       38
+      ],
+      [
+       "love",
+       1705,
+       2585,
+       60,
+       31
+      ],
+      [
+       "is",
+       1781,
+       2587,
+       21,
+       29
+      ],
+      [
+       "a",
+       1819,
+       2597,
+       16,
+       19
+      ],
+      [
+       "red,",
+       1853,
+       2585,
+       60,
+       37
+      ]
+     ],
+     "text": "invokes image (or icons) to people. The famous line “ My love is a red,",
+     "x0": 609,
+     "x1": 1913,
+     "y0": 2583,
+     "y1": 2626,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "red",
+       612,
+       2646,
+       46,
+       30
+      ],
+      [
+       "rose”",
+       675,
+       2643,
+       77,
+       33
+      ],
+      [
+       "conjures",
+       776,
+       2647,
+       146,
+       39
+      ],
+      [
+       "up",
+       940,
+       2656,
+       43,
+       30
+      ],
+      [
+       "vividly",
+       1001,
+       2645,
+       120,
+       41
+      ],
+      [
+       "the",
+       1139,
+       2645,
+       54,
+       31
+      ],
+      [
+       "image",
+       1211,
+       2646,
+       103,
+       40
+      ],
+      [
+       "of",
+       1334,
+       2645,
+       40,
+       31
+      ],
+      [
+       "a",
+       1385,
+       2657,
+       15,
+       19
+      ],
+      [
+       "beautiful",
+       1419,
+       2645,
+       152,
+       31
+      ],
+      [
+       "young",
+       1588,
+       2656,
+       113,
+       30
+      ],
+      [
+       "lady",
+       1719,
+       2645,
+       70,
+       40
+      ],
+      [
+       "whose",
+       1808,
+       2645,
+       112,
+       31
+      ]
+     ],
+     "text": "red rose” conjures up vividly the image of a beautiful young lady whose",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 2643,
+     "y1": 2686,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "eyes",
+       611,
+       2717,
+       71,
+       29
+      ],
+      [
+       "gleam",
+       700,
+       2705,
+       104,
+       41
+      ],
+      [
+       "with",
+       825,
+       2705,
+       79,
+       31
+      ],
+      [
+       "love,",
+       928,
+       2705,
+       91,
+       38
+      ],
+      [
+       "which",
+       1047,
+       2705,
+       108,
+       31
+      ],
+      [
+       "is",
+       1178,
+       2707,
+       24,
+       29
+      ],
+      [
+       "the",
+       1226,
+       2705,
+       53,
+       31
+      ],
+      [
+       "iconic",
+       1303,
+       2706,
+       105,
+       30
+      ],
+      [
+       "meaning.",
+       1432,
+       2707,
+       160,
+       39
+      ],
+      [
+       "Many",
+       1628,
+       2707,
+       102,
+       39
+      ],
+      [
+       "poetic",
+       1752,
+       2707,
+       108,
+       39
+      ],
+      [
+       "or",
+       1884,
+       2716,
+       37,
+       20
+      ]
+     ],
+     "text": "eyes gleam with love, which is the iconic meaning. Many poetic or",
+     "x0": 611,
+     "x1": 1921,
+     "y0": 2705,
+     "y1": 2746,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 608,
+   "x1": 1921,
+   "y0": 2102,
+   "y1": 2746,
+   "kind": "body",
+   "cells": [
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     610
+    ],
+    [
+     609
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     609
+    ],
+    [
+     612
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Any linguistic sign may simultaneously have a denotative, connotative, or iconic kind of meanings. To begin with, a sign has a meaning that is well explained in a dictionary; this is the denotative meaning. For example, “rose” is a flower that has a pleasant smell and is usually red, pink, white, or yellow, etc. On most occasions “ rose” means more than a flower, it triggers many associations and mostly good ones such as love, fragrance, passion, beauty, and etc. These are its connotations or connotative meanings. Moreover, the word “rose” also invokes image (or icons) to people. The famous line “ My love is a red, red rose” conjures up vividly the image of a beautiful young lady whose eyes gleam with love, which is the iconic meaning. Many poetic or",
+   "size": 12.86,
+   "text": "Any linguistic sign may simultaneously have a denotative, connotative, or iconic kind of meanings. To begin with, a sign has a meaning that is well explained in a dictionary; this is the denotative meaning. For example, “rose” is a flower that has a pleasant smell and is usually red, pink, white, or yellow, etc. On most occasions “ rose” means more than a flower, it triggers many associations and mostly good ones such as love, fragrance, passion, beauty, and etc. These are its connotations or connotative meanings. Moreover, the word “rose” also invokes image (or icons) to people. The famous line “ My love is a red, red rose” conjures up vividly the image of a beautiful young lady whose eyes gleam with love, which is the iconic meaning. Many poetic or",
+   "nlines": 11
+  }
+ ]
+}

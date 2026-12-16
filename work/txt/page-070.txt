@@ -1,0 +1,53 @@
+take some rereading to realize that raced past the bam is in fact a reduced
+relative clause with a passive participle modifying the NP The horse,
+
+implying that fell is the main verb. The correct reading is then; The
+horse ( that was raced past the barn) fell.
+
+The ways in which native speakers misunderstand garden path
+sentences seem to reveal that we construct syntactic representations from
+the beginning of the sentences to the end and that our sentence parsers
+are organized so that we make a number of assumptions about how a
+sentence will proceed. Garden path sentences also tell us that the parsing
+system is a module that operates automatically and independently of top-
+down knowledge because when we read the garden path sentence the
+second time we will make the same misinterpretation though we have
+known the correct analysis for the sentence.
+
+It has been claimed that the garden path effect results from two
+principles of parsing. They are the minimal attachment principle
+and the late closure principle. The former principle states; “Create
+the simplest structure consistent with the grammar of the language. ”
+For example, a sentence fragment such as The girl told the story,
+could be interpreted either as a clause, in which The girl is the subject
+and told the story is the VP, or as a noun phrase in a sentence such as The
+girl (who was) told the story, cried. According to minimal attachment
+principle, we prefer the former interpretation since it is the simplest
+structure.
+
+Late closure principle states: “ Attach incoming materials to the
+phrase that is currently being processed. ”. For example,
+
+(12-7) Tom said that Bill had taken the cleaning out yesterday.
+
+Here the adverb yesterday may be attached to the main clause ( Tom
+said ....) or the subsequent subordinate clause ( Bill had taken ....). But
+we prefer to attach the adverb to the subordinate clause. A primary
+motivation for this strategy is that it reduces the burden on working
+memory during parsing.
+
+Sentence ambiguity. The study of sentence ambiguity has also
+contributed to how syntactic processing is accomplished. For example,
+the word rose in They all rose is ambiguous. It can mean either stand or
+flower. However, it seems that the context would restrict the meaning
+of rose to stand only. To see whether or not only stand is activated when
+people process the sentence, researchers use a lexical decision
+experiment in which They all rose is used as the prime. After seeing the
+sentence, subjects were presented with either the word flower or stand.
+Researchers found that the sentence facilitated lexical decision response
+
+times to both words, that is, both meanings of the word in the sentence
+
+Chapter 12 Language and the Brain
+
+187

@@ -1,0 +1,55 @@
+these principles and the variations in those principles which may exist in
+the particular language they are learning.
+
+This position in a way serves as an answer to the logical problem
+of language acquisition that the behaviorist view fails to recognize. The
+logic problem means the fact that children come to know more about
+the structure of their language than they could reasonably be expected to
+learn from the language samples available. So when exposed to
+confusing information or when guidance or correction is not available,
+children, born with UG, can discover for themselves the underlying
+rules of the language system. A typical example is provided by Lydia
+White (1989) , Lightbown and Spada:(1993) to illustrate the complex
+relationships between the reflexive pronoun and its antecedent in
+English. The following sentences contain the reflexive pronoun
+“ himself’. Both the pronoun and the noun it refers to ( the antecedent )
+are italicized. An asterisk (*) at the beginning of a sentence indicates
+that the sentence is ungrammatical.
+
+(10-4) a. John saw himself.
+b. * Himself saw John.
+
+In (a) and (b), it seems that the reflexive pronoun must follow the
+noun it refers to. But (c) disproves this:
+
+c. Looking after himself bores John.
+Now consider these two sentences:
+
+d. John said that Fred liked himself.
+e. “John said that Fred like himself.
+
+Can the closest noun phrase usually be the antecedent? Again (h)
+disproves it;
+
+h. John promised Bill to wash himself.
+
+The situation becomes more complicated in the following two
+
+sentences:
+
+i. John believes himself to be intelligent. ( Non-finite
+clause )
+
+j. “John believes that himself is intelligent. ( Finite
+clause )
+
+The innatists argue that children could not discover the rules of
+reflexive pronouns by trial and error. Instead children’s acquisition of
+these grammatical rules is guided by principles of an innate UG.
+Different languages have different rules about reflexives, and children
+seem to be able to “know” the rules when exposed to a limited number
+of examples.
+
+Chapter 10 Language Acquisition
+
+143

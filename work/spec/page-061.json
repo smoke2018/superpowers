@@ -1,0 +1,3841 @@
+{
+ "page": 61,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1938,
+ "body_size": 13.22,
+ "leading": 60,
+ "gap_med": 18.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 12 Language and the Brain",
+   "x0": 1360,
+   "x1": 1911,
+   "y0": 2899,
+   "y1": 2932
+  },
+  {
+   "text": "175",
+   "x0": 1966,
+   "x1": 2029,
+   "y0": 2905,
+   "y1": 2933
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "particular.",
+       614,
+       278,
+       175,
+       41
+      ],
+      [
+       "When",
+       820,
+       278,
+       111,
+       30
+      ],
+      [
+       "subjects",
+       945,
+       278,
+       135,
+       39
+      ],
+      [
+       "read,",
+       1096,
+       277,
+       89,
+       37
+      ],
+      [
+       "much",
+       1207,
+       277,
+       98,
+       30
+      ],
+      [
+       "blood",
+       1322,
+       277,
+       101,
+       30
+      ],
+      [
+       "flows",
+       1438,
+       277,
+       91,
+       29
+      ],
+      [
+       "to",
+       1546,
+       285,
+       33,
+       21
+      ],
+      [
+       "the",
+       1596,
+       277,
+       52,
+       29
+      ],
+      [
+       "occipital",
+       1665,
+       276,
+       146,
+       40
+      ],
+      [
+       "lobe,",
+       1827,
+       276,
+       91,
+       35
+      ]
+     ],
+     "text": "particular. When subjects read, much blood flows to the occipital lobe,",
+     "x0": 614,
+     "x1": 1918,
+     "y0": 276,
+     "y1": 319,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       614,
+       347,
+       34,
+       21
+      ],
+      [
+       "the",
+       669,
+       337,
+       53,
+       31
+      ],
+      [
+       "angular",
+       742,
+       337,
+       128,
+       41
+      ],
+      [
+       "gyrus,",
+       890,
+       348,
+       109,
+       29
+      ],
+      [
+       "and",
+       1025,
+       336,
+       62,
+       31
+      ],
+      [
+       "to",
+       1107,
+       345,
+       33,
+       22
+      ],
+      [
+       "other",
+       1161,
+       336,
+       93,
+       31
+      ],
+      [
+       "areas",
+       1273,
+       347,
+       81,
+       20
+      ],
+      [
+       "of",
+       1375,
+       335,
+       40,
+       32
+      ],
+      [
+       "the",
+       1428,
+       336,
+       53,
+       30
+      ],
+      [
+       "left",
+       1501,
+       335,
+       55,
+       31
+      ],
+      [
+       "hemisphere.",
+       1576,
+       335,
+       211,
+       41
+      ],
+      [
+       "These",
+       1819,
+       335,
+       104,
+       30
+      ]
+     ],
+     "text": "to the angular gyrus, and to other areas of the left hemisphere. These",
+     "x0": 614,
+     "x1": 1923,
+     "y0": 335,
+     "y1": 378,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "observations",
+       615,
+       398,
+       215,
+       31
+      ],
+      [
+       "support",
+       857,
+       405,
+       132,
+       33
+      ],
+      [
+       "the",
+       1019,
+       396,
+       53,
+       31
+      ],
+      [
+       "view",
+       1102,
+       397,
+       85,
+       30
+      ],
+      [
+       "that",
+       1217,
+       396,
+       66,
+       31
+      ],
+      [
+       "the",
+       1313,
+       396,
+       53,
+       31
+      ],
+      [
+       "left",
+       1396,
+       395,
+       55,
+       31
+      ],
+      [
+       "hemisphere",
+       1481,
+       395,
+       200,
+       41
+      ],
+      [
+       "is",
+       1712,
+       396,
+       23,
+       30
+      ],
+      [
+       "primarily",
+       1766,
+       395,
+       158,
+       41
+      ]
+     ],
+     "text": "observations support the view that the left hemisphere is primarily",
+     "x0": 615,
+     "x1": 1924,
+     "y0": 395,
+     "y1": 438,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "responsible",
+       615,
+       457,
+       192,
+       41
+      ],
+      [
+       "for",
+       825,
+       456,
+       50,
+       32
+      ],
+      [
+       "language",
+       891,
+       456,
+       153,
+       41
+      ],
+      [
+       "and",
+       1062,
+       456,
+       62,
+       31
+      ],
+      [
+       "that",
+       1141,
+       456,
+       65,
+       31
+      ],
+      [
+       "there",
+       1224,
+       456,
+       88,
+       30
+      ],
+      [
+       "are",
+       1329,
+       467,
+       50,
+       20
+      ],
+      [
+       "specific",
+       1397,
+       455,
+       127,
+       41
+      ],
+      [
+       "language",
+       1541,
+       455,
+       153,
+       41
+      ],
+      [
+       "areas",
+       1712,
+       466,
+       81,
+       20
+      ],
+      [
+       "within",
+       1811,
+       455,
+       112,
+       30
+      ]
+     ],
+     "text": "responsible for language and that there are specific language areas within",
+     "x0": 615,
+     "x1": 1923,
+     "y0": 455,
+     "y1": 498,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       616,
+       517,
+       52,
+       31
+      ],
+      [
+       "left",
+       687,
+       517,
+       54,
+       30
+      ],
+      [
+       "hemisphere.",
+       760,
+       516,
+       211,
+       41
+      ]
+     ],
+     "text": "the left hemisphere.",
+     "x0": 616,
+     "x1": 971,
+     "y0": 516,
+     "y1": 557,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 614,
+   "x1": 1924,
+   "y0": 276,
+   "y1": 557,
+   "kind": "body",
+   "cells": [
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     616
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "particular. When subjects read, much blood flows to the occipital lobe, to the angular gyrus, and to other areas of the left hemisphere. These observations support the view that the left hemisphere is primarily responsible for language and that there are specific language areas within the left hemisphere.",
+   "size": 12.74,
+   "text": "particular. When subjects read, much blood flows to the occipital lobe, to the angular gyrus, and to other areas of the left hemisphere. These observations support the view that the left hemisphere is primarily responsible for language and that there are specific language areas within the left hemisphere.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "MRI,",
+       707,
+       577,
+       109,
+       37
+      ],
+      [
+       "primarily",
+       838,
+       576,
+       160,
+       40
+      ],
+      [
+       "a",
+       1014,
+       587,
+       16,
+       19
+      ],
+      [
+       "medical",
+       1046,
+       575,
+       133,
+       31
+      ],
+      [
+       "imaging",
+       1197,
+       576,
+       141,
+       40
+      ],
+      [
+       "technique",
+       1353,
+       575,
+       172,
+       41
+      ],
+      [
+       "most",
+       1542,
+       584,
+       84,
+       22
+      ],
+      [
+       "commonly",
+       1642,
+       575,
+       190,
+       40
+      ],
+      [
+       "used",
+       1848,
+       575,
+       77,
+       30
+      ]
+     ],
+     "text": "MRI, primarily a medical imaging technique most commonly used",
+     "x0": 707,
+     "x1": 1925,
+     "y0": 575,
+     "y1": 616,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       615,
+       637,
+       33,
+       29
+      ],
+      [
+       "radiology",
+       665,
+       636,
+       164,
+       39
+      ],
+      [
+       "to",
+       845,
+       644,
+       33,
+       22
+      ],
+      [
+       "visualize",
+       894,
+       635,
+       146,
+       31
+      ],
+      [
+       "the",
+       1056,
+       635,
+       53,
+       30
+      ],
+      [
+       "structure",
+       1125,
+       643,
+       153,
+       23
+      ],
+      [
+       "and",
+       1294,
+       635,
+       61,
+       30
+      ],
+      [
+       "function",
+       1371,
+       634,
+       146,
+       31
+      ],
+      [
+       "of",
+       1534,
+       634,
+       40,
+       31
+      ],
+      [
+       "the",
+       1582,
+       634,
+       54,
+       31
+      ],
+      [
+       "body,",
+       1651,
+       634,
+       105,
+       41
+      ],
+      [
+       "provides",
+       1777,
+       634,
+       148,
+       40
+      ]
+     ],
+     "text": "in radiology to visualize the structure and function of the body, provides",
+     "x0": 615,
+     "x1": 1925,
+     "y0": 634,
+     "y1": 675,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "detailed",
+       616,
+       695,
+       134,
+       31
+      ],
+      [
+       "images",
+       770,
+       696,
+       117,
+       40
+      ],
+      [
+       "of",
+       913,
+       695,
+       40,
+       30
+      ],
+      [
+       "the",
+       971,
+       695,
+       53,
+       31
+      ],
+      [
+       "body",
+       1049,
+       694,
+       88,
+       41
+      ],
+      [
+       "in",
+       1162,
+       696,
+       32,
+       29
+      ],
+      [
+       "any",
+       1221,
+       706,
+       59,
+       29
+      ],
+      [
+       "plane.",
+       1306,
+       694,
+       102,
+       41
+      ],
+      [
+       "It",
+       1447,
+       696,
+       25,
+       29
+      ],
+      [
+       "is",
+       1497,
+       695,
+       23,
+       30
+      ],
+      [
+       "used",
+       1546,
+       694,
+       76,
+       31
+      ],
+      [
+       "to",
+       1648,
+       704,
+       33,
+       21
+      ],
+      [
+       "detect",
+       1707,
+       694,
+       105,
+       31
+      ],
+      [
+       "brain",
+       1837,
+       694,
+       87,
+       31
+      ]
+     ],
+     "text": "detailed images of the body in any plane. It is used to detect brain",
+     "x0": 616,
+     "x1": 1924,
+     "y0": 694,
+     "y1": 736,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "activity",
+       616,
+       756,
+       126,
+       39
+      ],
+      [
+       "changes",
+       760,
+       755,
+       136,
+       40
+      ],
+      [
+       "by",
+       914,
+       754,
+       42,
+       41
+      ],
+      [
+       "three-dimensional",
+       976,
+       754,
+       316,
+       31
+      ],
+      [
+       "imaging",
+       1310,
+       755,
+       141,
+       40
+      ],
+      [
+       "of",
+       1469,
+       753,
+       40,
+       32
+      ],
+      [
+       "local",
+       1520,
+       754,
+       79,
+       31
+      ],
+      [
+       "changes",
+       1619,
+       754,
+       135,
+       40
+      ],
+      [
+       "in",
+       1773,
+       755,
+       33,
+       29
+      ],
+      [
+       "blood",
+       1824,
+       754,
+       101,
+       31
+      ]
+     ],
+     "text": "activity changes by three-dimensional imaging of local changes in blood",
+     "x0": 616,
+     "x1": 1925,
+     "y0": 753,
+     "y1": 795,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "flow.",
+       616,
+       815,
+       88,
+       30
+      ],
+      [
+       "Unlike",
+       735,
+       814,
+       121,
+       32
+      ],
+      [
+       "CT,",
+       875,
+       815,
+       78,
+       37
+      ],
+      [
+       "MRI",
+       976,
+       816,
+       90,
+       29
+      ],
+      [
+       "does",
+       1086,
+       814,
+       77,
+       31
+      ],
+      [
+       "not",
+       1182,
+       822,
+       58,
+       23
+      ],
+      [
+       "use",
+       1259,
+       825,
+       53,
+       20
+      ],
+      [
+       "ionizing",
+       1332,
+       816,
+       143,
+       39
+      ],
+      [
+       "radiation",
+       1493,
+       814,
+       153,
+       31
+      ],
+      [
+       "(x-rays)",
+       1670,
+       812,
+       148,
+       42
+      ],
+      [
+       ",",
+       1836,
+       840,
+       7,
+       11
+      ],
+      [
+       "but",
+       1868,
+       814,
+       58,
+       30
+      ]
+     ],
+     "text": "flow. Unlike CT, MRI does not use ionizing radiation (x-rays) , but",
+     "x0": 616,
+     "x1": 1926,
+     "y0": 812,
+     "y1": 855,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "uses",
+       616,
+       886,
+       67,
+       19
+      ],
+      [
+       "a",
+       702,
+       886,
+       16,
+       19
+      ],
+      [
+       "powerful",
+       736,
+       874,
+       158,
+       40
+      ],
+      [
+       "magnetic",
+       915,
+       875,
+       158,
+       39
+      ],
+      [
+       "field,",
+       1094,
+       874,
+       92,
+       38
+      ],
+      [
+       "radio",
+       1213,
+       873,
+       87,
+       31
+      ],
+      [
+       "frequency",
+       1321,
+       873,
+       175,
+       41
+      ],
+      [
+       "pulses",
+       1516,
+       873,
+       100,
+       41
+      ],
+      [
+       "and",
+       1638,
+       873,
+       61,
+       31
+      ],
+      [
+       "a",
+       1720,
+       885,
+       16,
+       19
+      ],
+      [
+       "computer",
+       1756,
+       882,
+       170,
+       31
+      ]
+     ],
+     "text": "uses a powerful magnetic field, radio frequency pulses and a computer",
+     "x0": 616,
+     "x1": 1926,
+     "y0": 873,
+     "y1": 914,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       617,
+       943,
+       33,
+       21
+      ],
+      [
+       "produce",
+       677,
+       934,
+       143,
+       40
+      ],
+      [
+       "images",
+       851,
+       935,
+       117,
+       39
+      ],
+      [
+       "in",
+       1000,
+       934,
+       31,
+       29
+      ],
+      [
+       "greater",
+       1062,
+       942,
+       121,
+       31
+      ],
+      [
+       "detail",
+       1212,
+       933,
+       93,
+       31
+      ],
+      [
+       "than",
+       1337,
+       933,
+       73,
+       31
+      ],
+      [
+       "those",
+       1443,
+       933,
+       89,
+       31
+      ],
+      [
+       "produced",
+       1563,
+       933,
+       167,
+       40
+      ],
+      [
+       "by",
+       1760,
+       933,
+       42,
+       40
+      ],
+      [
+       "other",
+       1834,
+       933,
+       93,
+       30
+      ]
+     ],
+     "text": "to produce images in greater detail than those produced by other",
+     "x0": 617,
+     "x1": 1927,
+     "y0": 933,
+     "y1": 974,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "imaging",
+       616,
+       994,
+       141,
+       39
+      ],
+      [
+       "methods",
+       774,
+       992,
+       149,
+       31
+      ],
+      [
+       "such",
+       941,
+       992,
+       77,
+       31
+      ],
+      [
+       "as",
+       1037,
+       1004,
+       29,
+       19
+      ],
+      [
+       "x-ray",
+       1085,
+       1004,
+       90,
+       28
+      ],
+      [
+       "or",
+       1194,
+       1003,
+       37,
+       19
+      ],
+      [
+       "CT.",
+       1249,
+       993,
+       71,
+       30
+      ]
+     ],
+     "text": "imaging methods such as x-ray or CT.",
+     "x0": 616,
+     "x1": 1320,
+     "y0": 992,
+     "y1": 1033,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 707,
+   "x1": 1927,
+   "y0": 575,
+   "y1": 1033,
+   "kind": "body",
+   "cells": [
+    [
+     707
+    ],
+    [
+     615
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     617
+    ],
+    [
+     616
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "MRI, primarily a medical imaging technique most commonly used in radiology to visualize the structure and function of the body, provides detailed images of the body in any plane. It is used to detect brain activity changes by three-dimensional imaging of local changes in blood flow. Unlike CT, MRI does not use ionizing radiation (x-rays) , but uses a powerful magnetic field, radio frequency pulses and a computer to produce images in greater detail than those produced by other imaging methods such as x-ray or CT.",
+   "size": 13.07,
+   "text": "MRI, primarily a medical imaging technique most commonly used in radiology to visualize the structure and function of the body, provides detailed images of the body in any plane. It is used to detect brain activity changes by three-dimensional imaging of local changes in blood flow. Unlike CT, MRI does not use ionizing radiation (x-rays) , but uses a powerful magnetic field, radio frequency pulses and a computer to produce images in greater detail than those produced by other imaging methods such as x-ray or CT.",
+   "nlines": 8
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "fMRI,",
+       708,
+       1052,
+       123,
+       36
+      ],
+      [
+       "one",
+       885,
+       1063,
+       63,
+       18
+      ],
+      [
+       "of",
+       1000,
+       1051,
+       40,
+       30
+      ],
+      [
+       "the",
+       1084,
+       1051,
+       52,
+       30
+      ],
+      [
+       "most",
+       1188,
+       1060,
+       84,
+       21
+      ],
+      [
+       "recently",
+       1323,
+       1051,
+       139,
+       40
+      ],
+      [
+       "developed",
+       1513,
+       1051,
+       180,
+       40
+      ],
+      [
+       "forms",
+       1744,
+       1051,
+       97,
+       30
+      ],
+      [
+       "of",
+       1893,
+       1051,
+       40,
+       30
+      ]
+     ],
+     "text": "fMRI, one of the most recently developed forms of",
+     "x0": 708,
+     "x1": 1933,
+     "y0": 1051,
+     "y1": 1091,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "neuroimaging,",
+       617,
+       1112,
+       262,
+       39
+      ],
+      [
+       "uses",
+       903,
+       1122,
+       67,
+       19
+      ],
+      [
+       "MR",
+       987,
+       1112,
+       76,
+       29
+      ],
+      [
+       "imaging",
+       1080,
+       1112,
+       141,
+       38
+      ],
+      [
+       "to",
+       1237,
+       1119,
+       33,
+       22
+      ],
+      [
+       "measure",
+       1288,
+       1121,
+       142,
+       20
+      ],
+      [
+       "the",
+       1448,
+       1110,
+       53,
+       31
+      ],
+      [
+       "tiny",
+       1519,
+       1112,
+       67,
+       38
+      ],
+      [
+       "metabolic",
+       1602,
+       1110,
+       171,
+       31
+      ],
+      [
+       "changes",
+       1791,
+       1110,
+       135,
+       41
+      ]
+     ],
+     "text": "neuroimaging, uses MR imaging to measure the tiny metabolic changes",
+     "x0": 617,
+     "x1": 1926,
+     "y0": 1110,
+     "y1": 1151,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       617,
+       1170,
+       65,
+       31
+      ],
+      [
+       "take",
+       703,
+       1170,
+       69,
+       31
+      ],
+      [
+       "place",
+       789,
+       1170,
+       86,
+       40
+      ],
+      [
+       "in",
+       892,
+       1171,
+       31,
+       29
+      ],
+      [
+       "an",
+       940,
+       1181,
+       38,
+       19
+      ],
+      [
+       "active",
+       995,
+       1171,
+       100,
+       29
+      ],
+      [
+       "part",
+       1110,
+       1179,
+       67,
+       31
+      ],
+      [
+       "of",
+       1193,
+       1169,
+       40,
+       31
+      ],
+      [
+       "the",
+       1242,
+       1169,
+       53,
+       31
+      ],
+      [
+       "brain.",
+       1310,
+       1170,
+       99,
+       30
+      ],
+      [
+       "It",
+       1438,
+       1171,
+       26,
+       29
+      ],
+      [
+       "can",
+       1479,
+       1181,
+       58,
+       19
+      ],
+      [
+       "localize",
+       1552,
+       1169,
+       128,
+       31
+      ],
+      [
+       "brain",
+       1696,
+       1169,
+       88,
+       31
+      ],
+      [
+       "activity",
+       1800,
+       1171,
+       126,
+       39
+      ]
+     ],
+     "text": "that take place in an active part of the brain. It can localize brain activity",
+     "x0": 617,
+     "x1": 1926,
+     "y0": 1169,
+     "y1": 1210,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "changes",
+       618,
+       1230,
+       134,
+       40
+      ],
+      [
+       "to",
+       771,
+       1238,
+       34,
+       22
+      ],
+      [
+       "regions",
+       825,
+       1231,
+       125,
+       39
+      ],
+      [
+       "as",
+       971,
+       1241,
+       29,
+       19
+      ],
+      [
+       "small",
+       1021,
+       1229,
+       86,
+       31
+      ],
+      [
+       "as",
+       1129,
+       1241,
+       29,
+       19
+      ],
+      [
+       "one",
+       1180,
+       1241,
+       63,
+       19
+      ],
+      [
+       "cubic",
+       1265,
+       1229,
+       93,
+       31
+      ],
+      [
+       "millimeter.",
+       1380,
+       1229,
+       191,
+       31
+      ],
+      [
+       "It",
+       1608,
+       1231,
+       24,
+       29
+      ],
+      [
+       "is",
+       1653,
+       1231,
+       23,
+       29
+      ],
+      [
+       "employed",
+       1698,
+       1229,
+       173,
+       41
+      ],
+      [
+       "to",
+       1893,
+       1238,
+       33,
+       22
+      ]
+     ],
+     "text": "changes to regions as small as one cubic millimeter. It is employed to",
+     "x0": 618,
+     "x1": 1926,
+     "y0": 1229,
+     "y1": 1270,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "examine",
+       618,
+       1291,
+       145,
+       30
+      ],
+      [
+       "the",
+       783,
+       1290,
+       53,
+       30
+      ],
+      [
+       "anatomy",
+       859,
+       1298,
+       149,
+       31
+      ],
+      [
+       "of",
+       1032,
+       1289,
+       40,
+       31
+      ],
+      [
+       "the",
+       1088,
+       1290,
+       53,
+       30
+      ],
+      [
+       "brain,",
+       1164,
+       1289,
+       106,
+       38
+      ],
+      [
+       "determine",
+       1299,
+       1289,
+       176,
+       31
+      ],
+      [
+       "precisely",
+       1498,
+       1289,
+       152,
+       40
+      ],
+      [
+       "which",
+       1672,
+       1289,
+       110,
+       31
+      ],
+      [
+       "part",
+       1804,
+       1297,
+       67,
+       33
+      ],
+      [
+       "of",
+       1894,
+       1289,
+       40,
+       30
+      ]
+     ],
+     "text": "examine the anatomy of the brain, determine precisely which part of",
+     "x0": 618,
+     "x1": 1934,
+     "y0": 1289,
+     "y1": 1330,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       618,
+       1350,
+       53,
+       30
+      ],
+      [
+       "brain",
+       701,
+       1349,
+       88,
+       31
+      ],
+      [
+       "is",
+       825,
+       1351,
+       23,
+       29
+      ],
+      [
+       "handling",
+       883,
+       1349,
+       152,
+       40
+      ],
+      [
+       "critical",
+       1070,
+       1349,
+       114,
+       30
+      ],
+      [
+       "functions",
+       1219,
+       1349,
+       161,
+       30
+      ],
+      [
+       "such",
+       1416,
+       1349,
+       76,
+       30
+      ],
+      [
+       "as",
+       1528,
+       1360,
+       29,
+       19
+      ],
+      [
+       "thought,",
+       1592,
+       1349,
+       155,
+       40
+      ],
+      [
+       "speech,",
+       1788,
+       1349,
+       133,
+       40
+      ]
+     ],
+     "text": "the brain is handling critical functions such as thought, speech,",
+     "x0": 618,
+     "x1": 1921,
+     "y0": 1349,
+     "y1": 1389,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "movement",
+       618,
+       1417,
+       189,
+       22
+      ],
+      [
+       "and",
+       830,
+       1409,
+       61,
+       30
+      ],
+      [
+       "sensation,",
+       914,
+       1410,
+       174,
+       36
+      ],
+      [
+       "help",
+       1117,
+       1408,
+       72,
+       41
+      ],
+      [
+       "assess",
+       1214,
+       1419,
+       88,
+       20
+      ],
+      [
+       "the",
+       1327,
+       1408,
+       52,
+       31
+      ],
+      [
+       "effects",
+       1403,
+       1408,
+       106,
+       31
+      ],
+      [
+       "of",
+       1533,
+       1408,
+       40,
+       31
+      ],
+      [
+       "stroke,",
+       1589,
+       1408,
+       122,
+       38
+      ],
+      [
+       "trauma",
+       1740,
+       1416,
+       119,
+       23
+      ],
+      [
+       "on",
+       1883,
+       1419,
+       44,
+       20
+      ]
+     ],
+     "text": "movement and sensation, help assess the effects of stroke, trauma on",
+     "x0": 618,
+     "x1": 1927,
+     "y0": 1408,
+     "y1": 1449,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brain",
+       618,
+       1468,
+       87,
+       30
+      ],
+      [
+       "function,",
+       724,
+       1467,
+       164,
+       37
+      ],
+      [
+       "monitor",
+       913,
+       1469,
+       143,
+       29
+      ],
+      [
+       "the",
+       1075,
+       1467,
+       52,
+       31
+      ],
+      [
+       "growth",
+       1147,
+       1467,
+       127,
+       40
+      ],
+      [
+       "and",
+       1294,
+       1467,
+       61,
+       30
+      ],
+      [
+       "function",
+       1374,
+       1467,
+       147,
+       30
+      ],
+      [
+       "of",
+       1542,
+       1467,
+       40,
+       30
+      ],
+      [
+       "brain",
+       1593,
+       1467,
+       89,
+       31
+      ],
+      [
+       "tumors,",
+       1702,
+       1476,
+       138,
+       28
+      ],
+      [
+       "and",
+       1866,
+       1467,
+       62,
+       30
+      ]
+     ],
+     "text": "brain function, monitor the growth and function of brain tumors, and",
+     "x0": 618,
+     "x1": 1928,
+     "y0": 1467,
+     "y1": 1507,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "guide",
+       618,
+       1527,
+       95,
+       41
+      ],
+      [
+       "the",
+       733,
+       1527,
+       53,
+       30
+      ],
+      [
+       "planning",
+       804,
+       1527,
+       153,
+       41
+      ],
+      [
+       "of",
+       974,
+       1526,
+       40,
+       31
+      ],
+      [
+       "surgery",
+       1024,
+       1538,
+       128,
+       29
+      ],
+      [
+       "or",
+       1169,
+       1538,
+       37,
+       19
+      ],
+      [
+       "other",
+       1223,
+       1527,
+       93,
+       30
+      ],
+      [
+       "surgical",
+       1332,
+       1527,
+       131,
+       41
+      ],
+      [
+       "treatments",
+       1480,
+       1536,
+       181,
+       22
+      ],
+      [
+       "for",
+       1680,
+       1526,
+       48,
+       32
+      ],
+      [
+       "the",
+       1745,
+       1527,
+       54,
+       31
+      ],
+      [
+       "brain.",
+       1817,
+       1527,
+       98,
+       31
+      ]
+     ],
+     "text": "guide the planning of surgery or other surgical treatments for the brain.",
+     "x0": 618,
+     "x1": 1915,
+     "y0": 1526,
+     "y1": 1568,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 708,
+   "x1": 1934,
+   "y0": 1051,
+   "y1": 1568,
+   "kind": "body",
+   "cells": [
+    [
+     708
+    ],
+    [
+     617
+    ],
+    [
+     617
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "fMRI, one of the most recently developed forms of neuroimaging, uses MR imaging to measure the tiny metabolic changes that take place in an active part of the brain. It can localize brain activity changes to regions as small as one cubic millimeter. It is employed to examine the anatomy of the brain, determine precisely which part of the brain is handling critical functions such as thought, speech, movement and sensation, help assess the effects of stroke, trauma on brain function, monitor the growth and function of brain tumors, and guide the planning of surgery or other surgical treatments for the brain.",
+   "size": 13.22,
+   "text": "fMRI, one of the most recently developed forms of neuroimaging, uses MR imaging to measure the tiny metabolic changes that take place in an active part of the brain. It can localize brain activity changes to regions as small as one cubic millimeter. It is employed to examine the anatomy of the brain, determine precisely which part of the brain is handling critical functions such as thought, speech, movement and sensation, help assess the effects of stroke, trauma on brain function, monitor the growth and function of brain tumors, and guide the planning of surgery or other surgical treatments for the brain.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "3)",
+       616,
+       1648,
+       37,
+       37
+      ],
+      [
+       "Methods",
+       686,
+       1646,
+       170,
+       31
+      ],
+      [
+       "to",
+       875,
+       1653,
+       39,
+       24
+      ],
+      [
+       "examine",
+       933,
+       1647,
+       167,
+       30
+      ],
+      [
+       "the",
+       1118,
+       1646,
+       60,
+       31
+      ],
+      [
+       "behaviour",
+       1197,
+       1646,
+       199,
+       31
+      ],
+      [
+       "associated",
+       1414,
+       1646,
+       198,
+       31
+      ],
+      [
+       "with",
+       1630,
+       1646,
+       87,
+       31
+      ],
+      [
+       "the",
+       1736,
+       1646,
+       60,
+       31
+      ],
+      [
+       "brain",
+       1814,
+       1646,
+       102,
+       31
+      ]
+     ],
+     "text": "3) Methods to examine the behaviour associated with the brain",
+     "x0": 616,
+     "x1": 1916,
+     "y0": 1646,
+     "y1": 1685,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 616,
+   "x1": 1916,
+   "y0": 1646,
+   "y1": 1685,
+   "kind": "body",
+   "cells": [
+    [
+     616
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "3) Methods to examine the behaviour associated with the brain",
+   "size": 13.22,
+   "text": "3) Methods to examine the behaviour associated with the brain",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Dichotic",
+       710,
+       1706,
+       170,
+       31
+      ],
+      [
+       "listening.",
+       901,
+       1706,
+       174,
+       40
+      ],
+      [
+       "Dichotic",
+       1112,
+       1706,
+       150,
+       31
+      ],
+      [
+       "listening",
+       1288,
+       1705,
+       145,
+       41
+      ],
+      [
+       "is",
+       1456,
+       1707,
+       24,
+       30
+      ],
+      [
+       "a",
+       1505,
+       1717,
+       15,
+       20
+      ],
+      [
+       "technique",
+       1546,
+       1706,
+       170,
+       40
+      ],
+      [
+       "commonly",
+       1742,
+       1706,
+       186,
+       40
+      ]
+     ],
+     "text": "Dichotic listening. Dichotic listening is a technique commonly",
+     "x0": 710,
+     "x1": 1928,
+     "y0": 1705,
+     "y1": 1746,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "used",
+       619,
+       1766,
+       74,
+       31
+      ],
+      [
+       "to",
+       713,
+       1775,
+       33,
+       22
+      ],
+      [
+       "investigate",
+       770,
+       1767,
+       179,
+       39
+      ],
+      [
+       "selective",
+       972,
+       1765,
+       144,
+       31
+      ],
+      [
+       "attention",
+       1140,
+       1767,
+       152,
+       29
+      ],
+      [
+       "in",
+       1316,
+       1767,
+       32,
+       29
+      ],
+      [
+       "the",
+       1372,
+       1766,
+       53,
+       30
+      ],
+      [
+       "auditory",
+       1448,
+       1766,
+       143,
+       40
+      ],
+      [
+       "system.",
+       1614,
+       1774,
+       122,
+       32
+      ],
+      [
+       "It",
+       1773,
+       1767,
+       25,
+       29
+      ],
+      [
+       "is",
+       1820,
+       1766,
+       23,
+       30
+      ],
+      [
+       "also",
+       1867,
+       1765,
+       61,
+       31
+      ]
+     ],
+     "text": "used to investigate selective attention in the auditory system. It is also",
+     "x0": 619,
+     "x1": 1928,
+     "y0": 1765,
+     "y1": 1806,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "used",
+       619,
+       1826,
+       75,
+       30
+      ],
+      [
+       "to",
+       716,
+       1834,
+       33,
+       22
+      ],
+      [
+       "determine",
+       776,
+       1826,
+       174,
+       30
+      ],
+      [
+       "the",
+       976,
+       1825,
+       52,
+       31
+      ],
+      [
+       "lateralization",
+       1054,
+       1825,
+       215,
+       31
+      ],
+      [
+       "of",
+       1297,
+       1825,
+       39,
+       30
+      ],
+      [
+       "various",
+       1354,
+       1826,
+       123,
+       30
+      ],
+      [
+       "cognitive",
+       1503,
+       1827,
+       158,
+       38
+      ],
+      [
+       "functions.",
+       1688,
+       1825,
+       168,
+       31
+      ],
+      [
+       "In",
+       1894,
+       1827,
+       34,
+       29
+      ]
+     ],
+     "text": "used to determine the lateralization of various cognitive functions. In",
+     "x0": 619,
+     "x1": 1928,
+     "y0": 1825,
+     "y1": 1865,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "dichotic",
+       619,
+       1885,
+       138,
+       31
+      ],
+      [
+       "listening,",
+       776,
+       1885,
+       160,
+       40
+      ],
+      [
+       "two",
+       960,
+       1893,
+       65,
+       23
+      ],
+      [
+       "different",
+       1044,
+       1885,
+       145,
+       31
+      ],
+      [
+       "auditory",
+       1207,
+       1885,
+       143,
+       40
+      ],
+      [
+       "stimuli",
+       1367,
+       1885,
+       115,
+       31
+      ],
+      [
+       "either",
+       1502,
+       1885,
+       99,
+       31
+      ],
+      [
+       "linguistic",
+       1619,
+       1885,
+       154,
+       41
+      ],
+      [
+       "or",
+       1793,
+       1896,
+       36,
+       19
+      ],
+      [
+       "non-",
+       1848,
+       1896,
+       84,
+       19
+      ]
+     ],
+     "text": "dichotic listening, two different auditory stimuli either linguistic or non-",
+     "x0": 619,
+     "x1": 1932,
+     "y0": 1885,
+     "y1": 1926,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "linguistic",
+       619,
+       1945,
+       154,
+       40
+      ],
+      [
+       "are",
+       792,
+       1956,
+       48,
+       20
+      ],
+      [
+       "presented",
+       861,
+       1945,
+       163,
+       40
+      ],
+      [
+       "to",
+       1045,
+       1953,
+       34,
+       22
+      ],
+      [
+       "the",
+       1100,
+       1945,
+       52,
+       30
+      ],
+      [
+       "subjects",
+       1174,
+       1945,
+       131,
+       40
+      ],
+      [
+       "simultaneously,",
+       1325,
+       1944,
+       271,
+       41
+      ],
+      [
+       "one",
+       1622,
+       1956,
+       62,
+       19
+      ],
+      [
+       "to",
+       1706,
+       1953,
+       33,
+       22
+      ],
+      [
+       "each",
+       1761,
+       1945,
+       75,
+       30
+      ],
+      [
+       "ear,",
+       1859,
+       1957,
+       65,
+       26
+      ]
+     ],
+     "text": "linguistic are presented to the subjects simultaneously, one to each ear,",
+     "x0": 619,
+     "x1": 1924,
+     "y0": 1944,
+     "y1": 1985,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "normally",
+       621,
+       2004,
+       151,
+       41
+      ],
+      [
+       "using",
+       790,
+       2006,
+       90,
+       39
+      ],
+      [
+       "a",
+       896,
+       2016,
+       15,
+       19
+      ],
+      [
+       "set",
+       928,
+       2013,
+       44,
+       22
+      ],
+      [
+       "of",
+       989,
+       2004,
+       40,
+       31
+      ],
+      [
+       "headphones.",
+       1040,
+       2004,
+       211,
+       41
+      ],
+      [
+       "Research",
+       1280,
+       2004,
+       158,
+       31
+      ],
+      [
+       "indicates",
+       1456,
+       2005,
+       146,
+       31
+      ],
+      [
+       "that",
+       1620,
+       2004,
+       63,
+       31
+      ],
+      [
+       "most",
+       1700,
+       2013,
+       82,
+       22
+      ],
+      [
+       "subjects",
+       1798,
+       2005,
+       131,
+       40
+      ]
+     ],
+     "text": "normally using a set of headphones. Research indicates that most subjects",
+     "x0": 621,
+     "x1": 1929,
+     "y0": 2004,
+     "y1": 2045,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "can",
+       620,
+       2076,
+       57,
+       20
+      ],
+      [
+       "report",
+       695,
+       2073,
+       105,
+       32
+      ],
+      [
+       "the",
+       818,
+       2064,
+       52,
+       31
+      ],
+      [
+       "word",
+       889,
+       2065,
+       91,
+       30
+      ],
+      [
+       "played",
+       999,
+       2065,
+       111,
+       40
+      ],
+      [
+       "to",
+       1130,
+       2073,
+       32,
+       22
+      ],
+      [
+       "the",
+       1182,
+       2064,
+       53,
+       31
+      ],
+      [
+       "right",
+       1256,
+       2064,
+       80,
+       41
+      ],
+      [
+       "ear",
+       1356,
+       2076,
+       50,
+       19
+      ],
+      [
+       "(",
+       1428,
+       2063,
+       12,
+       38
+      ],
+      [
+       "which",
+       1452,
+       2063,
+       106,
+       38
+      ],
+      [
+       "is",
+       1578,
+       2066,
+       23,
+       29
+      ],
+      [
+       "directly",
+       1621,
+       2065,
+       128,
+       40
+      ],
+      [
+       "linked",
+       1769,
+       2064,
+       108,
+       31
+      ],
+      [
+       "to",
+       1896,
+       2073,
+       33,
+       22
+      ]
+     ],
+     "text": "can report the word played to the right ear ( which is directly linked to",
+     "x0": 620,
+     "x1": 1929,
+     "y0": 2063,
+     "y1": 2105,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       621,
+       2125,
+       52,
+       31
+      ],
+      [
+       "left",
+       691,
+       2125,
+       53,
+       30
+      ],
+      [
+       "hemisphere)",
+       763,
+       2123,
+       216,
+       42
+      ],
+      [
+       "more",
+       1004,
+       2136,
+       90,
+       19
+      ],
+      [
+       "accurately",
+       1113,
+       2124,
+       171,
+       41
+      ],
+      [
+       "than",
+       1304,
+       2124,
+       72,
+       31
+      ],
+      [
+       "the",
+       1397,
+       2124,
+       52,
+       31
+      ],
+      [
+       "one",
+       1469,
+       2136,
+       63,
+       19
+      ],
+      [
+       "played",
+       1552,
+       2124,
+       111,
+       41
+      ],
+      [
+       "to",
+       1682,
+       2133,
+       33,
+       22
+      ],
+      [
+       "the",
+       1736,
+       2124,
+       52,
+       31
+      ],
+      [
+       "left",
+       1808,
+       2124,
+       53,
+       31
+      ],
+      [
+       "ear",
+       1881,
+       2136,
+       50,
+       19
+      ]
+     ],
+     "text": "the left hemisphere) more accurately than the one played to the left ear",
+     "x0": 621,
+     "x1": 1931,
+     "y0": 2123,
+     "y1": 2165,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "(linked",
+       624,
+       2182,
+       128,
+       38
+      ],
+      [
+       "to",
+       771,
+       2192,
+       33,
+       22
+      ],
+      [
+       "the",
+       823,
+       2184,
+       52,
+       30
+      ],
+      [
+       "right",
+       894,
+       2184,
+       81,
+       40
+      ],
+      [
+       "hemisphere).",
+       993,
+       2181,
+       233,
+       42
+      ],
+      [
+       "If",
+       1258,
+       2183,
+       30,
+       30
+      ],
+      [
+       "different",
+       1300,
+       2183,
+       145,
+       31
+      ],
+      [
+       "tunes",
+       1463,
+       2193,
+       88,
+       21
+      ],
+      [
+       "are",
+       1569,
+       2195,
+       49,
+       19
+      ],
+      [
+       "played",
+       1638,
+       2184,
+       110,
+       40
+      ],
+      [
+       "into",
+       1767,
+       2185,
+       67,
+       29
+      ],
+      [
+       "each",
+       1855,
+       2184,
+       75,
+       30
+      ]
+     ],
+     "text": "(linked to the right hemisphere). If different tunes are played into each",
+     "x0": 624,
+     "x1": 1930,
+     "y0": 2181,
+     "y1": 2224,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ear",
+       621,
+       2254,
+       49,
+       19
+      ],
+      [
+       "simultaneously",
+       688,
+       2243,
+       270,
+       39
+      ],
+      [
+       ",",
+       951,
+       2238,
+       18,
+       49
+      ],
+      [
+       "the",
+       982,
+       2243,
+       51,
+       30
+      ],
+      [
+       "subjects",
+       1052,
+       2243,
+       131,
+       40
+      ],
+      [
+       "will",
+       1201,
+       2243,
+       63,
+       29
+      ],
+      [
+       "identify",
+       1283,
+       2242,
+       130,
+       40
+      ],
+      [
+       "the",
+       1432,
+       2243,
+       51,
+       30
+      ],
+      [
+       "tune",
+       1502,
+       2252,
+       74,
+       21
+      ],
+      [
+       "played",
+       1594,
+       2242,
+       110,
+       41
+      ],
+      [
+       "into",
+       1722,
+       2244,
+       67,
+       29
+      ],
+      [
+       "the",
+       1808,
+       2243,
+       52,
+       30
+      ],
+      [
+       "left",
+       1877,
+       2242,
+       54,
+       31
+      ]
+     ],
+     "text": "ear simultaneously , the subjects will identify the tune played into the left",
+     "x0": 621,
+     "x1": 1931,
+     "y0": 2238,
+     "y1": 2287,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ear",
+       621,
+       2314,
+       50,
+       19
+      ],
+      [
+       "better",
+       698,
+       2302,
+       100,
+       31
+      ],
+      [
+       "than",
+       831,
+       2302,
+       73,
+       31
+      ],
+      [
+       "that",
+       938,
+       2302,
+       63,
+       31
+      ],
+      [
+       "played",
+       1035,
+       2302,
+       110,
+       41
+      ],
+      [
+       "into",
+       1179,
+       2303,
+       67,
+       30
+      ],
+      [
+       "the",
+       1281,
+       2302,
+       52,
+       31
+      ],
+      [
+       "night",
+       1367,
+       2302,
+       81,
+       41
+      ],
+      [
+       "ear.",
+       1482,
+       2314,
+       58,
+       19
+      ],
+      [
+       "This",
+       1585,
+       2302,
+       76,
+       31
+      ],
+      [
+       "confirms",
+       1696,
+       2302,
+       148,
+       31
+      ],
+      [
+       "the",
+       1878,
+       2303,
+       52,
+       30
+      ]
+     ],
+     "text": "ear better than that played into the night ear. This confirms the",
+     "x0": 621,
+     "x1": 1930,
+     "y0": 2302,
+     "y1": 2343,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "assumption",
+       621,
+       2363,
+       190,
+       40
+      ],
+      [
+       "that",
+       831,
+       2362,
+       64,
+       31
+      ],
+      [
+       "the",
+       911,
+       2362,
+       51,
+       31
+      ],
+      [
+       "left",
+       978,
+       2362,
+       54,
+       31
+      ],
+      [
+       "hemisphere",
+       1048,
+       2362,
+       197,
+       41
+      ],
+      [
+       "is",
+       1262,
+       2363,
+       23,
+       30
+      ],
+      [
+       "better",
+       1300,
+       2362,
+       100,
+       31
+      ],
+      [
+       "at",
+       1416,
+       2371,
+       28,
+       22
+      ],
+      [
+       "processing",
+       1460,
+       2364,
+       178,
+       39
+      ],
+      [
+       "linguistic",
+       1652,
+       2362,
+       154,
+       41
+      ],
+      [
+       "signals",
+       1823,
+       2363,
+       107,
+       40
+      ]
+     ],
+     "text": "assumption that the left hemisphere is better at processing linguistic signals",
+     "x0": 621,
+     "x1": 1930,
+     "y0": 2362,
+     "y1": 2403,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "such",
+       621,
+       2422,
+       75,
+       31
+      ],
+      [
+       "as",
+       716,
+       2433,
+       28,
+       19
+      ],
+      [
+       "words,",
+       760,
+       2422,
+       121,
+       37
+      ],
+      [
+       "numbers,",
+       904,
+       2422,
+       164,
+       36
+      ],
+      [
+       "and",
+       1090,
+       2422,
+       60,
+       30
+      ],
+      [
+       "Morse",
+       1168,
+       2424,
+       107,
+       28
+      ],
+      [
+       "code,",
+       1293,
+       2422,
+       97,
+       38
+      ],
+      [
+       "whereas",
+       1412,
+       2422,
+       137,
+       30
+      ],
+      [
+       "the",
+       1567,
+       2422,
+       51,
+       30
+      ],
+      [
+       "right",
+       1636,
+       2422,
+       81,
+       40
+      ],
+      [
+       "hemisphere",
+       1734,
+       2422,
+       196,
+       40
+      ]
+     ],
+     "text": "such as words, numbers, and Morse code, whereas the right hemisphere",
+     "x0": 621,
+     "x1": 1930,
+     "y0": 2422,
+     "y1": 2462,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       622,
+       2483,
+       22,
+       30
+      ],
+      [
+       "better",
+       661,
+       2482,
+       101,
+       30
+      ],
+      [
+       "at",
+       780,
+       2491,
+       29,
+       21
+      ],
+      [
+       "melodies",
+       829,
+       2481,
+       152,
+       31
+      ],
+      [
+       "and",
+       1002,
+       2482,
+       59,
+       30
+      ],
+      [
+       "environmental",
+       1084,
+       2482,
+       249,
+       30
+      ],
+      [
+       "sounds",
+       1354,
+       2482,
+       116,
+       30
+      ],
+      [
+       "such",
+       1491,
+       2482,
+       75,
+       30
+      ],
+      [
+       "as",
+       1588,
+       2493,
+       28,
+       19
+      ],
+      [
+       "bird",
+       1636,
+       2482,
+       69,
+       31
+      ],
+      [
+       "songs.",
+       1727,
+       2493,
+       101,
+       29
+      ],
+      [
+       "The",
+       1861,
+       2482,
+       70,
+       30
+      ]
+     ],
+     "text": "is better at melodies and environmental sounds such as bird songs. The",
+     "x0": 622,
+     "x1": 1931,
+     "y0": 2481,
+     "y1": 2522,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "phenomenon",
+       621,
+       2541,
+       230,
+       42
+      ],
+      [
+       "that",
+       871,
+       2541,
+       63,
+       31
+      ],
+      [
+       "the",
+       952,
+       2541,
+       53,
+       31
+      ],
+      [
+       "right",
+       1024,
+       2541,
+       80,
+       41
+      ],
+      [
+       "ear",
+       1123,
+       2553,
+       49,
+       19
+      ],
+      [
+       "shows",
+       1189,
+       2542,
+       103,
+       30
+      ],
+      [
+       "an",
+       1311,
+       2553,
+       38,
+       19
+      ],
+      [
+       "advantage",
+       1368,
+       2542,
+       168,
+       40
+      ],
+      [
+       "for",
+       1556,
+       2541,
+       48,
+       31
+      ],
+      [
+       "the",
+       1623,
+       2541,
+       52,
+       31
+      ],
+      [
+       "perception",
+       1695,
+       2543,
+       181,
+       40
+      ],
+      [
+       "of",
+       1899,
+       2542,
+       39,
+       30
+      ]
+     ],
+     "text": "phenomenon that the right ear shows an advantage for the perception of",
+     "x0": 621,
+     "x1": 1938,
+     "y0": 2541,
+     "y1": 2583,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "linguistic",
+       622,
+       2601,
+       153,
+       40
+      ],
+      [
+       "signals",
+       794,
+       2601,
+       107,
+       40
+      ],
+      [
+       "is",
+       920,
+       2602,
+       22,
+       29
+      ],
+      [
+       "known",
+       960,
+       2601,
+       122,
+       30
+      ],
+      [
+       "as",
+       1100,
+       2612,
+       28,
+       20
+      ],
+      [
+       "the",
+       1147,
+       2601,
+       52,
+       31
+      ],
+      [
+       "right",
+       1218,
+       2601,
+       93,
+       40
+      ],
+      [
+       "ear",
+       1329,
+       2612,
+       58,
+       20
+      ],
+      [
+       "advantage",
+       1405,
+       2601,
+       195,
+       41
+      ],
+      [
+       "(REA).",
+       1620,
+       2602,
+       145,
+       38
+      ]
+     ],
+     "text": "linguistic signals is known as the right ear advantage (REA).",
+     "x0": 622,
+     "x1": 1765,
+     "y0": 2601,
+     "y1": 2642,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 710,
+   "x1": 1938,
+   "y0": 1705,
+   "y1": 2642,
+   "kind": "body",
+   "cells": [
+    [
+     710
+    ],
+    [
+     619
+    ],
+    [
+     619
+    ],
+    [
+     619
+    ],
+    [
+     619
+    ],
+    [
+     621
+    ],
+    [
+     620
+    ],
+    [
+     621
+    ],
+    [
+     624
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     622
+    ],
+    [
+     621
+    ],
+    [
+     622
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Dichotic listening. Dichotic listening is a technique commonly used to investigate selective attention in the auditory system. It is also used to determine the lateralization of various cognitive functions. In dichotic listening, two different auditory stimuli either linguistic or non- linguistic are presented to the subjects simultaneously, one to each ear, normally using a set of headphones. Research indicates that most subjects can report the word played to the right ear ( which is directly linked to the left hemisphere) more accurately than the one played to the left ear (linked to the right hemisphere). If different tunes are played into each ear simultaneously , the subjects will identify the tune played into the left ear better than that played into the night ear. This confirms the assumption that the left hemisphere is better at processing linguistic signals such as words, numbers, and Morse code, whereas the right hemisphere is better at melodies and environmental sounds such as bird songs. The phenomenon that the right ear shows an advantage for the perception of linguistic signals is known as the right ear advantage (REA).",
+   "size": 13.37,
+   "text": "Dichotic listening. Dichotic listening is a technique commonly used to investigate selective attention in the auditory system. It is also used to determine the lateralization of various cognitive functions. In dichotic listening, two different auditory stimuli either linguistic or non- linguistic are presented to the subjects simultaneously, one to each ear, normally using a set of headphones. Research indicates that most subjects can report the word played to the right ear ( which is directly linked to the left hemisphere) more accurately than the one played to the left ear (linked to the right hemisphere). If different tunes are played into each ear simultaneously , the subjects will identify the tune played into the left ear better than that played into the night ear. This confirms the assumption that the left hemisphere is better at processing linguistic signals such as words, numbers, and Morse code, whereas the right hemisphere is better at melodies and environmental sounds such as bird songs. The phenomenon that the right ear shows an advantage for the perception of linguistic signals is known as the right ear advantage (REA).",
+   "nlines": 16
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Split",
+       715,
+       2660,
+       89,
+       41
+      ],
+      [
+       "brain",
+       834,
+       2660,
+       102,
+       31
+      ],
+      [
+       "studies.",
+       970,
+       2660,
+       146,
+       31
+      ],
+      [
+       "As",
+       1159,
+       2662,
+       42,
+       29
+      ],
+      [
+       "we",
+       1234,
+       2672,
+       52,
+       19
+      ],
+      [
+       "mentioned",
+       1320,
+       2661,
+       189,
+       31
+      ],
+      [
+       "earlier,",
+       1543,
+       2661,
+       123,
+       38
+      ],
+      [
+       "the",
+       1707,
+       2661,
+       53,
+       31
+      ],
+      [
+       "cerebral",
+       1795,
+       2661,
+       137,
+       31
+      ]
+     ],
+     "text": "Split brain studies. As we mentioned earlier, the cerebral",
+     "x0": 715,
+     "x1": 1932,
+     "y0": 2660,
+     "y1": 2701,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "hemispheres",
+       622,
+       2721,
+       215,
+       40
+      ],
+      [
+       "are",
+       865,
+       2732,
+       50,
+       19
+      ],
+      [
+       "connected",
+       948,
+       2721,
+       180,
+       30
+      ],
+      [
+       "by",
+       1160,
+       2721,
+       42,
+       40
+      ],
+      [
+       "the",
+       1234,
+       2720,
+       54,
+       31
+      ],
+      [
+       "corpus",
+       1320,
+       2732,
+       114,
+       30
+      ],
+      [
+       "callosum.",
+       1467,
+       2721,
+       161,
+       31
+      ],
+      [
+       "If",
+       1675,
+       2721,
+       30,
+       30
+      ],
+      [
+       "the",
+       1731,
+       2721,
+       53,
+       31
+      ],
+      [
+       "corpus",
+       1818,
+       2733,
+       114,
+       29
+      ]
+     ],
+     "text": "hemispheres are connected by the corpus callosum. If the corpus",
+     "x0": 622,
+     "x1": 1932,
+     "y0": 2720,
+     "y1": 2762,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 715,
+   "x1": 1932,
+   "y0": 2660,
+   "y1": 2762,
+   "kind": "body",
+   "cells": [
+    [
+     715
+    ],
+    [
+     622
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Split brain studies. As we mentioned earlier, the cerebral hemispheres are connected by the corpus callosum. If the corpus",
+   "size": 13.22,
+   "text": "Split brain studies. As we mentioned earlier, the cerebral hemispheres are connected by the corpus callosum. If the corpus",
+   "nlines": 2
+  }
+ ]
+}

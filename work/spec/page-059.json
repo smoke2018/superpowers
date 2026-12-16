@@ -1,0 +1,3330 @@
+{
+ "page": 59,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1922,
+ "body_size": 12.65,
+ "leading": 60,
+ "gap_med": 19.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 12 Language and the Brain",
+   "x0": 1350,
+   "x1": 1901,
+   "y0": 2897,
+   "y1": 2931
+  },
+  {
+   "text": "173",
+   "x0": 1957,
+   "x1": 2021,
+   "y0": 2898,
+   "y1": 2927
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "hemisphere.",
+       603,
+       277,
+       211,
+       40
+      ],
+      [
+       "Rather",
+       876,
+       276,
+       123,
+       31
+      ],
+      [
+       "they",
+       1049,
+       277,
+       75,
+       39
+      ],
+      [
+       "tend",
+       1176,
+       276,
+       76,
+       30
+      ],
+      [
+       "to",
+       1304,
+       284,
+       33,
+       22
+      ],
+      [
+       "show",
+       1389,
+       275,
+       91,
+       31
+      ],
+      [
+       "significant",
+       1532,
+       275,
+       177,
+       39
+      ],
+      [
+       "language",
+       1760,
+       274,
+       153,
+       39
+      ]
+     ],
+     "text": "hemisphere. Rather they tend to show significant language",
+     "x0": 603,
+     "x1": 1913,
+     "y0": 274,
+     "y1": 317,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "representation",
+       603,
+       337,
+       248,
+       40
+      ],
+      [
+       "in",
+       868,
+       337,
+       34,
+       29
+      ],
+      [
+       "both",
+       919,
+       336,
+       79,
+       31
+      ],
+      [
+       "hemispheres.",
+       1019,
+       335,
+       225,
+       41
+      ],
+      [
+       "Thus",
+       1276,
+       334,
+       88,
+       31
+      ],
+      [
+       "left-handers",
+       1384,
+       334,
+       206,
+       31
+      ],
+      [
+       "are",
+       1611,
+       344,
+       49,
+       20
+      ],
+      [
+       "generally",
+       1681,
+       332,
+       157,
+       42
+      ],
+      [
+       "less",
+       1858,
+       332,
+       55,
+       31
+      ]
+     ],
+     "text": "representation in both hemispheres. Thus left-handers are generally less",
+     "x0": 603,
+     "x1": 1913,
+     "y0": 332,
+     "y1": 377,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lateralized",
+       602,
+       396,
+       176,
+       32
+      ],
+      [
+       "for",
+       795,
+       396,
+       50,
+       31
+      ],
+      [
+       "language.",
+       861,
+       396,
+       163,
+       40
+      ]
+     ],
+     "text": "lateralized for language.",
+     "x0": 602,
+     "x1": 1024,
+     "y0": 396,
+     "y1": 436,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 603,
+   "x1": 1913,
+   "y0": 274,
+   "y1": 436,
+   "kind": "body",
+   "cells": [
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     602
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "hemisphere. Rather they tend to show significant language representation in both hemispheres. Thus left-handers are generally less lateralized for language.",
+   "size": 12.37,
+   "text": "hemisphere. Rather they tend to show significant language representation in both hemispheres. Thus left-handers are generally less lateralized for language.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "As",
+       695,
+       457,
+       42,
+       31
+      ],
+      [
+       "mentioned",
+       764,
+       456,
+       190,
+       31
+      ],
+      [
+       "above,",
+       984,
+       456,
+       119,
+       36
+      ],
+      [
+       "the",
+       1140,
+       455,
+       53,
+       31
+      ],
+      [
+       "cerebral",
+       1224,
+       455,
+       136,
+       31
+      ],
+      [
+       "cortex",
+       1391,
+       463,
+       111,
+       22
+      ],
+      [
+       "is",
+       1531,
+       456,
+       24,
+       29
+      ],
+      [
+       "divided",
+       1585,
+       454,
+       130,
+       31
+      ],
+      [
+       "into",
+       1746,
+       455,
+       69,
+       29
+      ],
+      [
+       "two",
+       1847,
+       462,
+       66,
+       22
+      ]
+     ],
+     "text": "As mentioned above, the cerebral cortex is divided into two",
+     "x0": 695,
+     "x1": 1913,
+     "y0": 454,
+     "y1": 492,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "hemispheres.",
+       604,
+       517,
+       224,
+       40
+      ],
+      [
+       "And",
+       862,
+       516,
+       76,
+       31
+      ],
+      [
+       "each",
+       963,
+       516,
+       76,
+       31
+      ],
+      [
+       "hemisphere",
+       1066,
+       515,
+       201,
+       41
+      ],
+      [
+       "of",
+       1293,
+       515,
+       41,
+       31
+      ],
+      [
+       "the",
+       1353,
+       515,
+       53,
+       31
+      ],
+      [
+       "human",
+       1434,
+       515,
+       120,
+       30
+      ],
+      [
+       "brain",
+       1580,
+       514,
+       88,
+       31
+      ],
+      [
+       "has",
+       1695,
+       514,
+       53,
+       31
+      ],
+      [
+       "its",
+       1774,
+       515,
+       36,
+       29
+      ],
+      [
+       "own",
+       1837,
+       525,
+       77,
+       19
+      ]
+     ],
+     "text": "hemispheres. And each hemisphere of the human brain has its own",
+     "x0": 604,
+     "x1": 1914,
+     "y0": 514,
+     "y1": 557,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "substructures",
+       603,
+       577,
+       226,
+       30
+      ],
+      [
+       "called",
+       847,
+       576,
+       97,
+       31
+      ],
+      [
+       "lobes,",
+       960,
+       576,
+       118,
+       36
+      ],
+      [
+       "which",
+       1100,
+       575,
+       108,
+       31
+      ],
+      [
+       "are",
+       1225,
+       586,
+       50,
+       20
+      ],
+      [
+       "responsible",
+       1292,
+       575,
+       193,
+       40
+      ],
+      [
+       "for",
+       1501,
+       574,
+       50,
+       31
+      ],
+      [
+       "different",
+       1567,
+       574,
+       147,
+       31
+      ],
+      [
+       "functions.",
+       1731,
+       573,
+       171,
+       32
+      ]
+     ],
+     "text": "substructures called lobes, which are responsible for different functions.",
+     "x0": 603,
+     "x1": 1902,
+     "y0": 573,
+     "y1": 615,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Each",
+       604,
+       637,
+       84,
+       32
+      ],
+      [
+       "hemisphere",
+       708,
+       637,
+       200,
+       41
+      ],
+      [
+       "is",
+       928,
+       638,
+       22,
+       30
+      ],
+      [
+       "conventionally",
+       969,
+       636,
+       259,
+       41
+      ],
+      [
+       "divided",
+       1247,
+       636,
+       130,
+       31
+      ],
+      [
+       "into",
+       1396,
+       637,
+       68,
+       30
+      ],
+      [
+       "four",
+       1484,
+       635,
+       72,
+       32
+      ],
+      [
+       "lobes;",
+       1574,
+       635,
+       105,
+       36
+      ],
+      [
+       "the",
+       1704,
+       635,
+       61,
+       31
+      ],
+      [
+       "frontal",
+       1784,
+       634,
+       131,
+       32
+      ]
+     ],
+     "text": "Each hemisphere is conventionally divided into four lobes; the frontal",
+     "x0": 604,
+     "x1": 1915,
+     "y0": 634,
+     "y1": 678,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lobe,",
+       603,
+       698,
+       101,
+       37
+      ],
+      [
+       "parietal",
+       728,
+       698,
+       147,
+       40
+      ],
+      [
+       "lobe,",
+       894,
+       697,
+       101,
+       38
+      ],
+      [
+       "temporal",
+       1022,
+       697,
+       180,
+       40
+      ],
+      [
+       "lobe,",
+       1222,
+       696,
+       101,
+       38
+      ],
+      [
+       "and",
+       1350,
+       697,
+       61,
+       30
+      ],
+      [
+       "occipital",
+       1432,
+       696,
+       169,
+       40
+      ],
+      [
+       "lobe,",
+       1621,
+       696,
+       102,
+       37
+      ],
+      [
+       "as",
+       1750,
+       707,
+       29,
+       20
+      ],
+      [
+       "shown",
+       1800,
+       696,
+       114,
+       30
+      ]
+     ],
+     "text": "lobe, parietal lobe, temporal lobe, and occipital lobe, as shown",
+     "x0": 603,
+     "x1": 1914,
+     "y0": 696,
+     "y1": 738,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       604,
+       760,
+       32,
+       29
+      ],
+      [
+       "Figure",
+       660,
+       760,
+       111,
+       39
+      ],
+      [
+       "12-1.",
+       800,
+       759,
+       112,
+       29
+      ],
+      [
+       "They",
+       951,
+       757,
+       93,
+       41
+      ],
+      [
+       "are",
+       1071,
+       768,
+       49,
+       20
+      ],
+      [
+       "named",
+       1148,
+       757,
+       116,
+       31
+      ],
+      [
+       "after",
+       1291,
+       756,
+       77,
+       31
+      ],
+      [
+       "the",
+       1394,
+       757,
+       54,
+       30
+      ],
+      [
+       "bones",
+       1475,
+       756,
+       101,
+       31
+      ],
+      [
+       "of",
+       1603,
+       756,
+       40,
+       30
+      ],
+      [
+       "the",
+       1664,
+       756,
+       53,
+       31
+      ],
+      [
+       "skull",
+       1745,
+       756,
+       78,
+       31
+      ],
+      [
+       "that",
+       1851,
+       755,
+       65,
+       32
+      ]
+     ],
+     "text": "in Figure 12-1. They are named after the bones of the skull that",
+     "x0": 604,
+     "x1": 1916,
+     "y0": 755,
+     "y1": 799,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "overlie",
+       605,
+       819,
+       118,
+       30
+      ],
+      [
+       "them",
+       753,
+       818,
+       90,
+       31
+      ],
+      [
+       "but",
+       875,
+       818,
+       57,
+       31
+      ],
+      [
+       "are",
+       964,
+       829,
+       50,
+       20
+      ],
+      [
+       "usually",
+       1048,
+       817,
+       118,
+       41
+      ],
+      [
+       "located",
+       1197,
+       817,
+       125,
+       31
+      ],
+      [
+       "with",
+       1354,
+       817,
+       80,
+       31
+      ],
+      [
+       "reference",
+       1468,
+       817,
+       161,
+       31
+      ],
+      [
+       "to",
+       1663,
+       826,
+       33,
+       22
+      ],
+      [
+       "prominent",
+       1730,
+       818,
+       186,
+       39
+      ]
+     ],
+     "text": "overlie them but are usually located with reference to prominent",
+     "x0": 605,
+     "x1": 1916,
+     "y0": 817,
+     "y1": 858,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "fissures,",
+       605,
+       879,
+       137,
+       38
+      ],
+      [
+       "sulci",
+       767,
+       879,
+       76,
+       31
+      ],
+      [
+       "and",
+       868,
+       879,
+       61,
+       30
+      ],
+      [
+       "gyri.",
+       954,
+       880,
+       77,
+       39
+      ],
+      [
+       "The",
+       1068,
+       878,
+       71,
+       31
+      ],
+      [
+       "frontal",
+       1164,
+       878,
+       113,
+       31
+      ],
+      [
+       "lobe,",
+       1301,
+       878,
+       92,
+       37
+      ],
+      [
+       "which",
+       1423,
+       877,
+       110,
+       31
+      ],
+      [
+       "lies",
+       1556,
+       878,
+       54,
+       30
+      ],
+      [
+       "in",
+       1635,
+       879,
+       32,
+       29
+      ],
+      [
+       "front",
+       1693,
+       877,
+       86,
+       31
+      ],
+      [
+       "of",
+       1804,
+       877,
+       41,
+       31
+      ],
+      [
+       "the",
+       1863,
+       877,
+       53,
+       31
+      ]
+     ],
+     "text": "fissures, sulci and gyri. The frontal lobe, which lies in front of the",
+     "x0": 605,
+     "x1": 1916,
+     "y0": 877,
+     "y1": 919,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "central",
+       605,
+       939,
+       134,
+       30
+      ],
+      [
+       "sulcus,",
+       764,
+       939,
+       134,
+       37
+      ],
+      [
+       "is",
+       931,
+       940,
+       23,
+       29
+      ],
+      [
+       "responsible",
+       982,
+       938,
+       192,
+       41
+      ],
+      [
+       "for",
+       1202,
+       938,
+       49,
+       30
+      ],
+      [
+       "planning,",
+       1278,
+       938,
+       169,
+       40
+      ],
+      [
+       "prediction,",
+       1480,
+       938,
+       197,
+       40
+      ],
+      [
+       "speech",
+       1711,
+       937,
+       115,
+       41
+      ],
+      [
+       "and",
+       1855,
+       937,
+       62,
+       31
+      ]
+     ],
+     "text": "central sulcus, is responsible for planning, prediction, speech and",
+     "x0": 605,
+     "x1": 1917,
+     "y0": 937,
+     "y1": 979,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "discrete",
+       606,
+       999,
+       130,
+       31
+      ],
+      [
+       "movements",
+       756,
+       1007,
+       202,
+       22
+      ],
+      [
+       "of",
+       982,
+       998,
+       40,
+       31
+      ],
+      [
+       "the",
+       1037,
+       998,
+       53,
+       31
+      ],
+      [
+       "body.",
+       1113,
+       998,
+       98,
+       40
+      ],
+      [
+       "The",
+       1246,
+       998,
+       72,
+       31
+      ],
+      [
+       "parietal",
+       1340,
+       998,
+       126,
+       41
+      ],
+      [
+       "lobe,",
+       1488,
+       998,
+       92,
+       36
+      ],
+      [
+       "lying",
+       1609,
+       998,
+       88,
+       40
+      ],
+      [
+       "behind",
+       1718,
+       997,
+       122,
+       31
+      ],
+      [
+       "the",
+       1864,
+       998,
+       52,
+       30
+      ]
+     ],
+     "text": "discrete movements of the body. The parietal lobe, lying behind the",
+     "x0": 606,
+     "x1": 1916,
+     "y0": 997,
+     "y1": 1039,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "central",
+       606,
+       1059,
+       116,
+       30
+      ],
+      [
+       "sulcus,",
+       745,
+       1059,
+       119,
+       35
+      ],
+      [
+       "is",
+       897,
+       1060,
+       23,
+       29
+      ],
+      [
+       "responsible",
+       947,
+       1058,
+       193,
+       41
+      ],
+      [
+       "for",
+       1168,
+       1058,
+       49,
+       30
+      ],
+      [
+       "reading",
+       1244,
+       1058,
+       130,
+       40
+      ],
+      [
+       "ability",
+       1400,
+       1058,
+       107,
+       40
+      ],
+      [
+       "and",
+       1534,
+       1058,
+       62,
+       30
+      ],
+      [
+       "sensations.",
+       1624,
+       1059,
+       181,
+       29
+      ],
+      [
+       "The",
+       1845,
+       1057,
+       71,
+       31
+      ]
+     ],
+     "text": "central sulcus, is responsible for reading ability and sensations. The",
+     "x0": 606,
+     "x1": 1916,
+     "y0": 1057,
+     "y1": 1099,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "temporal",
+       607,
+       1119,
+       153,
+       40
+      ],
+      [
+       "lobe,",
+       779,
+       1118,
+       91,
+       38
+      ],
+      [
+       "the",
+       898,
+       1118,
+       52,
+       31
+      ],
+      [
+       "area",
+       972,
+       1130,
+       68,
+       19
+      ],
+      [
+       "beneath",
+       1061,
+       1118,
+       138,
+       31
+      ],
+      [
+       "the",
+       1221,
+       1118,
+       53,
+       31
+      ],
+      [
+       "lateral",
+       1295,
+       1118,
+       122,
+       31
+      ],
+      [
+       "fissure,",
+       1438,
+       1117,
+       142,
+       37
+      ],
+      [
+       "is",
+       1608,
+       1119,
+       22,
+       29
+      ],
+      [
+       "responsible",
+       1653,
+       1117,
+       193,
+       41
+      ],
+      [
+       "for",
+       1869,
+       1117,
+       49,
+       31
+      ]
+     ],
+     "text": "temporal lobe, the area beneath the lateral fissure, is responsible for",
+     "x0": 607,
+     "x1": 1918,
+     "y0": 1117,
+     "y1": 1159,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "audition,",
+       606,
+       1179,
+       161,
+       37
+      ],
+      [
+       "memory",
+       798,
+       1189,
+       148,
+       30
+      ],
+      [
+       "processing",
+       974,
+       1180,
+       182,
+       39
+      ],
+      [
+       "and",
+       1183,
+       1178,
+       61,
+       30
+      ],
+      [
+       "sensory",
+       1272,
+       1189,
+       128,
+       29
+      ],
+      [
+       "integration.",
+       1428,
+       1179,
+       201,
+       39
+      ],
+      [
+       "The",
+       1670,
+       1178,
+       72,
+       30
+      ],
+      [
+       "occipital",
+       1771,
+       1177,
+       146,
+       41
+      ]
+     ],
+     "text": "audition, memory processing and sensory integration. The occipital",
+     "x0": 606,
+     "x1": 1917,
+     "y0": 1177,
+     "y1": 1219,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lobe,",
+       605,
+       1239,
+       92,
+       35
+      ],
+      [
+       "the",
+       722,
+       1239,
+       54,
+       31
+      ],
+      [
+       "area",
+       801,
+       1250,
+       68,
+       19
+      ],
+      [
+       "to",
+       894,
+       1248,
+       33,
+       21
+      ],
+      [
+       "the",
+       953,
+       1239,
+       53,
+       30
+      ],
+      [
+       "rear",
+       1032,
+       1250,
+       66,
+       19
+      ],
+      [
+       "of",
+       1122,
+       1238,
+       41,
+       31
+      ],
+      [
+       "the",
+       1182,
+       1238,
+       52,
+       31
+      ],
+      [
+       "angular",
+       1260,
+       1238,
+       149,
+       41
+      ],
+      [
+       "gyrus",
+       1434,
+       1249,
+       106,
+       29
+      ],
+      [
+       "at",
+       1566,
+       1247,
+       28,
+       22
+      ],
+      [
+       "the",
+       1620,
+       1238,
+       53,
+       30
+      ],
+      [
+       "back",
+       1699,
+       1238,
+       80,
+       30
+      ],
+      [
+       "of",
+       1805,
+       1238,
+       41,
+       30
+      ],
+      [
+       "the",
+       1864,
+       1238,
+       53,
+       30
+      ]
+     ],
+     "text": "lobe, the area to the rear of the angular gyrus at the back of the",
+     "x0": 605,
+     "x1": 1917,
+     "y0": 1238,
+     "y1": 1279,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cerebrum,",
+       607,
+       1299,
+       184,
+       37
+      ],
+      [
+       "is",
+       816,
+       1300,
+       22,
+       29
+      ],
+      [
+       "responsible",
+       856,
+       1299,
+       193,
+       40
+      ],
+      [
+       "for",
+       1068,
+       1299,
+       50,
+       30
+      ],
+      [
+       "visual",
+       1135,
+       1298,
+       95,
+       31
+      ],
+      [
+       "processing.",
+       1249,
+       1300,
+       192,
+       39
+      ]
+     ],
+     "text": "cerebrum, is responsible for visual processing.",
+     "x0": 607,
+     "x1": 1441,
+     "y0": 1298,
+     "y1": 1339,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 695,
+   "x1": 1918,
+   "y0": 454,
+   "y1": 1339,
+   "kind": "body",
+   "cells": [
+    [
+     695
+    ],
+    [
+     604
+    ],
+    [
+     603
+    ],
+    [
+     604
+    ],
+    [
+     603
+    ],
+    [
+     604
+    ],
+    [
+     605
+    ],
+    [
+     605
+    ],
+    [
+     605
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     607
+    ],
+    [
+     606
+    ],
+    [
+     605
+    ],
+    [
+     607
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "As mentioned above, the cerebral cortex is divided into two hemispheres. And each hemisphere of the human brain has its own substructures called lobes, which are responsible for different functions. Each hemisphere is conventionally divided into four lobes; the frontal lobe, parietal lobe, temporal lobe, and occipital lobe, as shown in Figure 12-1. They are named after the bones of the skull that overlie them but are usually located with reference to prominent fissures, sulci and gyri. The frontal lobe, which lies in front of the central sulcus, is responsible for planning, prediction, speech and discrete movements of the body. The parietal lobe, lying behind the central sulcus, is responsible for reading ability and sensations. The temporal lobe, the area beneath the lateral fissure, is responsible for audition, memory processing and sensory integration. The occipital lobe, the area to the rear of the angular gyrus at the back of the cerebrum, is responsible for visual processing.",
+   "size": 12.75,
+   "text": "As mentioned above, the cerebral cortex is divided into two hemispheres. And each hemisphere of the human brain has its own substructures called lobes, which are responsible for different functions. Each hemisphere is conventionally divided into four lobes; the frontal lobe, parietal lobe, temporal lobe, and occipital lobe, as shown in Figure 12-1. They are named after the bones of the skull that overlie them but are usually located with reference to prominent fissures, sulci and gyri. The frontal lobe, which lies in front of the central sulcus, is responsible for planning, prediction, speech and discrete movements of the body. The parietal lobe, lying behind the central sulcus, is responsible for reading ability and sensations. The temporal lobe, the area beneath the lateral fissure, is responsible for audition, memory processing and sensory integration. The occipital lobe, the area to the rear of the angular gyrus at the back of the cerebrum, is responsible for visual processing.",
+   "nlines": 15
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Methods",
+       610,
+       1487,
+       174,
+       36
+      ],
+      [
+       "for",
+       821,
+       1486,
+       53,
+       37
+      ],
+      [
+       "the",
+       914,
+       1487,
+       65,
+       36
+      ],
+      [
+       "study",
+       1023,
+       1487,
+       112,
+       44
+      ],
+      [
+       "of",
+       1174,
+       1486,
+       40,
+       37
+      ],
+      [
+       "the",
+       1251,
+       1487,
+       65,
+       36
+      ],
+      [
+       "brain",
+       1359,
+       1486,
+       104,
+       37
+      ],
+      [
+       "and",
+       1504,
+       1487,
+       79,
+       36
+      ],
+      [
+       "evidences",
+       1624,
+       1487,
+       203,
+       36
+      ],
+      [
+       "for",
+       1868,
+       1487,
+       53,
+       36
+      ]
+     ],
+     "text": "Methods for the study of the brain and evidences for",
+     "x0": 610,
+     "x1": 1921,
+     "y0": 1486,
+     "y1": 1531,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "12.2.3",
+       420,
+       1491,
+       148,
+       32
+      ]
+     ],
+     "text": "12.2.3",
+     "x0": 420,
+     "x1": 568,
+     "y0": 1491,
+     "y1": 1523,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 610,
+   "x1": 1921,
+   "y0": 1486,
+   "y1": 1531,
+   "kind": "body",
+   "cells": [
+    [
+     610
+    ],
+    [
+     420
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Methods for the study of the brain and evidences for 12.2.3",
+   "size": 12.65,
+   "text": "Methods for the study of the brain and evidences for 12.2.3",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "lateralization",
+       611,
+       1551,
+       265,
+       37
+      ]
+     ],
+     "text": "lateralization",
+     "x0": 611,
+     "x1": 876,
+     "y0": 1551,
+     "y1": 1588,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 611,
+   "x1": 876,
+   "y0": 1551,
+   "y1": 1588,
+   "kind": "body",
+   "cells": [
+    [
+     611
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "lateralization",
+   "size": 14.42,
+   "text": "lateralization",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "There",
+       608,
+       1688,
+       105,
+       31
+      ],
+      [
+       "still",
+       736,
+       1688,
+       58,
+       31
+      ],
+      [
+       "exists",
+       816,
+       1690,
+       91,
+       29
+      ],
+      [
+       "a",
+       929,
+       1700,
+       15,
+       19
+      ],
+      [
+       "controversy",
+       968,
+       1696,
+       206,
+       32
+      ],
+      [
+       "about",
+       1196,
+       1688,
+       99,
+       31
+      ],
+      [
+       "localization",
+       1316,
+       1688,
+       198,
+       31
+      ],
+      [
+       "—",
+       1536,
+       1704,
+       45,
+       2
+      ],
+      [
+       "whether",
+       1603,
+       1688,
+       147,
+       31
+      ],
+      [
+       "different",
+       1772,
+       1688,
+       148,
+       31
+      ]
+     ],
+     "text": "There still exists a controversy about localization — whether different",
+     "x0": 608,
+     "x1": 1920,
+     "y0": 1688,
+     "y1": 1728,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "human",
+       608,
+       1749,
+       120,
+       30
+      ],
+      [
+       "abilities",
+       752,
+       1748,
+       129,
+       31
+      ],
+      [
+       "and",
+       910,
+       1748,
+       61,
+       31
+      ],
+      [
+       "behaviours",
+       998,
+       1748,
+       190,
+       31
+      ],
+      [
+       "are",
+       1216,
+       1760,
+       50,
+       19
+      ],
+      [
+       "traceable",
+       1296,
+       1748,
+       152,
+       31
+      ],
+      [
+       "to",
+       1477,
+       1757,
+       34,
+       22
+      ],
+      [
+       "specific",
+       1539,
+       1748,
+       127,
+       41
+      ],
+      [
+       "parts",
+       1695,
+       1757,
+       80,
+       32
+      ],
+      [
+       "of",
+       1804,
+       1748,
+       40,
+       31
+      ],
+      [
+       "the",
+       1866,
+       1749,
+       53,
+       30
+      ]
+     ],
+     "text": "human abilities and behaviours are traceable to specific parts of the",
+     "x0": 608,
+     "x1": 1919,
+     "y0": 1748,
+     "y1": 1789,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brain.",
+       608,
+       1809,
+       98,
+       31
+      ],
+      [
+       "Some",
+       743,
+       1810,
+       97,
+       30
+      ],
+      [
+       "believe",
+       867,
+       1809,
+       123,
+       31
+      ],
+      [
+       "that",
+       1018,
+       1809,
+       65,
+       30
+      ],
+      [
+       "brain",
+       1110,
+       1809,
+       88,
+       30
+      ],
+      [
+       "functions",
+       1226,
+       1808,
+       160,
+       32
+      ],
+      [
+       "can",
+       1414,
+       1820,
+       57,
+       20
+      ],
+      [
+       "be",
+       1499,
+       1809,
+       40,
+       30
+      ],
+      [
+       "highly",
+       1568,
+       1808,
+       110,
+       41
+      ],
+      [
+       "localized",
+       1705,
+       1809,
+       153,
+       31
+      ],
+      [
+       "to",
+       1886,
+       1818,
+       33,
+       22
+      ]
+     ],
+     "text": "brain. Some believe that brain functions can be highly localized to",
+     "x0": 608,
+     "x1": 1919,
+     "y0": 1808,
+     "y1": 1849,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "specific",
+       608,
+       1869,
+       126,
+       41
+      ],
+      [
+       "parts",
+       761,
+       1878,
+       80,
+       32
+      ],
+      [
+       "of",
+       873,
+       1869,
+       40,
+       31
+      ],
+      [
+       "the",
+       938,
+       1869,
+       52,
+       31
+      ],
+      [
+       "brain,",
+       1021,
+       1869,
+       106,
+       38
+      ],
+      [
+       "whereas",
+       1163,
+       1869,
+       141,
+       31
+      ],
+      [
+       "others",
+       1336,
+       1869,
+       105,
+       31
+      ],
+      [
+       "consider",
+       1473,
+       1870,
+       146,
+       31
+      ],
+      [
+       "that",
+       1650,
+       1870,
+       65,
+       30
+      ],
+      [
+       "the",
+       1747,
+       1870,
+       53,
+       30
+      ],
+      [
+       "brain",
+       1832,
+       1870,
+       88,
+       30
+      ]
+     ],
+     "text": "specific parts of the brain, whereas others consider that the brain",
+     "x0": 608,
+     "x1": 1920,
+     "y0": 1869,
+     "y1": 1910,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "functions",
+       608,
+       1930,
+       160,
+       31
+      ],
+      [
+       "as",
+       792,
+       1941,
+       29,
+       20
+      ],
+      [
+       "a",
+       850,
+       1941,
+       15,
+       20
+      ],
+      [
+       "unit.",
+       894,
+       1931,
+       80,
+       30
+      ],
+      [
+       "However,",
+       1016,
+       1931,
+       182,
+       36
+      ],
+      [
+       "the",
+       1233,
+       1930,
+       53,
+       30
+      ],
+      [
+       "consensus",
+       1315,
+       1941,
+       171,
+       19
+      ],
+      [
+       "is",
+       1514,
+       1931,
+       23,
+       29
+      ],
+      [
+       "that",
+       1566,
+       1930,
+       66,
+       30
+      ],
+      [
+       "there",
+       1660,
+       1930,
+       89,
+       31
+      ],
+      [
+       "is",
+       1778,
+       1931,
+       23,
+       29
+      ],
+      [
+       "some",
+       1830,
+       1941,
+       90,
+       20
+      ]
+     ],
+     "text": "functions as a unit. However, the consensus is that there is some",
+     "x0": 608,
+     "x1": 1920,
+     "y0": 1930,
+     "y1": 1967,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lateralization",
+       608,
+       1991,
+       221,
+       31
+      ],
+      [
+       "of",
+       848,
+       1990,
+       40,
+       31
+      ],
+      [
+       "function",
+       903,
+       1990,
+       148,
+       31
+      ],
+      [
+       "since",
+       1072,
+       1992,
+       86,
+       29
+      ],
+      [
+       "many",
+       1181,
+       2002,
+       95,
+       29
+      ],
+      [
+       "evidences",
+       1299,
+       1991,
+       168,
+       30
+      ],
+      [
+       "have",
+       1490,
+       1990,
+       79,
+       31
+      ],
+      [
+       "been",
+       1592,
+       1990,
+       84,
+       32
+      ],
+      [
+       "provided",
+       1699,
+       1991,
+       157,
+       40
+      ],
+      [
+       "by",
+       1878,
+       1991,
+       42,
+       40
+      ]
+     ],
+     "text": "lateralization of function since many evidences have been provided by",
+     "x0": 608,
+     "x1": 1920,
+     "y0": 1990,
+     "y1": 2031,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "different",
+       609,
+       2051,
+       147,
+       31
+      ],
+      [
+       "methods.",
+       775,
+       2051,
+       159,
+       31
+      ],
+      [
+       "In",
+       965,
+       2053,
+       35,
+       29
+      ],
+      [
+       "this",
+       1017,
+       2051,
+       58,
+       31
+      ],
+      [
+       "part,",
+       1092,
+       2059,
+       84,
+       33
+      ],
+      [
+       "we",
+       1200,
+       2062,
+       49,
+       20
+      ],
+      [
+       "shall",
+       1266,
+       2051,
+       74,
+       31
+      ],
+      [
+       "introduce",
+       1356,
+       2051,
+       169,
+       31
+      ],
+      [
+       "some",
+       1542,
+       2062,
+       90,
+       20
+      ],
+      [
+       "of",
+       1650,
+       2051,
+       40,
+       31
+      ],
+      [
+       "the",
+       1701,
+       2051,
+       53,
+       31
+      ],
+      [
+       "methods",
+       1771,
+       2051,
+       149,
+       31
+      ]
+     ],
+     "text": "different methods. In this part, we shall introduce some of the methods",
+     "x0": 609,
+     "x1": 1920,
+     "y0": 2051,
+     "y1": 2092,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "employed",
+       610,
+       2109,
+       173,
+       43
+      ],
+      [
+       "to",
+       801,
+       2120,
+       33,
+       22
+      ],
+      [
+       "study",
+       852,
+       2112,
+       92,
+       40
+      ],
+      [
+       "the",
+       964,
+       2112,
+       53,
+       30
+      ],
+      [
+       "brain",
+       1037,
+       2111,
+       89,
+       31
+      ],
+      [
+       "and",
+       1146,
+       2112,
+       62,
+       30
+      ],
+      [
+       "the",
+       1229,
+       2111,
+       53,
+       31
+      ],
+      [
+       "evidences",
+       1303,
+       2112,
+       168,
+       30
+      ],
+      [
+       "brought",
+       1491,
+       2111,
+       141,
+       41
+      ],
+      [
+       "about",
+       1652,
+       2112,
+       99,
+       30
+      ],
+      [
+       "by",
+       1770,
+       2112,
+       43,
+       40
+      ],
+      [
+       "these",
+       1834,
+       2112,
+       86,
+       31
+      ]
+     ],
+     "text": "employed to study the brain and the evidences brought about by these",
+     "x0": 610,
+     "x1": 1920,
+     "y0": 2109,
+     "y1": 2152,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "methods",
+       609,
+       2172,
+       148,
+       31
+      ],
+      [
+       "for",
+       776,
+       2171,
+       50,
+       31
+      ],
+      [
+       "lateralization.",
+       843,
+       2172,
+       231,
+       30
+      ]
+     ],
+     "text": "methods for lateralization.",
+     "x0": 609,
+     "x1": 1074,
+     "y0": 2171,
+     "y1": 2203,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 608,
+   "x1": 1920,
+   "y0": 1688,
+   "y1": 2203,
+   "kind": "body",
+   "cells": [
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     609
+    ],
+    [
+     610
+    ],
+    [
+     609
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "There still exists a controversy about localization — whether different human abilities and behaviours are traceable to specific parts of the brain. Some believe that brain functions can be highly localized to specific parts of the brain, whereas others consider that the brain functions as a unit. However, the consensus is that there is some lateralization of function since many evidences have been provided by different methods. In this part, we shall introduce some of the methods employed to study the brain and the evidences brought about by these methods for lateralization.",
+   "size": 12.55,
+   "text": "There still exists a controversy about localization — whether different human abilities and behaviours are traceable to specific parts of the brain. Some believe that brain functions can be highly localized to specific parts of the brain, whereas others consider that the brain functions as a unit. However, the consensus is that there is some lateralization of function since many evidences have been provided by different methods. In this part, we shall introduce some of the methods employed to study the brain and the evidences brought about by these methods for lateralization.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "For",
+       702,
+       2234,
+       61,
+       29
+      ],
+      [
+       "its",
+       780,
+       2233,
+       36,
+       30
+      ],
+      [
+       "complexity",
+       835,
+       2232,
+       196,
+       40
+      ],
+      [
+       "and",
+       1052,
+       2232,
+       61,
+       31
+      ],
+      [
+       "also",
+       1134,
+       2232,
+       62,
+       30
+      ],
+      [
+       "ethical",
+       1218,
+       2232,
+       113,
+       31
+      ],
+      [
+       "problems,",
+       1352,
+       2232,
+       178,
+       41
+      ],
+      [
+       "to",
+       1557,
+       2240,
+       33,
+       23
+      ],
+      [
+       "study",
+       1611,
+       2232,
+       93,
+       41
+      ],
+      [
+       "the",
+       1726,
+       2232,
+       52,
+       31
+      ],
+      [
+       "human",
+       1800,
+       2233,
+       120,
+       30
+      ]
+     ],
+     "text": "For its complexity and also ethical problems, to study the human",
+     "x0": 702,
+     "x1": 1920,
+     "y0": 2232,
+     "y1": 2273,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brain",
+       609,
+       2292,
+       87,
+       31
+      ],
+      [
+       "is",
+       715,
+       2293,
+       23,
+       30
+      ],
+      [
+       "extremely",
+       759,
+       2292,
+       174,
+       41
+      ],
+      [
+       "difficult.",
+       954,
+       2291,
+       144,
+       32
+      ],
+      [
+       "The",
+       1132,
+       2292,
+       71,
+       31
+      ],
+      [
+       "traditional",
+       1225,
+       2292,
+       177,
+       31
+      ],
+      [
+       "and",
+       1423,
+       2292,
+       62,
+       31
+      ],
+      [
+       "the",
+       1507,
+       2292,
+       53,
+       31
+      ],
+      [
+       "only",
+       1583,
+       2292,
+       76,
+       41
+      ],
+      [
+       "way",
+       1681,
+       2304,
+       71,
+       29
+      ],
+      [
+       "to",
+       1774,
+       2301,
+       33,
+       23
+      ],
+      [
+       "study",
+       1830,
+       2293,
+       91,
+       40
+      ]
+     ],
+     "text": "brain is extremely difficult. The traditional and the only way to study",
+     "x0": 609,
+     "x1": 1921,
+     "y0": 2291,
+     "y1": 2333,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       610,
+       2352,
+       53,
+       31
+      ],
+      [
+       "brain",
+       685,
+       2352,
+       88,
+       31
+      ],
+      [
+       "in",
+       800,
+       2354,
+       32,
+       29
+      ],
+      [
+       "the",
+       860,
+       2352,
+       53,
+       31
+      ],
+      [
+       "past",
+       940,
+       2361,
+       65,
+       32
+      ],
+      [
+       "was",
+       1031,
+       2364,
+       63,
+       19
+      ],
+      [
+       "through",
+       1121,
+       2352,
+       140,
+       41
+      ],
+      [
+       "autopsy",
+       1288,
+       2359,
+       152,
+       34
+      ],
+      [
+       "studies.",
+       1467,
+       2353,
+       144,
+       30
+      ],
+      [
+       "However,",
+       1651,
+       2355,
+       184,
+       35
+      ],
+      [
+       "the",
+       1868,
+       2353,
+       53,
+       31
+      ]
+     ],
+     "text": "the brain in the past was through autopsy studies. However, the",
+     "x0": 610,
+     "x1": 1921,
+     "y0": 2352,
+     "y1": 2393,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "information",
+       610,
+       2412,
+       208,
+       31
+      ],
+      [
+       "obtained",
+       841,
+       2412,
+       151,
+       31
+      ],
+      [
+       "through",
+       1020,
+       2412,
+       140,
+       41
+      ],
+      [
+       "autopsy",
+       1187,
+       2421,
+       133,
+       32
+      ],
+      [
+       "is",
+       1347,
+       2414,
+       23,
+       29
+      ],
+      [
+       "of",
+       1398,
+       2412,
+       40,
+       31
+      ],
+      [
+       "little",
+       1458,
+       2412,
+       77,
+       31
+      ],
+      [
+       "use",
+       1564,
+       2424,
+       54,
+       19
+      ],
+      [
+       "in",
+       1646,
+       2414,
+       31,
+       29
+      ],
+      [
+       "treating",
+       1707,
+       2414,
+       134,
+       39
+      ],
+      [
+       "the",
+       1868,
+       2413,
+       54,
+       31
+      ]
+     ],
+     "text": "information obtained through autopsy is of little use in treating the",
+     "x0": 610,
+     "x1": 1922,
+     "y0": 2412,
+     "y1": 2453,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "patient",
+       610,
+       2474,
+       119,
+       39
+      ],
+      [
+       "since",
+       747,
+       2474,
+       84,
+       29
+      ],
+      [
+       "an",
+       850,
+       2484,
+       39,
+       19
+      ],
+      [
+       "autopsy",
+       907,
+       2481,
+       133,
+       32
+      ],
+      [
+       "can",
+       1059,
+       2483,
+       57,
+       20
+      ],
+      [
+       "only",
+       1137,
+       2472,
+       76,
+       40
+      ],
+      [
+       "be",
+       1232,
+       2472,
+       40,
+       31
+      ],
+      [
+       "carried",
+       1292,
+       2473,
+       120,
+       30
+      ],
+      [
+       "out",
+       1431,
+       2481,
+       58,
+       22
+      ],
+      [
+       "after",
+       1509,
+       2472,
+       77,
+       31
+      ],
+      [
+       "a",
+       1605,
+       2484,
+       15,
+       19
+      ],
+      [
+       "patient’s",
+       1640,
+       2473,
+       145,
+       40
+      ],
+      [
+       "death.",
+       1805,
+       2473,
+       104,
+       31
+      ]
+     ],
+     "text": "patient since an autopsy can only be carried out after a patient’s death.",
+     "x0": 610,
+     "x1": 1909,
+     "y0": 2472,
+     "y1": 2513,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Thus",
+       610,
+       2533,
+       89,
+       31
+      ],
+      [
+       "other",
+       718,
+       2533,
+       93,
+       30
+      ],
+      [
+       "techniques",
+       829,
+       2533,
+       187,
+       40
+      ],
+      [
+       "have",
+       1036,
+       2533,
+       79,
+       30
+      ],
+      [
+       "been",
+       1136,
+       2533,
+       83,
+       31
+      ],
+      [
+       "explored.",
+       1240,
+       2533,
+       164,
+       41
+      ],
+      [
+       "With",
+       1436,
+       2533,
+       92,
+       31
+      ],
+      [
+       "the",
+       1549,
+       2533,
+       53,
+       31
+      ],
+      [
+       "mighty",
+       1624,
+       2533,
+       124,
+       41
+      ],
+      [
+       "advances",
+       1769,
+       2534,
+       153,
+       30
+      ]
+     ],
+     "text": "Thus other techniques have been explored. With the mighty advances",
+     "x0": 610,
+     "x1": 1922,
+     "y0": 2533,
+     "y1": 2574,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       611,
+       2592,
+       40,
+       32
+      ],
+      [
+       "science",
+       662,
+       2594,
+       124,
+       30
+      ],
+      [
+       "and",
+       808,
+       2593,
+       61,
+       31
+      ],
+      [
+       "technology,",
+       893,
+       2593,
+       213,
+       40
+      ],
+      [
+       "the",
+       1134,
+       2593,
+       53,
+       31
+      ],
+      [
+       "recent",
+       1210,
+       2602,
+       109,
+       22
+      ],
+      [
+       "decades",
+       1341,
+       2593,
+       132,
+       31
+      ],
+      [
+       "have",
+       1497,
+       2593,
+       79,
+       31
+      ],
+      [
+       "seen",
+       1599,
+       2605,
+       73,
+       19
+      ],
+      [
+       "some",
+       1696,
+       2605,
+       90,
+       19
+      ],
+      [
+       "special",
+       1809,
+       2594,
+       112,
+       40
+      ]
+     ],
+     "text": "of science and technology, the recent decades have seen some special",
+     "x0": 611,
+     "x1": 1921,
+     "y0": 2592,
+     "y1": 2634,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "investigative",
+       610,
+       2654,
+       216,
+       39
+      ],
+      [
+       "techniques.",
+       846,
+       2653,
+       197,
+       40
+      ],
+      [
+       "These",
+       1073,
+       2653,
+       105,
+       31
+      ],
+      [
+       "techniques",
+       1199,
+       2653,
+       186,
+       41
+      ],
+      [
+       "can",
+       1407,
+       2665,
+       57,
+       19
+      ],
+      [
+       "roughly",
+       1485,
+       2654,
+       136,
+       40
+      ],
+      [
+       "be",
+       1640,
+       2654,
+       41,
+       30
+      ],
+      [
+       "divided",
+       1703,
+       2654,
+       130,
+       31
+      ],
+      [
+       "into",
+       1854,
+       2656,
+       68,
+       29
+      ]
+     ],
+     "text": "investigative techniques. These techniques can roughly be divided into",
+     "x0": 610,
+     "x1": 1922,
+     "y0": 2653,
+     "y1": 2694,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "two",
+       611,
+       2722,
+       67,
+       22
+      ],
+      [
+       "categories:",
+       698,
+       2714,
+       187,
+       39
+      ],
+      [
+       "the",
+       910,
+       2713,
+       53,
+       31
+      ],
+      [
+       "investigation",
+       982,
+       2714,
+       223,
+       40
+      ],
+      [
+       "of",
+       1223,
+       2713,
+       40,
+       31
+      ],
+      [
+       "the",
+       1275,
+       2713,
+       53,
+       31
+      ],
+      [
+       "brain",
+       1347,
+       2713,
+       88,
+       31
+      ],
+      [
+       "itself",
+       1453,
+       2713,
+       86,
+       31
+      ],
+      [
+       "and",
+       1551,
+       2714,
+       62,
+       30
+      ],
+      [
+       "the",
+       1632,
+       2714,
+       54,
+       30
+      ],
+      [
+       "examination",
+       1706,
+       2715,
+       216,
+       30
+      ]
+     ],
+     "text": "two categories: the investigation of the brain itself and the examination",
+     "x0": 611,
+     "x1": 1922,
+     "y0": 2713,
+     "y1": 2754,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 702,
+   "x1": 1922,
+   "y0": 2232,
+   "y1": 2754,
+   "kind": "body",
+   "cells": [
+    [
+     702
+    ],
+    [
+     609
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     611
+    ],
+    [
+     610
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "For its complexity and also ethical problems, to study the human brain is extremely difficult. The traditional and the only way to study the brain in the past was through autopsy studies. However, the information obtained through autopsy is of little use in treating the patient since an autopsy can only be carried out after a patient’s death. Thus other techniques have been explored. With the mighty advances of science and technology, the recent decades have seen some special investigative techniques. These techniques can roughly be divided into two categories: the investigation of the brain itself and the examination",
+   "size": 12.65,
+   "text": "For its complexity and also ethical problems, to study the human brain is extremely difficult. The traditional and the only way to study the brain in the past was through autopsy studies. However, the information obtained through autopsy is of little use in treating the patient since an autopsy can only be carried out after a patient’s death. Thus other techniques have been explored. With the mighty advances of science and technology, the recent decades have seen some special investigative techniques. These techniques can roughly be divided into two categories: the investigation of the brain itself and the examination",
+   "nlines": 9
+  }
+ ]
+}

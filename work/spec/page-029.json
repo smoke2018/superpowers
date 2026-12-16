@@ -1,0 +1,3544 @@
+{
+ "page": 29,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1870,
+ "body_size": 12.89,
+ "leading": 60.0,
+ "gap_med": 19.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 225,
+   "x1": 915,
+   "y0": 2899,
+   "y1": 2933
+  },
+  {
+   "text": "136",
+   "x0": 104,
+   "x1": 169,
+   "y0": 2901,
+   "y1": 2928
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "American",
+       553,
+       273,
+       170,
+       30
+      ],
+      [
+       "life,",
+       747,
+       271,
+       69,
+       39
+      ],
+      [
+       "these",
+       850,
+       271,
+       86,
+       31
+      ],
+      [
+       "different",
+       964,
+       271,
+       146,
+       30
+      ],
+      [
+       "cultural",
+       1138,
+       270,
+       130,
+       31
+      ],
+      [
+       "elements,",
+       1296,
+       270,
+       169,
+       37
+      ],
+      [
+       "contributing",
+       1499,
+       270,
+       219,
+       40
+      ],
+      [
+       "to",
+       1746,
+       278,
+       32,
+       21
+      ],
+      [
+       "the",
+       1808,
+       269,
+       52,
+       30
+      ]
+     ],
+     "text": "American life, these different cultural elements, contributing to the",
+     "x0": 553,
+     "x1": 1860,
+     "y0": 269,
+     "y1": 310,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "making",
+       554,
+       332,
+       130,
+       41
+      ],
+      [
+       "of",
+       700,
+       332,
+       40,
+       31
+      ],
+      [
+       "this",
+       749,
+       332,
+       58,
+       31
+      ],
+      [
+       "new",
+       824,
+       343,
+       74,
+       20
+      ],
+      [
+       "nation",
+       914,
+       333,
+       109,
+       30
+      ],
+      [
+       "and",
+       1039,
+       331,
+       62,
+       31
+      ],
+      [
+       "the",
+       1116,
+       331,
+       53,
+       31
+      ],
+      [
+       "forming",
+       1186,
+       330,
+       140,
+       41
+      ],
+      [
+       "of",
+       1342,
+       330,
+       40,
+       31
+      ],
+      [
+       "American",
+       1390,
+       331,
+       170,
+       30
+      ],
+      [
+       "culture,",
+       1578,
+       330,
+       121,
+       31
+      ],
+      [
+       "are",
+       1738,
+       341,
+       49,
+       19
+      ],
+      [
+       "still",
+       1804,
+       329,
+       57,
+       31
+      ]
+     ],
+     "text": "making of this new nation and the forming of American culture, are still",
+     "x0": 554,
+     "x1": 1861,
+     "y0": 329,
+     "y1": 373,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "influencing",
+       554,
+       392,
+       198,
+       40
+      ],
+      [
+       "the",
+       769,
+       392,
+       53,
+       30
+      ],
+      [
+       "American",
+       840,
+       393,
+       171,
+       29
+      ],
+      [
+       "culture.",
+       1030,
+       391,
+       131,
+       31
+      ]
+     ],
+     "text": "influencing the American culture.",
+     "x0": 554,
+     "x1": 1161,
+     "y0": 391,
+     "y1": 432,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 553,
+   "x1": 1861,
+   "y0": 269,
+   "y1": 432,
+   "kind": "body",
+   "cells": [
+    [
+     553
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "American life, these different cultural elements, contributing to the making of this new nation and the forming of American culture, are still influencing the American culture.",
+   "size": 12.77,
+   "text": "American life, these different cultural elements, contributing to the making of this new nation and the forming of American culture, are still influencing the American culture.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Amalgamation",
+       646,
+       451,
+       297,
+       41
+      ],
+      [
+       "(or",
+       983,
+       449,
+       71,
+       40
+      ],
+      [
+       "hybridization",
+       1092,
+       451,
+       231,
+       40
+      ],
+      [
+       ")",
+       1341,
+       448,
+       12,
+       40
+      ],
+      [
+       "occurs",
+       1401,
+       462,
+       111,
+       19
+      ],
+      [
+       "when",
+       1550,
+       450,
+       98,
+       31
+      ],
+      [
+       "a_",
+       1688,
+       461,
+       16,
+       19
+      ],
+      [
+       "society",
+       1743,
+       451,
+       119,
+       39
+      ]
+     ],
+     "text": "Amalgamation (or hybridization ) occurs when a_ society",
+     "x0": 646,
+     "x1": 1862,
+     "y0": 448,
+     "y1": 492,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "becomes",
+       554,
+       512,
+       151,
+       30
+      ],
+      [
+       "ethnically",
+       725,
+       511,
+       167,
+       41
+      ],
+      [
+       "mixed",
+       908,
+       511,
+       109,
+       31
+      ],
+      [
+       "in",
+       1032,
+       512,
+       32,
+       29
+      ],
+      [
+       "a",
+       1082,
+       522,
+       16,
+       19
+      ],
+      [
+       "way",
+       1113,
+       522,
+       71,
+       29
+      ],
+      [
+       "that",
+       1200,
+       511,
+       66,
+       30
+      ],
+      [
+       "represents",
+       1282,
+       519,
+       172,
+       32
+      ],
+      [
+       "a",
+       1471,
+       522,
+       14,
+       19
+      ],
+      [
+       "synthesis",
+       1502,
+       510,
+       150,
+       41
+      ],
+      [
+       "rather",
+       1669,
+       510,
+       103,
+       31
+      ],
+      [
+       "than",
+       1788,
+       510,
+       74,
+       30
+      ]
+     ],
+     "text": "becomes ethnically mixed in a way that represents a synthesis rather than",
+     "x0": 554,
+     "x1": 1862,
+     "y0": 510,
+     "y1": 552,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       556,
+       572,
+       52,
+       30
+      ],
+      [
+       "elimination",
+       628,
+       571,
+       197,
+       31
+      ],
+      [
+       "or",
+       844,
+       583,
+       37,
+       18
+      ],
+      [
+       "absorption",
+       898,
+       571,
+       182,
+       40
+      ],
+      [
+       "of",
+       1099,
+       570,
+       40,
+       31
+      ],
+      [
+       "one",
+       1150,
+       582,
+       63,
+       19
+      ],
+      [
+       "group",
+       1231,
+       581,
+       102,
+       30
+      ],
+      [
+       "by",
+       1351,
+       570,
+       42,
+       40
+      ],
+      [
+       "another.",
+       1411,
+       570,
+       144,
+       31
+      ],
+      [
+       "In",
+       1586,
+       572,
+       35,
+       28
+      ],
+      [
+       "Mexico,",
+       1638,
+       571,
+       152,
+       37
+      ],
+      [
+       "for",
+       1814,
+       570,
+       49,
+       30
+      ]
+     ],
+     "text": "the elimination or absorption of one group by another. In Mexico, for",
+     "x0": 556,
+     "x1": 1863,
+     "y0": 570,
+     "y1": 611,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "example,",
+       556,
+       632,
+       161,
+       40
+      ],
+      [
+       "Spanish",
+       742,
+       631,
+       130,
+       41
+      ],
+      [
+       "and",
+       891,
+       631,
+       61,
+       31
+      ],
+      [
+       "Indian",
+       972,
+       631,
+       108,
+       31
+      ],
+      [
+       "cultures",
+       1101,
+       631,
+       134,
+       30
+      ],
+      [
+       "become",
+       1253,
+       631,
+       139,
+       30
+      ],
+      [
+       "increasingly",
+       1411,
+       630,
+       205,
+       41
+      ],
+      [
+       "amalgamated",
+       1637,
+       630,
+       227,
+       40
+      ]
+     ],
+     "text": "example, Spanish and Indian cultures become increasingly amalgamated",
+     "x0": 556,
+     "x1": 1864,
+     "y0": 630,
+     "y1": 672,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "over",
+       556,
+       703,
+       78,
+       20
+      ],
+      [
+       "centuries",
+       652,
+       692,
+       155,
+       30
+      ],
+      [
+       "of",
+       826,
+       691,
+       40,
+       31
+      ],
+      [
+       "contact.",
+       878,
+       699,
+       135,
+       23
+      ]
+     ],
+     "text": "over centuries of contact.",
+     "x0": 556,
+     "x1": 1013,
+     "y0": 691,
+     "y1": 723,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 646,
+   "x1": 1864,
+   "y0": 448,
+   "y1": 723,
+   "kind": "body",
+   "cells": [
+    [
+     646
+    ],
+    [
+     554
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Amalgamation (or hybridization ) occurs when a_ society becomes ethnically mixed in a way that represents a synthesis rather than the elimination or absorption of one group by another. In Mexico, for example, Spanish and Indian cultures become increasingly amalgamated over centuries of contact.",
+   "size": 12.84,
+   "text": "Amalgamation (or hybridization ) occurs when a_ society becomes ethnically mixed in a way that represents a synthesis rather than the elimination or absorption of one group by another. In Mexico, for example, Spanish and Indian cultures become increasingly amalgamated over centuries of contact.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Despite",
+       648,
+       754,
+       131,
+       39
+      ],
+      [
+       "the",
+       806,
+       752,
+       52,
+       31
+      ],
+      [
+       "cultural",
+       889,
+       752,
+       129,
+       31
+      ],
+      [
+       "differences,",
+       1049,
+       751,
+       202,
+       38
+      ],
+      [
+       "there",
+       1288,
+       751,
+       87,
+       31
+      ],
+      [
+       "exist",
+       1406,
+       752,
+       77,
+       30
+      ],
+      [
+       "a",
+       1513,
+       763,
+       15,
+       19
+      ],
+      [
+       "greater",
+       1559,
+       759,
+       120,
+       32
+      ],
+      [
+       "or",
+       1708,
+       762,
+       36,
+       20
+      ],
+      [
+       "lesser",
+       1773,
+       750,
+       91,
+       32
+      ]
+     ],
+     "text": "Despite the cultural differences, there exist a greater or lesser",
+     "x0": 648,
+     "x1": 1864,
+     "y0": 750,
+     "y1": 793,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "degree",
+       557,
+       813,
+       114,
+       40
+      ],
+      [
+       "of",
+       699,
+       812,
+       40,
+       31
+      ],
+      [
+       "cultural",
+       762,
+       812,
+       150,
+       31
+      ],
+      [
+       "overlap",
+       942,
+       812,
+       145,
+       40
+      ],
+      [
+       "between",
+       1117,
+       812,
+       149,
+       30
+      ],
+      [
+       "two",
+       1296,
+       820,
+       68,
+       22
+      ],
+      [
+       "societies",
+       1394,
+       813,
+       143,
+       29
+      ],
+      [
+       "owing",
+       1568,
+       813,
+       111,
+       38
+      ],
+      [
+       "to",
+       1709,
+       819,
+       33,
+       22
+      ],
+      [
+       "some",
+       1774,
+       822,
+       89,
+       19
+      ]
+     ],
+     "text": "degree of cultural overlap between two societies owing to some",
+     "x0": 557,
+     "x1": 1863,
+     "y0": 812,
+     "y1": 853,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "similarities",
+       556,
+       872,
+       182,
+       31
+      ],
+      [
+       "in",
+       757,
+       874,
+       32,
+       28
+      ],
+      [
+       "the",
+       806,
+       872,
+       53,
+       31
+      ],
+      [
+       "natural",
+       876,
+       872,
+       118,
+       31
+      ],
+      [
+       "environment",
+       1011,
+       872,
+       226,
+       31
+      ],
+      [
+       "and",
+       1253,
+       872,
+       62,
+       30
+      ],
+      [
+       "psychology",
+       1330,
+       871,
+       198,
+       41
+      ],
+      [
+       "of",
+       1545,
+       871,
+       40,
+       31
+      ],
+      [
+       "human",
+       1595,
+       871,
+       120,
+       31
+      ],
+      [
+       "beings.",
+       1731,
+       871,
+       120,
+       41
+      ]
+     ],
+     "text": "similarities in the natural environment and psychology of human beings.",
+     "x0": 556,
+     "x1": 1851,
+     "y0": 871,
+     "y1": 912,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "In",
+       650,
+       934,
+       35,
+       29
+      ],
+      [
+       "many",
+       704,
+       944,
+       95,
+       28
+      ],
+      [
+       "non-English",
+       819,
+       932,
+       213,
+       41
+      ],
+      [
+       "speaking",
+       1054,
+       932,
+       151,
+       40
+      ],
+      [
+       "societies",
+       1225,
+       933,
+       143,
+       29
+      ],
+      [
+       "in",
+       1390,
+       933,
+       32,
+       29
+      ],
+      [
+       "Asia",
+       1445,
+       932,
+       71,
+       30
+      ],
+      [
+       "such",
+       1538,
+       931,
+       78,
+       31
+      ],
+      [
+       "as",
+       1638,
+       943,
+       28,
+       19
+      ],
+      [
+       "Japan",
+       1682,
+       933,
+       99,
+       39
+      ],
+      [
+       "and",
+       1803,
+       932,
+       61,
+       30
+      ]
+     ],
+     "text": "In many non-English speaking societies in Asia such as Japan and",
+     "x0": 650,
+     "x1": 1864,
+     "y0": 931,
+     "y1": 973,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "China,",
+       558,
+       992,
+       122,
+       39
+      ],
+      [
+       "there",
+       709,
+       992,
+       88,
+       31
+      ],
+      [
+       "are",
+       825,
+       1003,
+       49,
+       20
+      ],
+      [
+       "circumstances",
+       903,
+       993,
+       240,
+       30
+      ],
+      [
+       "in",
+       1170,
+       993,
+       32,
+       29
+      ],
+      [
+       "which",
+       1230,
+       992,
+       109,
+       30
+      ],
+      [
+       "the",
+       1366,
+       992,
+       53,
+       30
+      ],
+      [
+       "superior,",
+       1448,
+       992,
+       159,
+       40
+      ],
+      [
+       "but",
+       1640,
+       992,
+       57,
+       30
+      ],
+      [
+       "not",
+       1726,
+       1000,
+       57,
+       22
+      ],
+      [
+       "the",
+       1811,
+       991,
+       53,
+       31
+      ]
+     ],
+     "text": "China, there are circumstances in which the superior, but not the",
+     "x0": 558,
+     "x1": 1864,
+     "y0": 991,
+     "y1": 1032,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "inferior,",
+       557,
+       1052,
+       146,
+       38
+      ],
+      [
+       "may",
+       728,
+       1064,
+       72,
+       29
+      ],
+      [
+       "refer",
+       816,
+       1052,
+       80,
+       31
+      ],
+      [
+       "to",
+       912,
+       1060,
+       33,
+       23
+      ],
+      [
+       "himself",
+       963,
+       1052,
+       130,
+       31
+      ],
+      [
+       "by",
+       1102,
+       1052,
+       42,
+       40
+      ],
+      [
+       "means",
+       1160,
+       1063,
+       107,
+       20
+      ],
+      [
+       "of",
+       1284,
+       1051,
+       40,
+       32
+      ],
+      [
+       "the",
+       1334,
+       1051,
+       53,
+       31
+      ],
+      [
+       "same",
+       1403,
+       1063,
+       84,
+       20
+      ],
+      [
+       "kinship-term",
+       1504,
+       1051,
+       226,
+       41
+      ],
+      [
+       "or",
+       1747,
+       1063,
+       36,
+       19
+      ],
+      [
+       "title",
+       1800,
+       1051,
+       64,
+       31
+      ]
+     ],
+     "text": "inferior, may refer to himself by means of the same kinship-term or title",
+     "x0": 557,
+     "x1": 1864,
+     "y0": 1051,
+     "y1": 1093,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "with",
+       557,
+       1113,
+       80,
+       30
+      ],
+      [
+       "which",
+       655,
+       1112,
+       108,
+       31
+      ],
+      [
+       "he",
+       782,
+       1112,
+       39,
+       31
+      ],
+      [
+       "is",
+       840,
+       1114,
+       23,
+       29
+      ],
+      [
+       "addressed",
+       882,
+       1112,
+       163,
+       31
+      ],
+      [
+       "as",
+       1064,
+       1123,
+       28,
+       20
+      ],
+      [
+       "in",
+       1111,
+       1113,
+       33,
+       29
+      ]
+     ],
+     "text": "with which he is addressed as in",
+     "x0": 557,
+     "x1": 1144,
+     "y0": 1112,
+     "y1": 1143,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 1864,
+   "y0": 750,
+   "y1": 1143,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ],
+    [
+     557
+    ],
+    [
+     556
+    ],
+    [
+     650
+    ],
+    [
+     558
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Despite the cultural differences, there exist a greater or lesser degree of cultural overlap between two societies owing to some similarities in the natural environment and psychology of human beings. In many non-English speaking societies in Asia such as Japan and China, there are circumstances in which the superior, but not the inferior, may refer to himself by means of the same kinship-term or title with which he is addressed as in",
+   "size": 12.94,
+   "text": "Despite the cultural differences, there exist a greater or lesser degree of cultural overlap between two societies owing to some similarities in the natural environment and psychology of human beings. In many non-English speaking societies in Asia such as Japan and China, there are circumstances in which the superior, but not the inferior, may refer to himself by means of the same kinship-term or title with which he is addressed as in",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(9-3)",
+       654,
+       1193,
+       123,
+       40
+      ],
+      [
+       "Have",
+       812,
+       1197,
+       91,
+       29
+      ],
+      [
+       "daddy/mummy/teacher",
+       922,
+       1195,
+       431,
+       41
+      ],
+      [
+       "told",
+       1371,
+       1195,
+       67,
+       30
+      ],
+      [
+       "you",
+       1454,
+       1206,
+       67,
+       29
+      ],
+      [
+       "that?",
+       1541,
+       1195,
+       80,
+       30
+      ]
+     ],
+     "text": "(9-3) Have daddy/mummy/teacher told you that?",
+     "x0": 654,
+     "x1": 1621,
+     "y0": 1193,
+     "y1": 1236,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 654,
+   "x1": 1621,
+   "y0": 1193,
+   "y1": 1236,
+   "kind": "example",
+   "cells": [
+    [
+     654,
+     777
+    ]
+   ],
+   "style": "example",
+   "num": "9-3",
+   "title": "Have daddy/mummy/teacher told you that?",
+   "size": 14.03,
+   "text": "(9-3) Have daddy/mummy/teacher told you that?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Through",
+       558,
+       1277,
+       158,
+       41
+      ],
+      [
+       "communication,",
+       735,
+       1279,
+       292,
+       36
+      ],
+      [
+       "some",
+       1053,
+       1289,
+       89,
+       19
+      ],
+      [
+       "elements",
+       1164,
+       1277,
+       152,
+       31
+      ],
+      [
+       "of",
+       1338,
+       1277,
+       40,
+       31
+      ],
+      [
+       "culture",
+       1393,
+       1277,
+       121,
+       30
+      ],
+      [
+       "A",
+       1536,
+       1278,
+       28,
+       29
+      ],
+      [
+       "enter",
+       1587,
+       1285,
+       88,
+       22
+      ],
+      [
+       "culture",
+       1696,
+       1277,
+       121,
+       30
+      ],
+      [
+       "B",
+       1838,
+       1278,
+       26,
+       29
+      ]
+     ],
+     "text": "Through communication, some elements of culture A enter culture B",
+     "x0": 558,
+     "x1": 1864,
+     "y0": 1277,
+     "y1": 1318,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       558,
+       1337,
+       62,
+       30
+      ],
+      [
+       "become",
+       637,
+       1337,
+       138,
+       31
+      ],
+      [
+       "part",
+       792,
+       1345,
+       67,
+       32
+      ],
+      [
+       "of",
+       877,
+       1337,
+       40,
+       30
+      ],
+      [
+       "culture",
+       928,
+       1337,
+       120,
+       30
+      ],
+      [
+       "B,",
+       1066,
+       1338,
+       44,
+       37
+      ],
+      [
+       "thus",
+       1134,
+       1337,
+       70,
+       30
+      ],
+      [
+       "bringing",
+       1221,
+       1336,
+       149,
+       41
+      ],
+      [
+       "about",
+       1387,
+       1336,
+       98,
+       31
+      ],
+      [
+       "cultural",
+       1503,
+       1336,
+       150,
+       31
+      ],
+      [
+       "diffusion",
+       1671,
+       1336,
+       189,
+       38
+      ],
+      [
+       ",",
+       1844,
+       1332,
+       17,
+       49
+      ]
+     ],
+     "text": "and become part of culture B, thus bringing about cultural diffusion ,",
+     "x0": 558,
+     "x1": 1861,
+     "y0": 1332,
+     "y1": 1381,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       558,
+       1396,
+       108,
+       30
+      ],
+      [
+       "has",
+       685,
+       1396,
+       51,
+       31
+      ],
+      [
+       "been",
+       754,
+       1396,
+       83,
+       30
+      ],
+      [
+       "shaped",
+       856,
+       1396,
+       117,
+       40
+      ],
+      [
+       "gradually",
+       991,
+       1396,
+       158,
+       40
+      ],
+      [
+       "and",
+       1167,
+       1396,
+       62,
+       30
+      ],
+      [
+       "unceasingly.",
+       1247,
+       1396,
+       211,
+       40
+      ],
+      [
+       "One",
+       1491,
+       1397,
+       77,
+       29
+      ],
+      [
+       "typical",
+       1588,
+       1396,
+       113,
+       40
+      ],
+      [
+       "example",
+       1721,
+       1396,
+       144,
+       40
+      ]
+     ],
+     "text": "which has been shaped gradually and unceasingly. One typical example",
+     "x0": 558,
+     "x1": 1865,
+     "y0": 1396,
+     "y1": 1436,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       559,
+       1456,
+       40,
+       31
+      ],
+      [
+       "cultural",
+       613,
+       1456,
+       131,
+       31
+      ],
+      [
+       "diffusion",
+       768,
+       1456,
+       151,
+       31
+      ],
+      [
+       "is",
+       944,
+       1458,
+       21,
+       29
+      ],
+      [
+       "the",
+       991,
+       1456,
+       53,
+       31
+      ],
+      [
+       "appearance",
+       1069,
+       1467,
+       192,
+       29
+      ],
+      [
+       "of",
+       1287,
+       1456,
+       40,
+       30
+      ],
+      [
+       "loan",
+       1344,
+       1456,
+       72,
+       31
+      ],
+      [
+       "words.",
+       1442,
+       1456,
+       117,
+       31
+      ],
+      [
+       "When",
+       1595,
+       1456,
+       110,
+       31
+      ],
+      [
+       "cultures",
+       1731,
+       1456,
+       135,
+       31
+      ]
+     ],
+     "text": "of cultural diffusion is the appearance of loan words. When cultures",
+     "x0": 559,
+     "x1": 1866,
+     "y0": 1456,
+     "y1": 1496,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "come",
+       559,
+       1528,
+       95,
+       19
+      ],
+      [
+       "into",
+       674,
+       1517,
+       69,
+       30
+      ],
+      [
+       "contact,",
+       768,
+       1524,
+       143,
+       31
+      ],
+      [
+       "words",
+       940,
+       1516,
+       107,
+       31
+      ],
+      [
+       "are",
+       1071,
+       1527,
+       50,
+       20
+      ],
+      [
+       "often",
+       1146,
+       1516,
+       89,
+       31
+      ],
+      [
+       "borrowed",
+       1259,
+       1516,
+       174,
+       31
+      ],
+      [
+       "from",
+       1456,
+       1515,
+       87,
+       32
+      ],
+      [
+       "one",
+       1566,
+       1527,
+       64,
+       20
+      ],
+      [
+       "language",
+       1654,
+       1516,
+       153,
+       41
+      ],
+      [
+       "to",
+       1833,
+       1524,
+       33,
+       23
+      ]
+     ],
+     "text": "come into contact, words are often borrowed from one language to",
+     "x0": 559,
+     "x1": 1866,
+     "y0": 1515,
+     "y1": 1557,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "another.",
+       559,
+       1576,
+       143,
+       32
+      ]
+     ],
+     "text": "another.",
+     "x0": 559,
+     "x1": 702,
+     "y0": 1576,
+     "y1": 1608,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 558,
+   "x1": 1866,
+   "y0": 1277,
+   "y1": 1608,
+   "kind": "body",
+   "cells": [
+    [
+     558
+    ],
+    [
+     558
+    ],
+    [
+     558
+    ],
+    [
+     559
+    ],
+    [
+     559
+    ],
+    [
+     559
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Through communication, some elements of culture A enter culture B and become part of culture B, thus bringing about cultural diffusion , which has been shaped gradually and unceasingly. One typical example of cultural diffusion is the appearance of loan words. When cultures come into contact, words are often borrowed from one language to another.",
+   "size": 12.89,
+   "text": "Through communication, some elements of culture A enter culture B and become part of culture B, thus bringing about cultural diffusion , which has been shaped gradually and unceasingly. One typical example of cultural diffusion is the appearance of loan words. When cultures come into contact, words are often borrowed from one language to another.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "All",
+       650,
+       1637,
+       51,
+       30
+      ],
+      [
+       "languages",
+       728,
+       1637,
+       167,
+       40
+      ],
+      [
+       "borrow",
+       923,
+       1637,
+       131,
+       30
+      ],
+      [
+       "to",
+       1082,
+       1645,
+       34,
+       22
+      ],
+      [
+       "some",
+       1145,
+       1648,
+       89,
+       19
+      ],
+      [
+       "extent",
+       1264,
+       1644,
+       108,
+       23
+      ],
+      [
+       "and",
+       1400,
+       1637,
+       62,
+       30
+      ],
+      [
+       "for",
+       1491,
+       1636,
+       49,
+       31
+      ],
+      [
+       "various",
+       1568,
+       1638,
+       123,
+       29
+      ],
+      [
+       "reasons.",
+       1720,
+       1648,
+       134,
+       19
+      ]
+     ],
+     "text": "All languages borrow to some extent and for various reasons.",
+     "x0": 650,
+     "x1": 1854,
+     "y0": 1636,
+     "y1": 1677,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Prestige,",
+       560,
+       1698,
+       152,
+       39
+      ],
+      [
+       "for",
+       739,
+       1697,
+       49,
+       31
+      ],
+      [
+       "example,",
+       812,
+       1697,
+       161,
+       40
+      ],
+      [
+       "was",
+       1003,
+       1708,
+       62,
+       19
+      ],
+      [
+       "an",
+       1089,
+       1708,
+       39,
+       20
+      ],
+      [
+       "important",
+       1152,
+       1698,
+       173,
+       39
+      ],
+      [
+       "factor",
+       1349,
+       1696,
+       99,
+       31
+      ],
+      [
+       "for",
+       1472,
+       1696,
+       50,
+       31
+      ],
+      [
+       "those",
+       1546,
+       1696,
+       89,
+       31
+      ],
+      [
+       "Englishmen",
+       1661,
+       1696,
+       205,
+       41
+      ]
+     ],
+     "text": "Prestige, for example, was an important factor for those Englishmen",
+     "x0": 560,
+     "x1": 1866,
+     "y0": 1696,
+     "y1": 1737,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "who",
+       559,
+       1757,
+       78,
+       30
+      ],
+      [
+       "wanted",
+       656,
+       1756,
+       128,
+       31
+      ],
+      [
+       "to",
+       801,
+       1765,
+       33,
+       22
+      ],
+      [
+       "advance",
+       855,
+       1757,
+       138,
+       30
+      ],
+      [
+       "in",
+       1014,
+       1758,
+       32,
+       29
+      ],
+      [
+       "government",
+       1067,
+       1765,
+       213,
+       32
+      ],
+      [
+       "and",
+       1300,
+       1757,
+       63,
+       30
+      ],
+      [
+       "who",
+       1382,
+       1757,
+       78,
+       30
+      ],
+      [
+       "therefore",
+       1482,
+       1756,
+       158,
+       31
+      ],
+      [
+       "larded",
+       1660,
+       1756,
+       107,
+       31
+      ],
+      [
+       "their",
+       1787,
+       1757,
+       81,
+       30
+      ]
+     ],
+     "text": "who wanted to advance in government and who therefore larded their",
+     "x0": 559,
+     "x1": 1868,
+     "y0": 1756,
+     "y1": 1797,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech",
+       559,
+       1816,
+       116,
+       41
+      ],
+      [
+       "with",
+       696,
+       1817,
+       79,
+       31
+      ],
+      [
+       "Norman",
+       800,
+       1818,
+       149,
+       29
+      ],
+      [
+       "words",
+       973,
+       1817,
+       106,
+       30
+      ],
+      [
+       "during",
+       1105,
+       1817,
+       115,
+       40
+      ],
+      [
+       "the",
+       1244,
+       1816,
+       53,
+       31
+      ],
+      [
+       "Norman",
+       1323,
+       1818,
+       149,
+       29
+      ],
+      [
+       "conquer",
+       1498,
+       1828,
+       145,
+       29
+      ],
+      [
+       "in",
+       1667,
+       1818,
+       34,
+       29
+      ],
+      [
+       "history.",
+       1726,
+       1816,
+       129,
+       41
+      ]
+     ],
+     "text": "speech with Norman words during the Norman conquer in history.",
+     "x0": 559,
+     "x1": 1855,
+     "y0": 1816,
+     "y1": 1857,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Later",
+       560,
+       1879,
+       88,
+       29
+      ],
+      [
+       "English",
+       664,
+       1877,
+       128,
+       41
+      ],
+      [
+       "also",
+       809,
+       1877,
+       61,
+       31
+      ],
+      [
+       "borrowed",
+       887,
+       1877,
+       173,
+       31
+      ],
+      [
+       "many",
+       1076,
+       1888,
+       96,
+       29
+      ],
+      [
+       "words",
+       1188,
+       1877,
+       105,
+       31
+      ],
+      [
+       "in",
+       1310,
+       1878,
+       33,
+       30
+      ],
+      [
+       "history",
+       1360,
+       1877,
+       118,
+       41
+      ],
+      [
+       "from",
+       1495,
+       1876,
+       85,
+       32
+      ],
+      [
+       "French,",
+       1596,
+       1877,
+       138,
+       37
+      ],
+      [
+       "Latin,",
+       1756,
+       1878,
+       106,
+       38
+      ]
+     ],
+     "text": "Later English also borrowed many words in history from French, Latin,",
+     "x0": 560,
+     "x1": 1862,
+     "y0": 1876,
+     "y1": 1918,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Greek",
+       561,
+       1937,
+       107,
+       31
+      ],
+      [
+       "and",
+       686,
+       1938,
+       62,
+       30
+      ],
+      [
+       "other",
+       764,
+       1937,
+       92,
+       31
+      ],
+      [
+       "languages.",
+       872,
+       1938,
+       176,
+       40
+      ],
+      [
+       "Besides,",
+       1076,
+       1937,
+       145,
+       38
+      ],
+      [
+       "it",
+       1243,
+       1939,
+       23,
+       29
+      ],
+      [
+       "is",
+       1282,
+       1939,
+       23,
+       29
+      ],
+      [
+       "easier",
+       1323,
+       1939,
+       95,
+       29
+      ],
+      [
+       "for",
+       1433,
+       1937,
+       50,
+       31
+      ],
+      [
+       "a",
+       1499,
+       1949,
+       16,
+       19
+      ],
+      [
+       "speech",
+       1531,
+       1937,
+       116,
+       41
+      ],
+      [
+       "community",
+       1664,
+       1939,
+       204,
+       39
+      ]
+     ],
+     "text": "Greek and other languages. Besides, it is easier for a speech community",
+     "x0": 561,
+     "x1": 1868,
+     "y0": 1937,
+     "y1": 1978,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "when",
+       560,
+       1997,
+       97,
+       31
+      ],
+      [
+       "expanding",
+       680,
+       1997,
+       181,
+       41
+      ],
+      [
+       "beyond",
+       881,
+       1997,
+       131,
+       41
+      ],
+      [
+       "its",
+       1034,
+       1999,
+       36,
+       29
+      ],
+      [
+       "borders",
+       1091,
+       1997,
+       130,
+       31
+      ],
+      [
+       "to",
+       1244,
+       2006,
+       33,
+       22
+      ],
+      [
+       "borrow",
+       1298,
+       1997,
+       133,
+       31
+      ],
+      [
+       "an",
+       1453,
+       2009,
+       38,
+       19
+      ],
+      [
+       "existing",
+       1515,
+       1998,
+       133,
+       40
+      ],
+      [
+       "word",
+       1670,
+       1997,
+       92,
+       31
+      ],
+      [
+       "from",
+       1784,
+       1997,
+       84,
+       31
+      ]
+     ],
+     "text": "when expanding beyond its borders to borrow an existing word from",
+     "x0": 560,
+     "x1": 1868,
+     "y0": 1997,
+     "y1": 2038,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       560,
+       2058,
+       54,
+       30
+      ],
+      [
+       "indigenous",
+       632,
+       2058,
+       190,
+       40
+      ],
+      [
+       "language",
+       840,
+       2058,
+       152,
+       40
+      ],
+      [
+       "than",
+       1011,
+       2058,
+       75,
+       30
+      ],
+      [
+       "to",
+       1104,
+       2066,
+       33,
+       22
+      ],
+      [
+       "coin",
+       1156,
+       2059,
+       75,
+       29
+      ],
+      [
+       "a",
+       1248,
+       2069,
+       16,
+       19
+      ],
+      [
+       "new",
+       1281,
+       2069,
+       74,
+       19
+      ],
+      [
+       "one.",
+       1374,
+       2069,
+       74,
+       19
+      ],
+      [
+       "For",
+       1479,
+       2059,
+       60,
+       29
+      ],
+      [
+       "example,",
+       1556,
+       2058,
+       162,
+       40
+      ],
+      [
+       "we",
+       1742,
+       2069,
+       50,
+       19
+      ],
+      [
+       "can",
+       1811,
+       2069,
+       57,
+       19
+      ]
+     ],
+     "text": "the indigenous language than to coin a new one. For example, we can",
+     "x0": 560,
+     "x1": 1868,
+     "y0": 2058,
+     "y1": 2098,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "still",
+       560,
+       2118,
+       57,
+       31
+      ],
+      [
+       "find",
+       634,
+       2118,
+       68,
+       31
+      ],
+      [
+       "in",
+       717,
+       2120,
+       33,
+       29
+      ],
+      [
+       "American",
+       765,
+       2119,
+       170,
+       30
+      ],
+      [
+       "English",
+       952,
+       2118,
+       128,
+       41
+      ],
+      [
+       "many",
+       1095,
+       2129,
+       96,
+       30
+      ],
+      [
+       "Indian",
+       1208,
+       2118,
+       110,
+       31
+      ],
+      [
+       "words",
+       1333,
+       2118,
+       106,
+       31
+      ],
+      [
+       "for",
+       1455,
+       2118,
+       50,
+       31
+      ],
+      [
+       "rivers,",
+       1520,
+       2120,
+       111,
+       36
+      ],
+      [
+       "settlements",
+       1653,
+       2119,
+       209,
+       39
+      ],
+      [
+       ",",
+       1850,
+       2114,
+       13,
+       49
+      ]
+     ],
+     "text": "still find in American English many Indian words for rivers, settlements ,",
+     "x0": 560,
+     "x1": 1863,
+     "y0": 2114,
+     "y1": 2163,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "plants",
+       560,
+       2178,
+       98,
+       41
+      ],
+      [
+       "and",
+       677,
+       2179,
+       61,
+       30
+      ],
+      [
+       "animals",
+       760,
+       2179,
+       126,
+       30
+      ],
+      [
+       "such",
+       908,
+       2179,
+       76,
+       30
+      ],
+      [
+       "as",
+       1008,
+       2190,
+       28,
+       19
+      ],
+      [
+       "Mississippi,",
+       1058,
+       2180,
+       189,
+       39
+      ],
+      [
+       "Chicago,",
+       1278,
+       2178,
+       141,
+       41
+      ],
+      [
+       "squash,",
+       1446,
+       2179,
+       122,
+       40
+      ],
+      [
+       "woodchuck,",
+       1596,
+       2179,
+       184,
+       37
+      ],
+      [
+       "and",
+       1808,
+       2179,
+       61,
+       31
+      ]
+     ],
+     "text": "plants and animals such as Mississippi, Chicago, squash, woodchuck, and",
+     "x0": 560,
+     "x1": 1869,
+     "y0": 2178,
+     "y1": 2219,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "moccasin,",
+       562,
+       2241,
+       150,
+       35
+      ],
+      [
+       "etc.",
+       738,
+       2247,
+       59,
+       22
+      ],
+      [
+       "Nowadays,",
+       834,
+       2239,
+       199,
+       40
+      ],
+      [
+       "with",
+       1062,
+       2239,
+       80,
+       30
+      ],
+      [
+       "the",
+       1166,
+       2239,
+       53,
+       30
+      ],
+      [
+       "spreading",
+       1243,
+       2239,
+       165,
+       41
+      ],
+      [
+       "of",
+       1432,
+       2239,
+       40,
+       31
+      ],
+      [
+       "modern",
+       1488,
+       2239,
+       138,
+       31
+      ],
+      [
+       "technology,",
+       1651,
+       2239,
+       212,
+       41
+      ]
+     ],
+     "text": "moccasin, etc. Nowadays, with the spreading of modern technology,",
+     "x0": 562,
+     "x1": 1863,
+     "y0": 2239,
+     "y1": 2280,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "more",
+       560,
+       2311,
+       91,
+       19
+      ],
+      [
+       "and",
+       671,
+       2299,
+       61,
+       31
+      ],
+      [
+       "more",
+       749,
+       2311,
+       91,
+       19
+      ],
+      [
+       "loan",
+       858,
+       2299,
+       74,
+       31
+      ],
+      [
+       "words",
+       950,
+       2299,
+       105,
+       31
+      ],
+      [
+       "have",
+       1072,
+       2299,
+       80,
+       31
+      ],
+      [
+       "come",
+       1171,
+       2311,
+       95,
+       19
+      ],
+      [
+       "into",
+       1284,
+       2300,
+       68,
+       30
+      ],
+      [
+       "our",
+       1372,
+       2311,
+       60,
+       19
+      ],
+      [
+       "daily",
+       1449,
+       2299,
+       81,
+       41
+      ],
+      [
+       "use",
+       1549,
+       2311,
+       53,
+       19
+      ],
+      [
+       "such",
+       1621,
+       2299,
+       76,
+       31
+      ],
+      [
+       "as",
+       1716,
+       2311,
+       28,
+       19
+      ],
+      [
+       "email,",
+       1764,
+       2300,
+       99,
+       38
+      ]
+     ],
+     "text": "more and more loan words have come into our daily use such as email,",
+     "x0": 560,
+     "x1": 1863,
+     "y0": 2299,
+     "y1": 2340,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "IT,",
+       562,
+       2360,
+       57,
+       38
+      ],
+      [
+       "E-commerce,",
+       645,
+       2362,
+       204,
+       36
+      ],
+      [
+       "B2B,",
+       875,
+       2361,
+       93,
+       37
+      ],
+      [
+       "etc.",
+       993,
+       2368,
+       59,
+       23
+      ]
+     ],
+     "text": "IT, E-commerce, B2B, etc.",
+     "x0": 562,
+     "x1": 1052,
+     "y0": 2360,
+     "y1": 2398,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 650,
+   "x1": 1869,
+   "y0": 1636,
+   "y1": 2398,
+   "kind": "body",
+   "cells": [
+    [
+     650
+    ],
+    [
+     560
+    ],
+    [
+     559
+    ],
+    [
+     559
+    ],
+    [
+     560
+    ],
+    [
+     561
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ],
+    [
+     562
+    ],
+    [
+     560
+    ],
+    [
+     562
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "All languages borrow to some extent and for various reasons. Prestige, for example, was an important factor for those Englishmen who wanted to advance in government and who therefore larded their speech with Norman words during the Norman conquer in history. Later English also borrowed many words in history from French, Latin, Greek and other languages. Besides, it is easier for a speech community when expanding beyond its borders to borrow an existing word from the indigenous language than to coin a new one. For example, we can still find in American English many Indian words for rivers, settlements , plants and animals such as Mississippi, Chicago, squash, woodchuck, and moccasin, etc. Nowadays, with the spreading of modern technology, more and more loan words have come into our daily use such as email, IT, E-commerce, B2B, etc.",
+   "size": 12.88,
+   "text": "All languages borrow to some extent and for various reasons. Prestige, for example, was an important factor for those Englishmen who wanted to advance in government and who therefore larded their speech with Norman words during the Norman conquer in history. Later English also borrowed many words in history from French, Latin, Greek and other languages. Besides, it is easier for a speech community when expanding beyond its borders to borrow an existing word from the indigenous language than to coin a new one. For example, we can still find in American English many Indian words for rivers, settlements , plants and animals such as Mississippi, Chicago, squash, woodchuck, and moccasin, etc. Nowadays, with the spreading of modern technology, more and more loan words have come into our daily use such as email, IT, E-commerce, B2B, etc.",
+   "nlines": 13
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "It",
+       654,
+       2422,
+       26,
+       28
+      ],
+      [
+       "is",
+       705,
+       2422,
+       23,
+       28
+      ],
+      [
+       "worth",
+       754,
+       2420,
+       106,
+       30
+      ],
+      [
+       "mentioning",
+       886,
+       2422,
+       204,
+       38
+      ],
+      [
+       "that",
+       1116,
+       2421,
+       65,
+       30
+      ],
+      [
+       "borrowed",
+       1206,
+       2420,
+       174,
+       31
+      ],
+      [
+       "words",
+       1405,
+       2421,
+       106,
+       30
+      ],
+      [
+       "usually",
+       1538,
+       2421,
+       118,
+       39
+      ],
+      [
+       "reflect",
+       1682,
+       2421,
+       108,
+       30
+      ],
+      [
+       "the",
+       1816,
+       2421,
+       53,
+       30
+      ]
+     ],
+     "text": "It is worth mentioning that borrowed words usually reflect the",
+     "x0": 654,
+     "x1": 1869,
+     "y0": 2420,
+     "y1": 2460,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "routes",
+       561,
+       2488,
+       106,
+       22
+      ],
+      [
+       "of",
+       685,
+       2479,
+       40,
+       31
+      ],
+      [
+       "cultural",
+       737,
+       2480,
+       129,
+       30
+      ],
+      [
+       "imports",
+       884,
+       2481,
+       133,
+       39
+      ],
+      [
+       "—",
+       1034,
+       2495,
+       45,
+       3
+      ],
+      [
+       "science",
+       1097,
+       2481,
+       124,
+       29
+      ],
+      [
+       "from",
+       1241,
+       2480,
+       85,
+       30
+      ],
+      [
+       "the",
+       1345,
+       2480,
+       53,
+       30
+      ],
+      [
+       "Arabs",
+       1418,
+       2480,
+       98,
+       30
+      ],
+      [
+       "during",
+       1536,
+       2480,
+       116,
+       40
+      ],
+      [
+       "the",
+       1671,
+       2480,
+       52,
+       30
+      ],
+      [
+       "Middle",
+       1744,
+       2480,
+       125,
+       31
+      ]
+     ],
+     "text": "routes of cultural imports — science from the Arabs during the Middle",
+     "x0": 561,
+     "x1": 1869,
+     "y0": 2479,
+     "y1": 2520,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Ages",
+       560,
+       2540,
+       83,
+       38
+      ],
+      [
+       "(zero,",
+       666,
+       2536,
+       115,
+       40
+      ],
+      [
+       "algebra,",
+       810,
+       2539,
+       139,
+       39
+      ],
+      [
+       "alkali)",
+       978,
+       2536,
+       111,
+       40
+      ],
+      [
+       "and",
+       1121,
+       2539,
+       60,
+       30
+      ],
+      [
+       "music",
+       1205,
+       2540,
+       100,
+       29
+      ],
+      [
+       "from",
+       1329,
+       2538,
+       86,
+       31
+      ],
+      [
+       "Italy",
+       1439,
+       2539,
+       75,
+       40
+      ],
+      [
+       "(",
+       1542,
+       2537,
+       10,
+       39
+      ],
+      [
+       "opera,",
+       1568,
+       2550,
+       112,
+       29
+      ],
+      [
+       "soprano,",
+       1710,
+       2550,
+       154,
+       30
+      ]
+     ],
+     "text": "Ages (zero, algebra, alkali) and music from Italy ( opera, soprano,",
+     "x0": 560,
+     "x1": 1864,
+     "y0": 2536,
+     "y1": 2580,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "piano,",
+       561,
+       2599,
+       113,
+       39
+      ],
+      [
+       "virtuoso).",
+       698,
+       2595,
+       180,
+       39
+      ],
+      [
+       "However,",
+       910,
+       2600,
+       182,
+       35
+      ],
+      [
+       "one",
+       1117,
+       2609,
+       63,
+       19
+      ],
+      [
+       "point",
+       1199,
+       2599,
+       92,
+       39
+      ],
+      [
+       "should",
+       1309,
+       2598,
+       115,
+       31
+      ],
+      [
+       "be",
+       1444,
+       2598,
+       40,
+       31
+      ],
+      [
+       "made",
+       1504,
+       2599,
+       93,
+       30
+      ],
+      [
+       "clear,",
+       1618,
+       2598,
+       96,
+       38
+      ],
+      [
+       "that",
+       1740,
+       2599,
+       65,
+       30
+      ],
+      [
+       "is,",
+       1824,
+       2600,
+       40,
+       37
+      ]
+     ],
+     "text": "piano, virtuoso). However, one point should be made clear, that is,",
+     "x0": 561,
+     "x1": 1864,
+     "y0": 2595,
+     "y1": 2638,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "although",
+       562,
+       2656,
+       153,
+       41
+      ],
+      [
+       "many",
+       733,
+       2668,
+       96,
+       30
+      ],
+      [
+       "languages",
+       846,
+       2658,
+       166,
+       40
+      ],
+      [
+       "of",
+       1033,
+       2657,
+       40,
+       31
+      ],
+      [
+       "the",
+       1087,
+       2658,
+       53,
+       30
+      ],
+      [
+       "world",
+       1160,
+       2657,
+       104,
+       31
+      ],
+      [
+       "have",
+       1284,
+       2657,
+       80,
+       31
+      ],
+      [
+       "borrowed",
+       1384,
+       2658,
+       174,
+       30
+      ],
+      [
+       "through",
+       1578,
+       2658,
+       141,
+       40
+      ],
+      [
+       "cultural",
+       1740,
+       2659,
+       130,
+       30
+      ]
+     ],
+     "text": "although many languages of the world have borrowed through cultural",
+     "x0": 562,
+     "x1": 1870,
+     "y0": 2656,
+     "y1": 2698,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "diffusion,",
+       562,
+       2717,
+       167,
+       38
+      ],
+      [
+       "these",
+       754,
+       2717,
+       86,
+       31
+      ],
+      [
+       "loan",
+       858,
+       2717,
+       72,
+       31
+      ],
+      [
+       "words",
+       951,
+       2717,
+       106,
+       31
+      ],
+      [
+       "preserve",
+       1076,
+       2728,
+       145,
+       30
+      ],
+      [
+       "their",
+       1242,
+       2717,
+       80,
+       31
+      ],
+      [
+       "own",
+       1342,
+       2729,
+       78,
+       19
+      ],
+      [
+       "grammatical",
+       1441,
+       2718,
+       212,
+       40
+      ],
+      [
+       "properties.",
+       1674,
+       2720,
+       184,
+       39
+      ]
+     ],
+     "text": "diffusion, these loan words preserve their own grammatical properties.",
+     "x0": 562,
+     "x1": 1858,
+     "y0": 2717,
+     "y1": 2759,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 654,
+   "x1": 1870,
+   "y0": 2420,
+   "y1": 2759,
+   "kind": "body",
+   "cells": [
+    [
+     654
+    ],
+    [
+     561
+    ],
+    [
+     560
+    ],
+    [
+     561
+    ],
+    [
+     562
+    ],
+    [
+     562
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "It is worth mentioning that borrowed words usually reflect the routes of cultural imports — science from the Arabs during the Middle Ages (zero, algebra, alkali) and music from Italy ( opera, soprano, piano, virtuoso). However, one point should be made clear, that is, although many languages of the world have borrowed through cultural diffusion, these loan words preserve their own grammatical properties.",
+   "size": 12.89,
+   "text": "It is worth mentioning that borrowed words usually reflect the routes of cultural imports — science from the Arabs during the Middle Ages (zero, algebra, alkali) and music from Italy ( opera, soprano, piano, virtuoso). However, one point should be made clear, that is, although many languages of the world have borrowed through cultural diffusion, these loan words preserve their own grammatical properties.",
+   "nlines": 6
+  }
+ ]
+}

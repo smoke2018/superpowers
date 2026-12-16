@@ -1,0 +1,3309 @@
+{
+ "page": 14,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1873,
+ "body_size": 13.23,
+ "leading": 61,
+ "gap_med": 19.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 229,
+   "x1": 918,
+   "y0": 2894,
+   "y1": 2927
+  },
+  {
+   "text": "118",
+   "x0": 103,
+   "x1": 167,
+   "y0": 2897,
+   "y1": 2925
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "specialized",
+       553,
+       262,
+       185,
+       41
+      ],
+      [
+       "fields",
+       768,
+       261,
+       87,
+       32
+      ],
+      [
+       "such",
+       889,
+       262,
+       78,
+       31
+      ],
+      [
+       "as",
+       1002,
+       273,
+       29,
+       20
+      ],
+      [
+       "a",
+       1066,
+       273,
+       16,
+       19
+      ],
+      [
+       "linguist",
+       1115,
+       261,
+       127,
+       41
+      ],
+      [
+       "giving",
+       1277,
+       262,
+       109,
+       40
+      ],
+      [
+       "a",
+       1420,
+       273,
+       16,
+       19
+      ],
+      [
+       "lecture",
+       1470,
+       261,
+       118,
+       31
+      ],
+      [
+       "in",
+       1623,
+       262,
+       33,
+       29
+      ],
+      [
+       "class",
+       1691,
+       260,
+       72,
+       32
+      ],
+      [
+       "and",
+       1798,
+       260,
+       61,
+       32
+      ]
+     ],
+     "text": "specialized fields such as a linguist giving a lecture in class and",
+     "x0": 553,
+     "x1": 1859,
+     "y0": 260,
+     "y1": 303,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meteorologists",
+       553,
+       323,
+       254,
+       41
+      ],
+      [
+       "talking",
+       838,
+       322,
+       118,
+       42
+      ],
+      [
+       "about",
+       989,
+       323,
+       97,
+       31
+      ],
+      [
+       "the",
+       1120,
+       322,
+       53,
+       31
+      ],
+      [
+       "weather.",
+       1207,
+       322,
+       150,
+       31
+      ],
+      [
+       "The",
+       1403,
+       322,
+       71,
+       31
+      ],
+      [
+       "field",
+       1507,
+       322,
+       76,
+       31
+      ],
+      [
+       "of",
+       1617,
+       321,
+       39,
+       31
+      ],
+      [
+       "a",
+       1683,
+       333,
+       15,
+       20
+      ],
+      [
+       "register",
+       1733,
+       323,
+       127,
+       40
+      ]
+     ],
+     "text": "meteorologists talking about the weather. The field of a register",
+     "x0": 553,
+     "x1": 1860,
+     "y0": 321,
+     "y1": 364,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "determines",
+       554,
+       384,
+       190,
+       31
+      ],
+      [
+       "to",
+       786,
+       392,
+       33,
+       23
+      ],
+      [
+       "a",
+       864,
+       395,
+       16,
+       20
+      ],
+      [
+       "great",
+       925,
+       392,
+       85,
+       32
+      ],
+      [
+       "extent",
+       1055,
+       391,
+       108,
+       23
+      ],
+      [
+       "the",
+       1208,
+       383,
+       52,
+       31
+      ],
+      [
+       "vocabulary",
+       1304,
+       382,
+       192,
+       42
+      ],
+      [
+       "to",
+       1541,
+       391,
+       33,
+       22
+      ],
+      [
+       "be",
+       1619,
+       382,
+       40,
+       31
+      ],
+      [
+       "used",
+       1705,
+       382,
+       77,
+       31
+      ],
+      [
+       "in",
+       1826,
+       383,
+       34,
+       30
+      ]
+     ],
+     "text": "determines to a great extent the vocabulary to be used in",
+     "x0": 554,
+     "x1": 1860,
+     "y0": 382,
+     "y1": 424,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "communication",
+       554,
+       446,
+       276,
+       30
+      ],
+      [
+       "and",
+       849,
+       445,
+       63,
+       30
+      ],
+      [
+       "it",
+       928,
+       446,
+       23,
+       29
+      ],
+      [
+       "also",
+       967,
+       444,
+       63,
+       31
+      ],
+      [
+       "determines",
+       1047,
+       444,
+       190,
+       31
+      ],
+      [
+       "the",
+       1256,
+       444,
+       52,
+       31
+      ],
+      [
+       "phonological",
+       1325,
+       443,
+       227,
+       42
+      ],
+      [
+       "and",
+       1570,
+       444,
+       62,
+       30
+      ],
+      [
+       "grammatical",
+       1648,
+       443,
+       212,
+       41
+      ]
+     ],
+     "text": "communication and it also determines the phonological and grammatical",
+     "x0": 554,
+     "x1": 1860,
+     "y0": 443,
+     "y1": 485,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "features",
+       554,
+       505,
+       132,
+       31
+      ],
+      [
+       "of",
+       704,
+       505,
+       41,
+       31
+      ],
+      [
+       "the",
+       756,
+       505,
+       53,
+       31
+      ],
+      [
+       "language.",
+       828,
+       505,
+       162,
+       41
+      ]
+     ],
+     "text": "features of the language.",
+     "x0": 554,
+     "x1": 990,
+     "y0": 505,
+     "y1": 546,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 553,
+   "x1": 1860,
+   "y0": 260,
+   "y1": 546,
+   "kind": "body",
+   "cells": [
+    [
+     553
+    ],
+    [
+     553
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "specialized fields such as a linguist giving a lecture in class and meteorologists talking about the weather. The field of a register determines to a great extent the vocabulary to be used in communication and it also determines the phonological and grammatical features of the language.",
+   "size": 12.6,
+   "text": "specialized fields such as a linguist giving a lecture in class and meteorologists talking about the weather. The field of a register determines to a great extent the vocabulary to be used in communication and it also determines the phonological and grammatical features of the language.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Tenor",
+       646,
+       567,
+       111,
+       29
+      ],
+      [
+       "of",
+       775,
+       565,
+       40,
+       31
+      ],
+      [
+       "discourse",
+       827,
+       565,
+       158,
+       31
+      ],
+      [
+       "refers",
+       1004,
+       564,
+       92,
+       31
+      ],
+      [
+       "to",
+       1115,
+       573,
+       33,
+       22
+      ],
+      [
+       "the",
+       1166,
+       565,
+       53,
+       30
+      ],
+      [
+       "role",
+       1238,
+       564,
+       65,
+       31
+      ],
+      [
+       "of",
+       1321,
+       564,
+       41,
+       31
+      ],
+      [
+       "relationship",
+       1371,
+       564,
+       202,
+       41
+      ],
+      [
+       "in",
+       1592,
+       566,
+       32,
+       29
+      ],
+      [
+       "the",
+       1642,
+       564,
+       53,
+       31
+      ],
+      [
+       "situation",
+       1713,
+       565,
+       147,
+       30
+      ]
+     ],
+     "text": "Tenor of discourse refers to the role of relationship in the situation",
+     "x0": 646,
+     "x1": 1860,
+     "y0": 564,
+     "y1": 605,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       554,
+       628,
+       33,
+       28
+      ],
+      [
+       "question:",
+       606,
+       627,
+       164,
+       40
+      ],
+      [
+       "who",
+       794,
+       626,
+       77,
+       30
+      ],
+      [
+       "the",
+       891,
+       625,
+       53,
+       31
+      ],
+      [
+       "participants",
+       962,
+       627,
+       198,
+       40
+      ],
+      [
+       "in",
+       1179,
+       626,
+       32,
+       30
+      ],
+      [
+       "the",
+       1230,
+       625,
+       53,
+       31
+      ],
+      [
+       "communication",
+       1302,
+       626,
+       276,
+       30
+      ],
+      [
+       "groups",
+       1597,
+       635,
+       116,
+       31
+      ],
+      [
+       "are",
+       1731,
+       636,
+       50,
+       20
+      ],
+      [
+       "and",
+       1800,
+       624,
+       62,
+       32
+      ]
+     ],
+     "text": "in question: who the participants in the communication groups are and",
+     "x0": 554,
+     "x1": 1862,
+     "y0": 624,
+     "y1": 667,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       555,
+       688,
+       32,
+       29
+      ],
+      [
+       "what",
+       606,
+       687,
+       86,
+       30
+      ],
+      [
+       "relationship",
+       708,
+       686,
+       202,
+       41
+      ],
+      [
+       "they",
+       928,
+       686,
+       74,
+       41
+      ],
+      [
+       "stand",
+       1019,
+       686,
+       88,
+       31
+      ],
+      [
+       "to",
+       1124,
+       694,
+       33,
+       23
+      ],
+      [
+       "each",
+       1175,
+       686,
+       77,
+       31
+      ],
+      [
+       "other.",
+       1269,
+       686,
+       101,
+       31
+      ],
+      [
+       "It",
+       1401,
+       688,
+       25,
+       28
+      ],
+      [
+       "answers",
+       1443,
+       697,
+       133,
+       19
+      ],
+      [
+       "the",
+       1593,
+       686,
+       53,
+       30
+      ],
+      [
+       "question",
+       1664,
+       686,
+       146,
+       40
+      ],
+      [
+       "of",
+       1828,
+       685,
+       40,
+       31
+      ]
+     ],
+     "text": "in what relationship they stand to each other. It answers the question of",
+     "x0": 555,
+     "x1": 1868,
+     "y0": 685,
+     "y1": 727,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“to",
+       557,
+       745,
+       59,
+       33
+      ],
+      [
+       "whom”",
+       636,
+       744,
+       136,
+       34
+      ],
+      [
+       "the",
+       799,
+       747,
+       53,
+       31
+      ],
+      [
+       "speaker",
+       873,
+       747,
+       129,
+       41
+      ],
+      [
+       "is",
+       1022,
+       748,
+       23,
+       30
+      ],
+      [
+       "communicating.",
+       1066,
+       748,
+       285,
+       39
+      ],
+      [
+       "This",
+       1384,
+       746,
+       77,
+       31
+      ],
+      [
+       "dimension",
+       1482,
+       747,
+       182,
+       30
+      ],
+      [
+       "to",
+       1685,
+       754,
+       33,
+       23
+      ],
+      [
+       "a",
+       1740,
+       758,
+       15,
+       19
+      ],
+      [
+       "great",
+       1777,
+       754,
+       84,
+       33
+      ]
+     ],
+     "text": "“to whom” the speaker is communicating. This dimension to a great",
+     "x0": 557,
+     "x1": 1861,
+     "y0": 744,
+     "y1": 788,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "extent",
+       556,
+       816,
+       108,
+       23
+      ],
+      [
+       "determines",
+       682,
+       808,
+       191,
+       31
+      ],
+      [
+       "the",
+       892,
+       807,
+       52,
+       32
+      ],
+      [
+       "level",
+       964,
+       807,
+       81,
+       31
+      ],
+      [
+       "of",
+       1066,
+       807,
+       40,
+       31
+      ],
+      [
+       "formality",
+       1119,
+       807,
+       158,
+       41
+      ],
+      [
+       "and",
+       1297,
+       807,
+       62,
+       31
+      ],
+      [
+       "the",
+       1379,
+       807,
+       53,
+       31
+      ],
+      [
+       "level",
+       1452,
+       807,
+       81,
+       31
+      ],
+      [
+       "of",
+       1553,
+       807,
+       40,
+       31
+      ],
+      [
+       "technicality",
+       1607,
+       807,
+       200,
+       41
+      ],
+      [
+       "of",
+       1828,
+       807,
+       40,
+       31
+      ]
+     ],
+     "text": "extent determines the level of formality and the level of technicality of",
+     "x0": 556,
+     "x1": 1868,
+     "y0": 807,
+     "y1": 848,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       556,
+       869,
+       53,
+       31
+      ],
+      [
+       "language",
+       627,
+       868,
+       152,
+       42
+      ],
+      [
+       "we",
+       798,
+       880,
+       50,
+       19
+      ],
+      [
+       "use.",
+       868,
+       880,
+       64,
+       19
+      ]
+     ],
+     "text": "the language we use.",
+     "x0": 556,
+     "x1": 932,
+     "y0": 868,
+     "y1": 910,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 646,
+   "x1": 1868,
+   "y0": 564,
+   "y1": 910,
+   "kind": "body",
+   "cells": [
+    [
+     646
+    ],
+    [
+     554
+    ],
+    [
+     555
+    ],
+    [
+     557
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Tenor of discourse refers to the role of relationship in the situation in question: who the participants in the communication groups are and in what relationship they stand to each other. It answers the question of “to whom” the speaker is communicating. This dimension to a great extent determines the level of formality and the level of technicality of the language we use.",
+   "size": 12.82,
+   "text": "Tenor of discourse refers to the role of relationship in the situation in question: who the participants in the communication groups are and in what relationship they stand to each other. It answers the question of “to whom” the speaker is communicating. This dimension to a great extent determines the level of formality and the level of technicality of the language we use.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Mode",
+       648,
+       930,
+       104,
+       31
+      ],
+      [
+       "of",
+       770,
+       929,
+       41,
+       31
+      ],
+      [
+       "discourse",
+       822,
+       929,
+       158,
+       32
+      ],
+      [
+       "mainly",
+       1001,
+       929,
+       118,
+       41
+      ],
+      [
+       "refers",
+       1139,
+       929,
+       93,
+       31
+      ],
+      [
+       "to",
+       1253,
+       937,
+       33,
+       23
+      ],
+      [
+       "the",
+       1307,
+       929,
+       53,
+       31
+      ],
+      [
+       "means",
+       1381,
+       940,
+       107,
+       20
+      ],
+      [
+       "of",
+       1509,
+       929,
+       40,
+       31
+      ],
+      [
+       "communication.",
+       1563,
+       930,
+       286,
+       30
+      ]
+     ],
+     "text": "Mode of discourse mainly refers to the means of communication.",
+     "x0": 648,
+     "x1": 1849,
+     "y0": 929,
+     "y1": 970,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 1849,
+   "y0": 929,
+   "y1": 970,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Mode of discourse mainly refers to the means of communication.",
+   "size": 13.23,
+   "text": "Mode of discourse mainly refers to the means of communication.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "“",
+       1036,
+       988,
+       16,
+       11
+      ],
+      [
+       "”",
+       1170,
+       987,
+       15,
+       12
+      ]
+     ],
+     "text": "“ ”",
+     "x0": 1036,
+     "x1": 1185,
+     "y0": 987,
+     "y1": 999,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1036,
+   "x1": 1185,
+   "y0": 987,
+   "y1": 999,
+   "kind": "body",
+   "cells": [
+    [
+     1036,
+     1170
+    ]
+   ],
+   "col2_x": 1170,
+   "style": "table",
+   "num": null,
+   "title": "“ ”",
+   "size": 13.23,
+   "text": "“ ”",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "It",
+       557,
+       992,
+       26,
+       29
+      ],
+      [
+       "is",
+       621,
+       992,
+       23,
+       29
+      ],
+      [
+       "concerned",
+       687,
+       990,
+       182,
+       31
+      ],
+      [
+       "with",
+       912,
+       990,
+       78,
+       31
+      ],
+      [
+       "how",
+       1074,
+       990,
+       78,
+       31
+      ],
+      [
+       "communication",
+       1235,
+       991,
+       277,
+       30
+      ],
+      [
+       "is",
+       1554,
+       991,
+       23,
+       29
+      ],
+      [
+       "carried",
+       1621,
+       990,
+       118,
+       31
+      ],
+      [
+       "out.",
+       1782,
+       998,
+       67,
+       23
+      ]
+     ],
+     "text": "It is concerned with how communication is carried out.",
+     "x0": 557,
+     "x1": 1849,
+     "y0": 990,
+     "y1": 1021,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 557,
+   "x1": 1849,
+   "y0": 990,
+   "y1": 1021,
+   "kind": "body",
+   "cells": [
+    [
+     557,
+     1074,
+     1235
+    ]
+   ],
+   "col2_x": 1074,
+   "style": "table",
+   "num": null,
+   "title": "It is concerned with how communication is carried out.",
+   "size": 13.23,
+   "text": "It is concerned with how communication is carried out.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Fundamental",
+       557,
+       1051,
+       227,
+       31
+      ],
+      [
+       "to",
+       813,
+       1059,
+       33,
+       22
+      ],
+      [
+       "the",
+       880,
+       1051,
+       53,
+       30
+      ],
+      [
+       "mode",
+       966,
+       1051,
+       98,
+       30
+      ],
+      [
+       "of",
+       1098,
+       1050,
+       40,
+       31
+      ],
+      [
+       "discourse",
+       1163,
+       1051,
+       159,
+       30
+      ],
+      [
+       "is",
+       1355,
+       1052,
+       23,
+       29
+      ],
+      [
+       "the",
+       1411,
+       1050,
+       53,
+       31
+      ],
+      [
+       "distinction",
+       1498,
+       1051,
+       182,
+       30
+      ],
+      [
+       "between",
+       1712,
+       1050,
+       150,
+       31
+      ]
+     ],
+     "text": "Fundamental to the mode of discourse is the distinction between",
+     "x0": 557,
+     "x1": 1862,
+     "y0": 1050,
+     "y1": 1082,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speaking",
+       556,
+       1111,
+       151,
+       41
+      ],
+      [
+       "and",
+       730,
+       1111,
+       62,
+       31
+      ],
+      [
+       "writing.",
+       818,
+       1112,
+       139,
+       40
+      ],
+      [
+       "But",
+       996,
+       1112,
+       64,
+       30
+      ],
+      [
+       "there",
+       1088,
+       1111,
+       88,
+       31
+      ],
+      [
+       "are",
+       1205,
+       1122,
+       49,
+       20
+      ],
+      [
+       "finer",
+       1283,
+       1110,
+       80,
+       32
+      ],
+      [
+       "distinctions,",
+       1391,
+       1111,
+       213,
+       38
+      ],
+      [
+       "e.g.",
+       1638,
+       1122,
+       61,
+       30
+      ],
+      [
+       "spoken",
+       1740,
+       1111,
+       123,
+       41
+      ]
+     ],
+     "text": "speaking and writing. But there are finer distinctions, e.g. spoken",
+     "x0": 556,
+     "x1": 1863,
+     "y0": 1110,
+     "y1": 1152,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       556,
+       1172,
+       152,
+       41
+      ],
+      [
+       "may",
+       737,
+       1183,
+       73,
+       29
+      ],
+      [
+       "be",
+       841,
+       1171,
+       40,
+       32
+      ],
+      [
+       "spontaneous",
+       913,
+       1180,
+       214,
+       32
+      ],
+      [
+       "or",
+       1160,
+       1183,
+       37,
+       19
+      ],
+      [
+       "prepared",
+       1228,
+       1171,
+       153,
+       41
+      ],
+      [
+       "beforehand",
+       1412,
+       1171,
+       198,
+       31
+      ],
+      [
+       "and",
+       1642,
+       1171,
+       62,
+       31
+      ],
+      [
+       "written",
+       1736,
+       1173,
+       126,
+       29
+      ]
+     ],
+     "text": "language may be spontaneous or prepared beforehand and written",
+     "x0": 556,
+     "x1": 1862,
+     "y0": 1171,
+     "y1": 1213,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       556,
+       1232,
+       152,
+       41
+      ],
+      [
+       "may",
+       726,
+       1244,
+       73,
+       29
+      ],
+      [
+       "be",
+       816,
+       1232,
+       41,
+       31
+      ],
+      [
+       "intended",
+       875,
+       1232,
+       154,
+       31
+      ],
+      [
+       "to",
+       1048,
+       1240,
+       33,
+       23
+      ],
+      [
+       "be",
+       1098,
+       1232,
+       41,
+       31
+      ],
+      [
+       "read",
+       1158,
+       1232,
+       73,
+       31
+      ],
+      [
+       "with",
+       1249,
+       1232,
+       79,
+       31
+      ],
+      [
+       "the",
+       1347,
+       1232,
+       53,
+       31
+      ],
+      [
+       "eye",
+       1419,
+       1244,
+       57,
+       29
+      ],
+      [
+       "or",
+       1495,
+       1244,
+       37,
+       19
+      ],
+      [
+       "to",
+       1550,
+       1240,
+       33,
+       23
+      ],
+      [
+       "be",
+       1601,
+       1232,
+       40,
+       31
+      ],
+      [
+       "spoken.",
+       1660,
+       1232,
+       133,
+       41
+      ]
+     ],
+     "text": "language may be intended to be read with the eye or to be spoken.",
+     "x0": 556,
+     "x1": 1793,
+     "y0": 1232,
+     "y1": 1273,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 557,
+   "x1": 1863,
+   "y0": 1050,
+   "y1": 1273,
+   "kind": "body",
+   "cells": [
+    [
+     557
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Fundamental to the mode of discourse is the distinction between speaking and writing. But there are finer distinctions, e.g. spoken language may be spontaneous or prepared beforehand and written language may be intended to be read with the eye or to be spoken.",
+   "size": 13.29,
+   "text": "Fundamental to the mode of discourse is the distinction between speaking and writing. But there are finer distinctions, e.g. spoken language may be spontaneous or prepared beforehand and written language may be intended to be read with the eye or to be spoken.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Any",
+       648,
+       1294,
+       74,
+       39
+      ],
+      [
+       "instance",
+       739,
+       1294,
+       139,
+       29
+      ],
+      [
+       "of",
+       897,
+       1292,
+       41,
+       31
+      ],
+      [
+       "communication",
+       951,
+       1294,
+       276,
+       29
+      ],
+      [
+       "can",
+       1248,
+       1304,
+       57,
+       19
+      ],
+      [
+       "be",
+       1325,
+       1292,
+       40,
+       31
+      ],
+      [
+       "analyzed",
+       1386,
+       1292,
+       150,
+       41
+      ],
+      [
+       "in",
+       1555,
+       1294,
+       32,
+       29
+      ],
+      [
+       "terms",
+       1608,
+       1301,
+       94,
+       22
+      ],
+      [
+       "of",
+       1723,
+       1292,
+       40,
+       31
+      ],
+      [
+       "these",
+       1776,
+       1293,
+       87,
+       30
+      ]
+     ],
+     "text": "Any instance of communication can be analyzed in terms of these",
+     "x0": 648,
+     "x1": 1863,
+     "y0": 1292,
+     "y1": 1333,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "three",
+       557,
+       1353,
+       88,
+       31
+      ],
+      [
+       "dimensions.",
+       667,
+       1353,
+       205,
+       31
+      ],
+      [
+       "For",
+       912,
+       1354,
+       60,
+       29
+      ],
+      [
+       "example,",
+       998,
+       1352,
+       162,
+       42
+      ],
+      [
+       "a",
+       1192,
+       1364,
+       16,
+       19
+      ],
+      [
+       "lecture",
+       1234,
+       1353,
+       118,
+       30
+      ],
+      [
+       "on",
+       1379,
+       1364,
+       45,
+       20
+      ],
+      [
+       "biology",
+       1449,
+       1352,
+       132,
+       41
+      ],
+      [
+       "in",
+       1607,
+       1354,
+       33,
+       29
+      ],
+      [
+       "a",
+       1666,
+       1364,
+       16,
+       19
+      ],
+      [
+       "technical",
+       1708,
+       1352,
+       156,
+       31
+      ]
+     ],
+     "text": "three dimensions. For example, a lecture on biology in a technical",
+     "x0": 557,
+     "x1": 1864,
+     "y0": 1352,
+     "y1": 1394,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "college",
+       558,
+       1414,
+       121,
+       40
+      ],
+      [
+       "could",
+       697,
+       1413,
+       97,
+       32
+      ],
+      [
+       "be",
+       811,
+       1413,
+       41,
+       31
+      ],
+      [
+       "identified",
+       870,
+       1413,
+       166,
+       31
+      ],
+      [
+       "as",
+       1054,
+       1425,
+       29,
+       19
+      ]
+     ],
+     "text": "college could be identified as",
+     "x0": 558,
+     "x1": 1083,
+     "y0": 1413,
+     "y1": 1454,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 1864,
+   "y0": 1292,
+   "y1": 1454,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ],
+    [
+     557
+    ],
+    [
+     558
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Any instance of communication can be analyzed in terms of these three dimensions. For example, a lecture on biology in a technical college could be identified as",
+   "size": 12.72,
+   "text": "Any instance of communication can be analyzed in terms of these three dimensions. For example, a lecture on biology in a technical college could be identified as",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Field:",
+       650,
+       1474,
+       102,
+       36
+      ],
+      [
+       "scientific",
+       783,
+       1473,
+       152,
+       32
+      ],
+      [
+       "(",
+       958,
+       1472,
+       11,
+       40
+      ],
+      [
+       "biological)",
+       981,
+       1472,
+       189,
+       43
+      ]
+     ],
+     "text": "Field: scientific ( biological)",
+     "x0": 650,
+     "x1": 1170,
+     "y0": 1472,
+     "y1": 1515,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 650,
+   "x1": 1170,
+   "y0": 1472,
+   "y1": 1515,
+   "kind": "body",
+   "cells": [
+    [
+     650
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Field: scientific ( biological)",
+   "size": 12.94,
+   "text": "Field: scientific ( biological)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Tenor:",
+       649,
+       1536,
+       126,
+       35
+      ],
+      [
+       "teacher",
+       808,
+       1534,
+       126,
+       32
+      ],
+      [
+       "—",
+       950,
+       1550,
+       46,
+       3
+      ],
+      [
+       "students",
+       1013,
+       1535,
+       139,
+       31
+      ],
+      [
+       "(formal,",
+       1174,
+       1532,
+       153,
+       42
+      ],
+      [
+       "polite)",
+       1351,
+       1532,
+       118,
+       44
+      ]
+     ],
+     "text": "Tenor: teacher — students (formal, polite)",
+     "x0": 649,
+     "x1": 1469,
+     "y0": 1532,
+     "y1": 1576,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1469,
+   "y0": 1532,
+   "y1": 1576,
+   "kind": "body",
+   "cells": [
+    [
+     649
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Tenor: teacher — students (formal, polite)",
+   "size": 13.75,
+   "text": "Tenor: teacher — students (formal, polite)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Mode;",
+       649,
+       1596,
+       121,
+       36
+      ],
+      [
+       "oral",
+       803,
+       1595,
+       64,
+       32
+      ],
+      [
+       "(academic",
+       889,
+       1593,
+       184,
+       41
+      ],
+      [
+       "lecturing)",
+       1091,
+       1593,
+       175,
+       44
+      ]
+     ],
+     "text": "Mode; oral (academic lecturing)",
+     "x0": 649,
+     "x1": 1266,
+     "y0": 1593,
+     "y1": 1637,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1266,
+   "y0": 1593,
+   "y1": 1637,
+   "kind": "body",
+   "cells": [
+    [
+     649
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Mode; oral (academic lecturing)",
+   "size": 13.57,
+   "text": "Mode; oral (academic lecturing)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       649,
+       1657,
+       71,
+       31
+      ],
+      [
+       "three",
+       744,
+       1657,
+       88,
+       31
+      ],
+      [
+       "variables",
+       859,
+       1657,
+       148,
+       31
+      ],
+      [
+       "are",
+       1035,
+       1668,
+       50,
+       20
+      ],
+      [
+       "the",
+       1114,
+       1656,
+       52,
+       32
+      ],
+      [
+       "features",
+       1194,
+       1656,
+       132,
+       32
+      ],
+      [
+       "of",
+       1355,
+       1656,
+       40,
+       32
+      ],
+      [
+       "the",
+       1416,
+       1657,
+       52,
+       31
+      ],
+      [
+       "context",
+       1497,
+       1665,
+       131,
+       23
+      ],
+      [
+       "of",
+       1656,
+       1657,
+       40,
+       31
+      ],
+      [
+       "situation",
+       1716,
+       1658,
+       148,
+       30
+      ]
+     ],
+     "text": "The three variables are the features of the context of situation",
+     "x0": 649,
+     "x1": 1864,
+     "y0": 1656,
+     "y1": 1688,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1864,
+   "y0": 1656,
+   "y1": 1688,
+   "kind": "body",
+   "cells": [
+    [
+     649
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The three variables are the features of the context of situation",
+   "size": 13.23,
+   "text": "The three variables are the features of the context of situation",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "which",
+       557,
+       1717,
+       109,
+       31
+      ],
+      [
+       "determine",
+       685,
+       1718,
+       176,
+       30
+      ],
+      [
+       "the",
+       883,
+       1717,
+       53,
+       32
+      ],
+      [
+       "features",
+       959,
+       1717,
+       132,
+       31
+      ],
+      [
+       "of",
+       1113,
+       1717,
+       41,
+       32
+      ],
+      [
+       "language",
+       1168,
+       1718,
+       152,
+       40
+      ],
+      [
+       "appropriate",
+       1342,
+       1719,
+       198,
+       40
+      ],
+      [
+       "to",
+       1563,
+       1727,
+       33,
+       22
+      ],
+      [
+       "the",
+       1619,
+       1718,
+       53,
+       31
+      ],
+      [
+       "situation,",
+       1693,
+       1719,
+       165,
+       37
+      ]
+     ],
+     "text": "which determine the features of language appropriate to the situation,",
+     "x0": 557,
+     "x1": 1858,
+     "y0": 1717,
+     "y1": 1759,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "i.e.",
+       558,
+       1780,
+       52,
+       29
+      ],
+      [
+       "register.",
+       658,
+       1779,
+       136,
+       40
+      ],
+      [
+       "And",
+       845,
+       1778,
+       75,
+       31
+      ],
+      [
+       "they",
+       959,
+       1778,
+       75,
+       41
+      ],
+      [
+       "determine",
+       1073,
+       1779,
+       177,
+       31
+      ],
+      [
+       "the",
+       1290,
+       1778,
+       52,
+       31
+      ],
+      [
+       "register",
+       1382,
+       1780,
+       127,
+       40
+      ],
+      [
+       "collectively,",
+       1548,
+       1778,
+       214,
+       41
+      ],
+      [
+       "not",
+       1808,
+       1787,
+       57,
+       23
+      ]
+     ],
+     "text": "i.e. register. And they determine the register collectively, not",
+     "x0": 558,
+     "x1": 1865,
+     "y0": 1778,
+     "y1": 1820,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "piecemeal.",
+       557,
+       1839,
+       185,
+       41
+      ]
+     ],
+     "text": "piecemeal.",
+     "x0": 557,
+     "x1": 742,
+     "y0": 1839,
+     "y1": 1880,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 557,
+   "x1": 1865,
+   "y0": 1717,
+   "y1": 1880,
+   "kind": "body",
+   "cells": [
+    [
+     557
+    ],
+    [
+     558
+    ],
+    [
+     557
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "which determine the features of language appropriate to the situation, i.e. register. And they determine the register collectively, not piecemeal.",
+   "size": 13.23,
+   "text": "which determine the features of language appropriate to the situation, i.e. register. And they determine the register collectively, not piecemeal.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.2.3",
+       366,
+       2032,
+       129,
+       32
+      ]
+     ],
+     "text": "8.2.3",
+     "x0": 366,
+     "x1": 495,
+     "y0": 2032,
+     "y1": 2064,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Degree",
+       550,
+       2031,
+       149,
+       43
+      ],
+      [
+       "of",
+       720,
+       2027,
+       40,
+       37
+      ],
+      [
+       "formality",
+       774,
+       2027,
+       179,
+       46
+      ]
+     ],
+     "text": "Degree of formality",
+     "x0": 550,
+     "x1": 953,
+     "y0": 2027,
+     "y1": 2074,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 366,
+   "x1": 953,
+   "y0": 2032,
+   "y1": 2074,
+   "kind": "heading",
+   "num_x0": 366,
+   "title_x0": 550,
+   "merged_num": true,
+   "cells": [
+    [
+     366
+    ],
+    [
+     550
+    ]
+   ],
+   "style": "heading",
+   "num": "8.2.3",
+   "title": "Degree of formality",
+   "size": 13.74,
+   "text": "8.2.3 Degree of formality",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Language",
+       558,
+       2171,
+       166,
+       40
+      ],
+      [
+       "used",
+       743,
+       2170,
+       77,
+       31
+      ],
+      [
+       "on",
+       838,
+       2181,
+       45,
+       20
+      ],
+      [
+       "different",
+       901,
+       2170,
+       147,
+       31
+      ],
+      [
+       "occasions",
+       1067,
+       2172,
+       162,
+       29
+      ],
+      [
+       "differs",
+       1248,
+       2170,
+       104,
+       31
+      ],
+      [
+       "in",
+       1372,
+       2172,
+       32,
+       29
+      ],
+      [
+       "the",
+       1424,
+       2170,
+       53,
+       31
+      ],
+      [
+       "degree",
+       1497,
+       2171,
+       115,
+       40
+      ],
+      [
+       "of",
+       1633,
+       2170,
+       39,
+       31
+      ],
+      [
+       "formality,",
+       1685,
+       2170,
+       174,
+       42
+      ]
+     ],
+     "text": "Language used on different occasions differs in the degree of formality,",
+     "x0": 558,
+     "x1": 1859,
+     "y0": 2170,
+     "y1": 2212,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       558,
+       2230,
+       109,
+       32
+      ],
+      [
+       "is",
+       685,
+       2232,
+       23,
+       29
+      ],
+      [
+       "determined",
+       731,
+       2231,
+       200,
+       31
+      ],
+      [
+       "by",
+       952,
+       2231,
+       44,
+       41
+      ],
+      [
+       "the",
+       1019,
+       2231,
+       53,
+       31
+      ],
+      [
+       "social",
+       1095,
+       2231,
+       94,
+       31
+      ],
+      [
+       "variables,",
+       1211,
+       2231,
+       164,
+       39
+      ],
+      [
+       "e.g.",
+       1405,
+       2242,
+       61,
+       30
+      ],
+      [
+       "who",
+       1501,
+       2231,
+       77,
+       31
+      ],
+      [
+       "we",
+       1601,
+       2243,
+       51,
+       20
+      ],
+      [
+       "are",
+       1675,
+       2243,
+       50,
+       20
+      ],
+      [
+       "talking",
+       1749,
+       2232,
+       118,
+       41
+      ]
+     ],
+     "text": "which is determined by the social variables, e.g. who we are talking",
+     "x0": 558,
+     "x1": 1867,
+     "y0": 2230,
+     "y1": 2273,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "with",
+       558,
+       2291,
+       80,
+       31
+      ],
+      [
+       "and",
+       656,
+       2291,
+       63,
+       31
+      ],
+      [
+       "what",
+       736,
+       2291,
+       86,
+       31
+      ],
+      [
+       "we",
+       839,
+       2303,
+       51,
+       19
+      ],
+      [
+       "are",
+       909,
+       2302,
+       50,
+       20
+      ],
+      [
+       "talking",
+       977,
+       2291,
+       119,
+       41
+      ],
+      [
+       "about.",
+       1113,
+       2291,
+       108,
+       32
+      ]
+     ],
+     "text": "with and what we are talking about.",
+     "x0": 558,
+     "x1": 1221,
+     "y0": 2291,
+     "y1": 2332,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 558,
+   "x1": 1867,
+   "y0": 2170,
+   "y1": 2332,
+   "kind": "body",
+   "cells": [
+    [
+     558
+    ],
+    [
+     558
+    ],
+    [
+     558
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Language used on different occasions differs in the degree of formality, which is determined by the social variables, e.g. who we are talking with and what we are talking about.",
+   "size": 13.17,
+   "text": "Language used on different occasions differs in the degree of formality, which is determined by the social variables, e.g. who we are talking with and what we are talking about.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "An",
+       651,
+       2353,
+       52,
+       30
+      ],
+      [
+       "American",
+       730,
+       2353,
+       170,
+       30
+      ],
+      [
+       "linguist",
+       930,
+       2352,
+       128,
+       41
+      ],
+      [
+       "Martin",
+       1087,
+       2354,
+       121,
+       30
+      ],
+      [
+       "Joos,",
+       1231,
+       2354,
+       95,
+       40
+      ],
+      [
+       "distinguishes",
+       1362,
+       2353,
+       219,
+       41
+      ],
+      [
+       "five",
+       1612,
+       2353,
+       62,
+       31
+      ],
+      [
+       "stages",
+       1705,
+       2362,
+       96,
+       33
+      ],
+      [
+       "of",
+       1833,
+       2353,
+       40,
+       31
+      ]
+     ],
+     "text": "An American linguist Martin Joos, distinguishes five stages of",
+     "x0": 651,
+     "x1": 1873,
+     "y0": 2352,
+     "y1": 2395,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "formality,",
+       558,
+       2412,
+       176,
+       40
+      ],
+      [
+       "namely,",
+       758,
+       2413,
+       143,
+       39
+      ],
+      [
+       "(1)",
+       928,
+       2410,
+       63,
+       40
+      ],
+      [
+       "intimate,",
+       1018,
+       2414,
+       160,
+       37
+      ],
+      [
+       "(2)",
+       1207,
+       2411,
+       66,
+       40
+      ],
+      [
+       "casual,",
+       1301,
+       2413,
+       116,
+       37
+      ],
+      [
+       "(3)",
+       1447,
+       2411,
+       64,
+       40
+      ],
+      [
+       "consultative,",
+       1540,
+       2414,
+       224,
+       37
+      ],
+      [
+       "(4)",
+       1793,
+       2412,
+       65,
+       39
+      ]
+     ],
+     "text": "formality, namely, (1) intimate, (2) casual, (3) consultative, (4)",
+     "x0": 558,
+     "x1": 1858,
+     "y0": 2410,
+     "y1": 2452,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "formal,",
+       558,
+       2472,
+       130,
+       38
+      ],
+      [
+       "and",
+       712,
+       2472,
+       62,
+       31
+      ],
+      [
+       "(5)",
+       796,
+       2470,
+       62,
+       40
+      ],
+      [
+       "frozen.",
+       886,
+       2472,
+       120,
+       31
+      ],
+      [
+       "According",
+       1038,
+       2473,
+       185,
+       40
+      ],
+      [
+       "to",
+       1242,
+       2481,
+       34,
+       22
+      ],
+      [
+       "Joos,",
+       1290,
+       2474,
+       94,
+       39
+      ],
+      [
+       "it",
+       1410,
+       2474,
+       23,
+       30
+      ],
+      [
+       "is",
+       1452,
+       2474,
+       23,
+       30
+      ],
+      [
+       "routine",
+       1496,
+       2475,
+       126,
+       29
+      ],
+      [
+       "to",
+       1642,
+       2482,
+       34,
+       22
+      ],
+      [
+       "alternate,",
+       1696,
+       2473,
+       164,
+       38
+      ]
+     ],
+     "text": "formal, and (5) frozen. According to Joos, it is routine to alternate,",
+     "x0": 558,
+     "x1": 1860,
+     "y0": 2470,
+     "y1": 2513,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "within",
+       558,
+       2532,
+       114,
+       30
+      ],
+      [
+       "a",
+       691,
+       2543,
+       17,
+       19
+      ],
+      [
+       "single",
+       725,
+       2532,
+       97,
+       41
+      ],
+      [
+       "discourse,",
+       841,
+       2532,
+       176,
+       38
+      ],
+      [
+       "between",
+       1040,
+       2532,
+       149,
+       31
+      ],
+      [
+       "two",
+       1208,
+       2541,
+       67,
+       22
+      ],
+      [
+       "styles",
+       1293,
+       2533,
+       89,
+       40
+      ],
+      [
+       "adjacent",
+       1400,
+       2533,
+       142,
+       41
+      ],
+      [
+       "on",
+       1560,
+       2545,
+       44,
+       19
+      ],
+      [
+       "this",
+       1623,
+       2533,
+       58,
+       31
+      ],
+      [
+       "scale;",
+       1698,
+       2534,
+       96,
+       38
+      ],
+      [
+       "for",
+       1818,
+       2533,
+       50,
+       31
+      ]
+     ],
+     "text": "within a single discourse, between two styles adjacent on this scale; for",
+     "x0": 558,
+     "x1": 1868,
+     "y0": 2532,
+     "y1": 2574,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "example,",
+       560,
+       2592,
+       162,
+       41
+      ],
+      [
+       "a",
+       767,
+       2604,
+       16,
+       19
+      ],
+      [
+       "discourse",
+       821,
+       2592,
+       158,
+       31
+      ],
+      [
+       "which",
+       1018,
+       2592,
+       110,
+       31
+      ],
+      [
+       "alternates",
+       1166,
+       2593,
+       161,
+       31
+      ],
+      [
+       "between",
+       1364,
+       2593,
+       151,
+       31
+      ],
+      [
+       "casual",
+       1553,
+       2594,
+       99,
+       30
+      ],
+      [
+       "style",
+       1691,
+       2594,
+       75,
+       40
+      ],
+      [
+       "and",
+       1805,
+       2594,
+       63,
+       31
+      ]
+     ],
+     "text": "example, a discourse which alternates between casual style and",
+     "x0": 560,
+     "x1": 1868,
+     "y0": 2592,
+     "y1": 2634,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "consultative",
+       560,
+       2652,
+       206,
+       32
+      ],
+      [
+       "style",
+       786,
+       2652,
+       75,
+       41
+      ],
+      [
+       "is",
+       878,
+       2654,
+       23,
+       30
+      ],
+      [
+       "quite",
+       919,
+       2654,
+       87,
+       39
+      ],
+      [
+       "an",
+       1023,
+       2664,
+       38,
+       19
+      ],
+      [
+       "ordinary",
+       1079,
+       2653,
+       147,
+       41
+      ],
+      [
+       "colloquial",
+       1243,
+       2653,
+       170,
+       41
+      ],
+      [
+       "discourse",
+       1429,
+       2653,
+       176,
+       39
+      ],
+      [
+       ",",
+       1601,
+       2648,
+       14,
+       50
+      ],
+      [
+       "and",
+       1628,
+       2654,
+       61,
+       31
+      ],
+      [
+       "a",
+       1705,
+       2666,
+       16,
+       19
+      ],
+      [
+       "familiar",
+       1737,
+       2654,
+       131,
+       31
+      ]
+     ],
+     "text": "consultative style is quite an ordinary colloquial discourse , and a familiar",
+     "x0": 560,
+     "x1": 1868,
+     "y0": 2648,
+     "y1": 2698,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "discourse",
+       560,
+       2713,
+       158,
+       31
+      ],
+      [
+       "alternates",
+       744,
+       2713,
+       161,
+       31
+      ],
+      [
+       "between",
+       933,
+       2713,
+       150,
+       31
+      ],
+      [
+       "casual",
+       1112,
+       2713,
+       99,
+       31
+      ],
+      [
+       "and",
+       1240,
+       2713,
+       62,
+       32
+      ],
+      [
+       "intimate",
+       1330,
+       2715,
+       143,
+       30
+      ],
+      [
+       "styles.",
+       1502,
+       2714,
+       100,
+       41
+      ],
+      [
+       "An",
+       1642,
+       2715,
+       53,
+       30
+      ],
+      [
+       "amusing",
+       1724,
+       2716,
+       145,
+       39
+      ]
+     ],
+     "text": "discourse alternates between casual and intimate styles. An amusing",
+     "x0": 560,
+     "x1": 1869,
+     "y0": 2713,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 651,
+   "x1": 1873,
+   "y0": 2352,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     651
+    ],
+    [
+     558
+    ],
+    [
+     558
+    ],
+    [
+     558
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "An American linguist Martin Joos, distinguishes five stages of formality, namely, (1) intimate, (2) casual, (3) consultative, (4) formal, and (5) frozen. According to Joos, it is routine to alternate, within a single discourse, between two styles adjacent on this scale; for example, a discourse which alternates between casual style and consultative style is quite an ordinary colloquial discourse , and a familiar discourse alternates between casual and intimate styles. An amusing",
+   "size": 13.23,
+   "text": "An American linguist Martin Joos, distinguishes five stages of formality, namely, (1) intimate, (2) casual, (3) consultative, (4) formal, and (5) frozen. According to Joos, it is routine to alternate, within a single discourse, between two styles adjacent on this scale; for example, a discourse which alternates between casual style and consultative style is quite an ordinary colloquial discourse , and a familiar discourse alternates between casual and intimate styles. An amusing",
+   "nlines": 7
+  }
+ ]
+}

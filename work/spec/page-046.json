@@ -1,0 +1,3205 @@
+{
+ "page": 46,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1933,
+ "body_size": 13.35,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [
+  {
+   "text": "Contrastive analysis",
+   "x0": 647,
+   "x1": 1163,
+   "y0": 343,
+   "y1": 396,
+   "bar": [
+    28,
+    315,
+    1274,
+    413
+   ]
+  },
+  {
+   "text": "11.3",
+   "x0": 448,
+   "x1": 559,
+   "y0": 344,
+   "y1": 392,
+   "bar": [
+    28,
+    315,
+    1274,
+    413
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 11 Second Language Acquisition",
+   "x0": 1308,
+   "x1": 1911,
+   "y0": 2900,
+   "y1": 2934
+  },
+  {
+   "text": "157",
+   "x0": 1967,
+   "x1": 2031,
+   "y0": 2904,
+   "y1": 2932
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Influenced",
+       622,
+       561,
+       186,
+       31
+      ],
+      [
+       "by",
+       826,
+       562,
+       41,
+       40
+      ],
+      [
+       "the",
+       885,
+       561,
+       54,
+       31
+      ],
+      [
+       "behaviorism",
+       956,
+       561,
+       212,
+       31
+      ],
+      [
+       "view",
+       1185,
+       562,
+       84,
+       30
+      ],
+      [
+       "that",
+       1287,
+       561,
+       65,
+       31
+      ],
+      [
+       "second",
+       1368,
+       561,
+       120,
+       31
+      ],
+      [
+       "language",
+       1504,
+       561,
+       153,
+       41
+      ],
+      [
+       "learning",
+       1674,
+       561,
+       141,
+       41
+      ],
+      [
+       "could",
+       1832,
+       562,
+       96,
+       30
+      ]
+     ],
+     "text": "Influenced by the behaviorism view that second language learning could",
+     "x0": 622,
+     "x1": 1928,
+     "y0": 561,
+     "y1": 602,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "be",
+       620,
+       621,
+       40,
+       31
+      ],
+      [
+       "regarded",
+       683,
+       621,
+       151,
+       40
+      ],
+      [
+       "as",
+       861,
+       632,
+       29,
+       20
+      ],
+      [
+       "the",
+       918,
+       621,
+       53,
+       31
+      ],
+      [
+       "development",
+       999,
+       621,
+       229,
+       41
+      ],
+      [
+       "of",
+       1255,
+       621,
+       41,
+       31
+      ],
+      [
+       "a",
+       1316,
+       632,
+       15,
+       20
+      ],
+      [
+       "new",
+       1359,
+       632,
+       74,
+       20
+      ],
+      [
+       "set",
+       1460,
+       629,
+       44,
+       23
+      ],
+      [
+       "of",
+       1532,
+       621,
+       40,
+       31
+      ],
+      [
+       "habits,",
+       1592,
+       621,
+       116,
+       37
+      ],
+      [
+       "the",
+       1743,
+       621,
+       53,
+       31
+      ],
+      [
+       "native",
+       1824,
+       623,
+       104,
+       29
+      ]
+     ],
+     "text": "be regarded as the development of a new set of habits, the native",
+     "x0": 620,
+     "x1": 1928,
+     "y0": 621,
+     "y1": 662,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       620,
+       681,
+       152,
+       40
+      ],
+      [
+       "took",
+       790,
+       680,
+       80,
+       31
+      ],
+      [
+       "on",
+       885,
+       692,
+       45,
+       19
+      ],
+      [
+       "great",
+       945,
+       689,
+       85,
+       32
+      ],
+      [
+       "significance",
+       1045,
+       680,
+       200,
+       41
+      ],
+      [
+       "for",
+       1261,
+       680,
+       49,
+       31
+      ],
+      [
+       "it",
+       1325,
+       682,
+       23,
+       29
+      ],
+      [
+       "was",
+       1363,
+       692,
+       62,
+       19
+      ],
+      [
+       "regarded",
+       1441,
+       681,
+       152,
+       40
+      ],
+      [
+       "as",
+       1608,
+       692,
+       29,
+       19
+      ],
+      [
+       "the",
+       1653,
+       681,
+       52,
+       30
+      ],
+      [
+       "major",
+       1722,
+       682,
+       101,
+       39
+      ],
+      [
+       "cause",
+       1838,
+       692,
+       90,
+       20
+      ]
+     ],
+     "text": "language took on great significance for it was regarded as the major cause",
+     "x0": 620,
+     "x1": 1928,
+     "y0": 680,
+     "y1": 721,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "for",
+       620,
+       740,
+       50,
+       31
+      ],
+      [
+       "lack",
+       688,
+       741,
+       68,
+       30
+      ],
+      [
+       "of",
+       778,
+       740,
+       40,
+       31
+      ],
+      [
+       "success",
+       833,
+       752,
+       120,
+       19
+      ],
+      [
+       "in",
+       975,
+       742,
+       33,
+       29
+      ],
+      [
+       "learning",
+       1030,
+       740,
+       141,
+       41
+      ],
+      [
+       "a",
+       1193,
+       752,
+       15,
+       19
+      ],
+      [
+       "second",
+       1230,
+       741,
+       120,
+       30
+      ],
+      [
+       "language",
+       1371,
+       740,
+       153,
+       41
+      ],
+      [
+       "or",
+       1548,
+       752,
+       37,
+       19
+      ],
+      [
+       "foreign",
+       1607,
+       741,
+       123,
+       40
+      ],
+      [
+       "language.",
+       1753,
+       741,
+       163,
+       41
+      ]
+     ],
+     "text": "for lack of success in learning a second language or foreign language.",
+     "x0": 620,
+     "x1": 1916,
+     "y0": 740,
+     "y1": 782,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "And",
+       621,
+       800,
+       75,
+       31
+      ],
+      [
+       "a",
+       700,
+       796,
+       22,
+       50
+      ],
+      [
+       "distinction",
+       753,
+       800,
+       183,
+       31
+      ],
+      [
+       "was",
+       959,
+       812,
+       62,
+       19
+      ],
+      [
+       "made",
+       1044,
+       800,
+       92,
+       31
+      ],
+      [
+       "between",
+       1159,
+       800,
+       150,
+       31
+      ],
+      [
+       "positive",
+       1331,
+       801,
+       152,
+       40
+      ],
+      [
+       "transfer",
+       1506,
+       801,
+       151,
+       30
+      ],
+      [
+       "and",
+       1679,
+       801,
+       61,
+       30
+      ],
+      [
+       "negative",
+       1763,
+       801,
+       165,
+       40
+      ]
+     ],
+     "text": "And a distinction was made between positive transfer and negative",
+     "x0": 621,
+     "x1": 1928,
+     "y0": 796,
+     "y1": 846,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "transfer.",
+       621,
+       860,
+       159,
+       31
+      ],
+      [
+       "While",
+       813,
+       860,
+       107,
+       31
+      ],
+      [
+       "the",
+       945,
+       860,
+       53,
+       31
+      ],
+      [
+       "former",
+       1022,
+       860,
+       120,
+       31
+      ],
+      [
+       "would",
+       1164,
+       860,
+       112,
+       31
+      ],
+      [
+       "facilitate",
+       1299,
+       860,
+       144,
+       31
+      ],
+      [
+       "target",
+       1469,
+       868,
+       97,
+       33
+      ],
+      [
+       "language",
+       1589,
+       860,
+       152,
+       41
+      ],
+      [
+       "learning,",
+       1766,
+       860,
+       157,
+       41
+      ]
+     ],
+     "text": "transfer. While the former would facilitate target language learning,",
+     "x0": 621,
+     "x1": 1923,
+     "y0": 860,
+     "y1": 901,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       622,
+       920,
+       52,
+       30
+      ],
+      [
+       "later",
+       707,
+       919,
+       76,
+       31
+      ],
+      [
+       "would",
+       817,
+       920,
+       111,
+       30
+      ],
+      [
+       "interfere.",
+       963,
+       919,
+       157,
+       31
+      ],
+      [
+       "Therefore,",
+       1168,
+       919,
+       194,
+       38
+      ],
+      [
+       "in",
+       1403,
+       921,
+       33,
+       29
+      ],
+      [
+       "second/foreign",
+       1471,
+       919,
+       270,
+       41
+      ],
+      [
+       "language",
+       1777,
+       920,
+       151,
+       40
+      ]
+     ],
+     "text": "the later would interfere. Therefore, in second/foreign language",
+     "x0": 622,
+     "x1": 1928,
+     "y0": 919,
+     "y1": 960,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning",
+       621,
+       979,
+       142,
+       40
+      ],
+      [
+       "and",
+       796,
+       979,
+       62,
+       30
+      ],
+      [
+       "teaching",
+       895,
+       978,
+       148,
+       41
+      ],
+      [
+       "the",
+       1079,
+       978,
+       53,
+       31
+      ],
+      [
+       "basis",
+       1171,
+       979,
+       76,
+       31
+      ],
+      [
+       "of",
+       1286,
+       979,
+       40,
+       30
+      ],
+      [
+       "language",
+       1356,
+       979,
+       154,
+       41
+      ],
+      [
+       "instruction",
+       1548,
+       980,
+       188,
+       30
+      ],
+      [
+       "was",
+       1775,
+       991,
+       62,
+       19
+      ],
+      [
+       "the",
+       1876,
+       979,
+       53,
+       31
+      ]
+     ],
+     "text": "learning and teaching the basis of language instruction was the",
+     "x0": 621,
+     "x1": 1929,
+     "y0": 978,
+     "y1": 1020,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "differences",
+       622,
+       1038,
+       186,
+       31
+      ],
+      [
+       "between",
+       854,
+       1038,
+       149,
+       31
+      ],
+      [
+       "the",
+       1051,
+       1038,
+       53,
+       31
+      ],
+      [
+       "native",
+       1151,
+       1040,
+       104,
+       29
+      ],
+      [
+       "language",
+       1302,
+       1038,
+       152,
+       41
+      ],
+      [
+       "and",
+       1501,
+       1039,
+       63,
+       30
+      ],
+      [
+       "target",
+       1611,
+       1048,
+       97,
+       31
+      ],
+      [
+       "language,",
+       1753,
+       1039,
+       171,
+       40
+      ]
+     ],
+     "text": "differences between the native language and target language,",
+     "x0": 622,
+     "x1": 1924,
+     "y0": 1038,
+     "y1": 1079,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Contrastive",
+       623,
+       1098,
+       225,
+       30
+      ],
+      [
+       "Analysis",
+       864,
+       1098,
+       161,
+       40
+      ],
+      [
+       "(known",
+       1045,
+       1096,
+       147,
+       39
+      ],
+      [
+       "as",
+       1208,
+       1109,
+       28,
+       20
+      ],
+      [
+       "CA)",
+       1253,
+       1096,
+       83,
+       40
+      ],
+      [
+       "came",
+       1360,
+       1109,
+       89,
+       20
+      ],
+      [
+       "into",
+       1465,
+       1100,
+       69,
+       29
+      ],
+      [
+       "fashion",
+       1550,
+       1098,
+       122,
+       31
+      ],
+      [
+       "in",
+       1688,
+       1100,
+       32,
+       29
+      ],
+      [
+       "the",
+       1737,
+       1099,
+       53,
+       30
+      ],
+      [
+       "1960s.",
+       1808,
+       1100,
+       109,
+       29
+      ]
+     ],
+     "text": "Contrastive Analysis (known as CA) came into fashion in the 1960s.",
+     "x0": 623,
+     "x1": 1917,
+     "y0": 1096,
+     "y1": 1138,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Starting",
+       622,
+       1159,
+       135,
+       39
+      ],
+      [
+       "with",
+       774,
+       1158,
+       80,
+       30
+      ],
+      [
+       "describing",
+       872,
+       1157,
+       179,
+       41
+      ],
+      [
+       "comparable",
+       1070,
+       1140,
+       200,
+       63
+      ],
+      [
+       "features",
+       1290,
+       1158,
+       132,
+       31
+      ],
+      [
+       "of",
+       1443,
+       1158,
+       40,
+       31
+      ],
+      [
+       "the",
+       1496,
+       1158,
+       54,
+       31
+      ],
+      [
+       "native",
+       1571,
+       1160,
+       104,
+       29
+      ],
+      [
+       "language",
+       1696,
+       1158,
+       152,
+       41
+      ],
+      [
+       "and",
+       1869,
+       1159,
+       61,
+       30
+      ]
+     ],
+     "text": "Starting with describing comparable features of the native language and",
+     "x0": 622,
+     "x1": 1930,
+     "y0": 1140,
+     "y1": 1203,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       622,
+       1217,
+       53,
+       31
+      ],
+      [
+       "target",
+       693,
+       1226,
+       98,
+       32
+      ],
+      [
+       "language",
+       806,
+       1218,
+       152,
+       40
+      ],
+      [
+       "(e.g.",
+       978,
+       1216,
+       85,
+       42
+      ],
+      [
+       "tense,",
+       1092,
+       1226,
+       103,
+       29
+      ],
+      [
+       "words",
+       1216,
+       1218,
+       107,
+       31
+      ],
+      [
+       "or",
+       1339,
+       1230,
+       37,
+       19
+      ],
+      [
+       "expressions",
+       1391,
+       1220,
+       195,
+       39
+      ],
+      [
+       "etc.",
+       1603,
+       1227,
+       59,
+       22
+      ],
+      [
+       ")",
+       1684,
+       1216,
+       10,
+       40
+      ],
+      [
+       ",",
+       1712,
+       1245,
+       7,
+       10
+      ],
+      [
+       "contrastive",
+       1742,
+       1220,
+       187,
+       30
+      ]
+     ],
+     "text": "the target language (e.g. tense, words or expressions etc. ) , contrastive",
+     "x0": 622,
+     "x1": 1929,
+     "y0": 1216,
+     "y1": 1259,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "analysis",
+       622,
+       1278,
+       126,
+       40
+      ],
+      [
+       "compares",
+       767,
+       1289,
+       164,
+       29
+      ],
+      [
+       "the",
+       950,
+       1278,
+       53,
+       31
+      ],
+      [
+       "forms",
+       1021,
+       1277,
+       98,
+       32
+      ],
+      [
+       "and",
+       1137,
+       1278,
+       61,
+       31
+      ],
+      [
+       "meanings",
+       1216,
+       1280,
+       164,
+       38
+      ],
+      [
+       "across",
+       1398,
+       1289,
+       100,
+       20
+      ],
+      [
+       "these",
+       1518,
+       1279,
+       86,
+       30
+      ],
+      [
+       "two",
+       1624,
+       1287,
+       67,
+       22
+      ],
+      [
+       "languages",
+       1710,
+       1279,
+       166,
+       40
+      ],
+      [
+       "to",
+       1896,
+       1288,
+       33,
+       21
+      ]
+     ],
+     "text": "analysis compares the forms and meanings across these two languages to",
+     "x0": 622,
+     "x1": 1929,
+     "y0": 1277,
+     "y1": 1319,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "locate",
+       622,
+       1337,
+       100,
+       31
+      ],
+      [
+       "the",
+       748,
+       1337,
+       54,
+       31
+      ],
+      [
+       "mismatches",
+       830,
+       1338,
+       200,
+       30
+      ],
+      [
+       "or",
+       1059,
+       1349,
+       37,
+       19
+      ],
+      [
+       "differences",
+       1123,
+       1337,
+       186,
+       31
+      ],
+      [
+       "so",
+       1337,
+       1349,
+       35,
+       19
+      ],
+      [
+       "that",
+       1401,
+       1338,
+       65,
+       31
+      ],
+      [
+       "people",
+       1494,
+       1338,
+       116,
+       41
+      ],
+      [
+       "can",
+       1640,
+       1350,
+       56,
+       19
+      ],
+      [
+       "predict",
+       1726,
+       1339,
+       122,
+       40
+      ],
+      [
+       "the",
+       1877,
+       1339,
+       53,
+       30
+      ]
+     ],
+     "text": "locate the mismatches or differences so that people can predict the",
+     "x0": 622,
+     "x1": 1930,
+     "y0": 1337,
+     "y1": 1379,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "possible",
+       622,
+       1397,
+       135,
+       41
+      ],
+      [
+       "learning",
+       788,
+       1397,
+       143,
+       41
+      ],
+      [
+       "difficulty",
+       965,
+       1397,
+       155,
+       41
+      ],
+      [
+       "learners",
+       1154,
+       1397,
+       133,
+       32
+      ],
+      [
+       "may",
+       1323,
+       1409,
+       72,
+       29
+      ],
+      [
+       "encounter.",
+       1431,
+       1407,
+       187,
+       22
+      ],
+      [
+       "For",
+       1668,
+       1400,
+       60,
+       29
+      ],
+      [
+       "example,",
+       1763,
+       1399,
+       161,
+       40
+      ]
+     ],
+     "text": "possible learning difficulty learners may encounter. For example,",
+     "x0": 622,
+     "x1": 1924,
+     "y0": 1397,
+     "y1": 1439,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "between",
+       622,
+       1457,
+       149,
+       31
+      ],
+      [
+       "English",
+       788,
+       1457,
+       127,
+       40
+      ],
+      [
+       "and",
+       931,
+       1457,
+       61,
+       31
+      ],
+      [
+       "French,",
+       1008,
+       1457,
+       122,
+       31
+      ],
+      [
+       "there",
+       1169,
+       1458,
+       88,
+       30
+      ],
+      [
+       "are",
+       1273,
+       1469,
+       50,
+       19
+      ],
+      [
+       "many",
+       1339,
+       1469,
+       95,
+       29
+      ],
+      [
+       "“",
+       1452,
+       1456,
+       7,
+       11
+      ],
+      [
+       "false",
+       1478,
+       1458,
+       71,
+       31
+      ],
+      [
+       "friends”",
+       1565,
+       1456,
+       137,
+       33
+      ],
+      [
+       ",",
+       1722,
+       1484,
+       4,
+       12
+      ],
+      [
+       "words",
+       1747,
+       1459,
+       106,
+       30
+      ],
+      [
+       "and",
+       1869,
+       1459,
+       62,
+       30
+      ]
+     ],
+     "text": "between English and French, there are many “ false friends” , words and",
+     "x0": 622,
+     "x1": 1931,
+     "y0": 1456,
+     "y1": 1498,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "phrases",
+       622,
+       1517,
+       123,
+       40
+      ],
+      [
+       "which",
+       764,
+       1517,
+       108,
+       30
+      ],
+      [
+       "are",
+       895,
+       1528,
+       50,
+       19
+      ],
+      [
+       "rather",
+       969,
+       1517,
+       103,
+       30
+      ],
+      [
+       "similar",
+       1094,
+       1517,
+       114,
+       31
+      ],
+      [
+       "in",
+       1230,
+       1519,
+       33,
+       29
+      ],
+      [
+       "spelling",
+       1286,
+       1517,
+       132,
+       41
+      ],
+      [
+       "and",
+       1440,
+       1518,
+       62,
+       30
+      ],
+      [
+       "sound",
+       1524,
+       1518,
+       104,
+       30
+      ],
+      [
+       "yet",
+       1651,
+       1527,
+       53,
+       31
+      ],
+      [
+       "different",
+       1727,
+       1518,
+       147,
+       31
+      ],
+      [
+       "in",
+       1898,
+       1520,
+       31,
+       29
+      ]
+     ],
+     "text": "phrases which are rather similar in spelling and sound yet different in",
+     "x0": 622,
+     "x1": 1929,
+     "y0": 1517,
+     "y1": 1558,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meaning",
+       623,
+       1578,
+       150,
+       39
+      ],
+      [
+       "and",
+       795,
+       1576,
+       61,
+       31
+      ],
+      [
+       "function.",
+       883,
+       1576,
+       157,
+       31
+      ],
+      [
+       "This",
+       1079,
+       1576,
+       77,
+       32
+      ],
+      [
+       "is",
+       1183,
+       1578,
+       22,
+       30
+      ],
+      [
+       "usually",
+       1233,
+       1577,
+       118,
+       41
+      ],
+      [
+       "out",
+       1378,
+       1585,
+       57,
+       23
+      ],
+      [
+       "of",
+       1462,
+       1577,
+       40,
+       31
+      ],
+      [
+       "a",
+       1523,
+       1589,
+       15,
+       19
+      ],
+      [
+       "direct",
+       1565,
+       1578,
+       100,
+       30
+      ],
+      [
+       "transfer",
+       1692,
+       1578,
+       128,
+       30
+      ],
+      [
+       "from",
+       1847,
+       1578,
+       83,
+       31
+      ]
+     ],
+     "text": "meaning and function. This is usually out of a direct transfer from",
+     "x0": 623,
+     "x1": 1930,
+     "y0": 1576,
+     "y1": 1618,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learners’",
+       622,
+       1636,
+       142,
+       31
+      ],
+      [
+       "native",
+       788,
+       1638,
+       103,
+       29
+      ],
+      [
+       "language",
+       916,
+       1637,
+       152,
+       40
+      ],
+      [
+       "French.",
+       1094,
+       1637,
+       131,
+       31
+      ],
+      [
+       "Such",
+       1262,
+       1637,
+       86,
+       31
+      ],
+      [
+       "native",
+       1372,
+       1639,
+       104,
+       29
+      ],
+      [
+       "language",
+       1501,
+       1637,
+       152,
+       41
+      ],
+      [
+       "transfer",
+       1679,
+       1637,
+       128,
+       32
+      ],
+      [
+       "errors",
+       1832,
+       1649,
+       99,
+       20
+      ]
+     ],
+     "text": "learners’ native language French. Such native language transfer errors",
+     "x0": 622,
+     "x1": 1931,
+     "y0": 1636,
+     "y1": 1678,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "may",
+       623,
+       1708,
+       72,
+       29
+      ],
+      [
+       "also",
+       713,
+       1696,
+       63,
+       31
+      ],
+      [
+       "occur",
+       792,
+       1708,
+       99,
+       19
+      ],
+      [
+       "when",
+       906,
+       1697,
+       97,
+       31
+      ],
+      [
+       "Chinese",
+       1020,
+       1696,
+       140,
+       32
+      ],
+      [
+       "learners",
+       1176,
+       1697,
+       132,
+       31
+      ],
+      [
+       "of",
+       1325,
+       1697,
+       40,
+       31
+      ],
+      [
+       "English",
+       1372,
+       1697,
+       129,
+       41
+      ],
+      [
+       "simply",
+       1517,
+       1697,
+       113,
+       41
+      ],
+      [
+       "transfer",
+       1646,
+       1698,
+       129,
+       31
+      ],
+      [
+       "Chinese",
+       1790,
+       1698,
+       140,
+       31
+      ]
+     ],
+     "text": "may also occur when Chinese learners of English simply transfer Chinese",
+     "x0": 623,
+     "x1": 1930,
+     "y0": 1696,
+     "y1": 1738,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 622,
+   "x1": 1931,
+   "y0": 561,
+   "y1": 1738,
+   "kind": "body",
+   "cells": [
+    [
+     622
+    ],
+    [
+     620
+    ],
+    [
+     620
+    ],
+    [
+     620
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     622
+    ],
+    [
+     621
+    ],
+    [
+     622
+    ],
+    [
+     623
+    ],
+    [
+     622
+    ],
+    [
+     622
+    ],
+    [
+     622
+    ],
+    [
+     622
+    ],
+    [
+     622
+    ],
+    [
+     622
+    ],
+    [
+     622
+    ],
+    [
+     623
+    ],
+    [
+     622
+    ],
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Influenced by the behaviorism view that second language learning could be regarded as the development of a new set of habits, the native language took on great significance for it was regarded as the major cause for lack of success in learning a second language or foreign language. And a distinction was made between positive transfer and negative transfer. While the former would facilitate target language learning, the later would interfere. Therefore, in second/foreign language learning and teaching the basis of language instruction was the differences between the native language and target language, Contrastive Analysis (known as CA) came into fashion in the 1960s. Starting with describing comparable features of the native language and the target language (e.g. tense, words or expressions etc. ) , contrastive analysis compares the forms and meanings across these two languages to locate the mismatches or differences so that people can predict the possible learning difficulty learners may encounter. For example, between English and French, there are many “ false friends” , words and phrases which are rather similar in spelling and sound yet different in meaning and function. This is usually out of a direct transfer from learners’ native language French. Such native language transfer errors may also occur when Chinese learners of English simply transfer Chinese",
+   "size": 13.35,
+   "text": "Influenced by the behaviorism view that second language learning could be regarded as the development of a new set of habits, the native language took on great significance for it was regarded as the major cause for lack of success in learning a second language or foreign language. And a distinction was made between positive transfer and negative transfer. While the former would facilitate target language learning, the later would interfere. Therefore, in second/foreign language learning and teaching the basis of language instruction was the differences between the native language and target language, Contrastive Analysis (known as CA) came into fashion in the 1960s. Starting with describing comparable features of the native language and the target language (e.g. tense, words or expressions etc. ) , contrastive analysis compares the forms and meanings across these two languages to locate the mismatches or differences so that people can predict the possible learning difficulty learners may encounter. For example, between English and French, there are many “ false friends” , words and phrases which are rather similar in spelling and sound yet different in meaning and function. This is usually out of a direct transfer from learners’ native language French. Such native language transfer errors may also occur when Chinese learners of English simply transfer Chinese",
+   "nlines": 20
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "*",
+       1422,
+       1755,
+       9,
+       10
+      ],
+      [
+       "66",
+       1447,
+       1756,
+       16,
+       10
+      ]
+     ],
+     "text": "* 66",
+     "x0": 1422,
+     "x1": 1463,
+     "y0": 1755,
+     "y1": 1766,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1422,
+   "x1": 1463,
+   "y0": 1755,
+   "y1": 1766,
+   "kind": "body",
+   "cells": [
+    [
+     1422
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "* 66",
+   "size": 13.35,
+   "text": "* 66",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "collocations",
+       623,
+       1756,
+       206,
+       31
+      ],
+      [
+       "or",
+       856,
+       1768,
+       37,
+       19
+      ],
+      [
+       "expressions",
+       920,
+       1758,
+       194,
+       39
+      ],
+      [
+       "to",
+       1141,
+       1765,
+       34,
+       23
+      ],
+      [
+       "English",
+       1202,
+       1757,
+       128,
+       40
+      ],
+      [
+       "as",
+       1358,
+       1769,
+       29,
+       19
+      ]
+     ],
+     "text": "collocations or expressions to English as",
+     "x0": 623,
+     "x1": 1387,
+     "y0": 1756,
+     "y1": 1797,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 623,
+   "x1": 1387,
+   "y0": 1756,
+   "y1": 1797,
+   "kind": "body",
+   "cells": [
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "collocations or expressions to English as",
+   "size": 13.35,
+   "text": "collocations or expressions to English as",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "to",
+       1478,
+       1766,
+       26,
+       22
+      ],
+      [
+       "touch",
+       1533,
+       1758,
+       78,
+       30
+      ],
+      [
+       "the",
+       1641,
+       1758,
+       45,
+       30
+      ],
+      [
+       "society”",
+       1712,
+       1756,
+       124,
+       43
+      ],
+      [
+       "and",
+       1870,
+       1758,
+       61,
+       31
+      ]
+     ],
+     "text": "to touch the society” and",
+     "x0": 1478,
+     "x1": 1931,
+     "y0": 1756,
+     "y1": 1799,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "*",
+       630,
+       1814,
+       10,
+       10
+      ],
+      [
+       "66",
+       656,
+       1815,
+       15,
+       10
+      ]
+     ],
+     "text": "* 66",
+     "x0": 630,
+     "x1": 671,
+     "y0": 1814,
+     "y1": 1825,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1478,
+   "x1": 1931,
+   "y0": 1756,
+   "y1": 1825,
+   "kind": "body",
+   "cells": [
+    [
+     1478
+    ],
+    [
+     630
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "to touch the society” and * 66",
+   "size": 13.35,
+   "text": "to touch the society” and * 66",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "there",
+       682,
+       1816,
+       73,
+       31
+      ],
+      [
+       "are",
+       773,
+       1827,
+       45,
+       20
+      ],
+      [
+       "more",
+       836,
+       1828,
+       74,
+       19
+      ],
+      [
+       "people",
+       922,
+       1817,
+       101,
+       40
+      ],
+      [
+       "come",
+       1040,
+       1828,
+       74,
+       20
+      ],
+      [
+       "to",
+       1132,
+       1824,
+       26,
+       23
+      ],
+      [
+       "study",
+       1174,
+       1817,
+       85,
+       41
+      ],
+      [
+       "in",
+       1277,
+       1819,
+       28,
+       29
+      ],
+      [
+       "the",
+       1325,
+       1817,
+       45,
+       31
+      ],
+      [
+       "States”",
+       1387,
+       1815,
+       112,
+       33
+      ],
+      [
+       ",",
+       1519,
+       1844,
+       3,
+       11
+      ],
+      [
+       "which",
+       1545,
+       1817,
+       109,
+       31
+      ],
+      [
+       "will",
+       1672,
+       1818,
+       64,
+       30
+      ],
+      [
+       "be",
+       1753,
+       1818,
+       40,
+       31
+      ],
+      [
+       "further",
+       1811,
+       1818,
+       121,
+       31
+      ]
+     ],
+     "text": "there are more people come to study in the States” , which will be further",
+     "x0": 682,
+     "x1": 1932,
+     "y0": 1815,
+     "y1": 1858,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "elaborated",
+       623,
+       1876,
+       179,
+       31
+      ],
+      [
+       "on",
+       821,
+       1887,
+       43,
+       20
+      ],
+      [
+       "in",
+       883,
+       1877,
+       33,
+       29
+      ],
+      [
+       "11.",
+       935,
+       1877,
+       49,
+       30
+      ],
+      [
+       "7",
+       999,
+       1878,
+       19,
+       29
+      ],
+      [
+       "later.",
+       1039,
+       1877,
+       84,
+       30
+      ],
+      [
+       ";",
+       1344,
+       1909,
+       3,
+       4
+      ]
+     ],
+     "text": "elaborated on in 11. 7 later. ;",
+     "x0": 623,
+     "x1": 1347,
+     "y0": 1876,
+     "y1": 1913,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 682,
+   "x1": 1932,
+   "y0": 1815,
+   "y1": 1913,
+   "kind": "body",
+   "cells": [
+    [
+     682
+    ],
+    [
+     623,
+     1344
+    ]
+   ],
+   "col2_x": 1344,
+   "style": "table",
+   "num": null,
+   "title": "there are more people come to study in the States” , which will be further elaborated on in 11. 7 later. ;",
+   "size": 17.89,
+   "text": "there are more people come to study in the States” , which will be further elaborated on in 11. 7 later. ;",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "However,",
+       716,
+       1937,
+       184,
+       36
+      ],
+      [
+       "the",
+       922,
+       1936,
+       54,
+       31
+      ],
+      [
+       "contrastive",
+       993,
+       1938,
+       187,
+       29
+      ],
+      [
+       "analysis",
+       1197,
+       1936,
+       126,
+       41
+      ],
+      [
+       "was",
+       1339,
+       1948,
+       63,
+       19
+      ],
+      [
+       "soon",
+       1418,
+       1948,
+       82,
+       19
+      ],
+      [
+       "found",
+       1516,
+       1936,
+       102,
+       32
+      ],
+      [
+       "problematic,",
+       1635,
+       1937,
+       226,
+       41
+      ],
+      [
+       "for",
+       1883,
+       1938,
+       49,
+       30
+      ]
+     ],
+     "text": "However, the contrastive analysis was soon found problematic, for",
+     "x0": 716,
+     "x1": 1932,
+     "y0": 1936,
+     "y1": 1978,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "many",
+       623,
+       2007,
+       96,
+       29
+      ],
+      [
+       "of",
+       749,
+       1995,
+       40,
+       31
+      ],
+      [
+       "the",
+       816,
+       1996,
+       53,
+       30
+      ],
+      [
+       "predictions",
+       903,
+       1996,
+       192,
+       41
+      ],
+      [
+       "of",
+       1130,
+       1996,
+       40,
+       31
+      ],
+      [
+       "the",
+       1197,
+       1996,
+       53,
+       31
+      ],
+      [
+       "target",
+       1285,
+       2004,
+       97,
+       33
+      ],
+      [
+       "language",
+       1415,
+       1997,
+       153,
+       40
+      ],
+      [
+       "learning",
+       1602,
+       1997,
+       141,
+       40
+      ],
+      [
+       "difficulty",
+       1777,
+       1997,
+       155,
+       41
+      ]
+     ],
+     "text": "many of the predictions of the target language learning difficulty",
+     "x0": 623,
+     "x1": 1932,
+     "y0": 1995,
+     "y1": 2038,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "formulated",
+       624,
+       2055,
+       190,
+       31
+      ],
+      [
+       "on",
+       833,
+       2067,
+       44,
+       19
+      ],
+      [
+       "the",
+       900,
+       2055,
+       52,
+       31
+      ],
+      [
+       "basis",
+       976,
+       2056,
+       76,
+       30
+      ],
+      [
+       "of",
+       1076,
+       2056,
+       40,
+       30
+      ],
+      [
+       "contrastive",
+       1132,
+       2057,
+       188,
+       29
+      ],
+      [
+       "analysis",
+       1343,
+       2056,
+       126,
+       40
+      ],
+      [
+       "turned",
+       1492,
+       2057,
+       114,
+       30
+      ],
+      [
+       "out",
+       1631,
+       2065,
+       57,
+       22
+      ],
+      [
+       "to",
+       1711,
+       2065,
+       33,
+       22
+      ],
+      [
+       "be",
+       1768,
+       2057,
+       40,
+       30
+      ],
+      [
+       "either",
+       1832,
+       2057,
+       100,
+       30
+      ]
+     ],
+     "text": "formulated on the basis of contrastive analysis turned out to be either",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2055,
+     "y1": 2096,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "uninformative;",
+       624,
+       2114,
+       264,
+       36
+      ],
+      [
+       "teachers",
+       923,
+       2115,
+       138,
+       30
+      ],
+      [
+       "had",
+       1092,
+       2115,
+       62,
+       31
+      ],
+      [
+       "known",
+       1185,
+       2115,
+       124,
+       31
+      ],
+      [
+       "about",
+       1340,
+       2115,
+       98,
+       31
+      ],
+      [
+       "these",
+       1469,
+       2116,
+       86,
+       30
+      ],
+      [
+       "errors",
+       1588,
+       2128,
+       99,
+       19
+      ],
+      [
+       "already,",
+       1719,
+       2116,
+       139,
+       41
+      ],
+      [
+       "or",
+       1896,
+       2128,
+       37,
+       19
+      ]
+     ],
+     "text": "uninformative; teachers had known about these errors already, or",
+     "x0": 624,
+     "x1": 1933,
+     "y0": 2114,
+     "y1": 2157,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "inaccurate;",
+       624,
+       2176,
+       193,
+       34
+      ],
+      [
+       "predicted",
+       841,
+       2175,
+       164,
+       40
+      ],
+      [
+       "errors",
+       1026,
+       2186,
+       98,
+       20
+      ],
+      [
+       "did",
+       1146,
+       2175,
+       54,
+       31
+      ],
+      [
+       "not",
+       1222,
+       2184,
+       57,
+       22
+      ],
+      [
+       "materialize",
+       1300,
+       2176,
+       187,
+       30
+      ],
+      [
+       "in",
+       1509,
+       2177,
+       32,
+       29
+      ],
+      [
+       "the",
+       1564,
+       2176,
+       52,
+       30
+      ],
+      [
+       "learner",
+       1639,
+       2176,
+       120,
+       31
+      ],
+      [
+       "language",
+       1778,
+       2176,
+       153,
+       41
+      ]
+     ],
+     "text": "inaccurate; predicted errors did not materialize in the learner language",
+     "x0": 624,
+     "x1": 1931,
+     "y0": 2175,
+     "y1": 2217,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "while",
+       623,
+       2234,
+       97,
+       31
+      ],
+      [
+       "errors",
+       737,
+       2246,
+       99,
+       19
+      ],
+      [
+       "did",
+       853,
+       2235,
+       54,
+       30
+      ],
+      [
+       "show",
+       924,
+       2235,
+       92,
+       31
+      ],
+      [
+       "up",
+       1032,
+       2246,
+       42,
+       30
+      ],
+      [
+       "that",
+       1093,
+       2235,
+       64,
+       31
+      ],
+      [
+       "the",
+       1174,
+       2235,
+       53,
+       31
+      ],
+      [
+       "contrastive",
+       1245,
+       2237,
+       187,
+       29
+      ],
+      [
+       "analysis",
+       1449,
+       2236,
+       127,
+       41
+      ],
+      [
+       "had",
+       1593,
+       2236,
+       62,
+       31
+      ],
+      [
+       "not",
+       1672,
+       2245,
+       57,
+       22
+      ],
+      [
+       "predicted.",
+       1745,
+       2237,
+       174,
+       40
+      ]
+     ],
+     "text": "while errors did show up that the contrastive analysis had not predicted.",
+     "x0": 623,
+     "x1": 1919,
+     "y0": 2234,
+     "y1": 2277,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "People",
+       624,
+       2294,
+       118,
+       41
+      ],
+      [
+       "came",
+       761,
+       2306,
+       89,
+       19
+      ],
+      [
+       "to",
+       867,
+       2303,
+       32,
+       22
+      ],
+      [
+       "realize",
+       916,
+       2295,
+       110,
+       31
+      ],
+      [
+       "that",
+       1043,
+       2295,
+       64,
+       31
+      ],
+      [
+       "“",
+       1125,
+       2293,
+       16,
+       11
+      ],
+      [
+       "Difference”",
+       1150,
+       2293,
+       177,
+       43
+      ],
+      [
+       "and",
+       1349,
+       2296,
+       61,
+       31
+      ],
+      [
+       "“",
+       1428,
+       2294,
+       16,
+       11
+      ],
+      [
+       "Difficulty”",
+       1454,
+       2293,
+       170,
+       43
+      ],
+      [
+       "are",
+       1646,
+       2307,
+       49,
+       20
+      ],
+      [
+       "not",
+       1712,
+       2304,
+       57,
+       23
+      ],
+      [
+       "identical",
+       1785,
+       2297,
+       146,
+       31
+      ]
+     ],
+     "text": "People came to realize that “ Difference” and “ Difficulty” are not identical",
+     "x0": 624,
+     "x1": 1931,
+     "y0": 2293,
+     "y1": 2336,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "concepts.",
+       624,
+       2363,
+       163,
+       32
+      ],
+      [
+       "In",
+       816,
+       2356,
+       36,
+       29
+      ],
+      [
+       "addition,",
+       868,
+       2355,
+       160,
+       37
+      ],
+      [
+       "because",
+       1050,
+       2355,
+       132,
+       31
+      ],
+      [
+       "of",
+       1200,
+       2355,
+       40,
+       31
+      ],
+      [
+       "its",
+       1248,
+       2357,
+       37,
+       29
+      ],
+      [
+       "association",
+       1301,
+       2357,
+       185,
+       30
+      ],
+      [
+       "with",
+       1502,
+       2356,
+       79,
+       31
+      ],
+      [
+       "an",
+       1598,
+       2368,
+       39,
+       19
+      ],
+      [
+       "outdated",
+       1654,
+       2357,
+       153,
+       30
+      ],
+      [
+       "model",
+       1823,
+       2357,
+       109,
+       31
+      ]
+     ],
+     "text": "concepts. In addition, because of its association with an outdated model",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2355,
+     "y1": 2395,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       625,
+       2414,
+       39,
+       31
+      ],
+      [
+       "language",
+       675,
+       2415,
+       152,
+       40
+      ],
+      [
+       "description",
+       849,
+       2415,
+       191,
+       41
+      ],
+      [
+       "(structuralism)",
+       1065,
+       2413,
+       267,
+       40
+      ],
+      [
+       "and",
+       1361,
+       2416,
+       61,
+       31
+      ],
+      [
+       "the",
+       1443,
+       2416,
+       53,
+       31
+      ],
+      [
+       "increasingly",
+       1517,
+       2416,
+       206,
+       41
+      ],
+      [
+       "discredited",
+       1744,
+       2417,
+       189,
+       31
+      ]
+     ],
+     "text": "of language description (structuralism) and the increasingly discredited",
+     "x0": 625,
+     "x1": 1933,
+     "y0": 2413,
+     "y1": 2457,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning",
+       624,
+       2474,
+       141,
+       41
+      ],
+      [
+       "theory",
+       793,
+       2474,
+       113,
+       41
+      ],
+      [
+       "(",
+       943,
+       2474,
+       11,
+       38
+      ],
+      [
+       "behaviorism",
+       974,
+       2475,
+       213,
+       31
+      ],
+      [
+       "),",
+       1203,
+       2473,
+       36,
+       40
+      ],
+      [
+       "the",
+       1280,
+       2475,
+       53,
+       31
+      ],
+      [
+       "once",
+       1367,
+       2487,
+       83,
+       19
+      ],
+      [
+       "predominant",
+       1484,
+       2476,
+       226,
+       40
+      ],
+      [
+       "contrastive",
+       1744,
+       2478,
+       188,
+       29
+      ]
+     ],
+     "text": "learning theory ( behaviorism ), the once predominant contrastive",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2473,
+     "y1": 2516,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "analysis",
+       624,
+       2534,
+       127,
+       41
+      ],
+      [
+       "was",
+       769,
+       2546,
+       62,
+       20
+      ],
+      [
+       "gradually",
+       850,
+       2535,
+       158,
+       40
+      ],
+      [
+       "replaced",
+       1026,
+       2535,
+       144,
+       41
+      ],
+      [
+       "by",
+       1188,
+       2536,
+       42,
+       40
+      ],
+      [
+       "Error",
+       1247,
+       2537,
+       107,
+       29
+      ],
+      [
+       "Analysis",
+       1370,
+       2536,
+       162,
+       40
+      ],
+      [
+       "(EA).",
+       1552,
+       2537,
+       116,
+       38
+      ]
+     ],
+     "text": "analysis was gradually replaced by Error Analysis (EA).",
+     "x0": 624,
+     "x1": 1668,
+     "y0": 2534,
+     "y1": 2576,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 716,
+   "x1": 1933,
+   "y0": 1936,
+   "y1": 2576,
+   "kind": "body",
+   "cells": [
+    [
+     716
+    ],
+    [
+     623
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     623
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     625
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "However, the contrastive analysis was soon found problematic, for many of the predictions of the target language learning difficulty formulated on the basis of contrastive analysis turned out to be either uninformative; teachers had known about these errors already, or inaccurate; predicted errors did not materialize in the learner language while errors did show up that the contrastive analysis had not predicted. People came to realize that “ Difference” and “ Difficulty” are not identical concepts. In addition, because of its association with an outdated model of language description (structuralism) and the increasingly discredited learning theory ( behaviorism ), the once predominant contrastive analysis was gradually replaced by Error Analysis (EA).",
+   "size": 13.15,
+   "text": "However, the contrastive analysis was soon found problematic, for many of the predictions of the target language learning difficulty formulated on the basis of contrastive analysis turned out to be either uninformative; teachers had known about these errors already, or inaccurate; predicted errors did not materialize in the learner language while errors did show up that the contrastive analysis had not predicted. People came to realize that “ Difference” and “ Difficulty” are not identical concepts. In addition, because of its association with an outdated model of language description (structuralism) and the increasingly discredited learning theory ( behaviorism ), the once predominant contrastive analysis was gradually replaced by Error Analysis (EA).",
+   "nlines": 11
+  }
+ ]
+}

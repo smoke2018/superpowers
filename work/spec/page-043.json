@@ -1,0 +1,2814 @@
+{
+ "page": 43,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 630,
+ "right_margin": 1934,
+ "body_size": 13.3,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [
+  {
+   "text": "Atypical development",
+   "x0": 621,
+   "x1": 1159,
+   "y0": 1564,
+   "y1": 1632,
+   "bar": [
+    28,
+    1536,
+    1263,
+    1632
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 10 Language Acquisition",
+   "x0": 1415,
+   "x1": 1910,
+   "y0": 2896,
+   "y1": 2930
+  },
+  {
+   "text": "153",
+   "x0": 1966,
+   "x1": 2029,
+   "y0": 2901,
+   "y1": 2929
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "following",
+       620,
+       277,
+       168,
+       40
+      ],
+      [
+       "school",
+       804,
+       277,
+       111,
+       30
+      ],
+      [
+       "dialogue;",
+       934,
+       276,
+       163,
+       41
+      ]
+     ],
+     "text": "following school dialogue;",
+     "x0": 620,
+     "x1": 1097,
+     "y0": 276,
+     "y1": 317,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 620,
+   "x1": 1097,
+   "y0": 276,
+   "y1": 317,
+   "kind": "body",
+   "cells": [
+    [
+     620
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "following school dialogue;",
+   "size": 12.64,
+   "text": "following school dialogue;",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(10-12)",
+       715,
+       354,
+       168,
+       40
+      ],
+      [
+       "Teacher:",
+       917,
+       356,
+       173,
+       31
+      ],
+      [
+       "That",
+       1126,
+       356,
+       83,
+       31
+      ],
+      [
+       "tube’s",
+       1227,
+       356,
+       101,
+       31
+      ],
+      [
+       "broken.",
+       1346,
+       356,
+       135,
+       30
+      ]
+     ],
+     "text": "(10-12) Teacher: That tube’s broken.",
+     "x0": 715,
+     "x1": 1481,
+     "y0": 354,
+     "y1": 394,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 715,
+   "x1": 1481,
+   "y0": 354,
+   "y1": 394,
+   "kind": "example",
+   "cells": [
+    [
+     715,
+     883
+    ]
+   ],
+   "style": "example",
+   "num": "10-12",
+   "title": "Teacher: That tube’s broken.",
+   "size": 14.7,
+   "text": "(10-12) Teacher: That tube’s broken.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Child:",
+       918,
+       411,
+       120,
+       47
+      ],
+      [
+       "Yes,",
+       1125,
+       417,
+       81,
+       36
+      ],
+      [
+       "sir.",
+       1230,
+       416,
+       49,
+       30
+      ]
+     ],
+     "text": "Child: Yes, sir.",
+     "x0": 918,
+     "x1": 1279,
+     "y0": 411,
+     "y1": 458,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 918,
+   "x1": 1279,
+   "y0": 411,
+   "y1": 458,
+   "kind": "body",
+   "cells": [
+    [
+     918,
+     1125
+    ]
+   ],
+   "col2_x": 1125,
+   "style": "table",
+   "num": null,
+   "title": "Child: Yes, sir.",
+   "size": 16.93,
+   "text": "Child: Yes, sir.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Teacher:",
+       917,
+       475,
+       174,
+       31
+      ],
+      [
+       "Don’t",
+       1126,
+       475,
+       104,
+       30
+      ],
+      [
+       "just",
+       1246,
+       476,
+       65,
+       39
+      ],
+      [
+       "say",
+       1333,
+       486,
+       51,
+       29
+      ],
+      [
+       "“yes",
+       1408,
+       472,
+       80,
+       43
+      ],
+      [
+       "sir”.",
+       1511,
+       472,
+       78,
+       33
+      ],
+      [
+       "I",
+       1625,
+       476,
+       11,
+       29
+      ],
+      [
+       "want",
+       1660,
+       483,
+       87,
+       22
+      ],
+      [
+       "to",
+       1769,
+       483,
+       34,
+       22
+      ],
+      [
+       "know",
+       1826,
+       474,
+       100,
+       31
+      ]
+     ],
+     "text": "Teacher: Don’t just say “yes sir”. I want to know",
+     "x0": 917,
+     "x1": 1926,
+     "y0": 472,
+     "y1": 515,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "who",
+       918,
+       535,
+       77,
+       31
+      ],
+      [
+       "did",
+       1014,
+       535,
+       54,
+       31
+      ],
+      [
+       "it.",
+       1087,
+       536,
+       32,
+       30
+      ]
+     ],
+     "text": "who did it.",
+     "x0": 918,
+     "x1": 1119,
+     "y0": 535,
+     "y1": 566,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 917,
+   "x1": 1926,
+   "y0": 472,
+   "y1": 566,
+   "kind": "body",
+   "cells": [
+    [
+     917
+    ],
+    [
+     918
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Teacher: Don’t just say “yes sir”. I want to know who did it.",
+   "size": 13.3,
+   "text": "Teacher: Don’t just say “yes sir”. I want to know who did it.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Here",
+       621,
+       619,
+       86,
+       29
+      ],
+      [
+       "the",
+       726,
+       618,
+       53,
+       30
+      ],
+      [
+       "statement",
+       796,
+       626,
+       167,
+       22
+      ],
+      [
+       "actually",
+       980,
+       617,
+       131,
+       41
+      ],
+      [
+       "functioned",
+       1128,
+       617,
+       189,
+       31
+      ],
+      [
+       "as",
+       1335,
+       628,
+       28,
+       20
+      ],
+      [
+       "a",
+       1381,
+       629,
+       16,
+       19
+      ],
+      [
+       "request",
+       1414,
+       625,
+       125,
+       33
+      ],
+      [
+       "for",
+       1556,
+       617,
+       49,
+       31
+      ],
+      [
+       "information,",
+       1622,
+       617,
+       224,
+       42
+      ],
+      [
+       "but",
+       1869,
+       617,
+       58,
+       31
+      ]
+     ],
+     "text": "Here the statement actually functioned as a request for information, but",
+     "x0": 621,
+     "x1": 1927,
+     "y0": 617,
+     "y1": 659,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       621,
+       677,
+       52,
+       31
+      ],
+      [
+       "child",
+       690,
+       677,
+       84,
+       31
+      ],
+      [
+       "did",
+       791,
+       678,
+       54,
+       30
+      ],
+      [
+       "not",
+       861,
+       686,
+       57,
+       22
+      ],
+      [
+       "understand",
+       934,
+       678,
+       192,
+       30
+      ],
+      [
+       "this.",
+       1141,
+       677,
+       69,
+       31
+      ],
+      [
+       "Most",
+       1240,
+       679,
+       88,
+       29
+      ],
+      [
+       "parents",
+       1343,
+       686,
+       122,
+       32
+      ],
+      [
+       "introduce",
+       1481,
+       677,
+       168,
+       31
+      ],
+      [
+       "these",
+       1666,
+       677,
+       87,
+       31
+      ],
+      [
+       "subtleties",
+       1769,
+       677,
+       158,
+       31
+      ]
+     ],
+     "text": "the child did not understand this. Most parents introduce these subtleties",
+     "x0": 621,
+     "x1": 1927,
+     "y0": 677,
+     "y1": 718,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       620,
+       739,
+       32,
+       29
+      ],
+      [
+       "their",
+       672,
+       737,
+       80,
+       31
+      ],
+      [
+       "speech",
+       770,
+       737,
+       114,
+       41
+      ],
+      [
+       "when",
+       903,
+       737,
+       97,
+       31
+      ],
+      [
+       "their",
+       1019,
+       737,
+       81,
+       31
+      ],
+      [
+       "child",
+       1118,
+       737,
+       84,
+       31
+      ],
+      [
+       "is",
+       1220,
+       739,
+       23,
+       29
+      ],
+      [
+       "about",
+       1262,
+       737,
+       98,
+       31
+      ],
+      [
+       "three",
+       1377,
+       737,
+       88,
+       31
+      ],
+      [
+       "years",
+       1482,
+       748,
+       86,
+       30
+      ],
+      [
+       "old.",
+       1587,
+       737,
+       64,
+       31
+      ],
+      [
+       "By",
+       1680,
+       738,
+       49,
+       40
+      ],
+      [
+       "the",
+       1748,
+       737,
+       52,
+       31
+      ],
+      [
+       "age",
+       1819,
+       749,
+       56,
+       29
+      ],
+      [
+       "of",
+       1894,
+       737,
+       40,
+       31
+      ]
+     ],
+     "text": "in their speech when their child is about three years old. By the age of",
+     "x0": 620,
+     "x1": 1934,
+     "y0": 737,
+     "y1": 778,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "three",
+       621,
+       797,
+       87,
+       31
+      ],
+      [
+       "or",
+       729,
+       809,
+       37,
+       19
+      ],
+      [
+       "four,",
+       789,
+       797,
+       89,
+       38
+      ],
+      [
+       "children",
+       908,
+       797,
+       142,
+       31
+      ],
+      [
+       "can",
+       1075,
+       809,
+       58,
+       19
+      ],
+      [
+       "respond",
+       1158,
+       797,
+       136,
+       41
+      ],
+      [
+       "to",
+       1319,
+       806,
+       33,
+       22
+      ],
+      [
+       "indirect",
+       1377,
+       797,
+       134,
+       31
+      ],
+      [
+       "requests",
+       1536,
+       806,
+       137,
+       32
+      ],
+      [
+       "and",
+       1698,
+       798,
+       62,
+       30
+      ],
+      [
+       "produce",
+       1784,
+       798,
+       143,
+       40
+      ]
+     ],
+     "text": "three or four, children can respond to indirect requests and produce",
+     "x0": 621,
+     "x1": 1927,
+     "y0": 797,
+     "y1": 838,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "polite",
+       620,
+       857,
+       98,
+       41
+      ],
+      [
+       "direct",
+       738,
+       858,
+       98,
+       30
+      ],
+      [
+       "requests.",
+       852,
+       866,
+       148,
+       32
+      ],
+      [
+       "By",
+       1029,
+       859,
+       48,
+       39
+      ],
+      [
+       "the",
+       1092,
+       857,
+       53,
+       31
+      ],
+      [
+       "age",
+       1162,
+       869,
+       56,
+       29
+      ],
+      [
+       "of",
+       1234,
+       857,
+       41,
+       31
+      ],
+      [
+       "elementary",
+       1284,
+       857,
+       193,
+       40
+      ],
+      [
+       "school",
+       1492,
+       857,
+       111,
+       31
+      ],
+      [
+       "they",
+       1619,
+       857,
+       76,
+       40
+      ],
+      [
+       "can",
+       1711,
+       868,
+       57,
+       20
+      ],
+      [
+       "produce",
+       1784,
+       857,
+       143,
+       41
+      ]
+     ],
+     "text": "polite direct requests. By the age of elementary school they can produce",
+     "x0": 620,
+     "x1": 1927,
+     "y0": 857,
+     "y1": 898,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "both",
+       620,
+       917,
+       80,
+       31
+      ],
+      [
+       "direct",
+       721,
+       917,
+       98,
+       31
+      ],
+      [
+       "and",
+       835,
+       917,
+       62,
+       31
+      ],
+      [
+       "indirect",
+       912,
+       917,
+       134,
+       31
+      ],
+      [
+       "requests.",
+       1062,
+       926,
+       148,
+       32
+      ],
+      [
+       "By",
+       1238,
+       918,
+       49,
+       39
+      ],
+      [
+       "the",
+       1304,
+       917,
+       52,
+       30
+      ],
+      [
+       "age",
+       1373,
+       928,
+       56,
+       29
+      ],
+      [
+       "of",
+       1446,
+       916,
+       40,
+       31
+      ],
+      [
+       "seven",
+       1495,
+       928,
+       96,
+       20
+      ],
+      [
+       "or",
+       1607,
+       928,
+       37,
+       20
+      ],
+      [
+       "eight,",
+       1660,
+       917,
+       103,
+       40
+      ],
+      [
+       "they",
+       1786,
+       917,
+       75,
+       40
+      ],
+      [
+       "are",
+       1877,
+       928,
+       50,
+       20
+      ]
+     ],
+     "text": "both direct and indirect requests. By the age of seven or eight, they are",
+     "x0": 620,
+     "x1": 1927,
+     "y0": 916,
+     "y1": 958,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "able",
+       621,
+       977,
+       67,
+       30
+      ],
+      [
+       "to",
+       708,
+       985,
+       33,
+       23
+      ],
+      [
+       "hint.",
+       760,
+       976,
+       79,
+       31
+      ]
+     ],
+     "text": "able to hint.",
+     "x0": 621,
+     "x1": 839,
+     "y0": 976,
+     "y1": 1008,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 621,
+   "x1": 1934,
+   "y0": 617,
+   "y1": 1008,
+   "kind": "body",
+   "cells": [
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     620
+    ],
+    [
+     621
+    ],
+    [
+     620
+    ],
+    [
+     620
+    ],
+    [
+     621
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Here the statement actually functioned as a request for information, but the child did not understand this. Most parents introduce these subtleties in their speech when their child is about three years old. By the age of three or four, children can respond to indirect requests and produce polite direct requests. By the age of elementary school they can produce both direct and indirect requests. By the age of seven or eight, they are able to hint.",
+   "size": 13.04,
+   "text": "Here the statement actually functioned as a request for information, but the child did not understand this. Most parents introduce these subtleties in their speech when their child is about three years old. By the age of three or four, children can respond to indirect requests and produce polite direct requests. By the age of elementary school they can produce both direct and indirect requests. By the age of seven or eight, they are able to hint.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Children’s",
+       714,
+       1036,
+       180,
+       31
+      ],
+      [
+       "language",
+       909,
+       1036,
+       152,
+       41
+      ],
+      [
+       "learning",
+       1076,
+       1037,
+       141,
+       40
+      ],
+      [
+       "is",
+       1232,
+       1038,
+       23,
+       29
+      ],
+      [
+       "not",
+       1270,
+       1045,
+       58,
+       22
+      ],
+      [
+       "complete",
+       1344,
+       1037,
+       160,
+       40
+      ],
+      [
+       "by",
+       1519,
+       1036,
+       42,
+       41
+      ],
+      [
+       "the",
+       1577,
+       1036,
+       53,
+       31
+      ],
+      [
+       "time",
+       1647,
+       1038,
+       76,
+       29
+      ],
+      [
+       "when",
+       1739,
+       1037,
+       98,
+       30
+      ],
+      [
+       "they",
+       1853,
+       1037,
+       75,
+       40
+      ]
+     ],
+     "text": "Children’s language learning is not complete by the time when they",
+     "x0": 714,
+     "x1": 1928,
+     "y0": 1036,
+     "y1": 1077,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "enter",
+       622,
+       1104,
+       88,
+       22
+      ],
+      [
+       "school",
+       731,
+       1096,
+       110,
+       31
+      ],
+      [
+       "at",
+       869,
+       1105,
+       28,
+       22
+      ],
+      [
+       "the",
+       924,
+       1096,
+       53,
+       31
+      ],
+      [
+       "age",
+       1005,
+       1108,
+       55,
+       29
+      ],
+      [
+       "of",
+       1088,
+       1096,
+       40,
+       31
+      ],
+      [
+       "5",
+       1147,
+       1098,
+       17,
+       29
+      ],
+      [
+       "or",
+       1195,
+       1108,
+       37,
+       19
+      ],
+      [
+       "6.",
+       1256,
+       1098,
+       32,
+       29
+      ],
+      [
+       "More",
+       1328,
+       1098,
+       96,
+       29
+      ],
+      [
+       "currently,",
+       1453,
+       1096,
+       174,
+       40
+      ],
+      [
+       "it",
+       1660,
+       1098,
+       23,
+       29
+      ],
+      [
+       "has",
+       1710,
+       1096,
+       53,
+       31
+      ],
+      [
+       "become",
+       1790,
+       1097,
+       137,
+       30
+      ]
+     ],
+     "text": "enter school at the age of 5 or 6. More currently, it has become",
+     "x0": 622,
+     "x1": 1927,
+     "y0": 1096,
+     "y1": 1137,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "apparent",
+       621,
+       1164,
+       149,
+       32
+      ],
+      [
+       "that",
+       788,
+       1156,
+       65,
+       30
+      ],
+      [
+       "a",
+       871,
+       1167,
+       15,
+       19
+      ],
+      [
+       "great",
+       905,
+       1165,
+       85,
+       31
+      ],
+      [
+       "deal",
+       1008,
+       1156,
+       68,
+       31
+      ],
+      [
+       "of",
+       1094,
+       1156,
+       41,
+       30
+      ],
+      [
+       "linguistic",
+       1145,
+       1156,
+       156,
+       40
+      ],
+      [
+       "growth",
+       1320,
+       1156,
+       128,
+       40
+      ],
+      [
+       "occurs",
+       1466,
+       1167,
+       111,
+       20
+      ],
+      [
+       "during",
+       1596,
+       1156,
+       116,
+       40
+      ],
+      [
+       "the",
+       1729,
+       1156,
+       53,
+       31
+      ],
+      [
+       "school-",
+       1802,
+       1156,
+       129,
+       31
+      ]
+     ],
+     "text": "apparent that a great deal of linguistic growth occurs during the school-",
+     "x0": 621,
+     "x1": 1931,
+     "y0": 1156,
+     "y1": 1196,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "age",
+       621,
+       1226,
+       56,
+       30
+      ],
+      [
+       "years,",
+       694,
+       1226,
+       102,
+       30
+      ],
+      [
+       "adolescence,",
+       817,
+       1216,
+       223,
+       37
+      ],
+      [
+       "and",
+       1061,
+       1215,
+       62,
+       31
+      ],
+      [
+       "even",
+       1138,
+       1227,
+       81,
+       19
+      ],
+      [
+       "the",
+       1236,
+       1215,
+       52,
+       31
+      ],
+      [
+       "adulthood.",
+       1304,
+       1215,
+       187,
+       31
+      ],
+      [
+       "It",
+       1520,
+       1217,
+       26,
+       29
+      ],
+      [
+       "seems",
+       1561,
+       1227,
+       100,
+       19
+      ],
+      [
+       "that",
+       1677,
+       1216,
+       65,
+       30
+      ],
+      [
+       "a",
+       1757,
+       1227,
+       16,
+       19
+      ],
+      [
+       "person’s",
+       1788,
+       1216,
+       140,
+       40
+      ]
+     ],
+     "text": "age years, adolescence, and even the adulthood. It seems that a person’s",
+     "x0": 621,
+     "x1": 1928,
+     "y0": 1215,
+     "y1": 1256,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "development",
+       622,
+       1275,
+       228,
+       41
+      ],
+      [
+       "of",
+       868,
+       1275,
+       41,
+       31
+      ],
+      [
+       "language",
+       917,
+       1275,
+       152,
+       41
+      ],
+      [
+       "has",
+       1086,
+       1275,
+       52,
+       31
+      ],
+      [
+       "no",
+       1154,
+       1286,
+       44,
+       20
+      ],
+      [
+       "obvious",
+       1215,
+       1275,
+       136,
+       31
+      ],
+      [
+       "point",
+       1368,
+       1277,
+       91,
+       39
+      ],
+      [
+       "of",
+       1476,
+       1275,
+       40,
+       31
+      ],
+      [
+       "completion",
+       1526,
+       1275,
+       198,
+       41
+      ],
+      [
+       "(",
+       1745,
+       1273,
+       12,
+       40
+      ],
+      [
+       "Nippod,",
+       1770,
+       1273,
+       152,
+       43
+      ]
+     ],
+     "text": "development of language has no obvious point of completion ( Nippod,",
+     "x0": 622,
+     "x1": 1922,
+     "y0": 1273,
+     "y1": 1316,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "1988).",
+       623,
+       1333,
+       122,
+       39
+      ]
+     ],
+     "text": "1988).",
+     "x0": 623,
+     "x1": 745,
+     "y0": 1333,
+     "y1": 1372,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 714,
+   "x1": 1931,
+   "y0": 1036,
+   "y1": 1372,
+   "kind": "body",
+   "cells": [
+    [
+     714
+    ],
+    [
+     622
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     622
+    ],
+    [
+     623
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Children’s language learning is not complete by the time when they enter school at the age of 5 or 6. More currently, it has become apparent that a great deal of linguistic growth occurs during the school- age years, adolescence, and even the adulthood. It seems that a person’s development of language has no obvious point of completion ( Nippod, 1988).",
+   "size": 13.3,
+   "text": "Children’s language learning is not complete by the time when they enter school at the age of 5 or 6. More currently, it has become apparent that a great deal of linguistic growth occurs during the school- age years, adolescence, and even the adulthood. It seems that a person’s development of language has no obvious point of completion ( Nippod, 1988).",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Not",
+       623,
+       1784,
+       71,
+       29
+      ],
+      [
+       "all",
+       711,
+       1782,
+       37,
+       31
+      ],
+      [
+       "the",
+       770,
+       1782,
+       53,
+       31
+      ],
+      [
+       "children",
+       846,
+       1782,
+       142,
+       32
+      ],
+      [
+       "achieve",
+       1010,
+       1782,
+       130,
+       31
+      ],
+      [
+       "the",
+       1163,
+       1783,
+       52,
+       31
+      ],
+      [
+       "same",
+       1238,
+       1794,
+       84,
+       20
+      ],
+      [
+       "level",
+       1344,
+       1783,
+       80,
+       31
+      ],
+      [
+       "of",
+       1447,
+       1783,
+       40,
+       31
+      ],
+      [
+       "language",
+       1502,
+       1783,
+       153,
+       41
+      ],
+      [
+       "development.",
+       1677,
+       1783,
+       240,
+       41
+      ]
+     ],
+     "text": "Not all the children achieve the same level of language development.",
+     "x0": 623,
+     "x1": 1917,
+     "y0": 1782,
+     "y1": 1824,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Some",
+       623,
+       1844,
+       97,
+       29
+      ],
+      [
+       "acquisition",
+       739,
+       1844,
+       187,
+       39
+      ],
+      [
+       "may",
+       946,
+       1854,
+       72,
+       29
+      ],
+      [
+       "be",
+       1036,
+       1843,
+       40,
+       31
+      ],
+      [
+       "delayed",
+       1095,
+       1843,
+       131,
+       41
+      ],
+      [
+       "but",
+       1245,
+       1843,
+       57,
+       31
+      ],
+      [
+       "follow",
+       1320,
+       1843,
+       111,
+       31
+      ],
+      [
+       "the",
+       1451,
+       1843,
+       53,
+       31
+      ],
+      [
+       "same",
+       1522,
+       1855,
+       85,
+       19
+      ],
+      [
+       "rules",
+       1626,
+       1843,
+       80,
+       31
+      ],
+      [
+       "of",
+       1725,
+       1843,
+       41,
+       31
+      ],
+      [
+       "language",
+       1776,
+       1843,
+       153,
+       41
+      ]
+     ],
+     "text": "Some acquisition may be delayed but follow the same rules of language",
+     "x0": 623,
+     "x1": 1929,
+     "y0": 1843,
+     "y1": 1884,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "development.",
+       623,
+       1903,
+       238,
+       41
+      ],
+      [
+       "Atypical",
+       909,
+       1903,
+       144,
+       41
+      ],
+      [
+       "language",
+       1091,
+       1903,
+       152,
+       41
+      ],
+      [
+       "development",
+       1282,
+       1904,
+       228,
+       41
+      ],
+      [
+       "(abnormal",
+       1552,
+       1901,
+       186,
+       41
+      ],
+      [
+       "language",
+       1776,
+       1904,
+       153,
+       41
+      ]
+     ],
+     "text": "development. Atypical language development (abnormal language",
+     "x0": 623,
+     "x1": 1929,
+     "y0": 1901,
+     "y1": 1945,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "development)",
+       623,
+       1961,
+       248,
+       42
+      ],
+      [
+       "may",
+       897,
+       1975,
+       73,
+       29
+      ],
+      [
+       "occur",
+       988,
+       1975,
+       98,
+       19
+      ],
+      [
+       "due",
+       1104,
+       1964,
+       62,
+       30
+      ],
+      [
+       "to",
+       1186,
+       1972,
+       33,
+       22
+      ],
+      [
+       "trauma",
+       1238,
+       1972,
+       119,
+       22
+      ],
+      [
+       "or",
+       1376,
+       1975,
+       37,
+       19
+      ],
+      [
+       "injury.",
+       1430,
+       1965,
+       114,
+       39
+      ]
+     ],
+     "text": "development) may occur due to trauma or injury.",
+     "x0": 623,
+     "x1": 1544,
+     "y0": 1961,
+     "y1": 2004,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 623,
+   "x1": 1929,
+   "y0": 1782,
+   "y1": 2004,
+   "kind": "body",
+   "cells": [
+    [
+     623
+    ],
+    [
+     623
+    ],
+    [
+     623
+    ],
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Not all the children achieve the same level of language development. Some acquisition may be delayed but follow the same rules of language development. Atypical language development (abnormal language development) may occur due to trauma or injury.",
+   "size": 13.3,
+   "text": "Not all the children achieve the same level of language development. Some acquisition may be delayed but follow the same rules of language development. Atypical language development (abnormal language development) may occur due to trauma or injury.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       715,
+       2023,
+       71,
+       30
+      ],
+      [
+       "atypical",
+       804,
+       2023,
+       132,
+       41
+      ],
+      [
+       "language",
+       953,
+       2023,
+       152,
+       41
+      ],
+      [
+       "development",
+       1123,
+       2024,
+       229,
+       40
+      ],
+      [
+       "includes",
+       1370,
+       2024,
+       140,
+       30
+      ],
+      [
+       "hearing",
+       1528,
+       2024,
+       149,
+       40
+      ],
+      [
+       "impairment",
+       1694,
+       2024,
+       236,
+       40
+      ]
+     ],
+     "text": "The atypical language development includes hearing impairment",
+     "x0": 715,
+     "x1": 1930,
+     "y0": 2023,
+     "y1": 2064,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "(",
+       627,
+       2080,
+       11,
+       40
+      ],
+      [
+       "which",
+       650,
+       2080,
+       107,
+       40
+      ],
+      [
+       "can",
+       777,
+       2094,
+       57,
+       19
+      ],
+      [
+       "be",
+       852,
+       2083,
+       40,
+       30
+      ],
+      [
+       "slight",
+       911,
+       2083,
+       92,
+       40
+      ],
+      [
+       "or",
+       1021,
+       2095,
+       36,
+       18
+      ],
+      [
+       "severe",
+       1075,
+       2094,
+       106,
+       20
+      ],
+      [
+       "and",
+       1200,
+       2084,
+       61,
+       30
+      ],
+      [
+       "may",
+       1280,
+       2095,
+       72,
+       29
+      ],
+      [
+       "lead",
+       1370,
+       2083,
+       68,
+       31
+      ],
+      [
+       "to",
+       1457,
+       2092,
+       33,
+       22
+      ],
+      [
+       "minor",
+       1509,
+       2085,
+       107,
+       29
+      ],
+      [
+       "loss",
+       1634,
+       2083,
+       58,
+       31
+      ],
+      [
+       "or",
+       1712,
+       2095,
+       37,
+       19
+      ],
+      [
+       "total",
+       1768,
+       2084,
+       75,
+       30
+      ],
+      [
+       "lack",
+       1862,
+       2084,
+       68,
+       30
+      ]
+     ],
+     "text": "( which can be slight or severe and may lead to minor loss or total lack",
+     "x0": 627,
+     "x1": 1930,
+     "y0": 2080,
+     "y1": 2124,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       624,
+       2142,
+       40,
+       31
+      ],
+      [
+       "language",
+       685,
+       2142,
+       153,
+       41
+      ],
+      [
+       "),",
+       853,
+       2141,
+       36,
+       39
+      ],
+      [
+       "mental",
+       927,
+       2143,
+       137,
+       30
+      ],
+      [
+       "retardation",
+       1096,
+       2143,
+       219,
+       31
+      ],
+      [
+       "(",
+       1351,
+       2141,
+       11,
+       40
+      ],
+      [
+       "which",
+       1381,
+       2143,
+       108,
+       31
+      ],
+      [
+       "may",
+       1522,
+       2155,
+       72,
+       29
+      ],
+      [
+       "cause",
+       1627,
+       2155,
+       90,
+       19
+      ],
+      [
+       "a",
+       1751,
+       2155,
+       15,
+       19
+      ],
+      [
+       "delayed",
+       1799,
+       2144,
+       131,
+       40
+      ]
+     ],
+     "text": "of language ), mental retardation ( which may cause a delayed",
+     "x0": 624,
+     "x1": 1930,
+     "y0": 2141,
+     "y1": 2184,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       622,
+       2202,
+       152,
+       41
+      ],
+      [
+       "acquisition",
+       798,
+       2200,
+       211,
+       43
+      ],
+      [
+       "),",
+       1026,
+       2229,
+       8,
+       11
+      ],
+      [
+       "autism",
+       1066,
+       2204,
+       132,
+       30
+      ],
+      [
+       "(language",
+       1228,
+       2201,
+       179,
+       43
+      ],
+      [
+       "impairment",
+       1434,
+       2205,
+       204,
+       39
+      ],
+      [
+       "from",
+       1663,
+       2203,
+       85,
+       31
+      ],
+      [
+       "the",
+       1775,
+       2203,
+       53,
+       31
+      ],
+      [
+       "very",
+       1854,
+       2215,
+       77,
+       30
+      ]
+     ],
+     "text": "language acquisition ), autism (language impairment from the very",
+     "x0": 622,
+     "x1": 1931,
+     "y0": 2200,
+     "y1": 2245,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "beginning),",
+       624,
+       2261,
+       221,
+       42
+      ],
+      [
+       "stuttering",
+       879,
+       2264,
+       190,
+       39
+      ],
+      [
+       "(repetition",
+       1100,
+       2261,
+       198,
+       43
+      ],
+      [
+       "of",
+       1326,
+       2263,
+       41,
+       31
+      ],
+      [
+       "sounds,",
+       1387,
+       2263,
+       134,
+       39
+      ],
+      [
+       "syllables,",
+       1554,
+       2263,
+       155,
+       41
+      ],
+      [
+       "or",
+       1743,
+       2275,
+       38,
+       19
+      ],
+      [
+       "phrases",
+       1807,
+       2264,
+       124,
+       41
+      ]
+     ],
+     "text": "beginning), stuttering (repetition of sounds, syllables, or phrases",
+     "x0": 624,
+     "x1": 1931,
+     "y0": 2261,
+     "y1": 2305,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "where",
+       624,
+       2322,
+       108,
+       31
+      ],
+      [
+       "the",
+       751,
+       2322,
+       53,
+       31
+      ],
+      [
+       "speaker",
+       823,
+       2322,
+       129,
+       41
+      ],
+      [
+       "can",
+       971,
+       2334,
+       57,
+       19
+      ],
+      [
+       "not",
+       1048,
+       2331,
+       58,
+       23
+      ],
+      [
+       "“release”",
+       1129,
+       2320,
+       163,
+       34
+      ],
+      [
+       "the",
+       1320,
+       2323,
+       53,
+       31
+      ],
+      [
+       "words)",
+       1394,
+       2321,
+       127,
+       40
+      ],
+      [
+       ",",
+       1538,
+       2350,
+       8,
+       10
+      ],
+      [
+       "aphasia",
+       1573,
+       2323,
+       144,
+       41
+      ],
+      [
+       "(",
+       1729,
+       2316,
+       18,
+       52
+      ],
+      [
+       "partial",
+       1742,
+       2321,
+       130,
+       43
+      ],
+      [
+       "or",
+       1895,
+       2335,
+       37,
+       20
+      ]
+     ],
+     "text": "where the speaker can not “release” the words) , aphasia ( partial or",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2316,
+     "y1": 2368,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "total",
+       624,
+       2382,
+       75,
+       31
+      ],
+      [
+       "loss",
+       730,
+       2382,
+       58,
+       31
+      ],
+      [
+       "of",
+       825,
+       2382,
+       40,
+       31
+      ],
+      [
+       "language",
+       893,
+       2383,
+       152,
+       40
+      ],
+      [
+       "due",
+       1082,
+       2383,
+       62,
+       31
+      ],
+      [
+       "to",
+       1181,
+       2392,
+       33,
+       22
+      ],
+      [
+       "brain",
+       1251,
+       2383,
+       88,
+       31
+      ],
+      [
+       "damage",
+       1375,
+       2384,
+       131,
+       40
+      ],
+      [
+       ")",
+       1524,
+       2382,
+       11,
+       39
+      ],
+      [
+       "and",
+       1579,
+       2384,
+       63,
+       30
+      ],
+      [
+       "dyslexia",
+       1677,
+       2384,
+       155,
+       40
+      ],
+      [
+       "and",
+       1870,
+       2384,
+       61,
+       31
+      ]
+     ],
+     "text": "total loss of language due to brain damage ) and dyslexia and",
+     "x0": 624,
+     "x1": 1931,
+     "y0": 2382,
+     "y1": 2424,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "dysgraphia",
+       624,
+       2442,
+       213,
+       40
+      ],
+      [
+       "(",
+       845,
+       2436,
+       18,
+       52
+      ],
+      [
+       "disorders",
+       858,
+       2440,
+       178,
+       40
+      ],
+      [
+       "in",
+       1051,
+       2444,
+       33,
+       29
+      ],
+      [
+       "reading",
+       1099,
+       2443,
+       130,
+       40
+      ],
+      [
+       "and",
+       1244,
+       2443,
+       61,
+       31
+      ],
+      [
+       "writing",
+       1320,
+       2444,
+       128,
+       40
+      ],
+      [
+       "which",
+       1462,
+       2443,
+       110,
+       31
+      ],
+      [
+       "may",
+       1586,
+       2454,
+       73,
+       30
+      ],
+      [
+       "be",
+       1674,
+       2443,
+       40,
+       31
+      ],
+      [
+       "acquired",
+       1730,
+       2444,
+       150,
+       40
+      ],
+      [
+       "or",
+       1895,
+       2455,
+       37,
+       19
+      ]
+     ],
+     "text": "dysgraphia ( disorders in reading and writing which may be acquired or",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2436,
+     "y1": 2488,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "developmental).",
+       624,
+       2500,
+       295,
+       42
+      ],
+      [
+       "Recently",
+       950,
+       2503,
+       160,
+       40
+      ],
+      [
+       "linguists",
+       1132,
+       2503,
+       140,
+       40
+      ],
+      [
+       "have",
+       1296,
+       2503,
+       78,
+       31
+      ],
+      [
+       "made",
+       1398,
+       2504,
+       92,
+       30
+      ],
+      [
+       "lots",
+       1512,
+       2503,
+       59,
+       31
+      ],
+      [
+       "of",
+       1595,
+       2503,
+       40,
+       31
+      ],
+      [
+       "studies",
+       1650,
+       2504,
+       116,
+       30
+      ],
+      [
+       "in",
+       1788,
+       2505,
+       32,
+       29
+      ],
+      [
+       "these",
+       1844,
+       2504,
+       87,
+       30
+      ]
+     ],
+     "text": "developmental). Recently linguists have made lots of studies in these",
+     "x0": 624,
+     "x1": 1931,
+     "y0": 2500,
+     "y1": 2543,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "aspects",
+       624,
+       2570,
+       116,
+       32
+      ],
+      [
+       "to",
+       760,
+       2570,
+       32,
+       22
+      ],
+      [
+       "investigate",
+       814,
+       2563,
+       183,
+       39
+      ],
+      [
+       "more",
+       1020,
+       2573,
+       90,
+       20
+      ],
+      [
+       "on",
+       1133,
+       2574,
+       43,
+       18
+      ],
+      [
+       "the",
+       1200,
+       2563,
+       53,
+       30
+      ],
+      [
+       "nature",
+       1275,
+       2571,
+       109,
+       22
+      ],
+      [
+       "and",
+       1407,
+       2563,
+       61,
+       30
+      ],
+      [
+       "process",
+       1490,
+       2574,
+       124,
+       29
+      ],
+      [
+       "of",
+       1637,
+       2562,
+       40,
+       31
+      ],
+      [
+       "first",
+       1693,
+       2563,
+       64,
+       30
+      ],
+      [
+       "language",
+       1779,
+       2563,
+       152,
+       40
+      ]
+     ],
+     "text": "aspects to investigate more on the nature and process of first language",
+     "x0": 624,
+     "x1": 1931,
+     "y0": 2562,
+     "y1": 2603,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "acquisition.",
+       624,
+       2622,
+       198,
+       39
+      ]
+     ],
+     "text": "acquisition.",
+     "x0": 624,
+     "x1": 822,
+     "y0": 2622,
+     "y1": 2661,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 715,
+   "x1": 1932,
+   "y0": 2023,
+   "y1": 2661,
+   "kind": "body",
+   "cells": [
+    [
+     715
+    ],
+    [
+     627
+    ],
+    [
+     624
+    ],
+    [
+     622
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The atypical language development includes hearing impairment ( which can be slight or severe and may lead to minor loss or total lack of language ), mental retardation ( which may cause a delayed language acquisition ), autism (language impairment from the very beginning), stuttering (repetition of sounds, syllables, or phrases where the speaker can not “release” the words) , aphasia ( partial or total loss of language due to brain damage ) and dyslexia and dysgraphia ( disorders in reading and writing which may be acquired or developmental). Recently linguists have made lots of studies in these aspects to investigate more on the nature and process of first language acquisition.",
+   "size": 13.3,
+   "text": "The atypical language development includes hearing impairment ( which can be slight or severe and may lead to minor loss or total lack of language ), mental retardation ( which may cause a delayed language acquisition ), autism (language impairment from the very beginning), stuttering (repetition of sounds, syllables, or phrases where the speaker can not “release” the words) , aphasia ( partial or total loss of language due to brain damage ) and dyslexia and dysgraphia ( disorders in reading and writing which may be acquired or developmental). Recently linguists have made lots of studies in these aspects to investigate more on the nature and process of first language acquisition.",
+   "nlines": 11
+  }
+ ]
+}

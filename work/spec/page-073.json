@@ -1,0 +1,914 @@
+{
+ "page": 73,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 360,
+ "right_margin": 1847,
+ "body_size": 11.64,
+ "leading": 62,
+ "gap_med": 21,
+ "banners": [
+  {
+   "text": "FOR FURTHER READING:",
+   "x0": 483,
+   "x1": 1029,
+   "y0": 556,
+   "y1": 599,
+   "bar": [
+    28,
+    527,
+    1125,
+    621
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 12 Language and the Brain | 19]",
+   "x0": 1334,
+   "x1": 2000,
+   "y0": 2900,
+   "y1": 2945
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "10.",
+       354,
+       288,
+       49,
+       28
+      ],
+      [
+       "Do",
+       426,
+       288,
+       44,
+       28
+      ],
+      [
+       "morphological",
+       488,
+       286,
+       231,
+       38
+      ],
+      [
+       "structures",
+       736,
+       292,
+       160,
+       24
+      ],
+      [
+       "play",
+       916,
+       286,
+       63,
+       37
+      ],
+      [
+       "a",
+       994,
+       295,
+       16,
+       20
+      ],
+      [
+       "substantial",
+       1027,
+       286,
+       174,
+       30
+      ],
+      [
+       "role",
+       1218,
+       286,
+       60,
+       30
+      ],
+      [
+       "in",
+       1294,
+       286,
+       25,
+       29
+      ],
+      [
+       "word",
+       1337,
+       286,
+       84,
+       29
+      ],
+      [
+       "recognition?",
+       1440,
+       286,
+       202,
+       37
+      ]
+     ],
+     "text": "10. Do morphological structures play a substantial role in word recognition?",
+     "x0": 354,
+     "x1": 1642,
+     "y0": 286,
+     "y1": 324,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 354,
+   "x1": 1642,
+   "y0": 286,
+   "y1": 324,
+   "kind": "body",
+   "cells": [
+    [
+     354
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "10. Do morphological structures play a substantial role in word recognition?",
+   "size": 11.99,
+   "text": "10. Do morphological structures play a substantial role in word recognition?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "11.",
+       353,
+       348,
+       50,
+       28
+      ],
+      [
+       "Describe",
+       426,
+       346,
+       136,
+       30
+      ],
+      [
+       "Levelt’s",
+       578,
+       346,
+       114,
+       29
+      ],
+      [
+       "speech",
+       711,
+       346,
+       108,
+       37
+      ],
+      [
+       "production",
+       838,
+       346,
+       178,
+       37
+      ],
+      [
+       "model",
+       1036,
+       346,
+       96,
+       29
+      ],
+      [
+       "in",
+       1150,
+       346,
+       25,
+       28
+      ],
+      [
+       "your",
+       1192,
+       355,
+       75,
+       28
+      ],
+      [
+       "own",
+       1282,
+       355,
+       71,
+       20
+      ],
+      [
+       "words.",
+       1370,
+       345,
+       114,
+       30
+      ]
+     ],
+     "text": "11. Describe Levelt’s speech production model in your own words.",
+     "x0": 353,
+     "x1": 1484,
+     "y0": 345,
+     "y1": 383,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 353,
+   "x1": 1484,
+   "y0": 345,
+   "y1": 383,
+   "kind": "body",
+   "cells": [
+    [
+     353
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "11. Describe Levelt’s speech production model in your own words.",
+   "size": 11.94,
+   "text": "11. Describe Levelt’s speech production model in your own words.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Caplan,",
+       353,
+       690,
+       116,
+       37
+      ],
+      [
+       "D.",
+       482,
+       692,
+       34,
+       28
+      ],
+      [
+       "“",
+       546,
+       688,
+       15,
+       10
+      ],
+      [
+       "Neurolinguistics.”",
+       578,
+       688,
+       287,
+       40
+      ],
+      [
+       "In",
+       903,
+       692,
+       30,
+       28
+      ],
+      [
+       "Aronoff,",
+       965,
+       690,
+       136,
+       34
+      ],
+      [
+       "M.",
+       1130,
+       682,
+       39,
+       38
+      ],
+      [
+       "&",
+       1197,
+       692,
+       24,
+       28
+      ],
+      [
+       "J.",
+       1248,
+       692,
+       27,
+       36
+      ],
+      [
+       "Rees-Miller.",
+       1305,
+       691,
+       181,
+       29
+      ],
+      [
+       "The",
+       1515,
+       691,
+       57,
+       29
+      ],
+      [
+       "Handbook",
+       1605,
+       691,
+       168,
+       29
+      ],
+      [
+       "of",
+       1808,
+       691,
+       39,
+       37
+      ]
+     ],
+     "text": "Caplan, D. “ Neurolinguistics.” In Aronoff, M. & J. Rees-Miller. The Handbook of",
+     "x0": 353,
+     "x1": 1847,
+     "y0": 682,
+     "y1": 728,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 353,
+   "x1": 1847,
+   "y0": 682,
+   "y1": 728,
+   "kind": "body",
+   "cells": [
+    [
+     353
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Caplan, D. “ Neurolinguistics.” In Aronoff, M. & J. Rees-Miller. The Handbook of",
+   "size": 11.64,
+   "text": "Caplan, D. “ Neurolinguistics.” In Aronoff, M. & J. Rees-Miller. The Handbook of",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Linguistics",
+       436,
+       750,
+       181,
+       37
+      ],
+      [
+       ".",
+       616,
+       746,
+       12,
+       46
+      ],
+      [
+       "Beijing:",
+       632,
+       750,
+       114,
+       37
+      ],
+      [
+       "Foreign",
+       763,
+       750,
+       116,
+       37
+      ],
+      [
+       "Language",
+       898,
+       752,
+       155,
+       35
+      ],
+      [
+       "Teaching",
+       1067,
+       750,
+       144,
+       38
+      ],
+      [
+       "and",
+       1229,
+       750,
+       58,
+       30
+      ],
+      [
+       "Research",
+       1306,
+       750,
+       138,
+       30
+      ],
+      [
+       "Press,",
+       1463,
+       752,
+       89,
+       32
+      ],
+      [
+       "2001.",
+       1565,
+       752,
+       96,
+       28
+      ]
+     ],
+     "text": "Linguistics . Beijing: Foreign Language Teaching and Research Press, 2001.",
+     "x0": 436,
+     "x1": 1661,
+     "y0": 746,
+     "y1": 792,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 436,
+   "x1": 1661,
+   "y0": 746,
+   "y1": 792,
+   "kind": "body",
+   "cells": [
+    [
+     436
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Linguistics . Beijing: Foreign Language Teaching and Research Press, 2001.",
+   "size": 11.35,
+   "text": "Linguistics . Beijing: Foreign Language Teaching and Research Press, 2001.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Fromkin,",
+       354,
+       810,
+       142,
+       34
+      ],
+      [
+       "V.R.",
+       509,
+       811,
+       63,
+       29
+      ],
+      [
+       "Rodman",
+       588,
+       810,
+       130,
+       30
+      ],
+      [
+       "&",
+       736,
+       812,
+       24,
+       28
+      ],
+      [
+       "N.",
+       779,
+       812,
+       34,
+       28
+      ],
+      [
+       "Hyams.",
+       829,
+       812,
+       115,
+       36
+      ],
+      [
+       "Chapter",
+       959,
+       810,
+       125,
+       38
+      ],
+      [
+       "2",
+       1097,
+       812,
+       17,
+       28
+      ],
+      [
+       "“The",
+       1135,
+       809,
+       84,
+       31
+      ],
+      [
+       "Human",
+       1235,
+       812,
+       112,
+       28
+      ],
+      [
+       "Brain”",
+       1366,
+       808,
+       97,
+       32
+      ],
+      [
+       "in",
+       1486,
+       811,
+       26,
+       29
+      ],
+      [
+       "An",
+       1526,
+       813,
+       41,
+       27
+      ],
+      [
+       "Introduction",
+       1586,
+       811,
+       203,
+       30
+      ],
+      [
+       "to",
+       1809,
+       816,
+       29,
+       25
+      ]
+     ],
+     "text": "Fromkin, V.R. Rodman & N. Hyams. Chapter 2 “The Human Brain” in An Introduction to",
+     "x0": 354,
+     "x1": 1838,
+     "y0": 808,
+     "y1": 848,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 354,
+   "x1": 1838,
+   "y0": 808,
+   "y1": 848,
+   "kind": "body",
+   "cells": [
+    [
+     354
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Fromkin, V.R. Rodman & N. Hyams. Chapter 2 “The Human Brain” in An Introduction to",
+   "size": 11.64,
+   "text": "Fromkin, V.R. Rodman & N. Hyams. Chapter 2 “The Human Brain” in An Introduction to",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Language.",
+       437,
+       872,
+       164,
+       36
+      ],
+      [
+       "Beijing:",
+       617,
+       871,
+       113,
+       37
+      ],
+      [
+       "Beijing",
+       747,
+       871,
+       103,
+       37
+      ],
+      [
+       "University",
+       869,
+       871,
+       158,
+       38
+      ],
+      [
+       "Press,",
+       1043,
+       873,
+       89,
+       31
+      ],
+      [
+       "2004.",
+       1145,
+       873,
+       96,
+       28
+      ]
+     ],
+     "text": "Language. Beijing: Beijing University Press, 2004.",
+     "x0": 437,
+     "x1": 1241,
+     "y0": 871,
+     "y1": 909,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 437,
+   "x1": 1241,
+   "y0": 871,
+   "y1": 909,
+   "kind": "body",
+   "cells": [
+    [
+     437
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Language. Beijing: Beijing University Press, 2004.",
+   "size": 11.17,
+   "text": "Language. Beijing: Beijing University Press, 2004.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Libben,",
+       354,
+       931,
+       115,
+       33
+      ],
+      [
+       "G.",
+       486,
+       932,
+       34,
+       28
+      ],
+      [
+       "“",
+       544,
+       929,
+       15,
+       10
+      ],
+      [
+       "Psycholinguistics:",
+       573,
+       931,
+       281,
+       37
+      ],
+      [
+       "the",
+       878,
+       931,
+       51,
+       29
+      ],
+      [
+       "Study",
+       953,
+       931,
+       90,
+       37
+      ],
+      [
+       "of",
+       1067,
+       931,
+       36,
+       30
+      ],
+      [
+       "Language",
+       1126,
+       933,
+       154,
+       35
+      ],
+      [
+       "Processing.”",
+       1304,
+       928,
+       196,
+       41
+      ],
+      [
+       "In",
+       1533,
+       933,
+       30,
+       28
+      ],
+      [
+       "O’Grady,",
+       1589,
+       932,
+       141,
+       37
+      ],
+      [
+       "W.M.",
+       1752,
+       934,
+       92,
+       27
+      ]
+     ],
+     "text": "Libben, G. “ Psycholinguistics: the Study of Language Processing.” In O’Grady, W.M.",
+     "x0": 354,
+     "x1": 1844,
+     "y0": 928,
+     "y1": 969,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 354,
+   "x1": 1844,
+   "y0": 928,
+   "y1": 969,
+   "kind": "body",
+   "cells": [
+    [
+     354
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Libben, G. “ Psycholinguistics: the Study of Language Processing.” In O’Grady, W.M.",
+   "size": 11.64,
+   "text": "Libben, G. “ Psycholinguistics: the Study of Language Processing.” In O’Grady, W.M.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Dobrovolsky",
+       438,
+       990,
+       206,
+       38
+      ],
+      [
+       "&",
+       667,
+       992,
+       23,
+       28
+      ],
+      [
+       "F.",
+       720,
+       992,
+       25,
+       28
+      ],
+      [
+       "Katamba.",
+       771,
+       991,
+       147,
+       29
+      ],
+      [
+       "Contemporary",
+       943,
+       992,
+       228,
+       36
+      ],
+      [
+       "Linguistics:",
+       1198,
+       992,
+       181,
+       36
+      ],
+      [
+       "An",
+       1401,
+       993,
+       41,
+       27
+      ],
+      [
+       "introduction.",
+       1473,
+       992,
+       212,
+       30
+      ],
+      [
+       "London:",
+       1712,
+       992,
+       132,
+       30
+      ]
+     ],
+     "text": "Dobrovolsky & F. Katamba. Contemporary Linguistics: An introduction. London:",
+     "x0": 438,
+     "x1": 1844,
+     "y0": 990,
+     "y1": 1028,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Longman,",
+       438,
+       1052,
+       160,
+       35
+      ],
+      [
+       "1998.",
+       614,
+       1052,
+       92,
+       28
+      ]
+     ],
+     "text": "Longman, 1998.",
+     "x0": 438,
+     "x1": 706,
+     "y0": 1052,
+     "y1": 1087,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 438,
+   "x1": 1844,
+   "y0": 990,
+   "y1": 1087,
+   "kind": "body",
+   "cells": [
+    [
+     438
+    ],
+    [
+     438
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Dobrovolsky & F. Katamba. Contemporary Linguistics: An introduction. London: Longman, 1998.",
+   "size": 11.56,
+   "text": "Dobrovolsky & F. Katamba. Contemporary Linguistics: An introduction. London: Longman, 1998.",
+   "nlines": 2
+  }
+ ]
+}

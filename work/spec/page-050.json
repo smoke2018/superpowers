@@ -1,0 +1,2944 @@
+{
+ "page": 50,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1863,
+ "body_size": 12.88,
+ "leading": 60.0,
+ "gap_med": 18.0,
+ "banners": [
+  {
+   "text": "second language learning models",
+   "x0": 602,
+   "x1": 1476,
+   "y0": 1570,
+   "y1": 1624,
+   "bar": [
+    28,
+    1538,
+    1862,
+    1743
+   ]
+  },
+  {
+   "text": "me Oi Z",
+   "x0": 675,
+   "x1": 1055,
+   "y0": 1744,
+   "y1": 1755,
+   "bar": [
+    28,
+    1538,
+    1862,
+    1743
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "162 | A New Concise Course in Linguistics for Students of English",
+   "x0": 88,
+   "x1": 904,
+   "y0": 2885,
+   "y1": 2927
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "errors",
+       543,
+       283,
+       98,
+       20
+      ],
+      [
+       "were",
+       659,
+       283,
+       86,
+       20
+      ],
+      [
+       "caused",
+       764,
+       271,
+       114,
+       31
+      ],
+      [
+       "by",
+       897,
+       271,
+       43,
+       41
+      ],
+      [
+       "language",
+       960,
+       271,
+       152,
+       41
+      ],
+      [
+       "transfer;",
+       1134,
+       271,
+       144,
+       39
+      ],
+      [
+       "they",
+       1305,
+       271,
+       75,
+       41
+      ],
+      [
+       "played",
+       1400,
+       271,
+       112,
+       41
+      ],
+      [
+       "down",
+       1533,
+       271,
+       100,
+       31
+      ],
+      [
+       "the",
+       1655,
+       271,
+       52,
+       31
+      ],
+      [
+       "role",
+       1729,
+       271,
+       66,
+       31
+      ],
+      [
+       "of",
+       1817,
+       271,
+       40,
+       31
+      ]
+     ],
+     "text": "errors were caused by language transfer; they played down the role of",
+     "x0": 543,
+     "x1": 1857,
+     "y0": 271,
+     "y1": 312,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "first",
+       542,
+       332,
+       64,
+       31
+      ],
+      [
+       "language.",
+       638,
+       332,
+       162,
+       41
+      ],
+      [
+       "However,",
+       850,
+       333,
+       183,
+       36
+      ],
+      [
+       "this",
+       1075,
+       331,
+       59,
+       32
+      ],
+      [
+       "view",
+       1170,
+       333,
+       86,
+       29
+      ],
+      [
+       "did",
+       1292,
+       331,
+       55,
+       31
+      ],
+      [
+       "not",
+       1384,
+       339,
+       58,
+       23
+      ],
+      [
+       "hold",
+       1478,
+       331,
+       78,
+       32
+      ],
+      [
+       "water",
+       1592,
+       339,
+       99,
+       23
+      ],
+      [
+       "either.",
+       1728,
+       331,
+       110,
+       31
+      ]
+     ],
+     "text": "first language. However, this view did not hold water either.",
+     "x0": 542,
+     "x1": 1838,
+     "y0": 331,
+     "y1": 373,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Meanwhile,",
+       542,
+       392,
+       215,
+       37
+      ],
+      [
+       "the",
+       781,
+       391,
+       53,
+       31
+      ],
+      [
+       "interlanguage",
+       854,
+       391,
+       235,
+       40
+      ],
+      [
+       "position",
+       1110,
+       392,
+       140,
+       40
+      ],
+      [
+       "put",
+       1270,
+       399,
+       58,
+       32
+      ],
+      [
+       "learners’",
+       1348,
+       390,
+       142,
+       32
+      ],
+      [
+       "first",
+       1512,
+       391,
+       64,
+       30
+      ],
+      [
+       "language",
+       1596,
+       390,
+       153,
+       41
+      ],
+      [
+       "back",
+       1770,
+       390,
+       81,
+       31
+      ]
+     ],
+     "text": "Meanwhile, the interlanguage position put learners’ first language back",
+     "x0": 542,
+     "x1": 1851,
+     "y0": 390,
+     "y1": 432,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       543,
+       460,
+       33,
+       22
+      ],
+      [
+       "the",
+       595,
+       451,
+       53,
+       31
+      ],
+      [
+       "whole",
+       666,
+       451,
+       109,
+       31
+      ],
+      [
+       "picture",
+       794,
+       452,
+       123,
+       39
+      ],
+      [
+       "and",
+       937,
+       451,
+       62,
+       30
+      ],
+      [
+       "studied",
+       1019,
+       451,
+       124,
+       30
+      ],
+      [
+       "its",
+       1163,
+       452,
+       36,
+       29
+      ],
+      [
+       "role",
+       1220,
+       450,
+       66,
+       31
+      ],
+      [
+       "from",
+       1307,
+       450,
+       85,
+       31
+      ],
+      [
+       "a",
+       1412,
+       462,
+       16,
+       19
+      ],
+      [
+       "cognitive",
+       1449,
+       452,
+       161,
+       39
+      ],
+      [
+       "perspective.",
+       1632,
+       452,
+       206,
+       39
+      ]
+     ],
+     "text": "to the whole picture and studied its role from a cognitive perspective.",
+     "x0": 543,
+     "x1": 1838,
+     "y0": 450,
+     "y1": 491,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Learners",
+       544,
+       512,
+       145,
+       29
+      ],
+      [
+       "use",
+       707,
+       522,
+       54,
+       19
+      ],
+      [
+       "their",
+       784,
+       510,
+       80,
+       31
+      ],
+      [
+       "first",
+       886,
+       510,
+       64,
+       31
+      ],
+      [
+       "language",
+       971,
+       510,
+       153,
+       41
+      ],
+      [
+       "to",
+       1147,
+       518,
+       33,
+       23
+      ],
+      [
+       "formulate",
+       1203,
+       510,
+       168,
+       31
+      ],
+      [
+       "second",
+       1394,
+       510,
+       120,
+       31
+      ],
+      [
+       "language",
+       1535,
+       510,
+       153,
+       41
+      ],
+      [
+       "learning",
+       1710,
+       510,
+       142,
+       41
+      ]
+     ],
+     "text": "Learners use their first language to formulate second language learning",
+     "x0": 544,
+     "x1": 1852,
+     "y0": 510,
+     "y1": 551,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "hypothesis.",
+       543,
+       570,
+       191,
+       40
+      ],
+      [
+       "In",
+       767,
+       571,
+       35,
+       29
+      ],
+      [
+       "this",
+       821,
+       569,
+       58,
+       31
+      ],
+      [
+       "sense,",
+       898,
+       581,
+       104,
+       26
+      ],
+      [
+       "native",
+       1026,
+       571,
+       104,
+       29
+      ],
+      [
+       "language",
+       1148,
+       569,
+       153,
+       41
+      ],
+      [
+       "functions",
+       1320,
+       569,
+       160,
+       31
+      ],
+      [
+       "as",
+       1499,
+       581,
+       28,
+       19
+      ],
+      [
+       "a",
+       1547,
+       581,
+       15,
+       19
+      ],
+      [
+       "kind",
+       1582,
+       569,
+       78,
+       31
+      ],
+      [
+       "of",
+       1679,
+       569,
+       40,
+       31
+      ],
+      [
+       "“input",
+       1733,
+       568,
+       118,
+       42
+      ]
+     ],
+     "text": "hypothesis. In this sense, native language functions as a kind of “input",
+     "x0": 543,
+     "x1": 1851,
+     "y0": 568,
+     "y1": 610,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "from",
+       542,
+       629,
+       85,
+       31
+      ],
+      [
+       "inside”",
+       646,
+       627,
+       120,
+       33
+      ],
+      [
+       ",",
+       782,
+       656,
+       8,
+       11
+      ],
+      [
+       "therefore",
+       812,
+       629,
+       159,
+       31
+      ],
+      [
+       "transfer",
+       987,
+       629,
+       128,
+       31
+      ],
+      [
+       "is",
+       1131,
+       631,
+       22,
+       29
+      ],
+      [
+       "not",
+       1170,
+       637,
+       58,
+       23
+      ],
+      [
+       "physical",
+       1243,
+       629,
+       138,
+       41
+      ],
+      [
+       "carry-over,",
+       1397,
+       640,
+       199,
+       29
+      ],
+      [
+       "but",
+       1618,
+       629,
+       58,
+       31
+      ],
+      [
+       "a",
+       1692,
+       641,
+       15,
+       19
+      ],
+      [
+       "kind",
+       1723,
+       629,
+       79,
+       31
+      ],
+      [
+       "of",
+       1818,
+       629,
+       41,
+       31
+      ]
+     ],
+     "text": "from inside” , therefore transfer is not physical carry-over, but a kind of",
+     "x0": 542,
+     "x1": 1859,
+     "y0": 627,
+     "y1": 670,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "mental",
+       544,
+       689,
+       117,
+       30
+      ],
+      [
+       "process",
+       678,
+       700,
+       125,
+       29
+      ],
+      [
+       "as",
+       822,
+       700,
+       28,
+       19
+      ],
+      [
+       "well.",
+       868,
+       689,
+       84,
+       30
+      ]
+     ],
+     "text": "mental process as well.",
+     "x0": 544,
+     "x1": 952,
+     "y0": 689,
+     "y1": 729,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 543,
+   "x1": 1859,
+   "y0": 271,
+   "y1": 729,
+   "kind": "body",
+   "cells": [
+    [
+     543
+    ],
+    [
+     542
+    ],
+    [
+     542
+    ],
+    [
+     543
+    ],
+    [
+     544
+    ],
+    [
+     543
+    ],
+    [
+     542
+    ],
+    [
+     544
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "errors were caused by language transfer; they played down the role of first language. However, this view did not hold water either. Meanwhile, the interlanguage position put learners’ first language back to the whole picture and studied its role from a cognitive perspective. Learners use their first language to formulate second language learning hypothesis. In this sense, native language functions as a kind of “input from inside” , therefore transfer is not physical carry-over, but a kind of mental process as well.",
+   "size": 12.49,
+   "text": "errors were caused by language transfer; they played down the role of first language. However, this view did not hold water either. Meanwhile, the interlanguage position put learners’ first language back to the whole picture and studied its role from a cognitive perspective. Learners use their first language to formulate second language learning hypothesis. In this sense, native language functions as a kind of “input from inside” , therefore transfer is not physical carry-over, but a kind of mental process as well.",
+   "nlines": 8
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Recent",
+       635,
+       749,
+       129,
+       29
+      ],
+      [
+       "studies",
+       789,
+       748,
+       115,
+       30
+      ],
+      [
+       "have",
+       933,
+       748,
+       79,
+       30
+      ],
+      [
+       "discovered",
+       1042,
+       748,
+       186,
+       30
+      ],
+      [
+       "that",
+       1257,
+       748,
+       65,
+       30
+      ],
+      [
+       "there",
+       1351,
+       748,
+       88,
+       30
+      ],
+      [
+       "are",
+       1468,
+       759,
+       50,
+       19
+      ],
+      [
+       "three",
+       1548,
+       748,
+       87,
+       30
+      ],
+      [
+       "interacting",
+       1665,
+       749,
+       188,
+       39
+      ]
+     ],
+     "text": "Recent studies have discovered that there are three interacting",
+     "x0": 635,
+     "x1": 1853,
+     "y0": 748,
+     "y1": 788,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "factors",
+       543,
+       807,
+       112,
+       31
+      ],
+      [
+       "in",
+       673,
+       808,
+       32,
+       29
+      ],
+      [
+       "determining",
+       724,
+       808,
+       215,
+       39
+      ],
+      [
+       "language",
+       956,
+       807,
+       152,
+       41
+      ],
+      [
+       "transfer",
+       1126,
+       807,
+       128,
+       31
+      ],
+      [
+       "in",
+       1270,
+       808,
+       34,
+       29
+      ],
+      [
+       "second",
+       1321,
+       807,
+       120,
+       31
+      ],
+      [
+       "language",
+       1458,
+       807,
+       152,
+       41
+      ],
+      [
+       "learning;",
+       1628,
+       807,
+       157,
+       41
+      ],
+      [
+       "a)",
+       1809,
+       805,
+       35,
+       41
+      ]
+     ],
+     "text": "factors in determining language transfer in second language learning; a)",
+     "x0": 543,
+     "x1": 1844,
+     "y0": 805,
+     "y1": 848,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       543,
+       878,
+       16,
+       19
+      ],
+      [
+       "learner’s",
+       586,
+       866,
+       143,
+       31
+      ],
+      [
+       "psychology,",
+       760,
+       866,
+       215,
+       41
+      ],
+      [
+       "how",
+       1013,
+       866,
+       78,
+       31
+      ],
+      [
+       "a",
+       1122,
+       878,
+       15,
+       19
+      ],
+      [
+       "learner",
+       1168,
+       866,
+       121,
+       31
+      ],
+      [
+       "organizes",
+       1320,
+       868,
+       161,
+       38
+      ],
+      [
+       "his",
+       1513,
+       866,
+       46,
+       31
+      ],
+      [
+       "or",
+       1591,
+       878,
+       37,
+       19
+      ],
+      [
+       "her",
+       1659,
+       866,
+       57,
+       31
+      ],
+      [
+       "native",
+       1748,
+       868,
+       103,
+       29
+      ]
+     ],
+     "text": "a learner’s psychology, how a learner organizes his or her native",
+     "x0": 543,
+     "x1": 1851,
+     "y0": 866,
+     "y1": 907,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language,",
+       543,
+       926,
+       169,
+       40
+      ],
+      [
+       "b)",
+       736,
+       923,
+       40,
+       40
+      ],
+      [
+       "a",
+       806,
+       937,
+       15,
+       19
+      ],
+      [
+       "learner’s",
+       842,
+       926,
+       145,
+       30
+      ],
+      [
+       "perception",
+       1008,
+       927,
+       188,
+       39
+      ],
+      [
+       "of",
+       1218,
+       925,
+       41,
+       31
+      ],
+      [
+       "native-target",
+       1274,
+       927,
+       221,
+       39
+      ],
+      [
+       "language",
+       1515,
+       925,
+       154,
+       41
+      ],
+      [
+       "distance,",
+       1691,
+       926,
+       155,
+       37
+      ]
+     ],
+     "text": "language, b) a learner’s perception of native-target language distance,",
+     "x0": 543,
+     "x1": 1846,
+     "y0": 923,
+     "y1": 966,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 635,
+   "x1": 1853,
+   "y0": 748,
+   "y1": 966,
+   "kind": "body",
+   "cells": [
+    [
+     635
+    ],
+    [
+     543
+    ],
+    [
+     543
+    ],
+    [
+     543
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Recent studies have discovered that there are three interacting factors in determining language transfer in second language learning; a) a learner’s psychology, how a learner organizes his or her native language, b) a learner’s perception of native-target language distance,",
+   "size": 12.88,
+   "text": "Recent studies have discovered that there are three interacting factors in determining language transfer in second language learning; a) a learner’s psychology, how a learner organizes his or her native language, b) a learner’s perception of native-target language distance,",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "c)",
+       544,
+       983,
+       36,
+       39
+      ],
+      [
+       "a",
+       615,
+       996,
+       15,
+       19
+      ],
+      [
+       "learner’s",
+       658,
+       985,
+       143,
+       31
+      ],
+      [
+       "actual",
+       829,
+       985,
+       99,
+       31
+      ],
+      [
+       "knowledge",
+       956,
+       985,
+       193,
+       40
+      ],
+      [
+       "of",
+       1177,
+       985,
+       41,
+       30
+      ],
+      [
+       "the",
+       1238,
+       985,
+       53,
+       31
+      ],
+      [
+       "target",
+       1320,
+       993,
+       98,
+       32
+      ],
+      [
+       "language.",
+       1445,
+       985,
+       163,
+       41
+      ],
+      [
+       "The",
+       1648,
+       985,
+       71,
+       31
+      ],
+      [
+       "native",
+       1748,
+       987,
+       104,
+       29
+      ]
+     ],
+     "text": "c) a learner’s actual knowledge of the target language. The native",
+     "x0": 544,
+     "x1": 1852,
+     "y0": 983,
+     "y1": 1026,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       544,
+       1044,
+       151,
+       41
+      ],
+      [
+       "influences",
+       726,
+       1044,
+       174,
+       31
+      ],
+      [
+       "not",
+       935,
+       1053,
+       57,
+       22
+      ],
+      [
+       "only",
+       1027,
+       1044,
+       76,
+       41
+      ],
+      [
+       "occur",
+       1137,
+       1056,
+       99,
+       19
+      ],
+      [
+       "as",
+       1270,
+       1056,
+       29,
+       19
+      ],
+      [
+       "direct",
+       1334,
+       1045,
+       99,
+       30
+      ],
+      [
+       "linguistic",
+       1467,
+       1044,
+       156,
+       41
+      ],
+      [
+       "reflexes",
+       1659,
+       1044,
+       130,
+       31
+      ],
+      [
+       "at",
+       1824,
+       1053,
+       29,
+       22
+      ]
+     ],
+     "text": "language influences not only occur as direct linguistic reflexes at",
+     "x0": 544,
+     "x1": 1853,
+     "y0": 1044,
+     "y1": 1085,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "phonological,",
+       543,
+       1104,
+       245,
+       40
+      ],
+      [
+       "lexical,",
+       812,
+       1104,
+       126,
+       38
+      ],
+      [
+       "semantic,",
+       962,
+       1105,
+       168,
+       37
+      ],
+      [
+       "syntactical",
+       1156,
+       1104,
+       178,
+       40
+      ],
+      [
+       "or",
+       1354,
+       1115,
+       37,
+       20
+      ],
+      [
+       "discoursal",
+       1410,
+       1104,
+       168,
+       31
+      ],
+      [
+       "levels",
+       1598,
+       1104,
+       93,
+       31
+      ],
+      [
+       "but",
+       1712,
+       1104,
+       58,
+       31
+      ],
+      [
+       "also",
+       1790,
+       1104,
+       62,
+       31
+      ]
+     ],
+     "text": "phonological, lexical, semantic, syntactical or discoursal levels but also",
+     "x0": 543,
+     "x1": 1852,
+     "y0": 1104,
+     "y1": 1144,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "directly",
+       544,
+       1164,
+       131,
+       40
+      ],
+      [
+       "reflect",
+       695,
+       1163,
+       107,
+       32
+      ],
+      [
+       "underlying",
+       826,
+       1164,
+       190,
+       41
+      ],
+      [
+       "organizational",
+       1039,
+       1164,
+       244,
+       41
+      ],
+      [
+       "principles",
+       1307,
+       1164,
+       167,
+       41
+      ],
+      [
+       "of",
+       1498,
+       1164,
+       41,
+       31
+      ],
+      [
+       "languages",
+       1555,
+       1164,
+       166,
+       41
+      ],
+      [
+       "at",
+       1746,
+       1172,
+       29,
+       23
+      ],
+      [
+       "the",
+       1799,
+       1164,
+       53,
+       31
+      ]
+     ],
+     "text": "directly reflect underlying organizational principles of languages at the",
+     "x0": 544,
+     "x1": 1852,
+     "y0": 1163,
+     "y1": 1205,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cognitive",
+       545,
+       1225,
+       160,
+       39
+      ],
+      [
+       "level.",
+       741,
+       1224,
+       90,
+       31
+      ],
+      [
+       "Native",
+       883,
+       1225,
+       117,
+       30
+      ],
+      [
+       "language",
+       1038,
+       1224,
+       152,
+       40
+      ],
+      [
+       "transfer",
+       1229,
+       1223,
+       128,
+       32
+      ],
+      [
+       "may",
+       1395,
+       1235,
+       72,
+       29
+      ],
+      [
+       "result",
+       1506,
+       1224,
+       93,
+       31
+      ],
+      [
+       "in",
+       1637,
+       1226,
+       33,
+       29
+      ],
+      [
+       "learners’",
+       1708,
+       1224,
+       143,
+       31
+      ]
+     ],
+     "text": "cognitive level. Native language transfer may result in learners’",
+     "x0": 545,
+     "x1": 1851,
+     "y0": 1223,
+     "y1": 1264,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "avoidance",
+       544,
+       1284,
+       173,
+       30
+      ],
+      [
+       "of",
+       736,
+       1283,
+       40,
+       31
+      ],
+      [
+       "certain",
+       789,
+       1285,
+       116,
+       29
+      ],
+      [
+       "target",
+       925,
+       1292,
+       98,
+       32
+      ],
+      [
+       "language",
+       1042,
+       1284,
+       152,
+       40
+      ],
+      [
+       "structures,",
+       1214,
+       1292,
+       184,
+       29
+      ],
+      [
+       "different",
+       1425,
+       1283,
+       147,
+       31
+      ],
+      [
+       "learning",
+       1592,
+       1284,
+       142,
+       41
+      ],
+      [
+       "rates,",
+       1754,
+       1293,
+       93,
+       29
+      ]
+     ],
+     "text": "avoidance of certain target language structures, different learning rates,",
+     "x0": 544,
+     "x1": 1847,
+     "y0": 1283,
+     "y1": 1325,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "overproduction",
+       545,
+       1343,
+       273,
+       40
+      ],
+      [
+       "and",
+       836,
+       1343,
+       62,
+       30
+      ],
+      [
+       "different",
+       916,
+       1342,
+       148,
+       31
+      ],
+      [
+       "learning",
+       1080,
+       1343,
+       143,
+       40
+      ],
+      [
+       "paths",
+       1239,
+       1343,
+       89,
+       40
+      ],
+      [
+       "etc.",
+       1346,
+       1351,
+       61,
+       23
+      ]
+     ],
+     "text": "overproduction and different learning paths etc.",
+     "x0": 545,
+     "x1": 1407,
+     "y0": 1342,
+     "y1": 1383,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 544,
+   "x1": 1853,
+   "y0": 983,
+   "y1": 1383,
+   "kind": "body",
+   "cells": [
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     543
+    ],
+    [
+     544
+    ],
+    [
+     545
+    ],
+    [
+     544
+    ],
+    [
+     545
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "c) a learner’s actual knowledge of the target language. The native language influences not only occur as direct linguistic reflexes at phonological, lexical, semantic, syntactical or discoursal levels but also directly reflect underlying organizational principles of languages at the cognitive level. Native language transfer may result in learners’ avoidance of certain target language structures, different learning rates, overproduction and different learning paths etc.",
+   "size": 12.85,
+   "text": "c) a learner’s actual knowledge of the target language. The native language influences not only occur as direct linguistic reflexes at phonological, lexical, semantic, syntactical or discoursal levels but also directly reflect underlying organizational principles of languages at the cognitive level. Native language transfer may result in learners’ avoidance of certain target language structures, different learning rates, overproduction and different learning paths etc.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Similar",
+       546,
+       1876,
+       122,
+       31
+      ],
+      [
+       "to",
+       685,
+       1885,
+       34,
+       22
+      ],
+      [
+       "people’s",
+       738,
+       1876,
+       141,
+       41
+      ],
+      [
+       "attempts",
+       898,
+       1885,
+       146,
+       32
+      ],
+      [
+       "to",
+       1064,
+       1885,
+       33,
+       22
+      ],
+      [
+       "account",
+       1118,
+       1885,
+       137,
+       22
+      ],
+      [
+       "for",
+       1274,
+       1876,
+       50,
+       31
+      ],
+      [
+       "first",
+       1343,
+       1877,
+       64,
+       31
+      ],
+      [
+       "language",
+       1427,
+       1877,
+       152,
+       41
+      ],
+      [
+       "acquisition,",
+       1600,
+       1878,
+       205,
+       40
+      ],
+      [
+       "it",
+       1832,
+       1879,
+       22,
+       29
+      ]
+     ],
+     "text": "Similar to people’s attempts to account for first language acquisition, it",
+     "x0": 546,
+     "x1": 1854,
+     "y0": 1876,
+     "y1": 1918,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "has",
+       546,
+       1936,
+       51,
+       30
+      ],
+      [
+       "been",
+       628,
+       1936,
+       83,
+       30
+      ],
+      [
+       "accepted",
+       746,
+       1936,
+       151,
+       40
+      ],
+      [
+       "that",
+       932,
+       1936,
+       65,
+       30
+      ],
+      [
+       "second",
+       1031,
+       1936,
+       120,
+       31
+      ],
+      [
+       "language",
+       1184,
+       1936,
+       153,
+       41
+      ],
+      [
+       "acquisition",
+       1372,
+       1938,
+       188,
+       39
+      ],
+      [
+       "is",
+       1595,
+       1938,
+       22,
+       29
+      ],
+      [
+       "a",
+       1652,
+       1948,
+       16,
+       19
+      ],
+      [
+       "complex",
+       1704,
+       1937,
+       150,
+       40
+      ]
+     ],
+     "text": "has been accepted that second language acquisition is a complex",
+     "x0": 546,
+     "x1": 1854,
+     "y0": 1936,
+     "y1": 1977,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "phenomenon",
+       545,
+       1995,
+       235,
+       40
+      ],
+      [
+       "that",
+       803,
+       1995,
+       65,
+       31
+      ],
+      [
+       "cannot",
+       895,
+       2003,
+       118,
+       23
+      ],
+      [
+       "be",
+       1038,
+       1995,
+       41,
+       31
+      ],
+      [
+       "described",
+       1107,
+       1995,
+       164,
+       31
+      ],
+      [
+       "in",
+       1296,
+       1997,
+       33,
+       29
+      ],
+      [
+       "all",
+       1356,
+       1996,
+       38,
+       30
+      ],
+      [
+       "aspects",
+       1420,
+       2004,
+       116,
+       32
+      ],
+      [
+       "by",
+       1563,
+       1996,
+       43,
+       40
+      ],
+      [
+       "any",
+       1633,
+       2007,
+       60,
+       29
+      ],
+      [
+       "existing",
+       1721,
+       1998,
+       135,
+       39
+      ]
+     ],
+     "text": "phenomenon that cannot be described in all aspects by any existing",
+     "x0": 545,
+     "x1": 1856,
+     "y0": 1995,
+     "y1": 2037,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "model",
+       545,
+       2055,
+       110,
+       30
+      ],
+      [
+       "today.",
+       686,
+       2055,
+       105,
+       40
+      ],
+      [
+       "What",
+       837,
+       2055,
+       99,
+       31
+      ],
+      [
+       "is",
+       969,
+       2056,
+       23,
+       29
+      ],
+      [
+       "essential",
+       1026,
+       2055,
+       139,
+       31
+      ],
+      [
+       "in",
+       1199,
+       2056,
+       33,
+       29
+      ],
+      [
+       "understanding",
+       1266,
+       2055,
+       249,
+       41
+      ],
+      [
+       "second",
+       1548,
+       2056,
+       120,
+       30
+      ],
+      [
+       "language",
+       1702,
+       2056,
+       152,
+       40
+      ]
+     ],
+     "text": "model today. What is essential in understanding second language",
+     "x0": 545,
+     "x1": 1854,
+     "y0": 2055,
+     "y1": 2096,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "acquisition",
+       546,
+       2115,
+       187,
+       39
+      ],
+      [
+       "is",
+       750,
+       2115,
+       23,
+       29
+      ],
+      [
+       "to",
+       789,
+       2122,
+       34,
+       23
+      ],
+      [
+       "understand",
+       839,
+       2114,
+       192,
+       31
+      ],
+      [
+       "how",
+       1046,
+       2114,
+       78,
+       31
+      ],
+      [
+       "various",
+       1139,
+       2116,
+       124,
+       29
+      ],
+      [
+       "research",
+       1279,
+       2114,
+       140,
+       31
+      ],
+      [
+       "areas",
+       1435,
+       2126,
+       81,
+       19
+      ],
+      [
+       "and",
+       1531,
+       2115,
+       62,
+       30
+      ],
+      [
+       "theories",
+       1609,
+       2115,
+       136,
+       31
+      ],
+      [
+       "relate",
+       1761,
+       2115,
+       93,
+       31
+      ]
+     ],
+     "text": "acquisition is to understand how various research areas and theories relate",
+     "x0": 546,
+     "x1": 1854,
+     "y0": 2114,
+     "y1": 2154,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       546,
+       2182,
+       33,
+       22
+      ],
+      [
+       "one",
+       599,
+       2185,
+       63,
+       19
+      ],
+      [
+       "another.",
+       681,
+       2174,
+       143,
+       30
+      ]
+     ],
+     "text": "to one another.",
+     "x0": 546,
+     "x1": 824,
+     "y0": 2174,
+     "y1": 2204,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 546,
+   "x1": 1856,
+   "y0": 1876,
+   "y1": 2204,
+   "kind": "body",
+   "cells": [
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Similar to people’s attempts to account for first language acquisition, it has been accepted that second language acquisition is a complex phenomenon that cannot be described in all aspects by any existing model today. What is essential in understanding second language acquisition is to understand how various research areas and theories relate to one another.",
+   "size": 13.22,
+   "text": "Similar to people’s attempts to account for first language acquisition, it has been accepted that second language acquisition is a complex phenomenon that cannot be described in all aspects by any existing model today. What is essential in understanding second language acquisition is to understand how various research areas and theories relate to one another.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "While",
+       638,
+       2233,
+       108,
+       31
+      ],
+      [
+       "the",
+       765,
+       2233,
+       53,
+       31
+      ],
+      [
+       "behaviorism",
+       837,
+       2233,
+       213,
+       31
+      ],
+      [
+       "model",
+       1068,
+       2234,
+       109,
+       30
+      ],
+      [
+       "emphasizes",
+       1196,
+       2233,
+       192,
+       42
+      ],
+      [
+       "the",
+       1408,
+       2234,
+       52,
+       31
+      ],
+      [
+       "role",
+       1479,
+       2234,
+       66,
+       31
+      ],
+      [
+       "of",
+       1565,
+       2234,
+       40,
+       31
+      ],
+      [
+       "imitation",
+       1616,
+       2236,
+       160,
+       29
+      ],
+      [
+       "and",
+       1794,
+       2235,
+       61,
+       31
+      ]
+     ],
+     "text": "While the behaviorism model emphasizes the role of imitation and",
+     "x0": 638,
+     "x1": 1855,
+     "y0": 2233,
+     "y1": 2275,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "positive",
+       546,
+       2294,
+       134,
+       40
+      ],
+      [
+       "reinforcement,",
+       704,
+       2293,
+       265,
+       38
+      ],
+      [
+       "a",
+       1003,
+       2305,
+       15,
+       20
+      ],
+      [
+       "“nurture”",
+       1048,
+       2291,
+       186,
+       34
+      ],
+      [
+       "position,",
+       1268,
+       2295,
+       156,
+       40
+      ],
+      [
+       "the",
+       1459,
+       2294,
+       53,
+       31
+      ],
+      [
+       "mentalists",
+       1540,
+       2294,
+       169,
+       32
+      ],
+      [
+       "or",
+       1738,
+       2306,
+       37,
+       20
+      ],
+      [
+       "the",
+       1802,
+       2295,
+       53,
+       31
+      ]
+     ],
+     "text": "positive reinforcement, a “nurture” position, the mentalists or the",
+     "x0": 546,
+     "x1": 1855,
+     "y0": 2291,
+     "y1": 2335,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "innativists",
+       546,
+       2355,
+       171,
+       30
+      ],
+      [
+       "shift",
+       735,
+       2354,
+       73,
+       31
+      ],
+      [
+       "to",
+       828,
+       2362,
+       34,
+       23
+      ],
+      [
+       "a",
+       883,
+       2365,
+       15,
+       20
+      ],
+      [
+       "“nature”",
+       921,
+       2352,
+       159,
+       33
+      ],
+      [
+       "position",
+       1106,
+       2356,
+       140,
+       40
+      ],
+      [
+       "by",
+       1267,
+       2355,
+       43,
+       41
+      ],
+      [
+       "stressing",
+       1330,
+       2356,
+       144,
+       40
+      ],
+      [
+       "that",
+       1495,
+       2355,
+       64,
+       31
+      ],
+      [
+       "human",
+       1580,
+       2355,
+       121,
+       32
+      ],
+      [
+       "beings,",
+       1722,
+       2355,
+       127,
+       42
+      ]
+     ],
+     "text": "innativists shift to a “nature” position by stressing that human beings,",
+     "x0": 546,
+     "x1": 1849,
+     "y0": 2352,
+     "y1": 2397,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "equipped",
+       547,
+       2414,
+       161,
+       40
+      ],
+      [
+       "innately",
+       726,
+       2414,
+       138,
+       40
+      ],
+      [
+       "with",
+       880,
+       2414,
+       80,
+       30
+      ],
+      [
+       "language",
+       976,
+       2414,
+       152,
+       40
+      ],
+      [
+       "acquisition",
+       1145,
+       2416,
+       188,
+       39
+      ],
+      [
+       "device",
+       1350,
+       2415,
+       111,
+       30
+      ],
+      [
+       "(LAD)",
+       1482,
+       2413,
+       131,
+       40
+      ],
+      [
+       ",",
+       1631,
+       2441,
+       7,
+       12
+      ],
+      [
+       "are",
+       1661,
+       2427,
+       49,
+       19
+      ],
+      [
+       "capable",
+       1728,
+       2415,
+       127,
+       41
+      ]
+     ],
+     "text": "equipped innately with language acquisition device (LAD) , are capable",
+     "x0": 547,
+     "x1": 1855,
+     "y0": 2413,
+     "y1": 2456,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       547,
+       2472,
+       40,
+       31
+      ],
+      [
+       "language",
+       598,
+       2473,
+       151,
+       40
+      ],
+      [
+       "learning",
+       768,
+       2473,
+       142,
+       40
+      ],
+      [
+       "if",
+       927,
+       2473,
+       29,
+       31
+      ],
+      [
+       "provided",
+       967,
+       2474,
+       157,
+       40
+      ],
+      [
+       "with",
+       1141,
+       2474,
+       80,
+       30
+      ],
+      [
+       "adequate",
+       1240,
+       2474,
+       152,
+       41
+      ],
+      [
+       "input.",
+       1411,
+       2476,
+       102,
+       39
+      ]
+     ],
+     "text": "of language learning if provided with adequate input.",
+     "x0": 547,
+     "x1": 1513,
+     "y0": 2472,
+     "y1": 2515,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 638,
+   "x1": 1855,
+   "y0": 2233,
+   "y1": 2515,
+   "kind": "body",
+   "cells": [
+    [
+     638
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "While the behaviorism model emphasizes the role of imitation and positive reinforcement, a “nurture” position, the mentalists or the innativists shift to a “nature” position by stressing that human beings, equipped innately with language acquisition device (LAD) , are capable of language learning if provided with adequate input.",
+   "size": 12.9,
+   "text": "While the behaviorism model emphasizes the role of imitation and positive reinforcement, a “nurture” position, the mentalists or the innativists shift to a “nature” position by stressing that human beings, equipped innately with language acquisition device (LAD) , are capable of language learning if provided with adequate input.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Therefore",
+       639,
+       2532,
+       172,
+       31
+      ],
+      [
+       "it",
+       830,
+       2534,
+       23,
+       29
+      ],
+      [
+       "can",
+       872,
+       2544,
+       57,
+       20
+      ],
+      [
+       "be",
+       949,
+       2533,
+       41,
+       31
+      ],
+      [
+       "seen",
+       1011,
+       2544,
+       74,
+       20
+      ],
+      [
+       "that",
+       1106,
+       2533,
+       63,
+       31
+      ],
+      [
+       "currently",
+       1191,
+       2534,
+       155,
+       40
+      ],
+      [
+       "the",
+       1368,
+       2534,
+       52,
+       31
+      ],
+      [
+       "models",
+       1441,
+       2534,
+       121,
+       31
+      ],
+      [
+       "and",
+       1584,
+       2534,
+       61,
+       31
+      ],
+      [
+       "theories",
+       1667,
+       2535,
+       134,
+       30
+      ],
+      [
+       "of",
+       1823,
+       2535,
+       40,
+       30
+      ]
+     ],
+     "text": "Therefore it can be seen that currently the models and theories of",
+     "x0": 639,
+     "x1": 1863,
+     "y0": 2532,
+     "y1": 2574,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "second",
+       546,
+       2592,
+       118,
+       30
+      ],
+      [
+       "language",
+       683,
+       2592,
+       150,
+       40
+      ],
+      [
+       "acquisition",
+       857,
+       2594,
+       185,
+       38
+      ],
+      [
+       "are",
+       1066,
+       2604,
+       49,
+       19
+      ],
+      [
+       "mainly",
+       1140,
+       2593,
+       116,
+       40
+      ],
+      [
+       "divided",
+       1280,
+       2593,
+       128,
+       31
+      ],
+      [
+       "on",
+       1432,
+       2604,
+       45,
+       20
+      ],
+      [
+       "the",
+       1500,
+       2593,
+       53,
+       31
+      ],
+      [
+       "point:",
+       1577,
+       2595,
+       107,
+       39
+      ],
+      [
+       "to",
+       1714,
+       2602,
+       33,
+       22
+      ],
+      [
+       "what",
+       1772,
+       2594,
+       84,
+       30
+      ]
+     ],
+     "text": "second language acquisition are mainly divided on the point: to what",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 2592,
+     "y1": 2634,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "extent",
+       547,
+       2659,
+       107,
+       22
+      ],
+      [
+       "second",
+       670,
+       2651,
+       117,
+       30
+      ],
+      [
+       "language",
+       802,
+       2651,
+       150,
+       41
+      ],
+      [
+       "acquisition",
+       968,
+       2653,
+       184,
+       39
+      ],
+      [
+       "is",
+       1168,
+       2653,
+       23,
+       30
+      ],
+      [
+       "a",
+       1207,
+       2663,
+       15,
+       19
+      ],
+      [
+       "function",
+       1237,
+       2652,
+       147,
+       31
+      ],
+      [
+       "of",
+       1399,
+       2652,
+       39,
+       31
+      ],
+      [
+       "innateness.",
+       1447,
+       2654,
+       183,
+       29
+      ],
+      [
+       "Those",
+       1657,
+       2653,
+       106,
+       31
+      ],
+      [
+       "who",
+       1779,
+       2653,
+       77,
+       31
+      ]
+     ],
+     "text": "extent second language acquisition is a function of innateness. Those who",
+     "x0": 547,
+     "x1": 1856,
+     "y0": 2651,
+     "y1": 2692,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "adopt",
+       547,
+       2711,
+       95,
+       40
+      ],
+      [
+       "an",
+       669,
+       2722,
+       37,
+       19
+      ],
+      [
+       "innate",
+       734,
+       2712,
+       104,
+       30
+      ],
+      [
+       "position",
+       865,
+       2712,
+       138,
+       40
+      ],
+      [
+       "believe",
+       1030,
+       2711,
+       121,
+       31
+      ],
+      [
+       "that",
+       1178,
+       2712,
+       64,
+       30
+      ],
+      [
+       "a",
+       1269,
+       2723,
+       15,
+       20
+      ],
+      [
+       "learner’s",
+       1312,
+       2712,
+       140,
+       31
+      ],
+      [
+       "structural",
+       1480,
+       2713,
+       158,
+       30
+      ],
+      [
+       "knowledge",
+       1665,
+       2713,
+       191,
+       41
+      ]
+     ],
+     "text": "adopt an innate position believe that a learner’s structural knowledge",
+     "x0": 547,
+     "x1": 1856,
+     "y0": 2711,
+     "y1": 2754,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 639,
+   "x1": 1863,
+   "y0": 2532,
+   "y1": 2754,
+   "kind": "body",
+   "cells": [
+    [
+     639
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Therefore it can be seen that currently the models and theories of second language acquisition are mainly divided on the point: to what extent second language acquisition is a function of innateness. Those who adopt an innate position believe that a learner’s structural knowledge",
+   "size": 12.88,
+   "text": "Therefore it can be seen that currently the models and theories of second language acquisition are mainly divided on the point: to what extent second language acquisition is a function of innateness. Those who adopt an innate position believe that a learner’s structural knowledge",
+   "nlines": 4
+  }
+ ]
+}

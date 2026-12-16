@@ -1,0 +1,52 @@
+182
+
+been activated through the prime butter, when the target is presented,
+response time is shorter than it otherwise would have been.
+
+Timed-reading experiments. A timed-reading experiment is a
+technique that is used to study the determinants of sentence-processing
+difficulty. The underlying assumption of the experiment is that the
+more difficult sentence processing is, the longer it should take. One of
+the commonly used timed-reading experimental methods is the bar-
+pressing paradigm. In the experiment, subjects are seated in front of a
+computer screen and read a sentence one word at a time in the middle
+of the screen. When the subject processes the word, he or she presses a
+bar on the keyboard. As he or she presses the bar, the word disappears
+and the next word of the sentence appears in its place. This process
+continues until the subject has read all the words in the sentence. In
+these experiments, the amount of time it takes subjects to press the bar
+after seeing a particular word is recorded.
+
+Research has shown that subjects do not show equal bar-pressing
+times across a sentence. They show longer bar-pressing times for
+processing most nouns and verbs and relatively less time for function
+words such as determiners, conjunctions and prepositions and the
+longest bar-pressing time at the end of the clause boundary since extra
+time is required to integrate preceding information into a complete
+clause structure.
+
+Eye movement experiments. The eye movement experiment is
+another method used to study sentence processing. In the experiment, a
+subject is seated in front of a computer screen on which text is
+displayed. A low-intensity infra-red beam of light is bounced off the
+subject’s eyeball and registered on a video camera. The image from the
+video camera is fed to a computer which is also controlling the display of
+text on the screen. The computer calculates where on the screen the
+subject is currently fixating.
+
+This technique has revealed that fixation times are typically longer
+for less frequently used words, and the points of fixation are typically
+centred on content words such as nouns and verbs rather than on
+function words such as determiners and conjunctions. Difficult sentence
+structures create longer fixation time as well as many more backward
+jerky eye movements.
+
+Event-related potential experiment. Another way to investigate
+language processing is to study the event-related potentials ( ERPs )
+produced by the brain during language processing. ERP experiments
+measure electrical activity in the brain. In the ERP experiments, the
+subject simply sits in front of a computer screen and reads like in normal
+
+language-processing situations. Electrodes are placed on a subject’s scalp
+
+A New Concise Course in Linguistics for Students of English

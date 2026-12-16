@@ -1,0 +1,2877 @@
+{
+ "page": 72,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1869,
+ "body_size": 15.64,
+ "leading": 59.0,
+ "gap_med": 19,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 224,
+   "x1": 914,
+   "y0": 2896,
+   "y1": 2930
+  },
+  {
+   "text": "188",
+   "x0": 100,
+   "x1": 165,
+   "y0": 2898,
+   "y1": 2925
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "were",
+       556,
+       288,
+       86,
+       21
+      ],
+      [
+       "activated.",
+       659,
+       277,
+       164,
+       32
+      ],
+      [
+       "Results",
+       851,
+       277,
+       128,
+       31
+      ],
+      [
+       "show",
+       994,
+       277,
+       92,
+       31
+      ],
+      [
+       "that",
+       1101,
+       277,
+       65,
+       31
+      ],
+      [
+       "in",
+       1181,
+       278,
+       35,
+       29
+      ],
+      [
+       "processing",
+       1229,
+       277,
+       182,
+       40
+      ],
+      [
+       "a",
+       1425,
+       288,
+       17,
+       19
+      ],
+      [
+       "sentence,",
+       1456,
+       284,
+       166,
+       29
+      ],
+      [
+       "we",
+       1643,
+       287,
+       51,
+       20
+      ],
+      [
+       "create",
+       1711,
+       284,
+       101,
+       23
+      ],
+      [
+       "all",
+       1828,
+       275,
+       36,
+       32
+      ]
+     ],
+     "text": "were activated. Results show that in processing a sentence, we create all",
+     "x0": 556,
+     "x1": 1864,
+     "y0": 275,
+     "y1": 317,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "representations",
+       556,
+       339,
+       262,
+       39
+      ],
+      [
+       "possible",
+       848,
+       337,
+       135,
+       41
+      ],
+      [
+       "and",
+       1017,
+       336,
+       63,
+       32
+      ],
+      [
+       "then",
+       1114,
+       337,
+       77,
+       31
+      ],
+      [
+       "discard",
+       1225,
+       337,
+       120,
+       31
+      ],
+      [
+       "the",
+       1380,
+       336,
+       52,
+       31
+      ],
+      [
+       "ones",
+       1468,
+       347,
+       77,
+       20
+      ],
+      [
+       "that",
+       1581,
+       336,
+       65,
+       31
+      ],
+      [
+       "are",
+       1680,
+       348,
+       50,
+       19
+      ],
+      [
+       "either",
+       1765,
+       336,
+       101,
+       31
+      ]
+     ],
+     "text": "representations possible and then discard the ones that are either",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 336,
+     "y1": 378,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "incorrect",
+       556,
+       399,
+       159,
+       29
+      ],
+      [
+       "or",
+       733,
+       408,
+       37,
+       20
+      ],
+      [
+       "unnecessary.",
+       787,
+       408,
+       218,
+       29
+      ]
+     ],
+     "text": "incorrect or unnecessary.",
+     "x0": 556,
+     "x1": 1005,
+     "y0": 399,
+     "y1": 437,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 556,
+   "x1": 1866,
+   "y0": 275,
+   "y1": 437,
+   "kind": "body",
+   "cells": [
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "were activated. Results show that in processing a sentence, we create all representations possible and then discard the ones that are either incorrect or unnecessary.",
+   "size": 12.72,
+   "text": "were activated. Results show that in processing a sentence, we create all representations possible and then discard the ones that are either incorrect or unnecessary.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.3.4",
+       370,
+       579,
+       149,
+       33
+      ]
+     ],
+     "text": "12.3.4",
+     "x0": 370,
+     "x1": 519,
+     "y0": 579,
+     "y1": 612,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Psycholinguistic",
+       561,
+       575,
+       316,
+       47
+      ],
+      [
+       "modeling",
+       896,
+       575,
+       189,
+       47
+      ]
+     ],
+     "text": "Psycholinguistic modeling",
+     "x0": 561,
+     "x1": 1085,
+     "y0": 575,
+     "y1": 622,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 370,
+   "x1": 1085,
+   "y0": 579,
+   "y1": 622,
+   "kind": "heading",
+   "num_x0": 370,
+   "title_x0": 561,
+   "merged_num": true,
+   "cells": [
+    [
+     370
+    ],
+    [
+     561
+    ]
+   ],
+   "style": "heading",
+   "num": "12.3.4",
+   "title": "Psycholinguistic modeling",
+   "size": 13.43,
+   "text": "12.3.4 Psycholinguistic modeling",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "So",
+       558,
+       710,
+       42,
+       29
+      ],
+      [
+       "far",
+       619,
+       708,
+       44,
+       31
+      ],
+      [
+       "we",
+       677,
+       720,
+       51,
+       19
+      ],
+      [
+       "have",
+       744,
+       708,
+       80,
+       31
+      ],
+      [
+       "discussed",
+       840,
+       708,
+       156,
+       31
+      ],
+      [
+       "how",
+       1012,
+       708,
+       78,
+       31
+      ],
+      [
+       "words",
+       1105,
+       708,
+       106,
+       31
+      ],
+      [
+       "and",
+       1226,
+       708,
+       62,
+       31
+      ],
+      [
+       "sentences",
+       1303,
+       716,
+       162,
+       23
+      ],
+      [
+       "are",
+       1481,
+       719,
+       50,
+       20
+      ],
+      [
+       "represented",
+       1547,
+       708,
+       202,
+       41
+      ],
+      [
+       "in",
+       1764,
+       709,
+       32,
+       29
+      ],
+      [
+       "the",
+       1812,
+       708,
+       54,
+       31
+      ]
+     ],
+     "text": "So far we have discussed how words and sentences are represented in the",
+     "x0": 558,
+     "x1": 1866,
+     "y0": 708,
+     "y1": 749,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brain",
+       556,
+       768,
+       89,
+       31
+      ],
+      [
+       "and",
+       672,
+       768,
+       61,
+       31
+      ],
+      [
+       "accessed",
+       764,
+       768,
+       143,
+       31
+      ],
+      [
+       "in",
+       936,
+       769,
+       34,
+       30
+      ],
+      [
+       "language",
+       1000,
+       768,
+       152,
+       40
+      ],
+      [
+       "processing.",
+       1183,
+       769,
+       191,
+       39
+      ],
+      [
+       "Now",
+       1417,
+       769,
+       91,
+       30
+      ],
+      [
+       "we",
+       1538,
+       779,
+       51,
+       20
+      ],
+      [
+       "are",
+       1621,
+       779,
+       50,
+       20
+      ],
+      [
+       "going",
+       1703,
+       769,
+       99,
+       39
+      ],
+      [
+       "to",
+       1832,
+       776,
+       33,
+       23
+      ]
+     ],
+     "text": "brain and accessed in language processing. Now we are going to",
+     "x0": 556,
+     "x1": 1865,
+     "y0": 768,
+     "y1": 808,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "introduce",
+       557,
+       828,
+       169,
+       31
+      ],
+      [
+       "how",
+       744,
+       828,
+       79,
+       30
+      ],
+      [
+       "speech",
+       841,
+       828,
+       116,
+       40
+      ],
+      [
+       "is",
+       976,
+       829,
+       22,
+       29
+      ],
+      [
+       "produced",
+       1018,
+       827,
+       166,
+       41
+      ],
+      [
+       "by",
+       1203,
+       828,
+       43,
+       40
+      ],
+      [
+       "presenting",
+       1265,
+       829,
+       182,
+       39
+      ],
+      [
+       "one",
+       1466,
+       839,
+       63,
+       19
+      ],
+      [
+       "of",
+       1551,
+       827,
+       40,
+       31
+      ],
+      [
+       "the",
+       1605,
+       827,
+       53,
+       31
+      ],
+      [
+       "most",
+       1678,
+       836,
+       84,
+       22
+      ],
+      [
+       "cited",
+       1783,
+       828,
+       83,
+       31
+      ]
+     ],
+     "text": "introduce how speech is produced by presenting one of the most cited",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 827,
+     "y1": 868,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       558,
+       887,
+       61,
+       31
+      ],
+      [
+       "influential",
+       635,
+       887,
+       176,
+       31
+      ],
+      [
+       "psycholinguistic",
+       825,
+       887,
+       279,
+       41
+      ],
+      [
+       "models",
+       1120,
+       887,
+       123,
+       31
+      ],
+      [
+       "of",
+       1259,
+       887,
+       40,
+       31
+      ],
+      [
+       "speech",
+       1307,
+       887,
+       116,
+       41
+      ],
+      [
+       "production",
+       1438,
+       887,
+       194,
+       41
+      ],
+      [
+       "proposed",
+       1648,
+       888,
+       162,
+       40
+      ],
+      [
+       "by",
+       1824,
+       888,
+       42,
+       40
+      ]
+     ],
+     "text": "and influential psycholinguistic models of speech production proposed by",
+     "x0": 558,
+     "x1": 1866,
+     "y0": 887,
+     "y1": 928,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Levelt",
+       558,
+       947,
+       108,
+       31
+      ],
+      [
+       "(1989)",
+       687,
+       945,
+       130,
+       39
+      ],
+      [
+       ",",
+       835,
+       973,
+       7,
+       11
+      ],
+      [
+       "as",
+       866,
+       958,
+       29,
+       20
+      ],
+      [
+       "shown",
+       913,
+       947,
+       114,
+       31
+      ],
+      [
+       "in",
+       1046,
+       948,
+       34,
+       29
+      ],
+      [
+       "the",
+       1098,
+       947,
+       53,
+       31
+      ],
+      [
+       "Figure",
+       1170,
+       948,
+       111,
+       40
+      ],
+      [
+       "below.",
+       1299,
+       947,
+       119,
+       31
+      ]
+     ],
+     "text": "Levelt (1989) , as shown in the Figure below.",
+     "x0": 558,
+     "x1": 1418,
+     "y0": 945,
+     "y1": 988,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 558,
+   "x1": 1866,
+   "y0": 708,
+   "y1": 988,
+   "kind": "body",
+   "cells": [
+    [
+     558
+    ],
+    [
+     556
+    ],
+    [
+     557
+    ],
+    [
+     558
+    ],
+    [
+     558
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "So far we have discussed how words and sentences are represented in the brain and accessed in language processing. Now we are going to introduce how speech is produced by presenting one of the most cited and influential psycholinguistic models of speech production proposed by Levelt (1989) , as shown in the Figure below.",
+   "size": 13.41,
+   "text": "So far we have discussed how words and sentences are represented in the brain and accessed in language processing. Now we are going to introduce how speech is produced by presenting one of the most cited and influential psycholinguistic models of speech production proposed by Levelt (1989) , as shown in the Figure below.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "CONCEPTUALIZER",
+       684,
+       1044,
+       356,
+       26
+      ]
+     ],
+     "text": "CONCEPTUALIZER",
+     "x0": 684,
+     "x1": 1040,
+     "y0": 1044,
+     "y1": 1070,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 684,
+   "x1": 1040,
+   "y0": 1044,
+   "y1": 1070,
+   "kind": "body",
+   "cells": [
+    [
+     684
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "CONCEPTUALIZER",
+   "size": 11.45,
+   "text": "CONCEPTUALIZER",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Discourse",
+       1465,
+       1061,
+       145,
+       25
+      ],
+      [
+       "model,",
+       1624,
+       1061,
+       103,
+       29
+      ]
+     ],
+     "text": "Discourse model,",
+     "x0": 1465,
+     "x1": 1727,
+     "y0": 1061,
+     "y1": 1090,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1465,
+   "x1": 1727,
+   "y0": 1061,
+   "y1": 1090,
+   "kind": "body",
+   "cells": [
+    [
+     1465
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Discourse model,",
+   "size": 10.63,
+   "text": "Discourse model,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "MESSAGE",
+       706,
+       1105,
+       122,
+       32
+      ],
+      [
+       "|e",
+       842,
+       1101,
+       23,
+       40
+      ],
+      [
+       "esownw",
+       878,
+       1123,
+       108,
+       6
+      ],
+      [
+       "sa",
+       995,
+       1123,
+       27,
+       6
+      ],
+      [
+       "winle",
+       1032,
+       1101,
+       47,
+       40
+      ],
+      [
+       "ves",
+       1092,
+       1123,
+       51,
+       6
+      ],
+      [
+       "wmnseseeseenes",
+       1155,
+       1123,
+       228,
+       6
+      ]
+     ],
+     "text": "MESSAGE |e esownw sa winle ves wmnseseeseenes",
+     "x0": 706,
+     "x1": 1383,
+     "y0": 1101,
+     "y1": 1141,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 706,
+   "x1": 1383,
+   "y0": 1101,
+   "y1": 1141,
+   "kind": "body",
+   "cells": [
+    [
+     706
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "MESSAGE |e esownw sa winle ves wmnseseeseenes",
+   "size": 9.07,
+   "text": "MESSAGE |e esownw sa winle ves wmnseseeseenes",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "situation",
+       1442,
+       1107,
+       127,
+       24
+      ],
+      [
+       "knowledge,",
+       1584,
+       1105,
+       174,
+       35
+      ]
+     ],
+     "text": "situation knowledge,",
+     "x0": 1442,
+     "x1": 1758,
+     "y0": 1105,
+     "y1": 1140,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1442,
+   "x1": 1758,
+   "y0": 1105,
+   "y1": 1140,
+   "kind": "body",
+   "cells": [
+    [
+     1442
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "situation knowledge,",
+   "size": 10.77,
+   "text": "situation knowledge,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "generation|",
+       684,
+       1149,
+       160,
+       34
+      ],
+      [
+       "7",
+       872,
+       1154,
+       58,
+       71
+      ]
+     ],
+     "text": "generation| 7",
+     "x0": 684,
+     "x1": 930,
+     "y0": 1149,
+     "y1": 1225,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 684,
+   "x1": 930,
+   "y0": 1149,
+   "y1": 1225,
+   "kind": "body",
+   "cells": [
+    [
+     684
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "generation| 7",
+   "size": 13.51,
+   "text": "generation| 7",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "encyclopedia,",
+       1487,
+       1150,
+       204,
+       34
+      ]
+     ],
+     "text": "encyclopedia,",
+     "x0": 1487,
+     "x1": 1691,
+     "y0": 1150,
+     "y1": 1184,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1487,
+   "x1": 1691,
+   "y0": 1150,
+   "y1": 1184,
+   "kind": "body",
+   "cells": [
+    [
+     1487
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "encyclopedia,",
+   "size": 10.49,
+   "text": "encyclopedia,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "etc.",
+       1588,
+       1203,
+       49,
+       17
+      ]
+     ],
+     "text": "etc.",
+     "x0": 1588,
+     "x1": 1637,
+     "y0": 1203,
+     "y1": 1220,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1588,
+   "x1": 1637,
+   "y0": 1203,
+   "y1": 1220,
+   "kind": "body",
+   "cells": [
+    [
+     1588
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "etc.",
+   "size": 15.64,
+   "text": "etc.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "—p>|",
+       763,
+       1244,
+       59,
+       19
+      ],
+      [
+       "Monitoring)",
+       836,
+       1236,
+       168,
+       33
+      ],
+      [
+       "¢",
+       1028,
+       1249,
+       22,
+       19
+      ]
+     ],
+     "text": "—p>| Monitoring) ¢",
+     "x0": 763,
+     "x1": 1050,
+     "y0": 1236,
+     "y1": 1269,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 763,
+   "x1": 1050,
+   "y0": 1236,
+   "y1": 1269,
+   "kind": "body",
+   "cells": [
+    [
+     763
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "—p>| Monitoring) ¢",
+   "size": 10.0,
+   "text": "—p>| Monitoring) ¢",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Parsed",
+       1488,
+       1304,
+       94,
+       25
+      ],
+      [
+       "speech",
+       1595,
+       1304,
+       99,
+       34
+      ]
+     ],
+     "text": "Parsed speech",
+     "x0": 1488,
+     "x1": 1694,
+     "y0": 1304,
+     "y1": 1338,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1488,
+   "x1": 1694,
+   "y0": 1304,
+   "y1": 1338,
+   "kind": "body",
+   "cells": [
+    [
+     1488
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Parsed speech",
+   "size": 10.38,
+   "text": "Parsed speech",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Preverbal",
+       664,
+       1338,
+       140,
+       26
+      ],
+      [
+       "message",
+       818,
+       1348,
+       117,
+       25
+      ]
+     ],
+     "text": "Preverbal message",
+     "x0": 664,
+     "x1": 935,
+     "y0": 1338,
+     "y1": 1373,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 664,
+   "x1": 935,
+   "y0": 1338,
+   "y1": 1373,
+   "kind": "body",
+   "cells": [
+    [
+     664
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Preverbal message",
+   "size": 10.3,
+   "text": "Preverbal message",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "r",
+       757,
+       1373,
+       7,
+       15
+      ]
+     ],
+     "text": "r",
+     "x0": 757,
+     "x1": 764,
+     "y0": 1373,
+     "y1": 1388,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 757,
+   "x1": 764,
+   "y0": 1373,
+   "y1": 1388,
+   "kind": "body",
+   "cells": [
+    [
+     757
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "r",
+   "size": 15.64,
+   "text": "r",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "FORMULATOR",
+       691,
+       1392,
+       277,
+       44
+      ]
+     ],
+     "text": "FORMULATOR",
+     "x0": 691,
+     "x1": 968,
+     "y0": 1392,
+     "y1": 1436,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 691,
+   "x1": 968,
+   "y0": 1392,
+   "y1": 1436,
+   "kind": "body",
+   "cells": [
+    [
+     691
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "FORMULATOR",
+   "size": 15.64,
+   "text": "FORMULATOR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Grammatical",
+       696,
+       1492,
+       192,
+       50
+      ],
+      [
+       "|",
+       909,
+       1529,
+       8,
+       7
+      ],
+      [
+       "LEXICON",
+       1160,
+       1512,
+       174,
+       26
+      ],
+      [
+       "SPEECH-",
+       1536,
+       1510,
+       166,
+       25
+      ]
+     ],
+     "text": "Grammatical | LEXICON SPEECH-",
+     "x0": 696,
+     "x1": 1702,
+     "y0": 1492,
+     "y1": 1542,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 696,
+   "x1": 1702,
+   "y0": 1492,
+   "y1": 1542,
+   "kind": "body",
+   "cells": [
+    [
+     696,
+     1160,
+     1536
+    ]
+   ],
+   "col2_x": 1160,
+   "style": "table",
+   "num": null,
+   "title": "Grammatical | LEXICON SPEECH-",
+   "size": 19.55,
+   "text": "Grammatical | LEXICON SPEECH-",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "gucogigg",
+       719,
+       1538,
+       140,
+       34
+      ],
+      [
+       "as",
+       1007,
+       1547,
+       30,
+       9
+      ],
+      [
+       "i",
+       1061,
+       1557,
+       28,
+       9
+      ],
+      [
+       "Lemmas",
+       1194,
+       1557,
+       122,
+       25
+      ],
+      [
+       "_|-{COMPREHENSION",
+       1405,
+       1555,
+       376,
+       25
+      ]
+     ],
+     "text": "gucogigg as i Lemmas _|-{COMPREHENSION",
+     "x0": 719,
+     "x1": 1781,
+     "y0": 1538,
+     "y1": 1582,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 719,
+   "x1": 1781,
+   "y0": 1538,
+   "y1": 1582,
+   "kind": "body",
+   "cells": [
+    [
+     719,
+     1007,
+     1194,
+     1405
+    ]
+   ],
+   "col2_x": 1007,
+   "style": "table",
+   "num": null,
+   "title": "gucogigg as i Lemmas _|-{COMPREHENSION",
+   "size": 15.64,
+   "text": "gucogigg as i Lemmas _|-{COMPREHENSION",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Surface",
+       691,
+       1608,
+       106,
+       25
+      ],
+      [
+       "structure",
+       812,
+       1616,
+       130,
+       17
+      ],
+      [
+       "A",
+       1081,
+       1640,
+       8,
+       8
+      ],
+      [
+       "Kom.”",
+       1130,
+       1596,
+       244,
+       5
+      ],
+      [
+       "4",
+       1402,
+       1616,
+       26,
+       16
+      ],
+      [
+       "SYSTEM",
+       1536,
+       1600,
+       145,
+       25
+      ]
+     ],
+     "text": "Surface structure A Kom.” 4 SYSTEM",
+     "x0": 691,
+     "x1": 1681,
+     "y0": 1596,
+     "y1": 1648,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 691,
+   "x1": 1681,
+   "y0": 1596,
+   "y1": 1648,
+   "kind": "body",
+   "cells": [
+    [
+     691,
+     1081,
+     1536
+    ]
+   ],
+   "col2_x": 1081,
+   "style": "table",
+   "num": null,
+   "title": "Surface structure A Kom.” 4 SYSTEM",
+   "size": 17.95,
+   "text": "Surface structure A Kom.” 4 SYSTEM",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Grammatical",
+       697,
+       1697,
+       190,
+       27
+      ],
+      [
+       "|",
+       897,
+       1691,
+       16,
+       48
+      ],
+      [
+       "|",
+       922,
+       1727,
+       7,
+       8
+      ],
+      [
+       ",-*°",
+       935,
+       1695,
+       53,
+       33
+      ],
+      [
+       "°",
+       995,
+       1687,
+       9,
+       8
+      ]
+     ],
+     "text": "Grammatical | | ,-*° °",
+     "x0": 697,
+     "x1": 1004,
+     "y0": 1687,
+     "y1": 1739,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 697,
+   "x1": 1004,
+   "y0": 1687,
+   "y1": 1739,
+   "kind": "body",
+   "cells": [
+    [
+     697
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Grammatical | | ,-*° °",
+   "size": 10.25,
+   "text": "Grammatical | | ,-*° °",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "encoding",
+       719,
+       1742,
+       139,
+       35
+      ]
+     ],
+     "text": "encoding",
+     "x0": 719,
+     "x1": 858,
+     "y0": 1742,
+     "y1": 1777,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 719,
+   "x1": 858,
+   "y0": 1742,
+   "y1": 1777,
+   "kind": "body",
+   "cells": [
+    [
+     719
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "encoding",
+   "size": 15.64,
+   "text": "encoding",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Phonetic",
+       694,
+       1800,
+       132,
+       41
+      ],
+      [
+       "plan",
+       840,
+       1816,
+       60,
+       34
+      ],
+      [
+       "——",
+       1615,
+       1853,
+       76,
+       3
+      ]
+     ],
+     "text": "Phonetic plan ——",
+     "x0": 694,
+     "x1": 1691,
+     "y0": 1800,
+     "y1": 1856,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 694,
+   "x1": 1691,
+   "y0": 1800,
+   "y1": 1856,
+   "kind": "body",
+   "cells": [
+    [
+     694,
+     1615
+    ]
+   ],
+   "col2_x": 1615,
+   "style": "table",
+   "num": null,
+   "title": "Phonetic plan ——",
+   "size": 36.67,
+   "text": "Phonetic plan ——",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(internal",
+       694,
+       1860,
+       122,
+       32
+      ],
+      [
+       "speech)",
+       830,
+       1860,
+       109,
+       35
+      ],
+      [
+       "Phonetic",
+       1504,
+       1851,
+       133,
+       26
+      ],
+      [
+       "string",
+       1650,
+       1860,
+       83,
+       26
+      ]
+     ],
+     "text": "(internal speech) Phonetic string",
+     "x0": 694,
+     "x1": 1733,
+     "y0": 1851,
+     "y1": 1895,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 694,
+   "x1": 1733,
+   "y0": 1851,
+   "y1": 1895,
+   "kind": "body",
+   "cells": [
+    [
+     694,
+     1504
+    ]
+   ],
+   "col2_x": 1504,
+   "style": "table",
+   "num": null,
+   "title": "(internal speech) Phonetic string",
+   "size": 22.75,
+   "text": "(internal speech) Phonetic string",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "[_ARTICULATOR",
+       657,
+       1933,
+       338,
+       44
+      ],
+      [
+       "_",
+       1008,
+       1922,
+       22,
+       61
+      ],
+      [
+       "|",
+       1057,
+       1934,
+       6,
+       43
+      ],
+      [
+       "[AUDITION]",
+       1398,
+       1930,
+       387,
+       41
+      ]
+     ],
+     "text": "[_ARTICULATOR _ | [AUDITION]",
+     "x0": 657,
+     "x1": 1785,
+     "y0": 1922,
+     "y1": 1983,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 657,
+   "x1": 1785,
+   "y0": 1922,
+   "y1": 1983,
+   "kind": "body",
+   "cells": [
+    [
+     657,
+     1398
+    ]
+   ],
+   "col2_x": 1398,
+   "style": "table",
+   "num": null,
+   "title": "[_ARTICULATOR _ | [AUDITION]",
+   "size": 21.51,
+   "text": "[_ARTICULATOR _ | [AUDITION]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "be",
+       758,
+       1981,
+       299,
+       38
+      ],
+      [
+       "'*s",
+       1024,
+       1977,
+       33,
+       55
+      ],
+      [
+       "Overt",
+       1068,
+       1995,
+       89,
+       25
+      ],
+      [
+       "speech",
+       1170,
+       1994,
+       98,
+       34
+      ],
+      [
+       "____",
+       1282,
+       1971,
+       142,
+       63
+      ],
+      [
+       "ft",
+       1439,
+       1971,
+       38,
+       63
+      ]
+     ],
+     "text": "be '*s Overt speech ____ ft",
+     "x0": 758,
+     "x1": 1477,
+     "y0": 1971,
+     "y1": 2034,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 758,
+   "x1": 1477,
+   "y0": 1971,
+   "y1": 2034,
+   "kind": "body",
+   "cells": [
+    [
+     758
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "be '*s Overt speech ____ ft",
+   "size": 18.78,
+   "text": "be '*s Overt speech ____ ft",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Figure",
+       788,
+       2071,
+       105,
+       33
+      ],
+      [
+       "12-2",
+       908,
+       2072,
+       83,
+       24
+      ],
+      [
+       "Levelt’s",
+       1032,
+       2072,
+       123,
+       25
+      ],
+      [
+       "model",
+       1170,
+       2072,
+       103,
+       25
+      ],
+      [
+       "of",
+       1289,
+       2071,
+       37,
+       26
+      ],
+      [
+       "speech",
+       1335,
+       2072,
+       107,
+       33
+      ],
+      [
+       "production",
+       1456,
+       2072,
+       182,
+       33
+      ]
+     ],
+     "text": "Figure 12-2 Levelt’s model of speech production",
+     "x0": 788,
+     "x1": 1638,
+     "y0": 2071,
+     "y1": 2105,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 788,
+   "x1": 1638,
+   "y0": 2071,
+   "y1": 2105,
+   "kind": "body",
+   "cells": [
+    [
+     788
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Figure 12-2 Levelt’s model of speech production",
+   "size": 12.31,
+   "text": "Figure 12-2 Levelt’s model of speech production",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Levelt,",
+       560,
+       2147,
+       124,
+       37
+      ],
+      [
+       "conceiving",
+       708,
+       2148,
+       193,
+       40
+      ],
+      [
+       "speech",
+       919,
+       2147,
+       116,
+       41
+      ],
+      [
+       "production",
+       1056,
+       2148,
+       194,
+       40
+      ],
+      [
+       "as",
+       1271,
+       2159,
+       29,
+       20
+      ],
+      [
+       "a",
+       1320,
+       2160,
+       16,
+       19
+      ],
+      [
+       "staged",
+       1356,
+       2148,
+       107,
+       41
+      ],
+      [
+       "process,",
+       1483,
+       2159,
+       141,
+       30
+      ],
+      [
+       "developed",
+       1651,
+       2149,
+       180,
+       41
+      ],
+      [
+       "a",
+       1852,
+       2161,
+       15,
+       19
+      ]
+     ],
+     "text": "Levelt, conceiving speech production as a staged process, developed a",
+     "x0": 560,
+     "x1": 1867,
+     "y0": 2147,
+     "y1": 2190,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "model",
+       560,
+       2207,
+       109,
+       31
+      ],
+      [
+       "of",
+       695,
+       2207,
+       41,
+       31
+      ],
+      [
+       "human",
+       759,
+       2207,
+       120,
+       31
+      ],
+      [
+       "speech",
+       909,
+       2207,
+       115,
+       41
+      ],
+      [
+       "production,",
+       1054,
+       2208,
+       212,
+       41
+      ],
+      [
+       "which",
+       1301,
+       2208,
+       109,
+       31
+      ],
+      [
+       "consists",
+       1441,
+       2210,
+       128,
+       30
+      ],
+      [
+       "of",
+       1600,
+       2209,
+       40,
+       31
+      ],
+      [
+       "three",
+       1663,
+       2209,
+       88,
+       31
+      ],
+      [
+       "main",
+       1782,
+       2211,
+       86,
+       29
+      ]
+     ],
+     "text": "model of human speech production, which consists of three main",
+     "x0": 560,
+     "x1": 1868,
+     "y0": 2207,
+     "y1": 2249,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "components,",
+       560,
+       2276,
+       230,
+       32
+      ],
+      [
+       "namely,",
+       824,
+       2267,
+       143,
+       41
+      ],
+      [
+       "the",
+       1004,
+       2267,
+       53,
+       32
+      ],
+      [
+       "conceptualizer,",
+       1088,
+       2268,
+       271,
+       41
+      ],
+      [
+       "the",
+       1396,
+       2268,
+       53,
+       32
+      ],
+      [
+       "formulator,",
+       1480,
+       2268,
+       204,
+       39
+      ],
+      [
+       "and",
+       1721,
+       2270,
+       61,
+       31
+      ],
+      [
+       "the",
+       1814,
+       2270,
+       53,
+       31
+      ]
+     ],
+     "text": "components, namely, the conceptualizer, the formulator, and the",
+     "x0": 560,
+     "x1": 1867,
+     "y0": 2267,
+     "y1": 2309,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "articulator,",
+       559,
+       2327,
+       194,
+       38
+      ],
+      [
+       "as",
+       775,
+       2339,
+       29,
+       19
+      ],
+      [
+       "shown",
+       820,
+       2328,
+       115,
+       30
+      ],
+      [
+       "in",
+       951,
+       2329,
+       33,
+       29
+      ],
+      [
+       "Figure",
+       1001,
+       2329,
+       110,
+       39
+      ],
+      [
+       "12—2.",
+       1129,
+       2329,
+       113,
+       30
+      ],
+      [
+       "The",
+       1270,
+       2328,
+       71,
+       31
+      ],
+      [
+       "boxes",
+       1356,
+       2328,
+       100,
+       31
+      ],
+      [
+       "in",
+       1472,
+       2330,
+       32,
+       29
+      ],
+      [
+       "the",
+       1520,
+       2328,
+       53,
+       31
+      ],
+      [
+       "model",
+       1590,
+       2329,
+       109,
+       31
+      ],
+      [
+       "stand",
+       1715,
+       2330,
+       88,
+       30
+      ],
+      [
+       "for",
+       1819,
+       2330,
+       50,
+       30
+      ]
+     ],
+     "text": "articulator, as shown in Figure 12—2. The boxes in the model stand for",
+     "x0": 559,
+     "x1": 1869,
+     "y0": 2327,
+     "y1": 2368,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "different",
+       559,
+       2386,
+       148,
+       31
+      ],
+      [
+       "groups",
+       725,
+       2398,
+       116,
+       29
+      ],
+      [
+       "of",
+       860,
+       2386,
+       41,
+       31
+      ],
+      [
+       "activities",
+       912,
+       2388,
+       150,
+       29
+      ],
+      [
+       "which",
+       1080,
+       2387,
+       108,
+       31
+      ],
+      [
+       "may",
+       1208,
+       2399,
+       72,
+       29
+      ],
+      [
+       "take",
+       1299,
+       2387,
+       70,
+       31
+      ],
+      [
+       "place",
+       1389,
+       2388,
+       87,
+       40
+      ],
+      [
+       "simultaneously.",
+       1496,
+       2388,
+       268,
+       41
+      ],
+      [
+       "The",
+       1796,
+       2389,
+       71,
+       31
+      ]
+     ],
+     "text": "different groups of activities which may take place simultaneously. The",
+     "x0": 559,
+     "x1": 1867,
+     "y0": 2386,
+     "y1": 2429,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "arrows",
+       559,
+       2457,
+       116,
+       19
+      ],
+      [
+       "connecting",
+       697,
+       2447,
+       195,
+       39
+      ],
+      [
+       "the",
+       918,
+       2446,
+       52,
+       30
+      ],
+      [
+       "boxes",
+       996,
+       2446,
+       99,
+       31
+      ],
+      [
+       "indicate",
+       1120,
+       2447,
+       136,
+       30
+      ],
+      [
+       "the",
+       1281,
+       2446,
+       53,
+       31
+      ],
+      [
+       "sequence",
+       1360,
+       2458,
+       158,
+       29
+      ],
+      [
+       "of",
+       1544,
+       2447,
+       40,
+       31
+      ],
+      [
+       "the",
+       1603,
+       2447,
+       53,
+       31
+      ],
+      [
+       "activity",
+       1682,
+       2449,
+       128,
+       39
+      ],
+      [
+       "in",
+       1835,
+       2450,
+       32,
+       28
+      ]
+     ],
+     "text": "arrows connecting the boxes indicate the sequence of the activity in",
+     "x0": 559,
+     "x1": 1867,
+     "y0": 2446,
+     "y1": 2488,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech",
+       559,
+       2505,
+       115,
+       40
+      ],
+      [
+       "generation.",
+       693,
+       2507,
+       196,
+       38
+      ],
+      [
+       "Those",
+       922,
+       2505,
+       108,
+       31
+      ],
+      [
+       "in",
+       1052,
+       2507,
+       33,
+       29
+      ],
+      [
+       "the",
+       1107,
+       2505,
+       53,
+       31
+      ],
+      [
+       "ovals",
+       1183,
+       2506,
+       84,
+       30
+      ],
+      [
+       "are",
+       1289,
+       2517,
+       50,
+       20
+      ],
+      [
+       "what",
+       1361,
+       2506,
+       86,
+       31
+      ],
+      [
+       "is",
+       1469,
+       2508,
+       22,
+       29
+      ],
+      [
+       "stored",
+       1513,
+       2507,
+       105,
+       30
+      ],
+      [
+       "in",
+       1640,
+       2508,
+       33,
+       29
+      ],
+      [
+       "our",
+       1695,
+       2519,
+       61,
+       19
+      ],
+      [
+       "mind",
+       1776,
+       2508,
+       92,
+       30
+      ]
+     ],
+     "text": "speech generation. Those in the ovals are what is stored in our mind",
+     "x0": 559,
+     "x1": 1868,
+     "y0": 2505,
+     "y1": 2545,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       559,
+       2564,
+       62,
+       31
+      ],
+      [
+       "may",
+       642,
+       2576,
+       72,
+       29
+      ],
+      [
+       "be",
+       739,
+       2564,
+       40,
+       31
+      ],
+      [
+       "drawn",
+       806,
+       2564,
+       108,
+       32
+      ],
+      [
+       "up",
+       942,
+       2576,
+       42,
+       30
+      ],
+      [
+       "in",
+       1011,
+       2566,
+       32,
+       30
+      ],
+      [
+       "speech",
+       1070,
+       2565,
+       116,
+       41
+      ],
+      [
+       "production.",
+       1211,
+       2566,
+       206,
+       40
+      ],
+      [
+       "The",
+       1455,
+       2566,
+       71,
+       31
+      ],
+      [
+       "model",
+       1552,
+       2567,
+       109,
+       31
+      ],
+      [
+       "states",
+       1688,
+       2575,
+       88,
+       23
+      ],
+      [
+       "that",
+       1803,
+       2568,
+       65,
+       31
+      ]
+     ],
+     "text": "and may be drawn up in speech production. The model states that",
+     "x0": 559,
+     "x1": 1868,
+     "y0": 2564,
+     "y1": 2606,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech",
+       559,
+       2624,
+       115,
+       40
+      ],
+      [
+       "production",
+       705,
+       2624,
+       195,
+       41
+      ],
+      [
+       "begins",
+       934,
+       2625,
+       110,
+       40
+      ],
+      [
+       "from",
+       1079,
+       2625,
+       84,
+       31
+      ],
+      [
+       "the",
+       1198,
+       2625,
+       53,
+       31
+      ],
+      [
+       "conceptualizer,",
+       1286,
+       2626,
+       271,
+       41
+      ],
+      [
+       "in",
+       1597,
+       2628,
+       32,
+       29
+      ],
+      [
+       "which",
+       1664,
+       2627,
+       108,
+       31
+      ],
+      [
+       "our",
+       1808,
+       2639,
+       60,
+       19
+      ]
+     ],
+     "text": "speech production begins from the conceptualizer, in which our",
+     "x0": 559,
+     "x1": 1868,
+     "y0": 2624,
+     "y1": 2667,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "intention",
+       560,
+       2685,
+       159,
+       30
+      ],
+      [
+       "is",
+       741,
+       2685,
+       23,
+       30
+      ],
+      [
+       "conceived,",
+       787,
+       2684,
+       194,
+       39
+      ],
+      [
+       "creating",
+       1009,
+       2686,
+       139,
+       40
+      ],
+      [
+       "the",
+       1170,
+       2685,
+       53,
+       31
+      ],
+      [
+       "preverbal",
+       1244,
+       2685,
+       163,
+       41
+      ],
+      [
+       "message.",
+       1429,
+       2698,
+       149,
+       29
+      ],
+      [
+       "The",
+       1612,
+       2687,
+       71,
+       31
+      ],
+      [
+       "preverbal",
+       1705,
+       2687,
+       162,
+       41
+      ]
+     ],
+     "text": "intention is conceived, creating the preverbal message. The preverbal",
+     "x0": 560,
+     "x1": 1867,
+     "y0": 2684,
+     "y1": 2728,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 560,
+   "x1": 1869,
+   "y0": 2147,
+   "y1": 2728,
+   "kind": "body",
+   "cells": [
+    [
+     560
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ],
+    [
+     559
+    ],
+    [
+     559
+    ],
+    [
+     559
+    ],
+    [
+     559
+    ],
+    [
+     559
+    ],
+    [
+     559
+    ],
+    [
+     560
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Levelt, conceiving speech production as a staged process, developed a model of human speech production, which consists of three main components, namely, the conceptualizer, the formulator, and the articulator, as shown in Figure 12—2. The boxes in the model stand for different groups of activities which may take place simultaneously. The arrows connecting the boxes indicate the sequence of the activity in speech generation. Those in the ovals are what is stored in our mind and may be drawn up in speech production. The model states that speech production begins from the conceptualizer, in which our intention is conceived, creating the preverbal message. The preverbal",
+   "size": 15.64,
+   "text": "Levelt, conceiving speech production as a staged process, developed a model of human speech production, which consists of three main components, namely, the conceptualizer, the formulator, and the articulator, as shown in Figure 12—2. The boxes in the model stand for different groups of activities which may take place simultaneously. The arrows connecting the boxes indicate the sequence of the activity in speech generation. Those in the ovals are what is stored in our mind and may be drawn up in speech production. The model states that speech production begins from the conceptualizer, in which our intention is conceived, creating the preverbal message. The preverbal",
+   "nlines": 10
+  }
+ ]
+}

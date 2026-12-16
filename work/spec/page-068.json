@@ -1,0 +1,3460 @@
+{
+ "page": 68,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1868,
+ "body_size": 12.66,
+ "leading": 60.0,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 220,
+   "x1": 912,
+   "y0": 2893,
+   "y1": 2928
+  },
+  {
+   "text": "184",
+   "x0": 97,
+   "x1": 162,
+   "y0": 2894,
+   "y1": 2921
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "structure",
+       554,
+       283,
+       172,
+       29
+      ],
+      [
+       ",",
+       721,
+       270,
+       13,
+       49
+      ],
+      [
+       "and",
+       750,
+       275,
+       61,
+       31
+      ],
+      [
+       "sentence",
+       827,
+       283,
+       149,
+       23
+      ],
+      [
+       "structure",
+       993,
+       283,
+       153,
+       22
+      ],
+      [
+       "also",
+       1163,
+       275,
+       62,
+       30
+      ],
+      [
+       "play",
+       1241,
+       275,
+       71,
+       40
+      ],
+      [
+       "a",
+       1328,
+       286,
+       16,
+       19
+      ],
+      [
+       "role",
+       1360,
+       274,
+       66,
+       31
+      ],
+      [
+       "in",
+       1443,
+       275,
+       32,
+       30
+      ],
+      [
+       "language",
+       1492,
+       274,
+       153,
+       41
+      ],
+      [
+       "processing.",
+       1661,
+       275,
+       192,
+       39
+      ]
+     ],
+     "text": "structure , and sentence structure also play a role in language processing.",
+     "x0": 554,
+     "x1": 1853,
+     "y0": 270,
+     "y1": 319,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "In",
+       556,
+       338,
+       35,
+       28
+      ],
+      [
+       "the",
+       610,
+       336,
+       53,
+       31
+      ],
+      [
+       "following,",
+       682,
+       335,
+       185,
+       41
+      ],
+      [
+       "we",
+       894,
+       347,
+       50,
+       20
+      ],
+      [
+       "will",
+       965,
+       335,
+       65,
+       31
+      ],
+      [
+       "show",
+       1050,
+       336,
+       92,
+       30
+      ],
+      [
+       "how",
+       1164,
+       336,
+       77,
+       30
+      ],
+      [
+       "these",
+       1263,
+       335,
+       86,
+       31
+      ],
+      [
+       "concepts",
+       1371,
+       343,
+       151,
+       33
+      ],
+      [
+       "and",
+       1544,
+       335,
+       61,
+       31
+      ],
+      [
+       "principles",
+       1626,
+       335,
+       168,
+       41
+      ],
+      [
+       "are",
+       1815,
+       346,
+       49,
+       20
+      ]
+     ],
+     "text": "In the following, we will show how these concepts and principles are",
+     "x0": 556,
+     "x1": 1864,
+     "y0": 335,
+     "y1": 376,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "used",
+       555,
+       395,
+       77,
+       31
+      ],
+      [
+       "in",
+       650,
+       397,
+       33,
+       29
+      ],
+      [
+       "language",
+       700,
+       395,
+       153,
+       41
+      ],
+      [
+       "processing.",
+       872,
+       397,
+       192,
+       39
+      ]
+     ],
+     "text": "used in language processing.",
+     "x0": 555,
+     "x1": 1064,
+     "y0": 395,
+     "y1": 436,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 554,
+   "x1": 1864,
+   "y0": 270,
+   "y1": 436,
+   "kind": "body",
+   "cells": [
+    [
+     554
+    ],
+    [
+     556
+    ],
+    [
+     555
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "structure , and sentence structure also play a role in language processing. In the following, we will show how these concepts and principles are used in language processing.",
+   "size": 12.57,
+   "text": "structure , and sentence structure also play a role in language processing. In the following, we will show how these concepts and principles are used in language processing.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.3.3.1",
+       365,
+       516,
+       166,
+       28
+      ]
+     ],
+     "text": "12.3.3.1",
+     "x0": 365,
+     "x1": 531,
+     "y0": 516,
+     "y1": 544,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Phonetics",
+       562,
+       515,
+       183,
+       29
+      ],
+      [
+       "and",
+       764,
+       515,
+       66,
+       29
+      ],
+      [
+       "Phonology",
+       850,
+       515,
+       204,
+       39
+      ]
+     ],
+     "text": "Phonetics and Phonology",
+     "x0": 562,
+     "x1": 1054,
+     "y0": 515,
+     "y1": 554,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 365,
+   "x1": 1054,
+   "y0": 516,
+   "y1": 554,
+   "kind": "heading",
+   "num_x0": 365,
+   "title_x0": 562,
+   "merged_num": true,
+   "cells": [
+    [
+     365
+    ],
+    [
+     562
+    ]
+   ],
+   "style": "heading",
+   "num": "12.3.3.1",
+   "title": "Phonetics and Phonology",
+   "size": 13.03,
+   "text": "12.3.3.1 Phonetics and Phonology",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       555,
+       594,
+       71,
+       31
+      ],
+      [
+       "study",
+       645,
+       595,
+       92,
+       40
+      ],
+      [
+       "of",
+       755,
+       594,
+       41,
+       31
+      ],
+      [
+       "slips",
+       808,
+       594,
+       69,
+       41
+      ],
+      [
+       "of",
+       898,
+       594,
+       40,
+       31
+      ],
+      [
+       "the",
+       952,
+       594,
+       53,
+       31
+      ],
+      [
+       "tongue",
+       1027,
+       602,
+       121,
+       33
+      ],
+      [
+       "has",
+       1169,
+       594,
+       52,
+       31
+      ],
+      [
+       "shown",
+       1242,
+       594,
+       113,
+       31
+      ],
+      [
+       "that",
+       1377,
+       594,
+       65,
+       31
+      ],
+      [
+       "errors",
+       1463,
+       606,
+       99,
+       19
+      ],
+      [
+       "people",
+       1582,
+       594,
+       116,
+       41
+      ],
+      [
+       "make",
+       1719,
+       594,
+       92,
+       31
+      ],
+      [
+       "in",
+       1833,
+       596,
+       31,
+       29
+      ]
+     ],
+     "text": "The study of slips of the tongue has shown that errors people make in",
+     "x0": 555,
+     "x1": 1864,
+     "y0": 594,
+     "y1": 635,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "spontaneous",
+       555,
+       663,
+       214,
+       32
+      ],
+      [
+       "speech",
+       789,
+       654,
+       115,
+       41
+      ],
+      [
+       "often",
+       925,
+       654,
+       89,
+       31
+      ],
+      [
+       "involve",
+       1034,
+       655,
+       129,
+       30
+      ],
+      [
+       "a",
+       1183,
+       666,
+       15,
+       19
+      ],
+      [
+       "phonological",
+       1218,
+       655,
+       227,
+       40
+      ],
+      [
+       "feature",
+       1465,
+       654,
+       119,
+       31
+      ],
+      [
+       "or",
+       1604,
+       666,
+       37,
+       19
+      ],
+      [
+       "segments",
+       1660,
+       663,
+       157,
+       32
+      ],
+      [
+       "as",
+       1837,
+       666,
+       29,
+       19
+      ]
+     ],
+     "text": "spontaneous speech often involve a phonological feature or segments as",
+     "x0": 555,
+     "x1": 1866,
+     "y0": 654,
+     "y1": 695,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "shown",
+       555,
+       714,
+       115,
+       30
+      ],
+      [
+       "in",
+       688,
+       715,
+       32,
+       29
+      ],
+      [
+       "12.3.2.1.",
+       743,
+       715,
+       171,
+       30
+      ],
+      [
+       "The",
+       949,
+       714,
+       71,
+       31
+      ],
+      [
+       "phonemic",
+       1042,
+       714,
+       176,
+       41
+      ],
+      [
+       "unit",
+       1241,
+       715,
+       69,
+       30
+      ],
+      [
+       "of",
+       1333,
+       713,
+       40,
+       31
+      ],
+      [
+       "representation",
+       1388,
+       715,
+       248,
+       39
+      ],
+      [
+       "also",
+       1659,
+       714,
+       62,
+       31
+      ],
+      [
+       "plays",
+       1744,
+       714,
+       84,
+       41
+      ],
+      [
+       "a",
+       1850,
+       726,
+       15,
+       19
+      ]
+     ],
+     "text": "shown in 12.3.2.1. The phonemic unit of representation also plays a",
+     "x0": 555,
+     "x1": 1865,
+     "y0": 713,
+     "y1": 755,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "central",
+       556,
+       773,
+       115,
+       31
+      ],
+      [
+       "role",
+       696,
+       773,
+       65,
+       31
+      ],
+      [
+       "in",
+       787,
+       774,
+       33,
+       29
+      ],
+      [
+       "psycholinguistic",
+       846,
+       773,
+       279,
+       40
+      ],
+      [
+       "models",
+       1152,
+       773,
+       123,
+       31
+      ],
+      [
+       "of",
+       1302,
+       773,
+       40,
+       31
+      ],
+      [
+       "speech",
+       1361,
+       773,
+       116,
+       41
+      ],
+      [
+       "processing,",
+       1503,
+       775,
+       197,
+       39
+      ],
+      [
+       "such",
+       1733,
+       774,
+       75,
+       30
+      ],
+      [
+       "as",
+       1837,
+       785,
+       29,
+       19
+      ]
+     ],
+     "text": "central role in psycholinguistic models of speech processing, such as",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 773,
+     "y1": 814,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cohort",
+       556,
+       832,
+       130,
+       31
+      ],
+      [
+       "model,",
+       704,
+       832,
+       142,
+       36
+      ],
+      [
+       "which",
+       873,
+       832,
+       110,
+       31
+      ],
+      [
+       "was",
+       1004,
+       844,
+       63,
+       19
+      ],
+      [
+       "first",
+       1089,
+       832,
+       64,
+       31
+      ],
+      [
+       "proposed",
+       1174,
+       833,
+       161,
+       40
+      ],
+      [
+       "by",
+       1356,
+       833,
+       43,
+       39
+      ],
+      [
+       "William",
+       1421,
+       832,
+       141,
+       31
+      ],
+      [
+       "Marlsen-Wilson",
+       1584,
+       833,
+       282,
+       31
+      ]
+     ],
+     "text": "cohort model, which was first proposed by William Marlsen-Wilson",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 832,
+     "y1": 873,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       555,
+       893,
+       33,
+       29
+      ],
+      [
+       "the",
+       607,
+       892,
+       53,
+       30
+      ],
+      [
+       "late",
+       679,
+       892,
+       59,
+       30
+      ],
+      [
+       "1980s.",
+       756,
+       893,
+       111,
+       30
+      ],
+      [
+       "According",
+       896,
+       892,
+       185,
+       41
+      ],
+      [
+       "to",
+       1098,
+       901,
+       33,
+       22
+      ],
+      [
+       "the",
+       1148,
+       892,
+       53,
+       31
+      ],
+      [
+       "model,",
+       1219,
+       892,
+       126,
+       38
+      ],
+      [
+       "when",
+       1368,
+       892,
+       97,
+       31
+      ],
+      [
+       "a",
+       1482,
+       904,
+       16,
+       19
+      ],
+      [
+       "person",
+       1515,
+       903,
+       114,
+       30
+      ],
+      [
+       "hears",
+       1647,
+       892,
+       86,
+       31
+      ],
+      [
+       "speech",
+       1750,
+       893,
+       114,
+       40
+      ]
+     ],
+     "text": "in the late 1980s. According to the model, when a person hears speech",
+     "x0": 555,
+     "x1": 1864,
+     "y0": 892,
+     "y1": 933,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "segments",
+       555,
+       960,
+       158,
+       32
+      ],
+      [
+       "or",
+       733,
+       963,
+       37,
+       19
+      ],
+      [
+       "phonemes",
+       792,
+       952,
+       179,
+       40
+      ],
+      [
+       "real-time,",
+       994,
+       952,
+       174,
+       38
+      ],
+      [
+       "each",
+       1197,
+       952,
+       77,
+       31
+      ],
+      [
+       "speech",
+       1297,
+       952,
+       115,
+       41
+      ],
+      [
+       "segment",
+       1435,
+       961,
+       145,
+       32
+      ],
+      [
+       "activates",
+       1603,
+       954,
+       144,
+       30
+      ],
+      [
+       "every",
+       1771,
+       964,
+       95,
+       29
+      ]
+     ],
+     "text": "segments or phonemes real-time, each speech segment activates every",
+     "x0": 555,
+     "x1": 1866,
+     "y0": 952,
+     "y1": 993,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "possible",
+       556,
+       1012,
+       134,
+       40
+      ],
+      [
+       "word",
+       707,
+       1012,
+       93,
+       30
+      ],
+      [
+       "in",
+       817,
+       1013,
+       31,
+       29
+      ],
+      [
+       "the",
+       867,
+       1012,
+       53,
+       31
+      ],
+      [
+       "lexicon",
+       937,
+       1012,
+       127,
+       30
+      ],
+      [
+       "that",
+       1082,
+       1012,
+       66,
+       31
+      ],
+      [
+       "begins",
+       1163,
+       1012,
+       109,
+       40
+      ],
+      [
+       "with",
+       1289,
+       1012,
+       79,
+       31
+      ],
+      [
+       "that",
+       1386,
+       1012,
+       65,
+       31
+      ],
+      [
+       "segment,",
+       1467,
+       1021,
+       161,
+       32
+      ],
+      [
+       "and",
+       1651,
+       1013,
+       61,
+       30
+      ],
+      [
+       "as",
+       1729,
+       1024,
+       28,
+       19
+      ],
+      [
+       "more",
+       1775,
+       1024,
+       91,
+       20
+      ]
+     ],
+     "text": "possible word in the lexicon that begins with that segment, and as more",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 1012,
+     "y1": 1053,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "segments",
+       556,
+       1080,
+       157,
+       32
+      ],
+      [
+       "enter",
+       732,
+       1080,
+       89,
+       22
+      ],
+      [
+       "the",
+       839,
+       1071,
+       53,
+       31
+      ],
+      [
+       "ear,",
+       912,
+       1083,
+       66,
+       25
+      ],
+      [
+       "more",
+       1003,
+       1083,
+       91,
+       19
+      ],
+      [
+       "words",
+       1113,
+       1072,
+       106,
+       30
+      ],
+      [
+       "are",
+       1237,
+       1083,
+       50,
+       20
+      ],
+      [
+       "ruled",
+       1307,
+       1072,
+       89,
+       31
+      ],
+      [
+       "out",
+       1416,
+       1081,
+       57,
+       22
+      ],
+      [
+       "since",
+       1491,
+       1073,
+       85,
+       30
+      ],
+      [
+       "they",
+       1597,
+       1072,
+       74,
+       40
+      ],
+      [
+       "no",
+       1691,
+       1084,
+       43,
+       19
+      ],
+      [
+       "longer",
+       1755,
+       1072,
+       112,
+       41
+      ]
+     ],
+     "text": "segments enter the ear, more words are ruled out since they no longer",
+     "x0": 556,
+     "x1": 1867,
+     "y0": 1071,
+     "y1": 1113,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "match",
+       556,
+       1131,
+       105,
+       31
+      ],
+      [
+       "the",
+       681,
+       1131,
+       53,
+       30
+      ],
+      [
+       "input.",
+       752,
+       1132,
+       102,
+       39
+      ],
+      [
+       "This",
+       884,
+       1131,
+       77,
+       31
+      ],
+      [
+       "process",
+       979,
+       1142,
+       124,
+       30
+      ],
+      [
+       "continues",
+       1122,
+       1133,
+       167,
+       29
+      ],
+      [
+       "until",
+       1307,
+       1132,
+       79,
+       30
+      ],
+      [
+       "only",
+       1404,
+       1131,
+       77,
+       41
+      ],
+      [
+       "one",
+       1499,
+       1143,
+       63,
+       19
+      ],
+      [
+       "word",
+       1579,
+       1132,
+       93,
+       30
+      ],
+      [
+       "is",
+       1689,
+       1134,
+       23,
+       28
+      ],
+      [
+       "left",
+       1730,
+       1132,
+       54,
+       31
+      ],
+      [
+       "that",
+       1802,
+       1132,
+       65,
+       31
+      ]
+     ],
+     "text": "match the input. This process continues until only one word is left that",
+     "x0": 556,
+     "x1": 1867,
+     "y0": 1131,
+     "y1": 1172,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "still",
+       556,
+       1190,
+       57,
+       31
+      ],
+      [
+       "matches",
+       632,
+       1190,
+       139,
+       31
+      ],
+      [
+       "the",
+       790,
+       1191,
+       53,
+       30
+      ],
+      [
+       "input.",
+       862,
+       1192,
+       101,
+       39
+      ],
+      [
+       "For",
+       995,
+       1192,
+       60,
+       29
+      ],
+      [
+       "example,",
+       1072,
+       1191,
+       162,
+       40
+      ],
+      [
+       "the",
+       1258,
+       1191,
+       53,
+       30
+      ],
+      [
+       "procedures",
+       1328,
+       1191,
+       192,
+       40
+      ],
+      [
+       "of",
+       1539,
+       1191,
+       40,
+       31
+      ],
+      [
+       "recognizing",
+       1590,
+       1193,
+       206,
+       39
+      ],
+      [
+       "the",
+       1813,
+       1192,
+       53,
+       30
+      ]
+     ],
+     "text": "still matches the input. For example, the procedures of recognizing the",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 1190,
+     "y1": 1232,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "word",
+       556,
+       1250,
+       92,
+       31
+      ],
+      [
+       "candle",
+       668,
+       1250,
+       96,
+       31
+      ],
+      [
+       "may",
+       787,
+       1262,
+       73,
+       28
+      ],
+      [
+       "be",
+       884,
+       1250,
+       40,
+       31
+      ],
+      [
+       "as",
+       949,
+       1262,
+       29,
+       19
+      ],
+      [
+       "follows.",
+       1003,
+       1250,
+       135,
+       31
+      ],
+      [
+       "When",
+       1176,
+       1251,
+       108,
+       30
+      ],
+      [
+       "the",
+       1310,
+       1251,
+       53,
+       31
+      ],
+      [
+       "hearer",
+       1388,
+       1251,
+       109,
+       31
+      ],
+      [
+       "hears",
+       1520,
+       1251,
+       88,
+       31
+      ],
+      [
+       "the",
+       1633,
+       1251,
+       53,
+       31
+      ],
+      [
+       "first",
+       1711,
+       1251,
+       63,
+       31
+      ],
+      [
+       "two",
+       1799,
+       1260,
+       67,
+       23
+      ]
+     ],
+     "text": "word candle may be as follows. When the hearer hears the first two",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 1250,
+     "y1": 1290,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "phonemes",
+       556,
+       1310,
+       179,
+       40
+      ],
+      [
+       "/K/",
+       750,
+       1308,
+       72,
+       33
+      ],
+      [
+       "and",
+       847,
+       1311,
+       62,
+       30
+      ],
+      [
+       "/#/,",
+       929,
+       1312,
+       97,
+       36
+      ],
+      [
+       "he",
+       1057,
+       1311,
+       41,
+       30
+      ],
+      [
+       "or",
+       1122,
+       1322,
+       37,
+       19
+      ],
+      [
+       "she",
+       1182,
+       1310,
+       54,
+       32
+      ],
+      [
+       "would",
+       1262,
+       1311,
+       111,
+       31
+      ],
+      [
+       "activate",
+       1397,
+       1313,
+       131,
+       29
+      ],
+      [
+       "the",
+       1554,
+       1312,
+       53,
+       30
+      ],
+      [
+       "word",
+       1632,
+       1312,
+       92,
+       30
+      ],
+      [
+       "candle,",
+       1748,
+       1312,
+       112,
+       37
+      ]
+     ],
+     "text": "phonemes /K/ and /#/, he or she would activate the word candle,",
+     "x0": 556,
+     "x1": 1860,
+     "y0": 1308,
+     "y1": 1350,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "along",
+       556,
+       1370,
+       96,
+       40
+      ],
+      [
+       "with",
+       668,
+       1370,
+       79,
+       30
+      ],
+      [
+       "numerous",
+       768,
+       1382,
+       175,
+       19
+      ],
+      [
+       "other",
+       965,
+       1370,
+       93,
+       31
+      ],
+      [
+       "words",
+       1080,
+       1371,
+       105,
+       30
+      ],
+      [
+       "such",
+       1207,
+       1371,
+       77,
+       31
+      ],
+      [
+       "as",
+       1306,
+       1383,
+       29,
+       19
+      ],
+      [
+       "candy,",
+       1358,
+       1371,
+       106,
+       41
+      ],
+      [
+       "can",
+       1492,
+       1383,
+       49,
+       19
+      ],
+      [
+       "and",
+       1564,
+       1372,
+       62,
+       30
+      ],
+      [
+       "cattle.",
+       1647,
+       1372,
+       87,
+       31
+      ],
+      [
+       "Once",
+       1770,
+       1373,
+       96,
+       30
+      ]
+     ],
+     "text": "along with numerous other words such as candy, can and cattle. Once",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 1370,
+     "y1": 1412,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       557,
+       1429,
+       53,
+       31
+      ],
+      [
+       "phoneme",
+       627,
+       1430,
+       165,
+       40
+      ],
+      [
+       "/N/",
+       805,
+       1431,
+       72,
+       31
+      ],
+      [
+       "is",
+       895,
+       1432,
+       22,
+       29
+      ],
+      [
+       "added,",
+       934,
+       1430,
+       120,
+       37
+      ],
+      [
+       "cattle",
+       1077,
+       1430,
+       78,
+       31
+      ],
+      [
+       "would",
+       1170,
+       1431,
+       112,
+       30
+      ],
+      [
+       "be",
+       1298,
+       1431,
+       40,
+       30
+      ],
+      [
+       "kicked",
+       1356,
+       1431,
+       115,
+       31
+      ],
+      [
+       "out;",
+       1488,
+       1440,
+       74,
+       29
+      ],
+      [
+       "as",
+       1585,
+       1443,
+       29,
+       19
+      ],
+      [
+       "the",
+       1631,
+       1432,
+       53,
+       30
+      ],
+      [
+       "phoneme",
+       1701,
+       1432,
+       165,
+       40
+      ]
+     ],
+     "text": "the phoneme /N/ is added, cattle would be kicked out; as the phoneme",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 1429,
+     "y1": 1472,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "/d/",
+       552,
+       1487,
+       71,
+       34
+      ],
+      [
+       "is",
+       651,
+       1491,
+       23,
+       29
+      ],
+      [
+       "added,",
+       706,
+       1490,
+       119,
+       38
+      ],
+      [
+       "can",
+       862,
+       1501,
+       49,
+       19
+      ],
+      [
+       "would",
+       943,
+       1490,
+       112,
+       31
+      ],
+      [
+       "be",
+       1085,
+       1490,
+       40,
+       31
+      ],
+      [
+       "kicked",
+       1156,
+       1490,
+       117,
+       31
+      ],
+      [
+       "out;",
+       1304,
+       1499,
+       74,
+       30
+      ],
+      [
+       "and",
+       1416,
+       1491,
+       62,
+       31
+      ],
+      [
+       "this",
+       1509,
+       1491,
+       59,
+       31
+      ],
+      [
+       "process",
+       1599,
+       1502,
+       125,
+       30
+      ],
+      [
+       "would",
+       1756,
+       1492,
+       111,
+       30
+      ]
+     ],
+     "text": "/d/ is added, can would be kicked out; and this process would",
+     "x0": 552,
+     "x1": 1867,
+     "y0": 1487,
+     "y1": 1532,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "continue",
+       557,
+       1550,
+       153,
+       30
+      ],
+      [
+       "until",
+       736,
+       1550,
+       80,
+       30
+      ],
+      [
+       "the",
+       845,
+       1550,
+       52,
+       30
+      ],
+      [
+       "recognition",
+       926,
+       1551,
+       203,
+       39
+      ],
+      [
+       "point,",
+       1157,
+       1552,
+       109,
+       39
+      ],
+      [
+       "the",
+       1301,
+       1551,
+       53,
+       30
+      ],
+      [
+       "final",
+       1384,
+       1551,
+       72,
+       31
+      ],
+      [
+       "/l/",
+       1481,
+       1549,
+       60,
+       33
+      ],
+      [
+       "of",
+       1572,
+       1551,
+       40,
+       30
+      ],
+      [
+       "candle,",
+       1634,
+       1551,
+       111,
+       38
+      ],
+      [
+       "were",
+       1781,
+       1563,
+       85,
+       19
+      ]
+     ],
+     "text": "continue until the recognition point, the final /l/ of candle, were",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 1549,
+     "y1": 1591,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reached.",
+       557,
+       1609,
+       145,
+       31
+      ],
+      [
+       "The",
+       732,
+       1609,
+       72,
+       31
+      ],
+      [
+       "recognition",
+       823,
+       1611,
+       201,
+       39
+      ],
+      [
+       "point",
+       1045,
+       1611,
+       93,
+       39
+      ],
+      [
+       "need",
+       1158,
+       1610,
+       83,
+       30
+      ],
+      [
+       "not",
+       1261,
+       1618,
+       58,
+       22
+      ],
+      [
+       "always",
+       1339,
+       1610,
+       112,
+       41
+      ],
+      [
+       "be",
+       1472,
+       1610,
+       40,
+       31
+      ],
+      [
+       "the",
+       1533,
+       1611,
+       53,
+       30
+      ],
+      [
+       "final",
+       1608,
+       1610,
+       72,
+       31
+      ],
+      [
+       "phoneme",
+       1701,
+       1611,
+       165,
+       40
+      ]
+     ],
+     "text": "reached. The recognition point need not always be the final phoneme",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 1609,
+     "y1": 1651,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       557,
+       1668,
+       40,
+       31
+      ],
+      [
+       "the",
+       608,
+       1668,
+       54,
+       31
+      ],
+      [
+       "word;",
+       682,
+       1669,
+       110,
+       38
+      ],
+      [
+       "the",
+       820,
+       1669,
+       53,
+       30
+      ],
+      [
+       "recognition",
+       896,
+       1670,
+       203,
+       39
+      ],
+      [
+       "point",
+       1120,
+       1670,
+       92,
+       40
+      ],
+      [
+       "of",
+       1235,
+       1669,
+       39,
+       31
+      ],
+      [
+       "slander,",
+       1289,
+       1670,
+       126,
+       37
+      ],
+      [
+       "for",
+       1444,
+       1669,
+       49,
+       31
+      ],
+      [
+       "example,",
+       1514,
+       1670,
+       162,
+       41
+      ],
+      [
+       "occurs",
+       1704,
+       1682,
+       111,
+       20
+      ],
+      [
+       "at",
+       1838,
+       1680,
+       28,
+       22
+      ]
+     ],
+     "text": "of the word; the recognition point of slander, for example, occurs at",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 1668,
+     "y1": 1711,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       557,
+       1728,
+       53,
+       31
+      ],
+      [
+       "/d/",
+       652,
+       1726,
+       44,
+       33
+      ],
+      [
+       "(since",
+       722,
+       1727,
+       110,
+       39
+      ],
+      [
+       "no",
+       855,
+       1740,
+       43,
+       20
+      ],
+      [
+       "other",
+       921,
+       1729,
+       92,
+       31
+      ],
+      [
+       "English",
+       1034,
+       1729,
+       128,
+       40
+      ],
+      [
+       "words",
+       1183,
+       1730,
+       105,
+       30
+      ],
+      [
+       "begin",
+       1309,
+       1730,
+       97,
+       40
+      ],
+      [
+       "with",
+       1427,
+       1730,
+       79,
+       30
+      ],
+      [
+       "“",
+       1530,
+       1729,
+       16,
+       10
+      ],
+      [
+       "sland-”",
+       1557,
+       1728,
+       143,
+       39
+      ],
+      [
+       ")",
+       1692,
+       1722,
+       19,
+       53
+      ],
+      [
+       "and",
+       1729,
+       1731,
+       62,
+       30
+      ],
+      [
+       "the",
+       1813,
+       1731,
+       53,
+       30
+      ]
+     ],
+     "text": "the /d/ (since no other English words begin with “ sland-” ) and the",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 1722,
+     "y1": 1775,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "recognition",
+       557,
+       1789,
+       203,
+       40
+      ],
+      [
+       "point",
+       776,
+       1790,
+       93,
+       39
+      ],
+      [
+       "for",
+       888,
+       1788,
+       49,
+       31
+      ],
+      [
+       "the",
+       955,
+       1789,
+       53,
+       30
+      ],
+      [
+       "Chinese",
+       1030,
+       1789,
+       140,
+       30
+      ],
+      [
+       "word",
+       1192,
+       1789,
+       93,
+       31
+      ],
+      [
+       "hudban",
+       1307,
+       1789,
+       113,
+       31
+      ],
+      [
+       "(",
+       1445,
+       1788,
+       12,
+       39
+      ],
+      [
+       "partner)",
+       1468,
+       1788,
+       133,
+       42
+      ],
+      [
+       "occurs",
+       1630,
+       1801,
+       111,
+       20
+      ],
+      [
+       "at",
+       1762,
+       1800,
+       29,
+       21
+      ],
+      [
+       "the",
+       1813,
+       1791,
+       53,
+       31
+      ]
+     ],
+     "text": "recognition point for the Chinese word hudban ( partner) occurs at the",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 1788,
+     "y1": 1830,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "huob-.",
+       557,
+       1848,
+       100,
+       30
+      ]
+     ],
+     "text": "huob-.",
+     "x0": 557,
+     "x1": 657,
+     "y0": 1848,
+     "y1": 1878,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 555,
+   "x1": 1867,
+   "y0": 594,
+   "y1": 1878,
+   "kind": "body",
+   "cells": [
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     557
+    ],
+    [
+     552
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The study of slips of the tongue has shown that errors people make in spontaneous speech often involve a phonological feature or segments as shown in 12.3.2.1. The phonemic unit of representation also plays a central role in psycholinguistic models of speech processing, such as cohort model, which was first proposed by William Marlsen-Wilson in the late 1980s. According to the model, when a person hears speech segments or phonemes real-time, each speech segment activates every possible word in the lexicon that begins with that segment, and as more segments enter the ear, more words are ruled out since they no longer match the input. This process continues until only one word is left that still matches the input. For example, the procedures of recognizing the word candle may be as follows. When the hearer hears the first two phonemes /K/ and /#/, he or she would activate the word candle, along with numerous other words such as candy, can and cattle. Once the phoneme /N/ is added, cattle would be kicked out; as the phoneme /d/ is added, can would be kicked out; and this process would continue until the recognition point, the final /l/ of candle, were reached. The recognition point need not always be the final phoneme of the word; the recognition point of slander, for example, occurs at the /d/ (since no other English words begin with “ sland-” ) and the recognition point for the Chinese word hudban ( partner) occurs at the huob-.",
+   "size": 12.66,
+   "text": "The study of slips of the tongue has shown that errors people make in spontaneous speech often involve a phonological feature or segments as shown in 12.3.2.1. The phonemic unit of representation also plays a central role in psycholinguistic models of speech processing, such as cohort model, which was first proposed by William Marlsen-Wilson in the late 1980s. According to the model, when a person hears speech segments or phonemes real-time, each speech segment activates every possible word in the lexicon that begins with that segment, and as more segments enter the ear, more words are ruled out since they no longer match the input. This process continues until only one word is left that still matches the input. For example, the procedures of recognizing the word candle may be as follows. When the hearer hears the first two phonemes /K/ and /#/, he or she would activate the word candle, along with numerous other words such as candy, can and cattle. Once the phoneme /N/ is added, cattle would be kicked out; as the phoneme /d/ is added, can would be kicked out; and this process would continue until the recognition point, the final /l/ of candle, were reached. The recognition point need not always be the final phoneme of the word; the recognition point of slander, for example, occurs at the /d/ (since no other English words begin with “ sland-” ) and the recognition point for the Chinese word hudban ( partner) occurs at the huob-.",
+   "nlines": 22
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       649,
+       1907,
+       71,
+       30
+      ],
+      [
+       "above",
+       748,
+       1907,
+       102,
+       31
+      ],
+      [
+       "example",
+       882,
+       1908,
+       145,
+       40
+      ],
+      [
+       "shows",
+       1058,
+       1908,
+       105,
+       30
+      ],
+      [
+       "that",
+       1195,
+       1908,
+       65,
+       30
+      ],
+      [
+       "the",
+       1292,
+       1908,
+       52,
+       31
+      ],
+      [
+       "phoneme",
+       1375,
+       1909,
+       166,
+       40
+      ],
+      [
+       "rather",
+       1573,
+       1909,
+       102,
+       31
+      ],
+      [
+       "than",
+       1706,
+       1910,
+       74,
+       30
+      ],
+      [
+       "the",
+       1813,
+       1910,
+       53,
+       30
+      ]
+     ],
+     "text": "The above example shows that the phoneme rather than the",
+     "x0": 649,
+     "x1": 1866,
+     "y0": 1907,
+     "y1": 1949,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "syllable",
+       556,
+       1966,
+       124,
+       40
+      ],
+      [
+       "seems",
+       699,
+       1978,
+       100,
+       19
+      ],
+      [
+       "to",
+       818,
+       1976,
+       33,
+       21
+      ],
+      [
+       "be",
+       869,
+       1967,
+       41,
+       30
+      ],
+      [
+       "the",
+       928,
+       1967,
+       53,
+       30
+      ],
+      [
+       "fundamental",
+       1000,
+       1967,
+       214,
+       31
+      ],
+      [
+       "unit",
+       1233,
+       1969,
+       69,
+       29
+      ],
+      [
+       "of",
+       1319,
+       1968,
+       40,
+       30
+      ],
+      [
+       "auditory",
+       1369,
+       1968,
+       146,
+       40
+      ],
+      [
+       "word",
+       1532,
+       1969,
+       92,
+       30
+      ],
+      [
+       "recognition.",
+       1641,
+       1970,
+       213,
+       39
+      ]
+     ],
+     "text": "syllable seems to be the fundamental unit of auditory word recognition.",
+     "x0": 556,
+     "x1": 1854,
+     "y0": 1966,
+     "y1": 2009,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "However,",
+       557,
+       2028,
+       183,
+       36
+      ],
+      [
+       "evidence",
+       764,
+       2027,
+       154,
+       30
+      ],
+      [
+       "also",
+       938,
+       2027,
+       62,
+       30
+      ],
+      [
+       "shows",
+       1019,
+       2027,
+       105,
+       30
+      ],
+      [
+       "that",
+       1144,
+       2027,
+       64,
+       32
+      ],
+      [
+       "the",
+       1229,
+       2027,
+       52,
+       31
+      ],
+      [
+       "syllable",
+       1301,
+       2027,
+       124,
+       41
+      ],
+      [
+       "plays",
+       1445,
+       2028,
+       83,
+       40
+      ],
+      [
+       "an",
+       1548,
+       2039,
+       38,
+       19
+      ],
+      [
+       "important",
+       1607,
+       2030,
+       173,
+       39
+      ],
+      [
+       "role",
+       1800,
+       2029,
+       66,
+       30
+      ]
+     ],
+     "text": "However, evidence also shows that the syllable plays an important role",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 2027,
+     "y1": 2069,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       556,
+       2087,
+       33,
+       29
+      ],
+      [
+       "speech",
+       612,
+       2086,
+       116,
+       41
+      ],
+      [
+       "perception.",
+       754,
+       2088,
+       198,
+       39
+      ],
+      [
+       "The",
+       992,
+       2087,
+       70,
+       30
+      ],
+      [
+       "following",
+       1090,
+       2086,
+       168,
+       42
+      ],
+      [
+       "experiment",
+       1284,
+       2089,
+       199,
+       39
+      ],
+      [
+       "shows",
+       1509,
+       2088,
+       106,
+       31
+      ],
+      [
+       "that",
+       1642,
+       2088,
+       65,
+       31
+      ],
+      [
+       "subjects",
+       1733,
+       2088,
+       134,
+       41
+      ]
+     ],
+     "text": "in speech perception. The following experiment shows that subjects",
+     "x0": 556,
+     "x1": 1867,
+     "y0": 2086,
+     "y1": 2129,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "were",
+       556,
+       2157,
+       86,
+       20
+      ],
+      [
+       "significantly",
+       661,
+       2146,
+       207,
+       41
+      ],
+      [
+       "faster",
+       888,
+       2146,
+       90,
+       31
+      ],
+      [
+       "at",
+       997,
+       2155,
+       29,
+       22
+      ],
+      [
+       "identifying",
+       1046,
+       2147,
+       190,
+       41
+      ],
+      [
+       "syllable",
+       1255,
+       2147,
+       124,
+       41
+      ],
+      [
+       "targets",
+       1401,
+       2157,
+       110,
+       32
+      ],
+      [
+       "than",
+       1533,
+       2148,
+       75,
+       31
+      ],
+      [
+       "at",
+       1628,
+       2157,
+       29,
+       22
+      ],
+      [
+       "identifying",
+       1678,
+       2149,
+       190,
+       41
+      ]
+     ],
+     "text": "were significantly faster at identifying syllable targets than at identifying",
+     "x0": 556,
+     "x1": 1868,
+     "y0": 2146,
+     "y1": 2190,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "single",
+       556,
+       2206,
+       98,
+       40
+      ],
+      [
+       "segment",
+       690,
+       2215,
+       144,
+       32
+      ],
+      [
+       "targets",
+       875,
+       2214,
+       110,
+       33
+      ],
+      [
+       "both",
+       1025,
+       2207,
+       79,
+       31
+      ],
+      [
+       "for",
+       1145,
+       2207,
+       50,
+       31
+      ],
+      [
+       "words",
+       1234,
+       2208,
+       106,
+       30
+      ],
+      [
+       "and",
+       1380,
+       2208,
+       60,
+       31
+      ],
+      [
+       "non-words.",
+       1481,
+       2209,
+       203,
+       30
+      ],
+      [
+       "In",
+       1737,
+       2211,
+       35,
+       28
+      ],
+      [
+       "the",
+       1813,
+       2209,
+       53,
+       31
+      ]
+     ],
+     "text": "single segment targets both for words and non-words. In the",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 2206,
+     "y1": 2247,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "experiment,",
+       557,
+       2267,
+       217,
+       39
+      ],
+      [
+       "subjects",
+       797,
+       2267,
+       133,
+       40
+      ],
+      [
+       "were",
+       948,
+       2278,
+       85,
+       19
+      ],
+      [
+       "presented",
+       1051,
+       2267,
+       167,
+       40
+      ],
+      [
+       "with",
+       1235,
+       2268,
+       80,
+       30
+      ],
+      [
+       "disyllabic",
+       1331,
+       2268,
+       158,
+       40
+      ],
+      [
+       "words",
+       1507,
+       2268,
+       105,
+       31
+      ],
+      [
+       "and",
+       1630,
+       2269,
+       62,
+       30
+      ],
+      [
+       "disyllable",
+       1709,
+       2269,
+       157,
+       40
+      ]
+     ],
+     "text": "experiment, subjects were presented with disyllabic words and disyllable",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 2267,
+     "y1": 2309,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "non-words",
+       557,
+       2326,
+       193,
+       30
+      ],
+      [
+       "and",
+       766,
+       2326,
+       61,
+       30
+      ],
+      [
+       "asked",
+       843,
+       2326,
+       94,
+       31
+      ],
+      [
+       "to",
+       953,
+       2335,
+       33,
+       22
+      ],
+      [
+       "judge",
+       997,
+       2327,
+       101,
+       40
+      ],
+      [
+       "whether",
+       1114,
+       2327,
+       147,
+       31
+      ],
+      [
+       "a",
+       1265,
+       2322,
+       18,
+       50
+      ],
+      [
+       "particular",
+       1307,
+       2328,
+       165,
+       40
+      ],
+      [
+       "target",
+       1488,
+       2336,
+       97,
+       32
+      ],
+      [
+       "unit",
+       1601,
+       2330,
+       69,
+       29
+      ],
+      [
+       "was",
+       1685,
+       2340,
+       63,
+       19
+      ],
+      [
+       "in",
+       1764,
+       2330,
+       31,
+       29
+      ],
+      [
+       "the",
+       1813,
+       2329,
+       53,
+       30
+      ]
+     ],
+     "text": "non-words and asked to judge whether a particular target unit was in the",
+     "x0": 557,
+     "x1": 1866,
+     "y0": 2322,
+     "y1": 2372,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "stimulus.",
+       556,
+       2385,
+       153,
+       31
+      ],
+      [
+       "The",
+       744,
+       2385,
+       71,
+       31
+      ],
+      [
+       "target",
+       843,
+       2394,
+       97,
+       33
+      ],
+      [
+       "units",
+       967,
+       2387,
+       82,
+       30
+      ],
+      [
+       "were",
+       1076,
+       2397,
+       85,
+       20
+      ],
+      [
+       "either",
+       1189,
+       2387,
+       101,
+       30
+      ],
+      [
+       "syllables",
+       1315,
+       2387,
+       138,
+       40
+      ],
+      [
+       "or",
+       1481,
+       2399,
+       37,
+       19
+      ],
+      [
+       "segments.",
+       1543,
+       2397,
+       168,
+       31
+      ],
+      [
+       "It",
+       1752,
+       2390,
+       25,
+       29
+      ],
+      [
+       "was",
+       1804,
+       2400,
+       62,
+       19
+      ]
+     ],
+     "text": "stimulus. The target units were either syllables or segments. It was",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 2385,
+     "y1": 2428,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "concluded",
+       557,
+       2445,
+       181,
+       31
+      ],
+      [
+       "that",
+       766,
+       2445,
+       65,
+       31
+      ],
+      [
+       "syllable",
+       861,
+       2446,
+       124,
+       40
+      ],
+      [
+       "identification",
+       1017,
+       2446,
+       231,
+       31
+      ],
+      [
+       "was",
+       1279,
+       2458,
+       62,
+       20
+      ],
+      [
+       "faster",
+       1372,
+       2447,
+       90,
+       31
+      ],
+      [
+       "because,",
+       1492,
+       2448,
+       150,
+       37
+      ],
+      [
+       "in",
+       1680,
+       2450,
+       32,
+       28
+      ],
+      [
+       "normal",
+       1744,
+       2449,
+       123,
+       30
+      ]
+     ],
+     "text": "concluded that syllable identification was faster because, in normal",
+     "x0": 557,
+     "x1": 1867,
+     "y0": 2445,
+     "y1": 2486,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "auditory",
+       556,
+       2505,
+       146,
+       40
+      ],
+      [
+       "analysis,",
+       719,
+       2505,
+       143,
+       40
+      ],
+      [
+       "subjects",
+       884,
+       2506,
+       134,
+       40
+      ],
+      [
+       "first",
+       1034,
+       2506,
+       64,
+       30
+      ],
+      [
+       "break",
+       1112,
+       2506,
+       96,
+       31
+      ],
+      [
+       "down",
+       1224,
+       2507,
+       100,
+       30
+      ],
+      [
+       "stimuli",
+       1341,
+       2507,
+       116,
+       31
+      ],
+      [
+       "into",
+       1474,
+       2509,
+       68,
+       29
+      ],
+      [
+       "syllables",
+       1558,
+       2508,
+       138,
+       40
+      ],
+      [
+       "and",
+       1712,
+       2508,
+       62,
+       31
+      ],
+      [
+       "then",
+       1790,
+       2508,
+       76,
+       31
+      ]
+     ],
+     "text": "auditory analysis, subjects first break down stimuli into syllables and then",
+     "x0": 556,
+     "x1": 1866,
+     "y0": 2505,
+     "y1": 2548,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "into",
+       556,
+       2565,
+       69,
+       30
+      ],
+      [
+       "individual",
+       644,
+       2565,
+       173,
+       31
+      ],
+      [
+       "segments",
+       836,
+       2574,
+       158,
+       32
+      ],
+      [
+       "as",
+       1012,
+       2577,
+       29,
+       19
+      ],
+      [
+       "the",
+       1060,
+       2566,
+       53,
+       30
+      ],
+      [
+       "situation",
+       1132,
+       2568,
+       148,
+       29
+      ],
+      [
+       "demands.",
+       1298,
+       2567,
+       163,
+       31
+      ]
+     ],
+     "text": "into individual segments as the situation demands.",
+     "x0": 556,
+     "x1": 1461,
+     "y0": 2565,
+     "y1": 2606,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1868,
+   "y0": 1907,
+   "y1": 2606,
+   "kind": "body",
+   "cells": [
+    [
+     649
+    ],
+    [
+     556
+    ],
+    [
+     557
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     556
+    ],
+    [
+     557
+    ],
+    [
+     556
+    ],
+    [
+     556
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The above example shows that the phoneme rather than the syllable seems to be the fundamental unit of auditory word recognition. However, evidence also shows that the syllable plays an important role in speech perception. The following experiment shows that subjects were significantly faster at identifying syllable targets than at identifying single segment targets both for words and non-words. In the experiment, subjects were presented with disyllabic words and disyllable non-words and asked to judge whether a particular target unit was in the stimulus. The target units were either syllables or segments. It was concluded that syllable identification was faster because, in normal auditory analysis, subjects first break down stimuli into syllables and then into individual segments as the situation demands.",
+   "size": 12.76,
+   "text": "The above example shows that the phoneme rather than the syllable seems to be the fundamental unit of auditory word recognition. However, evidence also shows that the syllable plays an important role in speech perception. The following experiment shows that subjects were significantly faster at identifying syllable targets than at identifying single segment targets both for words and non-words. In the experiment, subjects were presented with disyllabic words and disyllable non-words and asked to judge whether a particular target unit was in the stimulus. The target units were either syllables or segments. It was concluded that syllable identification was faster because, in normal auditory analysis, subjects first break down stimuli into syllables and then into individual segments as the situation demands.",
+   "nlines": 12
+  }
+ ]
+}

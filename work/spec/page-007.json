@@ -1,0 +1,2164 @@
+{
+ "page": 7,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1873,
+ "body_size": 14.35,
+ "leading": 62.0,
+ "gap_med": 19,
+ "banners": [
+  {
+   "text": "1 The scope of sociolinguistics",
+   "x0": 900,
+   "x1": 1765,
+   "y0": 1037,
+   "y1": 1116,
+   "bar": [
+    539,
+    1014,
+    1857,
+    1111
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "110 | A New Concise Course in Linguistics for Students of English",
+   "x0": 47,
+   "x1": 887,
+   "y0": 2955,
+   "y1": 3000
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "LANGUAGE",
+       636,
+       535,
+       526,
+       97
+      ],
+      [
+       "AND",
+       1198,
+       549,
+       202,
+       80
+      ],
+      [
+       "SOCIETY",
+       1437,
+       528,
+       422,
+       102
+      ]
+     ],
+     "text": "LANGUAGE AND SOCIETY",
+     "x0": 636,
+     "x1": 1859,
+     "y0": 528,
+     "y1": 632,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 636,
+   "x1": 1859,
+   "y0": 528,
+   "y1": 632,
+   "kind": "body",
+   "cells": [
+    [
+     636
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "LANGUAGE AND SOCIETY",
+   "size": 14.35,
+   "text": "LANGUAGE AND SOCIETY",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.1.1",
+       601,
+       1271,
+       125,
+       33
+      ],
+      [
+       "The",
+       790,
+       1266,
+       78,
+       36
+      ],
+      [
+       "relatedness",
+       891,
+       1265,
+       245,
+       37
+      ],
+      [
+       "between",
+       1156,
+       1264,
+       181,
+       37
+      ],
+      [
+       "language",
+       1358,
+       1264,
+       196,
+       47
+      ],
+      [
+       "and",
+       1576,
+       1263,
+       80,
+       37
+      ],
+      [
+       "society",
+       1675,
+       1263,
+       147,
+       45
+      ]
+     ],
+     "text": "8.1.1 The relatedness between language and society",
+     "x0": 601,
+     "x1": 1822,
+     "y0": 1263,
+     "y1": 1311,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 601,
+   "x1": 1822,
+   "y0": 1263,
+   "y1": 1311,
+   "kind": "heading",
+   "cells": [
+    [
+     601
+    ]
+   ],
+   "style": "heading",
+   "num": "8.1.1",
+   "title": "The relatedness between language and society",
+   "size": 15.92,
+   "text": "8.1.1 The relatedness between language and society",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Sociolinguistics",
+       606,
+       1389,
+       277,
+       41
+      ],
+      [
+       "is",
+       901,
+       1390,
+       24,
+       30
+      ],
+      [
+       "the",
+       943,
+       1388,
+       54,
+       32
+      ],
+      [
+       "sub-field",
+       1015,
+       1388,
+       156,
+       32
+      ],
+      [
+       "of",
+       1188,
+       1388,
+       42,
+       31
+      ],
+      [
+       "linguistics",
+       1240,
+       1388,
+       175,
+       41
+      ],
+      [
+       "that",
+       1433,
+       1388,
+       67,
+       31
+      ],
+      [
+       "studies",
+       1517,
+       1388,
+       119,
+       31
+      ],
+      [
+       "the",
+       1654,
+       1387,
+       55,
+       32
+      ],
+      [
+       "relation",
+       1728,
+       1387,
+       135,
+       32
+      ]
+     ],
+     "text": "Sociolinguistics is the sub-field of linguistics that studies the relation",
+     "x0": 606,
+     "x1": 1863,
+     "y0": 1387,
+     "y1": 1430,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "between",
+       605,
+       1450,
+       155,
+       32
+      ],
+      [
+       "language",
+       777,
+       1450,
+       157,
+       42
+      ],
+      [
+       "and",
+       958,
+       1450,
+       64,
+       31
+      ],
+      [
+       "society,",
+       1043,
+       1451,
+       141,
+       40
+      ],
+      [
+       "between",
+       1213,
+       1449,
+       155,
+       32
+      ],
+      [
+       "the",
+       1391,
+       1449,
+       54,
+       32
+      ],
+      [
+       "uses",
+       1469,
+       1460,
+       70,
+       21
+      ],
+      [
+       "of",
+       1562,
+       1449,
+       42,
+       32
+      ],
+      [
+       "language",
+       1619,
+       1449,
+       157,
+       42
+      ],
+      [
+       "and",
+       1800,
+       1449,
+       63,
+       31
+      ]
+     ],
+     "text": "between language and society, between the uses of language and",
+     "x0": 605,
+     "x1": 1863,
+     "y0": 1449,
+     "y1": 1492,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       607,
+       1512,
+       54,
+       32
+      ],
+      [
+       "social",
+       680,
+       1512,
+       97,
+       32
+      ],
+      [
+       "structures",
+       796,
+       1520,
+       171,
+       24
+      ],
+      [
+       "in",
+       986,
+       1513,
+       34,
+       30
+      ],
+      [
+       "which",
+       1038,
+       1511,
+       114,
+       32
+      ],
+      [
+       "the",
+       1170,
+       1510,
+       55,
+       33
+      ],
+      [
+       "users",
+       1244,
+       1522,
+       86,
+       21
+      ],
+      [
+       "of",
+       1349,
+       1510,
+       42,
+       32
+      ],
+      [
+       "language",
+       1401,
+       1511,
+       158,
+       42
+      ],
+      [
+       "live.",
+       1578,
+       1510,
+       74,
+       32
+      ]
+     ],
+     "text": "the social structures in which the users of language live.",
+     "x0": 607,
+     "x1": 1652,
+     "y0": 1510,
+     "y1": 1553,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 606,
+   "x1": 1863,
+   "y0": 1387,
+   "y1": 1553,
+   "kind": "body",
+   "cells": [
+    [
+     606
+    ],
+    [
+     605
+    ],
+    [
+     607
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Sociolinguistics is the sub-field of linguistics that studies the relation between language and society, between the uses of language and the social structures in which the users of language live.",
+   "size": 13.26,
+   "text": "Sociolinguistics is the sub-field of linguistics that studies the relation between language and society, between the uses of language and the social structures in which the users of language live.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "One",
+       702,
+       1575,
+       79,
+       31
+      ],
+      [
+       "does",
+       801,
+       1574,
+       79,
+       31
+      ],
+      [
+       "not",
+       900,
+       1582,
+       60,
+       23
+      ],
+      [
+       "need",
+       981,
+       1573,
+       86,
+       32
+      ],
+      [
+       "to",
+       1088,
+       1581,
+       35,
+       24
+      ],
+      [
+       "be",
+       1144,
+       1573,
+       43,
+       32
+      ],
+      [
+       "very",
+       1208,
+       1584,
+       79,
+       31
+      ],
+      [
+       "observant",
+       1310,
+       1573,
+       172,
+       32
+      ],
+      [
+       "to",
+       1504,
+       1581,
+       35,
+       24
+      ],
+      [
+       "find",
+       1562,
+       1572,
+       69,
+       32
+      ],
+      [
+       "that",
+       1654,
+       1572,
+       67,
+       32
+      ],
+      [
+       "certain",
+       1743,
+       1574,
+       120,
+       30
+      ]
+     ],
+     "text": "One does not need to be very observant to find that certain",
+     "x0": 702,
+     "x1": 1863,
+     "y0": 1572,
+     "y1": 1615,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "linguistic",
+       606,
+       1636,
+       161,
+       42
+      ],
+      [
+       "phenomena",
+       796,
+       1636,
+       212,
+       42
+      ],
+      [
+       "cannot",
+       1041,
+       1644,
+       121,
+       23
+      ],
+      [
+       "be",
+       1193,
+       1635,
+       41,
+       32
+      ],
+      [
+       "accounted",
+       1267,
+       1634,
+       185,
+       33
+      ],
+      [
+       "for",
+       1483,
+       1634,
+       52,
+       33
+      ],
+      [
+       "unless",
+       1566,
+       1635,
+       104,
+       32
+      ],
+      [
+       "they",
+       1703,
+       1634,
+       77,
+       42
+      ],
+      [
+       "are",
+       1812,
+       1646,
+       51,
+       21
+      ]
+     ],
+     "text": "linguistic phenomena cannot be accounted for unless they are",
+     "x0": 606,
+     "x1": 1863,
+     "y0": 1634,
+     "y1": 1678,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "placed",
+       606,
+       1698,
+       114,
+       42
+      ],
+      [
+       "in",
+       740,
+       1699,
+       34,
+       30
+      ],
+      [
+       "the",
+       800,
+       1698,
+       55,
+       31
+      ],
+      [
+       "general",
+       881,
+       1697,
+       127,
+       42
+      ],
+      [
+       "context",
+       1035,
+       1706,
+       135,
+       23
+      ],
+      [
+       "of",
+       1195,
+       1697,
+       42,
+       32
+      ],
+      [
+       "society.",
+       1255,
+       1698,
+       134,
+       41
+      ],
+      [
+       "In",
+       1427,
+       1698,
+       37,
+       30
+      ],
+      [
+       "other",
+       1490,
+       1696,
+       96,
+       33
+      ],
+      [
+       "words,",
+       1610,
+       1697,
+       127,
+       39
+      ],
+      [
+       "social",
+       1767,
+       1696,
+       97,
+       32
+      ]
+     ],
+     "text": "placed in the general context of society. In other words, social",
+     "x0": 606,
+     "x1": 1864,
+     "y0": 1696,
+     "y1": 1740,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "factors",
+       607,
+       1760,
+       115,
+       32
+      ],
+      [
+       "cannot",
+       753,
+       1768,
+       121,
+       24
+      ],
+      [
+       "be",
+       902,
+       1760,
+       42,
+       31
+      ],
+      [
+       "excluded",
+       975,
+       1759,
+       162,
+       32
+      ],
+      [
+       "in",
+       1166,
+       1760,
+       34,
+       31
+      ],
+      [
+       "our",
+       1230,
+       1771,
+       63,
+       20
+      ],
+      [
+       "description",
+       1322,
+       1759,
+       198,
+       42
+      ],
+      [
+       "of",
+       1550,
+       1758,
+       42,
+       33
+      ],
+      [
+       "language",
+       1614,
+       1759,
+       157,
+       42
+      ],
+      [
+       "and",
+       1801,
+       1759,
+       64,
+       32
+      ]
+     ],
+     "text": "factors cannot be excluded in our description of language and",
+     "x0": 607,
+     "x1": 1865,
+     "y0": 1758,
+     "y1": 1801,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       607,
+       1822,
+       157,
+       41
+      ],
+      [
+       "use.",
+       784,
+       1833,
+       66,
+       20
+      ]
+     ],
+     "text": "language use.",
+     "x0": 607,
+     "x1": 850,
+     "y0": 1822,
+     "y1": 1863,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 702,
+   "x1": 1865,
+   "y0": 1572,
+   "y1": 1863,
+   "kind": "body",
+   "cells": [
+    [
+     702
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "One does not need to be very observant to find that certain linguistic phenomena cannot be accounted for unless they are placed in the general context of society. In other words, social factors cannot be excluded in our description of language and language use.",
+   "size": 12.68,
+   "text": "One does not need to be very observant to find that certain linguistic phenomena cannot be accounted for unless they are placed in the general context of society. In other words, social factors cannot be excluded in our description of language and language use.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "There",
+       702,
+       1882,
+       109,
+       32
+      ],
+      [
+       "are",
+       832,
+       1894,
+       50,
+       20
+      ],
+      [
+       "many",
+       905,
+       1894,
+       99,
+       30
+      ],
+      [
+       "indications",
+       1026,
+       1882,
+       194,
+       32
+      ],
+      [
+       "of",
+       1242,
+       1882,
+       42,
+       32
+      ],
+      [
+       "the",
+       1300,
+       1882,
+       55,
+       32
+      ],
+      [
+       "inter-relationship",
+       1378,
+       1882,
+       310,
+       42
+      ],
+      [
+       "between",
+       1711,
+       1882,
+       153,
+       32
+      ]
+     ],
+     "text": "There are many indications of the inter-relationship between",
+     "x0": 702,
+     "x1": 1864,
+     "y0": 1882,
+     "y1": 1924,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       608,
+       1944,
+       156,
+       43
+      ],
+      [
+       "and",
+       792,
+       1944,
+       63,
+       32
+      ],
+      [
+       "society.",
+       886,
+       1946,
+       134,
+       40
+      ],
+      [
+       "One",
+       1066,
+       1945,
+       78,
+       31
+      ],
+      [
+       "of",
+       1177,
+       1944,
+       42,
+       32
+      ],
+      [
+       "them",
+       1243,
+       1944,
+       93,
+       32
+      ],
+      [
+       "is",
+       1366,
+       1945,
+       24,
+       31
+      ],
+      [
+       "that",
+       1423,
+       1944,
+       67,
+       32
+      ],
+      [
+       "while",
+       1521,
+       1944,
+       99,
+       32
+      ],
+      [
+       "language",
+       1652,
+       1944,
+       157,
+       42
+      ],
+      [
+       "is",
+       1841,
+       1945,
+       24,
+       31
+      ]
+     ],
+     "text": "language and society. One of them is that while language is",
+     "x0": 608,
+     "x1": 1865,
+     "y0": 1944,
+     "y1": 1987,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "principally",
+       608,
+       2006,
+       189,
+       42
+      ],
+      [
+       "used",
+       827,
+       2007,
+       80,
+       31
+      ],
+      [
+       "to",
+       941,
+       2014,
+       34,
+       24
+      ],
+      [
+       "communicate",
+       1010,
+       2007,
+       246,
+       31
+      ],
+      [
+       "meaning,",
+       1290,
+       2007,
+       172,
+       41
+      ],
+      [
+       "it",
+       1502,
+       2007,
+       24,
+       31
+      ],
+      [
+       "is",
+       1560,
+       2007,
+       23,
+       31
+      ],
+      [
+       "also",
+       1618,
+       2005,
+       64,
+       33
+      ],
+      [
+       "used",
+       1717,
+       2006,
+       79,
+       32
+      ],
+      [
+       "to",
+       1830,
+       2014,
+       34,
+       24
+      ]
+     ],
+     "text": "principally used to communicate meaning, it is also used to",
+     "x0": 608,
+     "x1": 1864,
+     "y0": 2005,
+     "y1": 2048,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "establish",
+       609,
+       2068,
+       147,
+       32
+      ],
+      [
+       "and",
+       776,
+       2068,
+       64,
+       32
+      ],
+      [
+       "maintain",
+       862,
+       2069,
+       156,
+       31
+      ],
+      [
+       "social",
+       1041,
+       2067,
+       97,
+       33
+      ],
+      [
+       "relationships.",
+       1162,
+       2067,
+       233,
+       43
+      ],
+      [
+       "This",
+       1432,
+       2067,
+       79,
+       33
+      ],
+      [
+       "social",
+       1535,
+       2068,
+       97,
+       32
+      ],
+      [
+       "function",
+       1656,
+       2067,
+       152,
+       33
+      ],
+      [
+       "of",
+       1832,
+       2067,
+       41,
+       33
+      ]
+     ],
+     "text": "establish and maintain social relationships. This social function of",
+     "x0": 609,
+     "x1": 1873,
+     "y0": 2067,
+     "y1": 2110,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       608,
+       2130,
+       157,
+       42
+      ],
+      [
+       "is",
+       790,
+       2132,
+       24,
+       30
+      ],
+      [
+       "embodied",
+       843,
+       2130,
+       180,
+       32
+      ],
+      [
+       "in",
+       1052,
+       2131,
+       34,
+       30
+      ],
+      [
+       "the",
+       1116,
+       2130,
+       55,
+       31
+      ],
+      [
+       "use",
+       1201,
+       2141,
+       55,
+       20
+      ],
+      [
+       "of",
+       1287,
+       2129,
+       41,
+       32
+      ],
+      [
+       "such",
+       1350,
+       2129,
+       80,
+       32
+      ],
+      [
+       "utterances",
+       1460,
+       2138,
+       180,
+       24
+      ],
+      [
+       "as",
+       1670,
+       2141,
+       29,
+       21
+      ],
+      [
+       "“",
+       1731,
+       2127,
+       16,
+       12
+      ],
+      [
+       "Good",
+       1764,
+       2130,
+       102,
+       32
+      ]
+     ],
+     "text": "language is embodied in the use of such utterances as “ Good",
+     "x0": 608,
+     "x1": 1866,
+     "y0": 2127,
+     "y1": 2172,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "morning!”",
+       609,
+       2190,
+       201,
+       45
+      ],
+      [
+       ",",
+       826,
+       2219,
+       8,
+       12
+      ],
+      [
+       "“Hi!”",
+       861,
+       2189,
+       120,
+       40
+      ],
+      [
+       ",",
+       997,
+       2219,
+       8,
+       12
+      ],
+      [
+       "“How’s",
+       1036,
+       2190,
+       147,
+       33
+      ],
+      [
+       "your",
+       1205,
+       2204,
+       85,
+       30
+      ],
+      [
+       "family?”",
+       1312,
+       2189,
+       155,
+       45
+      ],
+      [
+       ",",
+       1484,
+       2219,
+       7,
+       13
+      ],
+      [
+       "“Nice",
+       1522,
+       2190,
+       116,
+       34
+      ],
+      [
+       "day",
+       1661,
+       2192,
+       61,
+       42
+      ],
+      [
+       "today,",
+       1744,
+       2192,
+       116,
+       42
+      ]
+     ],
+     "text": "morning!” , “Hi!” , “How’s your family?” , “Nice day today,",
+     "x0": 609,
+     "x1": 1860,
+     "y0": 2189,
+     "y1": 2235,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "isn’t",
+       610,
+       2255,
+       73,
+       31
+      ],
+      [
+       "it?”",
+       701,
+       2252,
+       68,
+       34
+      ]
+     ],
+     "text": "isn’t it?”",
+     "x0": 610,
+     "x1": 769,
+     "y0": 2252,
+     "y1": 2286,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 702,
+   "x1": 1873,
+   "y0": 1882,
+   "y1": 2286,
+   "kind": "body",
+   "cells": [
+    [
+     702
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     609
+    ],
+    [
+     608
+    ],
+    [
+     609
+    ],
+    [
+     610
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "There are many indications of the inter-relationship between language and society. One of them is that while language is principally used to communicate meaning, it is also used to establish and maintain social relationships. This social function of language is embodied in the use of such utterances as “ Good morning!” , “Hi!” , “How’s your family?” , “Nice day today, isn’t it?”",
+   "size": 14.35,
+   "text": "There are many indications of the inter-relationship between language and society. One of them is that while language is principally used to communicate meaning, it is also used to establish and maintain social relationships. This social function of language is embodied in the use of such utterances as “ Good morning!” , “Hi!” , “How’s your family?” , “Nice day today, isn’t it?”",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Another",
+       704,
+       2316,
+       152,
+       32
+      ],
+      [
+       "indication",
+       873,
+       2316,
+       181,
+       32
+      ],
+      [
+       "is",
+       1068,
+       2317,
+       25,
+       31
+      ],
+      [
+       "that",
+       1109,
+       2315,
+       68,
+       33
+      ],
+      [
+       "users",
+       1192,
+       2327,
+       86,
+       21
+      ],
+      [
+       "of",
+       1295,
+       2315,
+       41,
+       33
+      ],
+      [
+       "the",
+       1346,
+       2315,
+       55,
+       33
+      ],
+      [
+       "same",
+       1417,
+       2328,
+       87,
+       20
+      ],
+      [
+       "language",
+       1520,
+       2316,
+       158,
+       43
+      ],
+      [
+       "in",
+       1694,
+       2317,
+       34,
+       31
+      ],
+      [
+       "a",
+       1745,
+       2328,
+       15,
+       20
+      ],
+      [
+       "sense",
+       1776,
+       2328,
+       90,
+       20
+      ]
+     ],
+     "text": "Another indication is that users of the same language in a sense",
+     "x0": 704,
+     "x1": 1866,
+     "y0": 2315,
+     "y1": 2359,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "all",
+       610,
+       2379,
+       38,
+       32
+      ],
+      [
+       "speak",
+       665,
+       2378,
+       97,
+       43
+      ],
+      [
+       "differently.",
+       779,
+       2378,
+       195,
+       42
+      ],
+      [
+       "The",
+       1003,
+       2378,
+       75,
+       32
+      ],
+      [
+       "kind",
+       1094,
+       2378,
+       82,
+       32
+      ],
+      [
+       "of",
+       1193,
+       2377,
+       41,
+       33
+      ],
+      [
+       "language",
+       1243,
+       2378,
+       158,
+       42
+      ],
+      [
+       "each",
+       1419,
+       2378,
+       80,
+       32
+      ],
+      [
+       "of",
+       1516,
+       2378,
+       42,
+       32
+      ],
+      [
+       "them",
+       1568,
+       2377,
+       93,
+       33
+      ],
+      [
+       "chooses",
+       1677,
+       2378,
+       138,
+       33
+      ],
+      [
+       "to",
+       1832,
+       2387,
+       34,
+       23
+      ]
+     ],
+     "text": "all speak differently. The kind of language each of them chooses to",
+     "x0": 610,
+     "x1": 1866,
+     "y0": 2377,
+     "y1": 2421,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "use",
+       611,
+       2452,
+       54,
+       20
+      ],
+      [
+       "is",
+       685,
+       2442,
+       23,
+       30
+      ],
+      [
+       "in",
+       728,
+       2442,
+       32,
+       29
+      ],
+      [
+       "part",
+       779,
+       2448,
+       69,
+       33
+      ],
+      [
+       "determined",
+       867,
+       2440,
+       207,
+       32
+      ],
+      [
+       "by",
+       1091,
+       2440,
+       44,
+       41
+      ],
+      [
+       "his",
+       1154,
+       2440,
+       47,
+       32
+      ],
+      [
+       "social",
+       1219,
+       2440,
+       97,
+       32
+      ],
+      [
+       "background.",
+       1334,
+       2440,
+       226,
+       41
+      ],
+      [
+       "And",
+       1592,
+       2440,
+       78,
+       32
+      ],
+      [
+       "language,",
+       1686,
+       2440,
+       175,
+       41
+      ]
+     ],
+     "text": "use is in part determined by his social background. And language,",
+     "x0": 611,
+     "x1": 1861,
+     "y0": 2440,
+     "y1": 2481,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       610,
+       2502,
+       34,
+       30
+      ],
+      [
+       "its",
+       663,
+       2502,
+       37,
+       30
+      ],
+      [
+       "turn,",
+       720,
+       2510,
+       91,
+       29
+      ],
+      [
+       "reveals",
+       835,
+       2501,
+       118,
+       31
+      ],
+      [
+       "information",
+       971,
+       2500,
+       213,
+       32
+      ],
+      [
+       "about",
+       1202,
+       2500,
+       102,
+       32
+      ],
+      [
+       "its",
+       1320,
+       2502,
+       37,
+       30
+      ],
+      [
+       "speaker.",
+       1374,
+       2501,
+       144,
+       41
+      ],
+      [
+       "When",
+       1546,
+       2501,
+       115,
+       32
+      ],
+      [
+       "we",
+       1678,
+       2513,
+       52,
+       19
+      ],
+      [
+       "speak,",
+       1748,
+       2501,
+       113,
+       41
+      ]
+     ],
+     "text": "in its turn, reveals information about its speaker. When we speak,",
+     "x0": 610,
+     "x1": 1861,
+     "y0": 2500,
+     "y1": 2542,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "-..-",
+       448,
+       2591,
+       94,
+       10
+      ],
+      [
+       "we",
+       610,
+       2573,
+       53,
+       20
+      ],
+      [
+       "cannot",
+       682,
+       2570,
+       122,
+       23
+      ],
+      [
+       "avoid",
+       822,
+       2562,
+       98,
+       31
+      ],
+      [
+       "giving",
+       938,
+       2563,
+       113,
+       40
+      ],
+      [
+       "clues",
+       1069,
+       2562,
+       86,
+       31
+      ],
+      [
+       "to",
+       1174,
+       2570,
+       35,
+       23
+      ],
+      [
+       "our",
+       1229,
+       2573,
+       62,
+       20
+      ],
+      [
+       "listeners",
+       1308,
+       2562,
+       143,
+       31
+      ],
+      [
+       "about",
+       1470,
+       2562,
+       101,
+       31
+      ],
+      [
+       "ourselves.",
+       1590,
+       2562,
+       173,
+       32
+      ]
+     ],
+     "text": "-..- we cannot avoid giving clues to our listeners about ourselves.",
+     "x0": 448,
+     "x1": 1763,
+     "y0": 2562,
+     "y1": 2603,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 704,
+   "x1": 1866,
+   "y0": 2315,
+   "y1": 2603,
+   "kind": "body",
+   "cells": [
+    [
+     704
+    ],
+    [
+     610
+    ],
+    [
+     611
+    ],
+    [
+     610
+    ],
+    [
+     448
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Another indication is that users of the same language in a sense all speak differently. The kind of language each of them chooses to use is in part determined by his social background. And language, in its turn, reveals information about its speaker. When we speak, -..- we cannot avoid giving clues to our listeners about ourselves.",
+   "size": 14.35,
+   "text": "Another indication is that users of the same language in a sense all speak differently. The kind of language each of them chooses to use is in part determined by his social background. And language, in its turn, reveals information about its speaker. When we speak, -..- we cannot avoid giving clues to our listeners about ourselves.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Then",
+       705,
+       2623,
+       98,
+       31
+      ],
+      [
+       "to",
+       822,
+       2632,
+       34,
+       22
+      ],
+      [
+       "some",
+       875,
+       2634,
+       93,
+       20
+      ],
+      [
+       "extent,",
+       987,
+       2631,
+       129,
+       31
+      ],
+      [
+       "language,",
+       1140,
+       2623,
+       176,
+       41
+      ],
+      [
+       "especially",
+       1341,
+       2623,
+       168,
+       41
+      ],
+      [
+       "the",
+       1528,
+       2623,
+       55,
+       31
+      ],
+      [
+       "structure",
+       1601,
+       2632,
+       158,
+       23
+      ],
+      [
+       "of",
+       1779,
+       2623,
+       41,
+       32
+      ],
+      [
+       "its",
+       1831,
+       2625,
+       37,
+       30
+      ]
+     ],
+     "text": "Then to some extent, language, especially the structure of its",
+     "x0": 705,
+     "x1": 1868,
+     "y0": 2623,
+     "y1": 2664,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lexicon,",
+       610,
+       2684,
+       150,
+       39
+      ],
+      [
+       "reflects",
+       784,
+       2684,
+       125,
+       31
+      ],
+      [
+       "both",
+       927,
+       2684,
+       84,
+       31
+      ],
+      [
+       "the",
+       1030,
+       2684,
+       55,
+       31
+      ],
+      [
+       "physical",
+       1104,
+       2684,
+       142,
+       41
+      ],
+      [
+       "and",
+       1264,
+       2684,
+       63,
+       31
+      ],
+      [
+       "the",
+       1345,
+       2684,
+       55,
+       31
+      ],
+      [
+       "social",
+       1419,
+       2684,
+       97,
+       32
+      ],
+      [
+       "environments",
+       1534,
+       2686,
+       248,
+       30
+      ],
+      [
+       "of",
+       1800,
+       2684,
+       42,
+       32
+      ],
+      [
+       "a",
+       1852,
+       2697,
+       16,
+       19
+      ]
+     ],
+     "text": "lexicon, reflects both the physical and the social environments of a",
+     "x0": 610,
+     "x1": 1868,
+     "y0": 2684,
+     "y1": 2725,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "society.",
+       611,
+       2747,
+       133,
+       40
+      ],
+      [
+       "For",
+       777,
+       2747,
+       63,
+       30
+      ],
+      [
+       "example,",
+       858,
+       2745,
+       166,
+       42
+      ],
+      [
+       "while",
+       1049,
+       2745,
+       99,
+       31
+      ],
+      [
+       "there",
+       1168,
+       2745,
+       91,
+       32
+      ],
+      [
+       "is",
+       1278,
+       2746,
+       24,
+       31
+      ],
+      [
+       "only",
+       1320,
+       2745,
+       79,
+       42
+      ],
+      [
+       "one",
+       1418,
+       2757,
+       65,
+       20
+      ],
+      [
+       "word",
+       1502,
+       2746,
+       96,
+       31
+      ],
+      [
+       "in",
+       1616,
+       2747,
+       33,
+       30
+      ],
+      [
+       "English",
+       1669,
+       2746,
+       131,
+       41
+      ],
+      [
+       "for",
+       1818,
+       2746,
+       52,
+       31
+      ]
+     ],
+     "text": "society. For example, while there is only one word in English for",
+     "x0": 611,
+     "x1": 1870,
+     "y0": 2745,
+     "y1": 2787,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 705,
+   "x1": 1870,
+   "y0": 2623,
+   "y1": 2787,
+   "kind": "body",
+   "cells": [
+    [
+     705
+    ],
+    [
+     610
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Then to some extent, language, especially the structure of its lexicon, reflects both the physical and the social environments of a society. For example, while there is only one word in English for",
+   "size": 14.35,
+   "text": "Then to some extent, language, especially the structure of its lexicon, reflects both the physical and the social environments of a society. For example, while there is only one word in English for",
+   "nlines": 3
+  }
+ ]
+}

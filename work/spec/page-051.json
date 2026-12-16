@@ -1,0 +1,3397 @@
+{
+ "page": 51,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1860,
+ "body_size": 11.75,
+ "leading": 58.0,
+ "gap_med": 17.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 209,
+   "x1": 899,
+   "y0": 2889,
+   "y1": 2923
+  },
+  {
+   "text": "164",
+   "x0": 88,
+   "x1": 153,
+   "y0": 2896,
+   "y1": 2924
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "rate",
+       540,
+       283,
+       62,
+       22
+      ],
+      [
+       "with",
+       621,
+       275,
+       79,
+       30
+      ],
+      [
+       "different",
+       719,
+       274,
+       147,
+       31
+      ],
+      [
+       "attainments.",
+       883,
+       276,
+       208,
+       29
+      ],
+      [
+       "The",
+       1121,
+       274,
+       71,
+       30
+      ],
+      [
+       "language",
+       1208,
+       274,
+       153,
+       40
+      ],
+      [
+       "learners",
+       1378,
+       274,
+       132,
+       30
+      ],
+      [
+       "also",
+       1528,
+       274,
+       62,
+       30
+      ],
+      [
+       "differ",
+       1608,
+       273,
+       92,
+       31
+      ],
+      [
+       "in",
+       1716,
+       275,
+       33,
+       28
+      ],
+      [
+       "their",
+       1766,
+       273,
+       81,
+       31
+      ]
+     ],
+     "text": "rate with different attainments. The language learners also differ in their",
+     "x0": 540,
+     "x1": 1847,
+     "y0": 273,
+     "y1": 314,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       539,
+       333,
+       152,
+       41
+      ],
+      [
+       "aptitudes,",
+       710,
+       333,
+       171,
+       41
+      ],
+      [
+       "motivation,",
+       905,
+       334,
+       208,
+       36
+      ],
+      [
+       "use",
+       1137,
+       344,
+       53,
+       19
+      ],
+      [
+       "of",
+       1209,
+       332,
+       40,
+       31
+      ],
+      [
+       "strategies,",
+       1259,
+       333,
+       172,
+       40
+      ],
+      [
+       "age",
+       1454,
+       343,
+       56,
+       30
+      ],
+      [
+       "of",
+       1529,
+       331,
+       40,
+       32
+      ],
+      [
+       "acquisition",
+       1579,
+       333,
+       189,
+       39
+      ],
+      [
+       "and",
+       1785,
+       331,
+       61,
+       31
+      ]
+     ],
+     "text": "language aptitudes, motivation, use of strategies, age of acquisition and",
+     "x0": 539,
+     "x1": 1846,
+     "y0": 331,
+     "y1": 374,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "personality",
+       539,
+       392,
+       189,
+       40
+      ],
+      [
+       "and",
+       747,
+       392,
+       61,
+       30
+      ],
+      [
+       "even",
+       832,
+       402,
+       82,
+       20
+      ],
+      [
+       "the",
+       937,
+       391,
+       53,
+       31
+      ],
+      [
+       "time",
+       1014,
+       392,
+       77,
+       29
+      ],
+      [
+       "and",
+       1114,
+       391,
+       62,
+       30
+      ],
+      [
+       "efforts",
+       1199,
+       390,
+       107,
+       31
+      ],
+      [
+       "they",
+       1329,
+       391,
+       75,
+       40
+      ],
+      [
+       "spend",
+       1426,
+       391,
+       99,
+       40
+      ],
+      [
+       "on",
+       1550,
+       401,
+       44,
+       20
+      ],
+      [
+       "learning",
+       1618,
+       378,
+       141,
+       52
+      ],
+      [
+       "that",
+       1782,
+       390,
+       64,
+       31
+      ]
+     ],
+     "text": "personality and even the time and efforts they spend on learning that",
+     "x0": 539,
+     "x1": 1846,
+     "y0": 378,
+     "y1": 432,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language.",
+       540,
+       450,
+       163,
+       40
+      ]
+     ],
+     "text": "language.",
+     "x0": 540,
+     "x1": 703,
+     "y0": 450,
+     "y1": 490,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 540,
+   "x1": 1847,
+   "y0": 273,
+   "y1": 490,
+   "kind": "body",
+   "cells": [
+    [
+     540
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     540
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "rate with different attainments. The language learners also differ in their language aptitudes, motivation, use of strategies, age of acquisition and personality and even the time and efforts they spend on learning that language.",
+   "size": 11.75,
+   "text": "rate with different attainments. The language learners also differ in their language aptitudes, motivation, use of strategies, age of acquisition and personality and even the time and efforts they spend on learning that language.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Language",
+       632,
+       509,
+       191,
+       39
+      ],
+      [
+       "aptitude",
+       842,
+       507,
+       161,
+       41
+      ],
+      [
+       "Language",
+       1053,
+       509,
+       166,
+       39
+      ],
+      [
+       "aptitude",
+       1238,
+       507,
+       140,
+       40
+      ],
+      [
+       "here",
+       1397,
+       506,
+       74,
+       31
+      ],
+      [
+       "refers",
+       1491,
+       507,
+       92,
+       30
+      ],
+      [
+       "to",
+       1603,
+       515,
+       33,
+       22
+      ],
+      [
+       "the",
+       1656,
+       506,
+       53,
+       31
+      ],
+      [
+       "natural",
+       1728,
+       507,
+       119,
+       30
+      ]
+     ],
+     "text": "Language aptitude Language aptitude here refers to the natural",
+     "x0": 632,
+     "x1": 1847,
+     "y0": 506,
+     "y1": 548,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ability",
+       540,
+       566,
+       107,
+       40
+      ],
+      [
+       "for",
+       664,
+       565,
+       50,
+       31
+      ],
+      [
+       "learning",
+       730,
+       565,
+       142,
+       40
+      ],
+      [
+       "a",
+       891,
+       577,
+       15,
+       19
+      ],
+      [
+       "second",
+       928,
+       565,
+       120,
+       31
+      ],
+      [
+       "language.",
+       1068,
+       565,
+       163,
+       40
+      ],
+      [
+       "It",
+       1266,
+       567,
+       25,
+       28
+      ],
+      [
+       "is",
+       1312,
+       566,
+       23,
+       29
+      ],
+      [
+       "believed",
+       1355,
+       564,
+       146,
+       31
+      ],
+      [
+       "to",
+       1523,
+       573,
+       33,
+       22
+      ],
+      [
+       "be",
+       1576,
+       565,
+       41,
+       30
+      ],
+      [
+       "related",
+       1639,
+       564,
+       116,
+       31
+      ],
+      [
+       "to",
+       1777,
+       572,
+       33,
+       23
+      ],
+      [
+       "a",
+       1832,
+       576,
+       15,
+       19
+      ]
+     ],
+     "text": "ability for learning a second language. It is believed to be related to a",
+     "x0": 540,
+     "x1": 1847,
+     "y0": 564,
+     "y1": 606,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learner’s",
+       540,
+       624,
+       144,
+       31
+      ],
+      [
+       "general",
+       720,
+       623,
+       124,
+       41
+      ],
+      [
+       "intelligence.",
+       884,
+       623,
+       211,
+       41
+      ],
+      [
+       "John",
+       1141,
+       623,
+       87,
+       41
+      ],
+      [
+       "Carroll",
+       1269,
+       623,
+       122,
+       31
+      ],
+      [
+       "once",
+       1430,
+       634,
+       83,
+       19
+      ],
+      [
+       "identified",
+       1553,
+       622,
+       165,
+       31
+      ],
+      [
+       "some",
+       1757,
+       634,
+       90,
+       19
+      ]
+     ],
+     "text": "learner’s general intelligence. John Carroll once identified some",
+     "x0": 540,
+     "x1": 1847,
+     "y0": 622,
+     "y1": 664,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "components",
+       541,
+       690,
+       213,
+       33
+      ],
+      [
+       "of",
+       771,
+       681,
+       40,
+       32
+      ],
+      [
+       "language",
+       819,
+       681,
+       152,
+       41
+      ],
+      [
+       "aptitude;",
+       987,
+       681,
+       157,
+       41
+      ],
+      [
+       "phonemic",
+       1165,
+       681,
+       176,
+       41
+      ],
+      [
+       "coding",
+       1357,
+       681,
+       120,
+       41
+      ],
+      [
+       "ability,",
+       1491,
+       681,
+       123,
+       41
+      ],
+      [
+       "grammatical",
+       1635,
+       681,
+       212,
+       41
+      ]
+     ],
+     "text": "components of language aptitude; phonemic coding ability, grammatical",
+     "x0": 541,
+     "x1": 1847,
+     "y0": 681,
+     "y1": 723,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sensitivity",
+       541,
+       741,
+       188,
+       40
+      ],
+      [
+       ",",
+       728,
+       736,
+       14,
+       49
+      ],
+      [
+       "inductive",
+       752,
+       740,
+       162,
+       31
+      ],
+      [
+       "language",
+       930,
+       740,
+       152,
+       41
+      ],
+      [
+       "learning",
+       1099,
+       740,
+       141,
+       40
+      ],
+      [
+       "ability,",
+       1255,
+       740,
+       123,
+       40
+      ],
+      [
+       "and",
+       1400,
+       740,
+       61,
+       30
+      ],
+      [
+       "rote",
+       1478,
+       748,
+       68,
+       23
+      ],
+      [
+       "learning",
+       1562,
+       740,
+       142,
+       40
+      ],
+      [
+       "ability.",
+       1719,
+       740,
+       116,
+       40
+      ]
+     ],
+     "text": "sensitivity , inductive language learning ability, and rote learning ability.",
+     "x0": 541,
+     "x1": 1835,
+     "y0": 736,
+     "y1": 785,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "It",
+       543,
+       800,
+       25,
+       29
+      ],
+      [
+       "has",
+       586,
+       799,
+       52,
+       30
+      ],
+      [
+       "been",
+       656,
+       799,
+       83,
+       30
+      ],
+      [
+       "generally",
+       759,
+       798,
+       157,
+       41
+      ],
+      [
+       "accepted",
+       935,
+       798,
+       151,
+       40
+      ],
+      [
+       "that",
+       1107,
+       798,
+       65,
+       31
+      ],
+      [
+       "learners",
+       1192,
+       798,
+       132,
+       31
+      ],
+      [
+       "who",
+       1344,
+       798,
+       78,
+       30
+      ],
+      [
+       "achieve",
+       1443,
+       798,
+       130,
+       30
+      ],
+      [
+       "high",
+       1594,
+       798,
+       78,
+       40
+      ],
+      [
+       "scores",
+       1692,
+       809,
+       102,
+       19
+      ],
+      [
+       "in",
+       1816,
+       799,
+       32,
+       29
+      ]
+     ],
+     "text": "It has been generally accepted that learners who achieve high scores in",
+     "x0": 543,
+     "x1": 1848,
+     "y0": 798,
+     "y1": 839,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       541,
+       856,
+       152,
+       41
+      ],
+      [
+       "aptitude",
+       717,
+       856,
+       140,
+       41
+      ],
+      [
+       "tests",
+       885,
+       864,
+       70,
+       23
+      ],
+      [
+       "learn",
+       982,
+       856,
+       84,
+       31
+      ],
+      [
+       "rapidly",
+       1094,
+       856,
+       119,
+       40
+      ],
+      [
+       "and",
+       1240,
+       856,
+       62,
+       31
+      ],
+      [
+       "achieve",
+       1329,
+       856,
+       129,
+       31
+      ],
+      [
+       "high",
+       1486,
+       856,
+       78,
+       40
+      ],
+      [
+       "proficiency",
+       1592,
+       856,
+       196,
+       40
+      ],
+      [
+       "in",
+       1816,
+       857,
+       32,
+       29
+      ]
+     ],
+     "text": "language aptitude tests learn rapidly and achieve high proficiency in",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 856,
+     "y1": 897,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "second",
+       541,
+       915,
+       120,
+       29
+      ],
+      [
+       "language",
+       687,
+       914,
+       152,
+       40
+      ],
+      [
+       "learning.",
+       869,
+       914,
+       151,
+       39
+      ],
+      [
+       "Yet",
+       1063,
+       915,
+       63,
+       29
+      ],
+      [
+       "how",
+       1157,
+       914,
+       78,
+       30
+      ],
+      [
+       "the",
+       1266,
+       913,
+       54,
+       31
+      ],
+      [
+       "components",
+       1351,
+       921,
+       214,
+       33
+      ],
+      [
+       "work",
+       1596,
+       914,
+       92,
+       30
+      ],
+      [
+       "on",
+       1720,
+       925,
+       43,
+       18
+      ],
+      [
+       "the",
+       1795,
+       913,
+       53,
+       31
+      ]
+     ],
+     "text": "second language learning. Yet how the components work on the",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 913,
+     "y1": 954,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learner’s",
+       541,
+       971,
+       144,
+       31
+      ],
+      [
+       "interlanguage",
+       703,
+       971,
+       234,
+       40
+      ],
+      [
+       "development",
+       956,
+       971,
+       229,
+       40
+      ],
+      [
+       "still",
+       1203,
+       970,
+       57,
+       31
+      ],
+      [
+       "remains",
+       1279,
+       972,
+       133,
+       29
+      ],
+      [
+       "speculative.",
+       1430,
+       971,
+       201,
+       40
+      ]
+     ],
+     "text": "learner’s interlanguage development still remains speculative.",
+     "x0": 541,
+     "x1": 1631,
+     "y0": 970,
+     "y1": 1011,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 632,
+   "x1": 1848,
+   "y0": 506,
+   "y1": 1011,
+   "kind": "body",
+   "cells": [
+    [
+     632
+    ],
+    [
+     540
+    ],
+    [
+     540
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     543
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Language aptitude Language aptitude here refers to the natural ability for learning a second language. It is believed to be related to a learner’s general intelligence. John Carroll once identified some components of language aptitude; phonemic coding ability, grammatical sensitivity , inductive language learning ability, and rote learning ability. It has been generally accepted that learners who achieve high scores in language aptitude tests learn rapidly and achieve high proficiency in second language learning. Yet how the components work on the learner’s interlanguage development still remains speculative.",
+   "size": 12.5,
+   "text": "Language aptitude Language aptitude here refers to the natural ability for learning a second language. It is believed to be related to a learner’s general intelligence. John Carroll once identified some components of language aptitude; phonemic coding ability, grammatical sensitivity , inductive language learning ability, and rote learning ability. It has been generally accepted that learners who achieve high scores in language aptitude tests learn rapidly and achieve high proficiency in second language learning. Yet how the components work on the learner’s interlanguage development still remains speculative.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Motivation",
+       633,
+       1029,
+       219,
+       30
+      ],
+      [
+       "While",
+       924,
+       1028,
+       108,
+       31
+      ],
+      [
+       "language",
+       1064,
+       1028,
+       151,
+       41
+      ],
+      [
+       "aptitude",
+       1248,
+       1029,
+       140,
+       40
+      ],
+      [
+       "works",
+       1419,
+       1028,
+       106,
+       31
+      ],
+      [
+       "on",
+       1557,
+       1040,
+       43,
+       19
+      ],
+      [
+       "the",
+       1634,
+       1028,
+       52,
+       31
+      ],
+      [
+       "learner’",
+       1718,
+       1028,
+       129,
+       31
+      ]
+     ],
+     "text": "Motivation While language aptitude works on the learner’",
+     "x0": 633,
+     "x1": 1847,
+     "y0": 1028,
+     "y1": 1069,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cognitive",
+       542,
+       1088,
+       161,
+       40
+      ],
+      [
+       "mechanism,",
+       722,
+       1086,
+       213,
+       39
+      ],
+      [
+       "motivation,",
+       960,
+       1088,
+       208,
+       37
+      ],
+      [
+       "defined",
+       1192,
+       1086,
+       130,
+       32
+      ],
+      [
+       "as",
+       1339,
+       1098,
+       29,
+       20
+      ],
+      [
+       "the",
+       1388,
+       1087,
+       52,
+       31
+      ],
+      [
+       "learner’s",
+       1460,
+       1086,
+       144,
+       32
+      ],
+      [
+       "attitudes",
+       1623,
+       1087,
+       145,
+       30
+      ],
+      [
+       "and",
+       1788,
+       1087,
+       61,
+       31
+      ]
+     ],
+     "text": "cognitive mechanism, motivation, defined as the learner’s attitudes and",
+     "x0": 542,
+     "x1": 1849,
+     "y0": 1086,
+     "y1": 1128,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "affective",
+       542,
+       1145,
+       143,
+       31
+      ],
+      [
+       "state",
+       709,
+       1153,
+       74,
+       23
+      ],
+      [
+       "or",
+       808,
+       1156,
+       36,
+       20
+      ],
+      [
+       "learning",
+       866,
+       1145,
+       141,
+       41
+      ],
+      [
+       "drive,",
+       1030,
+       1145,
+       105,
+       38
+      ],
+      [
+       "has",
+       1164,
+       1145,
+       52,
+       31
+      ],
+      [
+       "a",
+       1240,
+       1156,
+       15,
+       20
+      ],
+      [
+       "strong",
+       1278,
+       1153,
+       109,
+       33
+      ],
+      [
+       "impact",
+       1408,
+       1146,
+       118,
+       40
+      ],
+      [
+       "on",
+       1550,
+       1156,
+       42,
+       20
+      ],
+      [
+       "his",
+       1617,
+       1145,
+       46,
+       31
+      ],
+      [
+       "efforts",
+       1687,
+       1145,
+       105,
+       31
+      ],
+      [
+       "in",
+       1816,
+       1147,
+       32,
+       29
+      ]
+     ],
+     "text": "affective state or learning drive, has a strong impact on his efforts in",
+     "x0": 542,
+     "x1": 1848,
+     "y0": 1145,
+     "y1": 1186,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning",
+       542,
+       1204,
+       141,
+       40
+      ],
+      [
+       "a",
+       704,
+       1215,
+       15,
+       19
+      ],
+      [
+       "second",
+       744,
+       1204,
+       120,
+       30
+      ],
+      [
+       "language.",
+       888,
+       1203,
+       163,
+       41
+      ],
+      [
+       "Generally",
+       1089,
+       1203,
+       169,
+       41
+      ],
+      [
+       "four",
+       1283,
+       1203,
+       73,
+       31
+      ],
+      [
+       "types",
+       1380,
+       1212,
+       87,
+       32
+      ],
+      [
+       "of",
+       1493,
+       1203,
+       41,
+       31
+      ],
+      [
+       "motivation",
+       1552,
+       1205,
+       191,
+       29
+      ],
+      [
+       "have",
+       1770,
+       1203,
+       78,
+       31
+      ]
+     ],
+     "text": "learning a second language. Generally four types of motivation have",
+     "x0": 542,
+     "x1": 1848,
+     "y0": 1203,
+     "y1": 1244,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "been",
+       542,
+       1262,
+       83,
+       31
+      ],
+      [
+       "identified:",
+       643,
+       1261,
+       182,
+       36
+      ]
+     ],
+     "text": "been identified:",
+     "x0": 542,
+     "x1": 825,
+     "y0": 1261,
+     "y1": 1297,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 633,
+   "x1": 1849,
+   "y0": 1028,
+   "y1": 1297,
+   "kind": "body",
+   "cells": [
+    [
+     633
+    ],
+    [
+     542
+    ],
+    [
+     542
+    ],
+    [
+     542
+    ],
+    [
+     542
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Motivation While language aptitude works on the learner’ cognitive mechanism, motivation, defined as the learner’s attitudes and affective state or learning drive, has a strong impact on his efforts in learning a second language. Generally four types of motivation have been identified:",
+   "size": 12.86,
+   "text": "Motivation While language aptitude works on the learner’ cognitive mechanism, motivation, defined as the learner’s attitudes and affective state or learning drive, has a strong impact on his efforts in learning a second language. Generally four types of motivation have been identified:",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Instrumental",
+       634,
+       1320,
+       254,
+       30
+      ],
+      [
+       "motivation:",
+       906,
+       1320,
+       232,
+       31
+      ],
+      [
+       "which",
+       1177,
+       1320,
+       87,
+       30
+      ],
+      [
+       "occurs",
+       1286,
+       1331,
+       87,
+       19
+      ],
+      [
+       "when",
+       1394,
+       1320,
+       81,
+       30
+      ],
+      [
+       "people",
+       1493,
+       1320,
+       100,
+       40
+      ],
+      [
+       "learn",
+       1615,
+       1320,
+       73,
+       30
+      ],
+      [
+       "a",
+       1711,
+       1332,
+       14,
+       18
+      ],
+      [
+       "foreign",
+       1738,
+       1320,
+       111,
+       40
+      ]
+     ],
+     "text": "Instrumental motivation: which occurs when people learn a foreign",
+     "x0": 634,
+     "x1": 1849,
+     "y0": 1320,
+     "y1": 1360,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       544,
+       1378,
+       136,
+       40
+      ],
+      [
+       "for",
+       688,
+       1377,
+       51,
+       41
+      ],
+      [
+       "external",
+       752,
+       1377,
+       126,
+       31
+      ],
+      [
+       "goals",
+       888,
+       1378,
+       80,
+       40
+      ],
+      [
+       "such",
+       983,
+       1378,
+       65,
+       30
+      ],
+      [
+       "as",
+       1065,
+       1389,
+       30,
+       19
+      ],
+      [
+       "passing",
+       1108,
+       1380,
+       116,
+       38
+      ],
+      [
+       "exams,",
+       1239,
+       1389,
+       109,
+       26
+      ],
+      [
+       "financial",
+       1366,
+       1377,
+       142,
+       41
+      ],
+      [
+       "rewards",
+       1524,
+       1378,
+       116,
+       30
+      ],
+      [
+       "or",
+       1657,
+       1389,
+       27,
+       19
+      ],
+      [
+       "furthering",
+       1690,
+       1378,
+       161,
+       40
+      ]
+     ],
+     "text": "language for external goals such as passing exams, financial rewards or furthering",
+     "x0": 544,
+     "x1": 1851,
+     "y0": 1377,
+     "y1": 1418,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 634,
+   "x1": 1851,
+   "y0": 1320,
+   "y1": 1418,
+   "kind": "body",
+   "cells": [
+    [
+     634
+    ],
+    [
+     544
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Instrumental motivation: which occurs when people learn a foreign language for external goals such as passing exams, financial rewards or furthering",
+   "size": 11.75,
+   "text": "Instrumental motivation: which occurs when people learn a foreign language for external goals such as passing exams, financial rewards or furthering",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "a",
+       543,
+       1448,
+       16,
+       18
+      ],
+      [
+       "career",
+       577,
+       1447,
+       88,
+       20
+      ],
+      [
+       "etc.",
+       680,
+       1444,
+       48,
+       23
+      ]
+     ],
+     "text": "a career etc.",
+     "x0": 543,
+     "x1": 728,
+     "y0": 1444,
+     "y1": 1467,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 543,
+   "x1": 728,
+   "y0": 1444,
+   "y1": 1467,
+   "kind": "body",
+   "cells": [
+    [
+     543
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "a career etc.",
+   "size": 10.94,
+   "text": "a career etc.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Integrative",
+       634,
+       1495,
+       215,
+       40
+      ],
+      [
+       "motivation:",
+       868,
+       1494,
+       232,
+       31
+      ],
+      [
+       "the",
+       1135,
+       1494,
+       45,
+       31
+      ],
+      [
+       "drive",
+       1196,
+       1494,
+       74,
+       31
+      ],
+      [
+       "that",
+       1287,
+       1495,
+       59,
+       30
+      ],
+      [
+       "people",
+       1358,
+       1494,
+       100,
+       41
+      ],
+      [
+       "learn",
+       1473,
+       1494,
+       75,
+       31
+      ],
+      [
+       "a",
+       1564,
+       1506,
+       14,
+       19
+      ],
+      [
+       "foreign",
+       1586,
+       1494,
+       111,
+       41
+      ],
+      [
+       "language",
+       1715,
+       1495,
+       137,
+       40
+      ]
+     ],
+     "text": "Integrative motivation: the drive that people learn a foreign language",
+     "x0": 634,
+     "x1": 1852,
+     "y0": 1494,
+     "y1": 1535,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "because",
+       544,
+       1552,
+       113,
+       31
+      ],
+      [
+       "of",
+       674,
+       1552,
+       35,
+       41
+      ],
+      [
+       "the",
+       719,
+       1552,
+       45,
+       31
+      ],
+      [
+       "wish",
+       783,
+       1552,
+       68,
+       31
+      ],
+      [
+       "to",
+       871,
+       1560,
+       26,
+       23
+      ],
+      [
+       "identify",
+       916,
+       1552,
+       117,
+       41
+      ],
+      [
+       "with",
+       1050,
+       1552,
+       67,
+       31
+      ],
+      [
+       "the",
+       1137,
+       1552,
+       45,
+       31
+      ],
+      [
+       "target",
+       1201,
+       1560,
+       84,
+       33
+      ],
+      [
+       "culture.",
+       1301,
+       1552,
+       113,
+       31
+      ]
+     ],
+     "text": "because of the wish to identify with the target culture.",
+     "x0": 544,
+     "x1": 1414,
+     "y0": 1552,
+     "y1": 1593,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 634,
+   "x1": 1852,
+   "y0": 1494,
+   "y1": 1593,
+   "kind": "body",
+   "cells": [
+    [
+     634
+    ],
+    [
+     544
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Integrative motivation: the drive that people learn a foreign language because of the wish to identify with the target culture.",
+   "size": 11.47,
+   "text": "Integrative motivation: the drive that people learn a foreign language because of the wish to identify with the target culture.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Resultative",
+       634,
+       1610,
+       220,
+       31
+      ],
+      [
+       "motivation:",
+       872,
+       1610,
+       232,
+       31
+      ],
+      [
+       "learners",
+       1142,
+       1610,
+       116,
+       31
+      ],
+      [
+       "learn",
+       1276,
+       1610,
+       74,
+       31
+      ],
+      [
+       "a",
+       1368,
+       1622,
+       16,
+       19
+      ],
+      [
+       "second",
+       1400,
+       1610,
+       101,
+       31
+      ],
+      [
+       "language",
+       1518,
+       1610,
+       133,
+       41
+      ],
+      [
+       "for",
+       1663,
+       1610,
+       49,
+       41
+      ],
+      [
+       "external",
+       1727,
+       1611,
+       125,
+       30
+      ]
+     ],
+     "text": "Resultative motivation: learners learn a second language for external",
+     "x0": 634,
+     "x1": 1852,
+     "y0": 1610,
+     "y1": 1651,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 634,
+   "x1": 1852,
+   "y0": 1610,
+   "y1": 1651,
+   "kind": "body",
+   "cells": [
+    [
+     634
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Resultative motivation: learners learn a second language for external",
+   "size": 11.75,
+   "text": "Resultative motivation: learners learn a second language for external",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "purposes.",
+       541,
+       1679,
+       143,
+       30
+      ]
+     ],
+     "text": "purposes.",
+     "x0": 541,
+     "x1": 684,
+     "y0": 1679,
+     "y1": 1709,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 541,
+   "x1": 684,
+   "y0": 1679,
+   "y1": 1709,
+   "kind": "body",
+   "cells": [
+    [
+     541
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "purposes.",
+   "size": 11.75,
+   "text": "purposes.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Intrinsic",
+       635,
+       1727,
+       163,
+       30
+      ],
+      [
+       "motivation:",
+       816,
+       1726,
+       232,
+       31
+      ],
+      [
+       "learners",
+       1083,
+       1726,
+       117,
+       31
+      ],
+      [
+       "learn",
+       1216,
+       1726,
+       75,
+       31
+      ],
+      [
+       "the",
+       1309,
+       1726,
+       45,
+       31
+      ],
+      [
+       "second",
+       1368,
+       1726,
+       100,
+       31
+      ],
+      [
+       "language",
+       1484,
+       1726,
+       193,
+       41
+      ],
+      [
+       "for",
+       1630,
+       1722,
+       47,
+       50
+      ],
+      [
+       "enjoyment",
+       1690,
+       1729,
+       163,
+       39
+      ]
+     ],
+     "text": "Intrinsic motivation: learners learn the second language for enjoyment",
+     "x0": 635,
+     "x1": 1853,
+     "y0": 1722,
+     "y1": 1772,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "or",
+       544,
+       1796,
+       30,
+       19
+      ],
+      [
+       "pleasure",
+       587,
+       1784,
+       128,
+       41
+      ],
+      [
+       "from",
+       722,
+       1784,
+       78,
+       40
+      ],
+      [
+       "learning.",
+       820,
+       1784,
+       133,
+       40
+      ]
+     ],
+     "text": "or pleasure from learning.",
+     "x0": 544,
+     "x1": 953,
+     "y0": 1784,
+     "y1": 1825,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 635,
+   "x1": 1853,
+   "y0": 1722,
+   "y1": 1825,
+   "kind": "body",
+   "cells": [
+    [
+     635
+    ],
+    [
+     544
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Intrinsic motivation: learners learn the second language for enjoyment or pleasure from learning.",
+   "size": 11.19,
+   "text": "Intrinsic motivation: learners learn the second language for enjoyment or pleasure from learning.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Since",
+       544,
+       1843,
+       92,
+       30
+      ],
+      [
+       "motivation",
+       657,
+       1844,
+       189,
+       29
+      ],
+      [
+       "is",
+       872,
+       1844,
+       23,
+       29
+      ],
+      [
+       "a",
+       919,
+       1854,
+       15,
+       19
+      ],
+      [
+       "highly",
+       960,
+       1842,
+       108,
+       41
+      ],
+      [
+       "complex",
+       1093,
+       1843,
+       150,
+       40
+      ],
+      [
+       "phenomenon,",
+       1267,
+       1842,
+       252,
+       41
+      ],
+      [
+       "it",
+       1550,
+       1844,
+       22,
+       29
+      ],
+      [
+       "is",
+       1597,
+       1844,
+       22,
+       29
+      ],
+      [
+       "difficult",
+       1644,
+       1842,
+       134,
+       31
+      ],
+      [
+       "for",
+       1802,
+       1843,
+       50,
+       31
+      ]
+     ],
+     "text": "Since motivation is a highly complex phenomenon, it is difficult for",
+     "x0": 544,
+     "x1": 1852,
+     "y0": 1842,
+     "y1": 1883,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "researchers",
+       544,
+       1901,
+       188,
+       31
+      ],
+      [
+       "to",
+       751,
+       1909,
+       33,
+       22
+      ],
+      [
+       "reach",
+       803,
+       1900,
+       93,
+       32
+      ],
+      [
+       "a",
+       916,
+       1912,
+       15,
+       19
+      ],
+      [
+       "consensus",
+       953,
+       1912,
+       169,
+       20
+      ],
+      [
+       "on",
+       1143,
+       1912,
+       44,
+       19
+      ],
+      [
+       "it.",
+       1208,
+       1902,
+       33,
+       30
+      ],
+      [
+       "However,",
+       1274,
+       1903,
+       183,
+       36
+      ],
+      [
+       "experts",
+       1484,
+       1910,
+       123,
+       32
+      ],
+      [
+       "have",
+       1628,
+       1901,
+       80,
+       31
+      ],
+      [
+       "proved",
+       1728,
+       1902,
+       123,
+       40
+      ]
+     ],
+     "text": "researchers to reach a consensus on it. However, experts have proved",
+     "x0": 544,
+     "x1": 1851,
+     "y0": 1900,
+     "y1": 1942,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       544,
+       1959,
+       65,
+       31
+      ],
+      [
+       "all",
+       651,
+       1959,
+       37,
+       31
+      ],
+      [
+       "types",
+       735,
+       1968,
+       87,
+       32
+      ],
+      [
+       "of",
+       869,
+       1959,
+       40,
+       31
+      ],
+      [
+       "motivation",
+       949,
+       1961,
+       190,
+       29
+      ],
+      [
+       "promote",
+       1186,
+       1968,
+       150,
+       32
+      ],
+      [
+       "learning",
+       1384,
+       1960,
+       141,
+       40
+      ],
+      [
+       "and",
+       1571,
+       1960,
+       61,
+       30
+      ],
+      [
+       "they",
+       1680,
+       1960,
+       74,
+       40
+      ],
+      [
+       "are",
+       1801,
+       1971,
+       50,
+       20
+      ]
+     ],
+     "text": "that all types of motivation promote learning and they are",
+     "x0": 544,
+     "x1": 1851,
+     "y0": 1959,
+     "y1": 2000,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "complementary",
+       544,
+       2017,
+       274,
+       40
+      ],
+      [
+       "to",
+       834,
+       2025,
+       33,
+       23
+      ],
+      [
+       "each",
+       884,
+       2017,
+       77,
+       30
+      ],
+      [
+       "other.",
+       977,
+       2017,
+       101,
+       30
+      ],
+      [
+       "Learners’",
+       1107,
+       2018,
+       156,
+       30
+      ],
+      [
+       "motivation",
+       1280,
+       2019,
+       192,
+       29
+      ],
+      [
+       "may",
+       1488,
+       2029,
+       72,
+       28
+      ],
+      [
+       "ebb",
+       1575,
+       2018,
+       62,
+       30
+      ],
+      [
+       "and",
+       1653,
+       2018,
+       61,
+       30
+      ],
+      [
+       "flow",
+       1730,
+       2018,
+       78,
+       30
+      ],
+      [
+       "at",
+       1823,
+       2026,
+       28,
+       22
+      ]
+     ],
+     "text": "complementary to each other. Learners’ motivation may ebb and flow at",
+     "x0": 544,
+     "x1": 1851,
+     "y0": 2017,
+     "y1": 2057,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "times",
+       544,
+       2076,
+       91,
+       29
+      ],
+      [
+       "in",
+       684,
+       2076,
+       33,
+       29
+      ],
+      [
+       "accordance",
+       769,
+       2075,
+       193,
+       30
+      ],
+      [
+       "with",
+       1016,
+       2075,
+       78,
+       30
+      ],
+      [
+       "their",
+       1147,
+       2075,
+       81,
+       30
+      ],
+      [
+       "particular",
+       1280,
+       2075,
+       164,
+       40
+      ],
+      [
+       "interests,",
+       1496,
+       2076,
+       157,
+       36
+      ],
+      [
+       "learning",
+       1712,
+       2075,
+       141,
+       41
+      ]
+     ],
+     "text": "times in accordance with their particular interests, learning",
+     "x0": 544,
+     "x1": 1853,
+     "y0": 2075,
+     "y1": 2116,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "involvement,",
+       544,
+       2132,
+       238,
+       36
+      ],
+      [
+       "learning",
+       815,
+       2132,
+       141,
+       41
+      ],
+      [
+       "effects",
+       983,
+       2132,
+       107,
+       31
+      ],
+      [
+       "and",
+       1118,
+       2133,
+       61,
+       30
+      ],
+      [
+       "the",
+       1208,
+       2133,
+       52,
+       30
+      ],
+      [
+       "learning",
+       1288,
+       2133,
+       142,
+       40
+      ],
+      [
+       "context.",
+       1457,
+       2141,
+       141,
+       23
+      ],
+      [
+       "As",
+       1638,
+       2134,
+       42,
+       29
+      ],
+      [
+       "learners’",
+       1708,
+       2133,
+       142,
+       31
+      ]
+     ],
+     "text": "involvement, learning effects and the learning context. As learners’",
+     "x0": 544,
+     "x1": 1850,
+     "y0": 2132,
+     "y1": 2173,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "strong",
+       544,
+       2198,
+       109,
+       33
+      ],
+      [
+       "motivation",
+       674,
+       2192,
+       190,
+       29
+      ],
+      [
+       "promotes",
+       891,
+       2199,
+       163,
+       32
+      ],
+      [
+       "their",
+       1080,
+       2190,
+       82,
+       31
+      ],
+      [
+       "learning,",
+       1186,
+       2191,
+       157,
+       40
+      ],
+      [
+       "their",
+       1376,
+       2190,
+       80,
+       31
+      ],
+      [
+       "learning",
+       1481,
+       2191,
+       142,
+       40
+      ],
+      [
+       "progress",
+       1648,
+       2201,
+       142,
+       30
+      ],
+      [
+       "or",
+       1816,
+       2202,
+       37,
+       19
+      ]
+     ],
+     "text": "strong motivation promotes their learning, their learning progress or",
+     "x0": 544,
+     "x1": 1853,
+     "y0": 2190,
+     "y1": 2231,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "achievement",
+       544,
+       2248,
+       222,
+       31
+      ],
+      [
+       "will",
+       784,
+       2248,
+       64,
+       31
+      ],
+      [
+       "in",
+       870,
+       2250,
+       32,
+       29
+      ],
+      [
+       "return",
+       924,
+       2256,
+       107,
+       23
+      ],
+      [
+       "improve",
+       1053,
+       2250,
+       146,
+       39
+      ],
+      [
+       "their",
+       1222,
+       2248,
+       81,
+       31
+      ],
+      [
+       "language",
+       1324,
+       2248,
+       152,
+       41
+      ],
+      [
+       "learning",
+       1498,
+       2249,
+       142,
+       41
+      ],
+      [
+       "motivation",
+       1661,
+       2250,
+       190,
+       30
+      ]
+     ],
+     "text": "achievement will in return improve their language learning motivation",
+     "x0": 544,
+     "x1": 1851,
+     "y0": 2248,
+     "y1": 2290,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "further.",
+       545,
+       2306,
+       129,
+       31
+      ]
+     ],
+     "text": "further.",
+     "x0": 545,
+     "x1": 674,
+     "y0": 2306,
+     "y1": 2337,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 544,
+   "x1": 1853,
+   "y0": 1842,
+   "y1": 2337,
+   "kind": "body",
+   "cells": [
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     545
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Since motivation is a highly complex phenomenon, it is difficult for researchers to reach a consensus on it. However, experts have proved that all types of motivation promote learning and they are complementary to each other. Learners’ motivation may ebb and flow at times in accordance with their particular interests, learning involvement, learning effects and the learning context. As learners’ strong motivation promotes their learning, their learning progress or achievement will in return improve their language learning motivation further.",
+   "size": 11.75,
+   "text": "Since motivation is a highly complex phenomenon, it is difficult for researchers to reach a consensus on it. However, experts have proved that all types of motivation promote learning and they are complementary to each other. Learners’ motivation may ebb and flow at times in accordance with their particular interests, learning involvement, learning effects and the learning context. As learners’ strong motivation promotes their learning, their learning progress or achievement will in return improve their language learning motivation further.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Learning",
+       635,
+       2366,
+       178,
+       40
+      ],
+      [
+       "strategies",
+       831,
+       2366,
+       182,
+       40
+      ],
+      [
+       "Learning",
+       1070,
+       2367,
+       155,
+       39
+      ],
+      [
+       "strategies",
+       1246,
+       2368,
+       155,
+       39
+      ],
+      [
+       "are",
+       1423,
+       2377,
+       50,
+       20
+      ],
+      [
+       "learners’",
+       1496,
+       2366,
+       142,
+       31
+      ],
+      [
+       "conscious,",
+       1662,
+       2368,
+       185,
+       37
+      ]
+     ],
+     "text": "Learning strategies Learning strategies are learners’ conscious,",
+     "x0": 635,
+     "x1": 1847,
+     "y0": 2366,
+     "y1": 2407,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "goal-oriented",
+       545,
+       2424,
+       234,
+       40
+      ],
+      [
+       "and",
+       807,
+       2424,
+       62,
+       30
+      ],
+      [
+       "problem-solving",
+       897,
+       2424,
+       290,
+       40
+      ],
+      [
+       "based",
+       1215,
+       2421,
+       98,
+       34
+      ],
+      [
+       "efforts",
+       1340,
+       2424,
+       106,
+       31
+      ],
+      [
+       "to",
+       1477,
+       2432,
+       34,
+       23
+      ],
+      [
+       "achieve",
+       1541,
+       2424,
+       130,
+       31
+      ],
+      [
+       "desirable",
+       1702,
+       2424,
+       150,
+       32
+      ]
+     ],
+     "text": "goal-oriented and problem-solving based efforts to achieve desirable",
+     "x0": 545,
+     "x1": 1852,
+     "y0": 2421,
+     "y1": 2464,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning",
+       544,
+       2481,
+       142,
+       41
+      ],
+      [
+       "efficiency.",
+       701,
+       2481,
+       178,
+       41
+      ],
+      [
+       "Motivation",
+       905,
+       2483,
+       198,
+       30
+      ],
+      [
+       "plays",
+       1118,
+       2482,
+       84,
+       41
+      ],
+      [
+       "an",
+       1217,
+       2493,
+       39,
+       20
+      ],
+      [
+       "important",
+       1272,
+       2483,
+       173,
+       40
+      ],
+      [
+       "role",
+       1460,
+       2482,
+       67,
+       31
+      ],
+      [
+       "in",
+       1542,
+       2484,
+       33,
+       29
+      ],
+      [
+       "learners’",
+       1589,
+       2482,
+       144,
+       31
+      ],
+      [
+       "use",
+       1749,
+       2494,
+       54,
+       20
+      ],
+      [
+       "of",
+       1819,
+       2483,
+       41,
+       31
+      ]
+     ],
+     "text": "learning efficiency. Motivation plays an important role in learners’ use of",
+     "x0": 544,
+     "x1": 1860,
+     "y0": 2481,
+     "y1": 2523,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning",
+       544,
+       2539,
+       142,
+       41
+      ],
+      [
+       "strategies.",
+       703,
+       2541,
+       166,
+       39
+      ],
+      [
+       "Among",
+       900,
+       2541,
+       132,
+       40
+      ],
+      [
+       "various",
+       1048,
+       2541,
+       125,
+       30
+      ],
+      [
+       "divisions",
+       1191,
+       2540,
+       149,
+       31
+      ],
+      [
+       "of",
+       1358,
+       2540,
+       40,
+       31
+      ],
+      [
+       "learning",
+       1408,
+       2540,
+       142,
+       41
+      ],
+      [
+       "strategies,",
+       1566,
+       2542,
+       173,
+       40
+      ],
+      [
+       "those",
+       1762,
+       2541,
+       90,
+       31
+      ]
+     ],
+     "text": "learning strategies. Among various divisions of learning strategies, those",
+     "x0": 544,
+     "x1": 1852,
+     "y0": 2539,
+     "y1": 2582,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "by",
+       544,
+       2598,
+       43,
+       40
+      ],
+      [
+       "Chamot",
+       606,
+       2598,
+       142,
+       31
+      ],
+      [
+       "(1986)",
+       770,
+       2596,
+       130,
+       39
+      ],
+      [
+       "and",
+       926,
+       2598,
+       62,
+       31
+      ],
+      [
+       "Oxford",
+       1006,
+       2598,
+       130,
+       31
+      ],
+      [
+       "(1990)",
+       1158,
+       2597,
+       130,
+       39
+      ],
+      [
+       "are",
+       1314,
+       2610,
+       50,
+       19
+      ],
+      [
+       "widely",
+       1382,
+       2599,
+       117,
+       40
+      ],
+      [
+       "accepted.",
+       1517,
+       2599,
+       162,
+       40
+      ]
+     ],
+     "text": "by Chamot (1986) and Oxford (1990) are widely accepted.",
+     "x0": 544,
+     "x1": 1679,
+     "y0": 2596,
+     "y1": 2639,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 635,
+   "x1": 1860,
+   "y0": 2366,
+   "y1": 2639,
+   "kind": "body",
+   "cells": [
+    [
+     635
+    ],
+    [
+     545
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Learning strategies Learning strategies are learners’ conscious, goal-oriented and problem-solving based efforts to achieve desirable learning efficiency. Motivation plays an important role in learners’ use of learning strategies. Among various divisions of learning strategies, those by Chamot (1986) and Oxford (1990) are widely accepted.",
+   "size": 13.71,
+   "text": "Learning strategies Learning strategies are learners’ conscious, goal-oriented and problem-solving based efforts to achieve desirable learning efficiency. Motivation plays an important role in learners’ use of learning strategies. Among various divisions of learning strategies, those by Chamot (1986) and Oxford (1990) are widely accepted.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Cognitive",
+       638,
+       2656,
+       193,
+       40
+      ],
+      [
+       "strategies:",
+       851,
+       2657,
+       195,
+       40
+      ],
+      [
+       "strategies",
+       1083,
+       2659,
+       138,
+       38
+      ],
+      [
+       "involved",
+       1241,
+       2657,
+       130,
+       30
+      ],
+      [
+       "in",
+       1389,
+       2659,
+       28,
+       28
+      ],
+      [
+       "analyzing,",
+       1437,
+       2657,
+       167,
+       40
+      ],
+      [
+       "synthesizing,",
+       1635,
+       2657,
+       206,
+       41
+      ]
+     ],
+     "text": "Cognitive strategies: strategies involved in analyzing, synthesizing,",
+     "x0": 638,
+     "x1": 1841,
+     "y0": 2656,
+     "y1": 2698,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       546,
+       2714,
+       59,
+       31
+      ],
+      [
+       "internalizing",
+       622,
+       2714,
+       201,
+       41
+      ],
+      [
+       "what",
+       840,
+       2715,
+       77,
+       30
+      ],
+      [
+       "has",
+       934,
+       2715,
+       50,
+       30
+      ],
+      [
+       "been",
+       1003,
+       2714,
+       67,
+       31
+      ],
+      [
+       "leamed.",
+       1090,
+       2715,
+       120,
+       30
+      ]
+     ],
+     "text": "and internalizing what has been leamed.",
+     "x0": 546,
+     "x1": 1210,
+     "y0": 2714,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 638,
+   "x1": 1841,
+   "y0": 2656,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     638
+    ],
+    [
+     546
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Cognitive strategies: strategies involved in analyzing, synthesizing, and internalizing what has been leamed.",
+   "size": 11.75,
+   "text": "Cognitive strategies: strategies involved in analyzing, synthesizing, and internalizing what has been leamed.",
+   "nlines": 2
+  }
+ ]
+}

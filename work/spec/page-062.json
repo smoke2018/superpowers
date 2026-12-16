@@ -1,0 +1,3536 @@
+{
+ "page": 62,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1866,
+ "body_size": 12.84,
+ "leading": 60,
+ "gap_med": 19,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 212,
+   "x1": 904,
+   "y0": 2893,
+   "y1": 2928
+  },
+  {
+   "text": "176",
+   "x0": 91,
+   "x1": 156,
+   "y0": 2898,
+   "y1": 2925
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "callosum",
+       547,
+       276,
+       153,
+       31
+      ],
+      [
+       "is",
+       720,
+       277,
+       23,
+       29
+      ],
+      [
+       "severed,",
+       768,
+       276,
+       147,
+       37
+      ],
+      [
+       "the",
+       947,
+       276,
+       53,
+       30
+      ],
+      [
+       "hemispheres",
+       1026,
+       276,
+       214,
+       40
+      ],
+      [
+       "cannot",
+       1266,
+       285,
+       117,
+       21
+      ],
+      [
+       "communicate",
+       1409,
+       277,
+       237,
+       29
+      ],
+      [
+       "with",
+       1672,
+       276,
+       80,
+       30
+      ],
+      [
+       "each",
+       1778,
+       276,
+       76,
+       30
+      ]
+     ],
+     "text": "callosum is severed, the hemispheres cannot communicate with each",
+     "x0": 547,
+     "x1": 1854,
+     "y0": 276,
+     "y1": 316,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "other.",
+       548,
+       336,
+       102,
+       31
+      ],
+      [
+       "The",
+       681,
+       337,
+       71,
+       30
+      ],
+      [
+       "experiments",
+       771,
+       337,
+       213,
+       40
+      ],
+      [
+       "that",
+       1002,
+       336,
+       65,
+       31
+      ],
+      [
+       "investigate",
+       1084,
+       337,
+       183,
+       39
+      ],
+      [
+       "the",
+       1286,
+       336,
+       53,
+       31
+      ],
+      [
+       "effects",
+       1357,
+       335,
+       107,
+       32
+      ],
+      [
+       "of",
+       1482,
+       335,
+       40,
+       31
+      ],
+      [
+       "surgically",
+       1533,
+       336,
+       162,
+       40
+      ],
+      [
+       "severing",
+       1712,
+       337,
+       144,
+       39
+      ]
+     ],
+     "text": "other. The experiments that investigate the effects of surgically severing",
+     "x0": 548,
+     "x1": 1856,
+     "y0": 335,
+     "y1": 377,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       548,
+       397,
+       53,
+       30
+      ],
+      [
+       "corpus",
+       620,
+       408,
+       114,
+       29
+      ],
+      [
+       "callosum",
+       753,
+       396,
+       151,
+       31
+      ],
+      [
+       "on",
+       921,
+       408,
+       44,
+       19
+      ],
+      [
+       "cognition",
+       982,
+       397,
+       167,
+       40
+      ],
+      [
+       "are",
+       1166,
+       408,
+       50,
+       19
+      ],
+      [
+       "referred",
+       1233,
+       396,
+       137,
+       31
+      ],
+      [
+       "to",
+       1387,
+       404,
+       33,
+       23
+      ],
+      [
+       "as",
+       1437,
+       407,
+       29,
+       20
+      ],
+      [
+       "split",
+       1483,
+       396,
+       82,
+       41
+      ],
+      [
+       "brain",
+       1581,
+       396,
+       102,
+       31
+      ],
+      [
+       "studies.",
+       1700,
+       396,
+       143,
+       31
+      ]
+     ],
+     "text": "the corpus callosum on cognition are referred to as split brain studies.",
+     "x0": 548,
+     "x1": 1843,
+     "y0": 396,
+     "y1": 437,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "When",
+       547,
+       457,
+       109,
+       31
+      ],
+      [
+       "the",
+       675,
+       457,
+       53,
+       31
+      ],
+      [
+       "brain",
+       746,
+       457,
+       89,
+       31
+      ],
+      [
+       "is",
+       853,
+       458,
+       22,
+       30
+      ],
+      [
+       "split",
+       894,
+       457,
+       70,
+       41
+      ],
+      [
+       "surgically,",
+       983,
+       457,
+       179,
+       41
+      ],
+      [
+       "the",
+       1187,
+       457,
+       53,
+       31
+      ],
+      [
+       "information",
+       1261,
+       457,
+       206,
+       31
+      ],
+      [
+       "from",
+       1488,
+       457,
+       83,
+       31
+      ],
+      [
+       "the",
+       1592,
+       457,
+       52,
+       31
+      ],
+      [
+       "left",
+       1664,
+       457,
+       55,
+       31
+      ],
+      [
+       "side",
+       1737,
+       457,
+       65,
+       31
+      ],
+      [
+       "of",
+       1823,
+       457,
+       40,
+       31
+      ]
+     ],
+     "text": "When the brain is split surgically, the information from the left side of",
+     "x0": 547,
+     "x1": 1863,
+     "y0": 457,
+     "y1": 498,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       549,
+       518,
+       52,
+       31
+      ],
+      [
+       "body",
+       620,
+       518,
+       87,
+       40
+      ],
+      [
+       "is",
+       726,
+       520,
+       22,
+       28
+      ],
+      [
+       "received",
+       767,
+       518,
+       146,
+       31
+      ],
+      [
+       "only",
+       932,
+       518,
+       76,
+       40
+      ],
+      [
+       "by",
+       1025,
+       518,
+       42,
+       40
+      ],
+      [
+       "the",
+       1087,
+       518,
+       52,
+       31
+      ],
+      [
+       "right",
+       1159,
+       518,
+       82,
+       41
+      ],
+      [
+       "side",
+       1260,
+       518,
+       65,
+       31
+      ],
+      [
+       "of",
+       1345,
+       518,
+       39,
+       31
+      ],
+      [
+       "the",
+       1397,
+       518,
+       53,
+       30
+      ],
+      [
+       "brain",
+       1470,
+       518,
+       86,
+       30
+      ],
+      [
+       "and",
+       1578,
+       518,
+       60,
+       31
+      ],
+      [
+       "vice",
+       1658,
+       520,
+       70,
+       29
+      ],
+      [
+       "versa.",
+       1747,
+       529,
+       96,
+       20
+      ]
+     ],
+     "text": "the body is received only by the right side of the brain and vice versa.",
+     "x0": 549,
+     "x1": 1843,
+     "y0": 518,
+     "y1": 559,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Experiments",
+       548,
+       579,
+       219,
+       40
+      ],
+      [
+       "with",
+       785,
+       578,
+       80,
+       31
+      ],
+      [
+       "human",
+       884,
+       578,
+       120,
+       31
+      ],
+      [
+       "split",
+       1025,
+       578,
+       70,
+       41
+      ],
+      [
+       "brain",
+       1114,
+       578,
+       87,
+       31
+      ],
+      [
+       "patients",
+       1223,
+       580,
+       132,
+       39
+      ],
+      [
+       "showed",
+       1376,
+       578,
+       133,
+       31
+      ],
+      [
+       "that",
+       1531,
+       579,
+       64,
+       30
+      ],
+      [
+       "messages",
+       1616,
+       590,
+       152,
+       29
+      ],
+      [
+       "sent",
+       1788,
+       587,
+       68,
+       22
+      ]
+     ],
+     "text": "Experiments with human split brain patients showed that messages sent",
+     "x0": 548,
+     "x1": 1856,
+     "y0": 578,
+     "y1": 619,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       549,
+       647,
+       32,
+       22
+      ],
+      [
+       "the",
+       603,
+       639,
+       53,
+       30
+      ],
+      [
+       "two",
+       672,
+       648,
+       67,
+       21
+      ],
+      [
+       "sides",
+       755,
+       639,
+       78,
+       30
+      ],
+      [
+       "of",
+       849,
+       638,
+       41,
+       31
+      ],
+      [
+       "the",
+       898,
+       639,
+       54,
+       30
+      ],
+      [
+       "brain",
+       967,
+       639,
+       87,
+       30
+      ],
+      [
+       "resulted",
+       1071,
+       639,
+       135,
+       31
+      ],
+      [
+       "in",
+       1221,
+       640,
+       33,
+       29
+      ],
+      [
+       "different",
+       1270,
+       639,
+       146,
+       31
+      ],
+      [
+       "responses.",
+       1432,
+       650,
+       172,
+       29
+      ],
+      [
+       "If",
+       1633,
+       639,
+       31,
+       30
+      ],
+      [
+       "an",
+       1673,
+       650,
+       38,
+       19
+      ],
+      [
+       "apple",
+       1727,
+       639,
+       90,
+       41
+      ],
+      [
+       "is",
+       1833,
+       640,
+       23,
+       30
+      ]
+     ],
+     "text": "to the two sides of the brain resulted in different responses. If an apple is",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 638,
+     "y1": 680,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "put",
+       547,
+       707,
+       58,
+       32
+      ],
+      [
+       "in",
+       624,
+       700,
+       30,
+       29
+      ],
+      [
+       "the",
+       675,
+       699,
+       53,
+       30
+      ],
+      [
+       "left",
+       746,
+       698,
+       54,
+       31
+      ],
+      [
+       "hand",
+       819,
+       699,
+       83,
+       30
+      ],
+      [
+       "of",
+       921,
+       699,
+       41,
+       30
+      ],
+      [
+       "a",
+       973,
+       710,
+       15,
+       19
+      ],
+      [
+       "split-brain",
+       1008,
+       699,
+       175,
+       41
+      ],
+      [
+       "human",
+       1202,
+       699,
+       121,
+       31
+      ],
+      [
+       "and",
+       1343,
+       699,
+       61,
+       31
+      ],
+      [
+       "his",
+       1424,
+       699,
+       46,
+       30
+      ],
+      [
+       "vision",
+       1488,
+       700,
+       103,
+       30
+      ],
+      [
+       "is",
+       1611,
+       700,
+       23,
+       30
+      ],
+      [
+       "cut",
+       1655,
+       708,
+       53,
+       22
+      ],
+      [
+       "off,",
+       1728,
+       699,
+       62,
+       38
+      ],
+      [
+       "he",
+       1816,
+       699,
+       39,
+       31
+      ]
+     ],
+     "text": "put in the left hand of a split-brain human and his vision is cut off, he",
+     "x0": 547,
+     "x1": 1855,
+     "y0": 698,
+     "y1": 740,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cannot",
+       549,
+       768,
+       117,
+       22
+      ],
+      [
+       "describe",
+       684,
+       760,
+       141,
+       30
+      ],
+      [
+       "the",
+       844,
+       759,
+       53,
+       31
+      ],
+      [
+       "object.",
+       916,
+       759,
+       116,
+       41
+      ],
+      [
+       "This",
+       1063,
+       760,
+       77,
+       30
+      ],
+      [
+       "is",
+       1158,
+       761,
+       23,
+       29
+      ],
+      [
+       "because",
+       1200,
+       760,
+       133,
+       31
+      ],
+      [
+       "the",
+       1354,
+       760,
+       53,
+       31
+      ],
+      [
+       "speech-control",
+       1426,
+       760,
+       260,
+       40
+      ],
+      [
+       "centre",
+       1706,
+       768,
+       107,
+       23
+      ],
+      [
+       "is",
+       1833,
+       762,
+       23,
+       29
+      ]
+     ],
+     "text": "cannot describe the object. This is because the speech-control centre is",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 759,
+     "y1": 800,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       548,
+       821,
+       32,
+       29
+      ],
+      [
+       "the",
+       602,
+       820,
+       52,
+       31
+      ],
+      [
+       "left",
+       670,
+       820,
+       54,
+       30
+      ],
+      [
+       "hemisphere",
+       740,
+       820,
+       200,
+       41
+      ],
+      [
+       "in",
+       956,
+       821,
+       31,
+       29
+      ],
+      [
+       "most",
+       1004,
+       828,
+       84,
+       23
+      ],
+      [
+       "people,",
+       1102,
+       820,
+       134,
+       41
+      ],
+      [
+       "and",
+       1257,
+       820,
+       62,
+       31
+      ],
+      [
+       "the",
+       1335,
+       820,
+       53,
+       31
+      ],
+      [
+       "image",
+       1403,
+       822,
+       103,
+       39
+      ],
+      [
+       "from",
+       1522,
+       820,
+       85,
+       31
+      ],
+      [
+       "the",
+       1623,
+       821,
+       52,
+       30
+      ],
+      [
+       "left",
+       1691,
+       820,
+       54,
+       32
+      ],
+      [
+       "visual",
+       1760,
+       821,
+       96,
+       30
+      ]
+     ],
+     "text": "in the left hemisphere in most people, and the image from the left visual",
+     "x0": 548,
+     "x1": 1856,
+     "y0": 820,
+     "y1": 861,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "field",
+       548,
+       880,
+       75,
+       31
+      ],
+      [
+       "is",
+       642,
+       882,
+       23,
+       29
+      ],
+      [
+       "sent",
+       682,
+       889,
+       67,
+       22
+      ],
+      [
+       "only",
+       766,
+       880,
+       76,
+       41
+      ],
+      [
+       "to",
+       859,
+       889,
+       33,
+       22
+      ],
+      [
+       "the",
+       911,
+       880,
+       52,
+       31
+      ],
+      [
+       "nght",
+       981,
+       881,
+       82,
+       40
+      ],
+      [
+       "hemisphere.",
+       1080,
+       880,
+       211,
+       41
+      ],
+      [
+       "The",
+       1320,
+       881,
+       71,
+       30
+      ],
+      [
+       "right",
+       1408,
+       881,
+       83,
+       40
+      ],
+      [
+       "hemisphere,",
+       1507,
+       880,
+       218,
+       42
+      ],
+      [
+       "which",
+       1748,
+       881,
+       107,
+       31
+      ]
+     ],
+     "text": "field is sent only to the nght hemisphere. The right hemisphere, which",
+     "x0": 548,
+     "x1": 1855,
+     "y0": 880,
+     "y1": 922,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "receives",
+       549,
+       942,
+       137,
+       30
+      ],
+      [
+       "information",
+       704,
+       941,
+       207,
+       31
+      ],
+      [
+       "from",
+       929,
+       941,
+       84,
+       31
+      ],
+      [
+       "the",
+       1032,
+       941,
+       53,
+       31
+      ],
+      [
+       "left",
+       1104,
+       942,
+       54,
+       30
+      ],
+      [
+       "hand,",
+       1176,
+       941,
+       101,
+       38
+      ],
+      [
+       "is",
+       1303,
+       943,
+       23,
+       29
+      ],
+      [
+       "able",
+       1345,
+       942,
+       67,
+       30
+      ],
+      [
+       "to",
+       1434,
+       951,
+       33,
+       21
+      ],
+      [
+       "distinguish",
+       1487,
+       942,
+       185,
+       40
+      ],
+      [
+       "the",
+       1693,
+       942,
+       53,
+       30
+      ],
+      [
+       "apple",
+       1766,
+       942,
+       90,
+       41
+      ]
+     ],
+     "text": "receives information from the left hand, is able to distinguish the apple",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 941,
+     "y1": 983,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "from",
+       548,
+       1001,
+       82,
+       30
+      ],
+      [
+       "other",
+       651,
+       1001,
+       93,
+       30
+      ],
+      [
+       "objects,",
+       763,
+       1001,
+       136,
+       40
+      ],
+      [
+       "but",
+       926,
+       1001,
+       58,
+       31
+      ],
+      [
+       "it",
+       1004,
+       1003,
+       22,
+       29
+      ],
+      [
+       "can",
+       1048,
+       1013,
+       56,
+       19
+      ],
+      [
+       "neither",
+       1127,
+       1002,
+       124,
+       30
+      ],
+      [
+       "put",
+       1271,
+       1010,
+       57,
+       32
+      ],
+      [
+       "this",
+       1350,
+       1002,
+       58,
+       30
+      ],
+      [
+       "into",
+       1430,
+       1003,
+       68,
+       29
+      ],
+      [
+       "words",
+       1520,
+       1002,
+       106,
+       30
+      ],
+      [
+       "nor",
+       1648,
+       1014,
+       60,
+       19
+      ],
+      [
+       "transfer",
+       1729,
+       1002,
+       128,
+       30
+      ]
+     ],
+     "text": "from other objects, but it can neither put this into words nor transfer",
+     "x0": 548,
+     "x1": 1857,
+     "y0": 1001,
+     "y1": 1042,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       549,
+       1061,
+       53,
+       30
+      ],
+      [
+       "information",
+       622,
+       1061,
+       207,
+       30
+      ],
+      [
+       "across",
+       849,
+       1073,
+       100,
+       19
+      ],
+      [
+       "the",
+       970,
+       1061,
+       52,
+       31
+      ],
+      [
+       "severed",
+       1043,
+       1062,
+       130,
+       30
+      ],
+      [
+       "corpus",
+       1193,
+       1072,
+       114,
+       30
+      ],
+      [
+       "callosum",
+       1328,
+       1061,
+       151,
+       31
+      ],
+      [
+       "to",
+       1499,
+       1070,
+       33,
+       22
+      ],
+      [
+       "the",
+       1554,
+       1062,
+       53,
+       30
+      ],
+      [
+       "left",
+       1627,
+       1062,
+       54,
+       30
+      ],
+      [
+       "brain.",
+       1700,
+       1062,
+       98,
+       30
+      ],
+      [
+       "If",
+       1833,
+       1062,
+       31,
+       30
+      ]
+     ],
+     "text": "the information across the severed corpus callosum to the left brain. If",
+     "x0": 549,
+     "x1": 1864,
+     "y0": 1061,
+     "y1": 1102,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       549,
+       1120,
+       53,
+       30
+      ],
+      [
+       "apple",
+       621,
+       1120,
+       90,
+       40
+      ],
+      [
+       "is",
+       730,
+       1122,
+       22,
+       29
+      ],
+      [
+       "put",
+       772,
+       1128,
+       57,
+       33
+      ],
+      [
+       "in",
+       850,
+       1122,
+       32,
+       29
+      ],
+      [
+       "the",
+       904,
+       1121,
+       53,
+       30
+      ],
+      [
+       "right",
+       979,
+       1121,
+       82,
+       40
+      ],
+      [
+       "hand,",
+       1082,
+       1121,
+       101,
+       38
+      ],
+      [
+       "the",
+       1211,
+       1121,
+       53,
+       30
+      ],
+      [
+       "patient",
+       1286,
+       1122,
+       118,
+       39
+      ],
+      [
+       "can",
+       1426,
+       1132,
+       57,
+       20
+      ],
+      [
+       "easily",
+       1505,
+       1121,
+       92,
+       40
+      ],
+      [
+       "describe",
+       1618,
+       1122,
+       140,
+       30
+      ],
+      [
+       "it",
+       1781,
+       1123,
+       22,
+       29
+      ],
+      [
+       "in",
+       1824,
+       1123,
+       32,
+       29
+      ]
+     ],
+     "text": "the apple is put in the right hand, the patient can easily describe it in",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 1120,
+     "y1": 1161,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "words,",
+       548,
+       1180,
+       123,
+       36
+      ],
+      [
+       "because",
+       707,
+       1180,
+       133,
+       31
+      ],
+      [
+       "the",
+       877,
+       1180,
+       52,
+       31
+      ],
+      [
+       "right",
+       965,
+       1180,
+       82,
+       41
+      ],
+      [
+       "hand",
+       1084,
+       1180,
+       84,
+       31
+      ],
+      [
+       "is",
+       1203,
+       1182,
+       23,
+       29
+      ],
+      [
+       "directly",
+       1262,
+       1181,
+       130,
+       40
+      ],
+      [
+       "connected",
+       1428,
+       1181,
+       180,
+       30
+      ],
+      [
+       "to",
+       1644,
+       1190,
+       33,
+       21
+      ],
+      [
+       "the",
+       1714,
+       1181,
+       53,
+       31
+      ],
+      [
+       "left",
+       1803,
+       1181,
+       53,
+       31
+      ]
+     ],
+     "text": "words, because the right hand is directly connected to the left",
+     "x0": 548,
+     "x1": 1856,
+     "y0": 1180,
+     "y1": 1221,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "hemisphere,",
+       549,
+       1240,
+       218,
+       41
+      ],
+      [
+       "which",
+       790,
+       1240,
+       109,
+       31
+      ],
+      [
+       "is",
+       917,
+       1242,
+       23,
+       29
+      ],
+      [
+       "responsible",
+       959,
+       1241,
+       192,
+       40
+      ],
+      [
+       "for",
+       1170,
+       1241,
+       49,
+       31
+      ],
+      [
+       "language.",
+       1236,
+       1241,
+       163,
+       41
+      ]
+     ],
+     "text": "hemisphere, which is responsible for language.",
+     "x0": 549,
+     "x1": 1399,
+     "y0": 1240,
+     "y1": 1282,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 547,
+   "x1": 1864,
+   "y0": 276,
+   "y1": 1282,
+   "kind": "body",
+   "cells": [
+    [
+     547
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     547
+    ],
+    [
+     549
+    ],
+    [
+     548
+    ],
+    [
+     549
+    ],
+    [
+     547
+    ],
+    [
+     549
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     549
+    ],
+    [
+     548
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     548
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "callosum is severed, the hemispheres cannot communicate with each other. The experiments that investigate the effects of surgically severing the corpus callosum on cognition are referred to as split brain studies. When the brain is split surgically, the information from the left side of the body is received only by the right side of the brain and vice versa. Experiments with human split brain patients showed that messages sent to the two sides of the brain resulted in different responses. If an apple is put in the left hand of a split-brain human and his vision is cut off, he cannot describe the object. This is because the speech-control centre is in the left hemisphere in most people, and the image from the left visual field is sent only to the nght hemisphere. The right hemisphere, which receives information from the left hand, is able to distinguish the apple from other objects, but it can neither put this into words nor transfer the information across the severed corpus callosum to the left brain. If the apple is put in the right hand, the patient can easily describe it in words, because the right hand is directly connected to the left hemisphere, which is responsible for language.",
+   "size": 12.84,
+   "text": "callosum is severed, the hemispheres cannot communicate with each other. The experiments that investigate the effects of surgically severing the corpus callosum on cognition are referred to as split brain studies. When the brain is split surgically, the information from the left side of the body is received only by the right side of the brain and vice versa. Experiments with human split brain patients showed that messages sent to the two sides of the brain resulted in different responses. If an apple is put in the left hand of a split-brain human and his vision is cut off, he cannot describe the object. This is because the speech-control centre is in the left hemisphere in most people, and the image from the left visual field is sent only to the nght hemisphere. The right hemisphere, which receives information from the left hand, is able to distinguish the apple from other objects, but it can neither put this into words nor transfer the information across the severed corpus callosum to the left brain. If the apple is put in the right hand, the patient can easily describe it in words, because the right hand is directly connected to the left hemisphere, which is responsible for language.",
+   "nlines": 17
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.2.4",
+       362,
+       1429,
+       149,
+       32
+      ]
+     ],
+     "text": "12.2.4",
+     "x0": 362,
+     "x1": 511,
+     "y0": 1429,
+     "y1": 1461,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Aphasia",
+       550,
+       1425,
+       160,
+       45
+      ]
+     ],
+     "text": "Aphasia",
+     "x0": 550,
+     "x1": 710,
+     "y0": 1425,
+     "y1": 1470,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 362,
+   "x1": 710,
+   "y0": 1429,
+   "y1": 1470,
+   "kind": "heading",
+   "num_x0": 362,
+   "title_x0": 550,
+   "merged_num": true,
+   "cells": [
+    [
+     362
+    ],
+    [
+     550
+    ]
+   ],
+   "style": "heading",
+   "num": "12.2.4",
+   "title": "Aphasia",
+   "size": 12.98,
+   "text": "12.2.4 Aphasia",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Aphasia",
+       549,
+       1568,
+       133,
+       40
+      ],
+      [
+       "comes",
+       704,
+       1579,
+       108,
+       20
+      ],
+      [
+       "from",
+       835,
+       1568,
+       83,
+       31
+      ],
+      [
+       "Greek",
+       942,
+       1568,
+       107,
+       31
+      ],
+      [
+       "aphatos",
+       1072,
+       1568,
+       117,
+       41
+      ],
+      [
+       "meaning",
+       1211,
+       1570,
+       150,
+       39
+      ],
+      [
+       "“",
+       1384,
+       1568,
+       16,
+       10
+      ],
+      [
+       "speechless”.",
+       1411,
+       1566,
+       213,
+       43
+      ],
+      [
+       "It",
+       1661,
+       1570,
+       24,
+       30
+      ],
+      [
+       "refers",
+       1707,
+       1569,
+       93,
+       31
+      ],
+      [
+       "to",
+       1824,
+       1578,
+       32,
+       22
+      ]
+     ],
+     "text": "Aphasia comes from Greek aphatos meaning “ speechless”. It refers to",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 1566,
+     "y1": 1609,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       548,
+       1628,
+       152,
+       41
+      ],
+      [
+       "loss",
+       719,
+       1628,
+       59,
+       31
+      ],
+      [
+       "or",
+       795,
+       1640,
+       37,
+       19
+      ],
+      [
+       "disorders",
+       848,
+       1629,
+       153,
+       31
+      ],
+      [
+       "due",
+       1019,
+       1629,
+       62,
+       31
+      ],
+      [
+       "to",
+       1099,
+       1638,
+       33,
+       22
+      ],
+      [
+       "the",
+       1150,
+       1629,
+       53,
+       31
+      ],
+      [
+       "lesions",
+       1220,
+       1629,
+       113,
+       31
+      ],
+      [
+       "in",
+       1350,
+       1631,
+       33,
+       29
+      ],
+      [
+       "the",
+       1400,
+       1629,
+       53,
+       31
+      ],
+      [
+       "brain",
+       1470,
+       1629,
+       87,
+       31
+      ],
+      [
+       "areas",
+       1575,
+       1641,
+       81,
+       19
+      ],
+      [
+       "specialized",
+       1672,
+       1630,
+       185,
+       40
+      ]
+     ],
+     "text": "language loss or disorders due to the lesions in the brain areas specialized",
+     "x0": 548,
+     "x1": 1857,
+     "y0": 1628,
+     "y1": 1670,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "for",
+       550,
+       1688,
+       49,
+       31
+      ],
+      [
+       "language,",
+       616,
+       1689,
+       169,
+       40
+      ],
+      [
+       "which",
+       815,
+       1689,
+       108,
+       31
+      ],
+      [
+       "can",
+       948,
+       1701,
+       56,
+       19
+      ],
+      [
+       "be",
+       1029,
+       1690,
+       39,
+       30
+      ],
+      [
+       "caused",
+       1092,
+       1690,
+       114,
+       30
+      ],
+      [
+       "by",
+       1229,
+       1690,
+       43,
+       40
+      ],
+      [
+       "a",
+       1295,
+       1702,
+       15,
+       18
+      ],
+      [
+       "stroke,",
+       1334,
+       1690,
+       122,
+       38
+      ],
+      [
+       "a",
+       1487,
+       1702,
+       15,
+       18
+      ],
+      [
+       "tumour,",
+       1526,
+       1699,
+       148,
+       28
+      ],
+      [
+       "or",
+       1705,
+       1702,
+       37,
+       19
+      ],
+      [
+       "other",
+       1765,
+       1691,
+       93,
+       30
+      ]
+     ],
+     "text": "for language, which can be caused by a stroke, a tumour, or other",
+     "x0": 550,
+     "x1": 1858,
+     "y0": 1688,
+     "y1": 1730,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brain",
+       549,
+       1749,
+       87,
+       30
+      ],
+      [
+       "injury.",
+       655,
+       1750,
+       113,
+       39
+      ],
+      [
+       "The",
+       799,
+       1749,
+       71,
+       31
+      ],
+      [
+       "study",
+       888,
+       1750,
+       92,
+       40
+      ],
+      [
+       "of",
+       1001,
+       1750,
+       40,
+       30
+      ],
+      [
+       "aphasia",
+       1054,
+       1750,
+       121,
+       41
+      ],
+      [
+       "is",
+       1196,
+       1752,
+       23,
+       28
+      ],
+      [
+       "by",
+       1239,
+       1750,
+       42,
+       40
+      ],
+      [
+       "far",
+       1302,
+       1750,
+       43,
+       31
+      ],
+      [
+       "the",
+       1365,
+       1750,
+       53,
+       31
+      ],
+      [
+       "most",
+       1439,
+       1759,
+       84,
+       22
+      ],
+      [
+       "important",
+       1543,
+       1752,
+       173,
+       39
+      ],
+      [
+       "tool",
+       1736,
+       1750,
+       68,
+       31
+      ],
+      [
+       "in",
+       1824,
+       1752,
+       32,
+       29
+      ]
+     ],
+     "text": "brain injury. The study of aphasia is by far the most important tool in",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 1749,
+     "y1": 1791,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       549,
+       1809,
+       53,
+       31
+      ],
+      [
+       "investigation",
+       620,
+       1811,
+       221,
+       39
+      ],
+      [
+       "of",
+       859,
+       1809,
+       40,
+       31
+      ],
+      [
+       "the",
+       909,
+       1810,
+       53,
+       30
+      ],
+      [
+       "relationship",
+       980,
+       1810,
+       200,
+       41
+      ],
+      [
+       "between",
+       1198,
+       1810,
+       150,
+       31
+      ],
+      [
+       "language",
+       1364,
+       1810,
+       152,
+       41
+      ],
+      [
+       "and",
+       1534,
+       1811,
+       59,
+       30
+      ],
+      [
+       "the",
+       1612,
+       1811,
+       53,
+       30
+      ],
+      [
+       "brain.",
+       1682,
+       1810,
+       98,
+       31
+      ],
+      [
+       "By",
+       1809,
+       1813,
+       49,
+       38
+      ]
+     ],
+     "text": "the investigation of the relationship between language and the brain. By",
+     "x0": 549,
+     "x1": 1858,
+     "y0": 1809,
+     "y1": 1851,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "studying",
+       549,
+       1870,
+       148,
+       40
+      ],
+      [
+       "the",
+       718,
+       1870,
+       53,
+       30
+      ],
+      [
+       "aphasic",
+       796,
+       1870,
+       122,
+       41
+      ],
+      [
+       "symptoms,",
+       944,
+       1879,
+       193,
+       32
+      ],
+      [
+       "neurolinguists",
+       1168,
+       1871,
+       243,
+       40
+      ],
+      [
+       "can",
+       1437,
+       1882,
+       58,
+       20
+      ],
+      [
+       "identify",
+       1520,
+       1871,
+       133,
+       41
+      ],
+      [
+       "the",
+       1679,
+       1872,
+       52,
+       30
+      ],
+      [
+       "major",
+       1757,
+       1873,
+       102,
+       39
+      ]
+     ],
+     "text": "studying the aphasic symptoms, neurolinguists can identify the major",
+     "x0": 549,
+     "x1": 1859,
+     "y0": 1870,
+     "y1": 1912,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "components",
+       550,
+       1938,
+       213,
+       32
+      ],
+      [
+       "of",
+       782,
+       1929,
+       40,
+       31
+      ],
+      [
+       "language",
+       833,
+       1930,
+       151,
+       41
+      ],
+      [
+       "in",
+       1003,
+       1932,
+       31,
+       29
+      ],
+      [
+       "the",
+       1056,
+       1930,
+       53,
+       31
+      ],
+      [
+       "brain.",
+       1128,
+       1931,
+       99,
+       31
+      ],
+      [
+       "The",
+       1260,
+       1931,
+       71,
+       31
+      ],
+      [
+       "amount",
+       1351,
+       1940,
+       135,
+       22
+      ],
+      [
+       "and",
+       1505,
+       1931,
+       61,
+       31
+      ],
+      [
+       "type",
+       1587,
+       1939,
+       73,
+       33
+      ],
+      [
+       "of",
+       1681,
+       1931,
+       41,
+       31
+      ],
+      [
+       "aphasic",
+       1735,
+       1931,
+       122,
+       41
+      ]
+     ],
+     "text": "components of language in the brain. The amount and type of aphasic",
+     "x0": 550,
+     "x1": 1857,
+     "y0": 1929,
+     "y1": 1972,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "symptoms",
+       549,
+       1999,
+       176,
+       32
+      ],
+      [
+       "that",
+       743,
+       1990,
+       65,
+       31
+      ],
+      [
+       "a",
+       826,
+       2002,
+       14,
+       19
+      ],
+      [
+       "patient",
+       859,
+       1992,
+       119,
+       39
+      ],
+      [
+       "displays",
+       996,
+       1991,
+       130,
+       41
+      ],
+      [
+       "largely",
+       1144,
+       1991,
+       114,
+       41
+      ],
+      [
+       "depend",
+       1277,
+       1992,
+       127,
+       40
+      ],
+      [
+       "on",
+       1423,
+       2003,
+       43,
+       19
+      ],
+      [
+       "how",
+       1485,
+       1992,
+       77,
+       30
+      ],
+      [
+       "much",
+       1581,
+       1992,
+       98,
+       30
+      ],
+      [
+       "the",
+       1699,
+       1992,
+       52,
+       30
+      ],
+      [
+       "brain",
+       1770,
+       1992,
+       86,
+       30
+      ]
+     ],
+     "text": "symptoms that a patient displays largely depend on how much the brain",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 1990,
+     "y1": 2032,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       549,
+       2052,
+       23,
+       30
+      ],
+      [
+       "damaged",
+       591,
+       2052,
+       153,
+       40
+      ],
+      [
+       "and",
+       763,
+       2052,
+       61,
+       30
+      ],
+      [
+       "where",
+       842,
+       2052,
+       108,
+       31
+      ],
+      [
+       "it",
+       970,
+       2053,
+       22,
+       30
+      ],
+      [
+       "is",
+       1011,
+       2053,
+       22,
+       30
+      ],
+      [
+       "damaged.",
+       1052,
+       2052,
+       164,
+       41
+      ],
+      [
+       "There",
+       1247,
+       2053,
+       106,
+       30
+      ],
+      [
+       "are",
+       1372,
+       2064,
+       49,
+       19
+      ],
+      [
+       "many",
+       1440,
+       2064,
+       95,
+       29
+      ],
+      [
+       "different",
+       1553,
+       2052,
+       148,
+       32
+      ],
+      [
+       "types",
+       1720,
+       2062,
+       86,
+       32
+      ],
+      [
+       "of",
+       1825,
+       2053,
+       40,
+       31
+      ]
+     ],
+     "text": "is damaged and where it is damaged. There are many different types of",
+     "x0": 549,
+     "x1": 1865,
+     "y0": 2052,
+     "y1": 2094,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "aphasia.",
+       549,
+       2112,
+       132,
+       40
+      ],
+      [
+       "In",
+       713,
+       2114,
+       35,
+       28
+      ],
+      [
+       "the",
+       765,
+       2112,
+       53,
+       31
+      ],
+      [
+       "following,",
+       836,
+       2112,
+       184,
+       41
+      ],
+      [
+       "we",
+       1042,
+       2124,
+       51,
+       20
+      ],
+      [
+       "will",
+       1110,
+       2113,
+       64,
+       31
+      ],
+      [
+       "describe",
+       1191,
+       2113,
+       141,
+       31
+      ],
+      [
+       "some",
+       1349,
+       2124,
+       89,
+       20
+      ],
+      [
+       "of",
+       1456,
+       2113,
+       41,
+       31
+      ],
+      [
+       "the",
+       1506,
+       2114,
+       53,
+       30
+      ],
+      [
+       "more",
+       1577,
+       2125,
+       91,
+       19
+      ],
+      [
+       "important",
+       1685,
+       2115,
+       173,
+       39
+      ]
+     ],
+     "text": "aphasia. In the following, we will describe some of the more important",
+     "x0": 549,
+     "x1": 1858,
+     "y0": 2112,
+     "y1": 2154,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 549,
+   "x1": 1865,
+   "y0": 1566,
+   "y1": 2154,
+   "kind": "body",
+   "cells": [
+    [
+     549
+    ],
+    [
+     548
+    ],
+    [
+     550
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     550
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Aphasia comes from Greek aphatos meaning “ speechless”. It refers to language loss or disorders due to the lesions in the brain areas specialized for language, which can be caused by a stroke, a tumour, or other brain injury. The study of aphasia is by far the most important tool in the investigation of the relationship between language and the brain. By studying the aphasic symptoms, neurolinguists can identify the major components of language in the brain. The amount and type of aphasic symptoms that a patient displays largely depend on how much the brain is damaged and where it is damaged. There are many different types of aphasia. In the following, we will describe some of the more important",
+   "size": 12.84,
+   "text": "Aphasia comes from Greek aphatos meaning “ speechless”. It refers to language loss or disorders due to the lesions in the brain areas specialized for language, which can be caused by a stroke, a tumour, or other brain injury. The study of aphasia is by far the most important tool in the investigation of the relationship between language and the brain. By studying the aphasic symptoms, neurolinguists can identify the major components of language in the brain. The amount and type of aphasic symptoms that a patient displays largely depend on how much the brain is damaged and where it is damaged. There are many different types of aphasia. In the following, we will describe some of the more important",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "ones.",
+       550,
+       2184,
+       87,
+       19
+      ]
+     ],
+     "text": "ones.",
+     "x0": 550,
+     "x1": 637,
+     "y0": 2184,
+     "y1": 2203,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 550,
+   "x1": 637,
+   "y0": 2184,
+   "y1": 2203,
+   "kind": "body",
+   "cells": [
+    [
+     550
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "ones.",
+   "size": 12.84,
+   "text": "ones.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "1)",
+       549,
+       2293,
+       34,
+       37
+      ],
+      [
+       "Broca’s",
+       616,
+       2293,
+       148,
+       30
+      ],
+      [
+       "aphasia",
+       783,
+       2292,
+       143,
+       41
+      ]
+     ],
+     "text": "1) Broca’s aphasia",
+     "x0": 549,
+     "x1": 926,
+     "y0": 2292,
+     "y1": 2333,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 549,
+   "x1": 926,
+   "y0": 2292,
+   "y1": 2333,
+   "kind": "heading",
+   "cells": [
+    [
+     549
+    ]
+   ],
+   "style": "heading",
+   "num": "1)",
+   "title": "Broca’s aphasia",
+   "size": 13.57,
+   "text": "1) Broca’s aphasia",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "As",
+       641,
+       2353,
+       42,
+       30
+      ],
+      [
+       "indicated",
+       702,
+       2352,
+       158,
+       32
+      ],
+      [
+       "in",
+       879,
+       2354,
+       32,
+       29
+      ],
+      [
+       "the",
+       933,
+       2353,
+       53,
+       31
+      ],
+      [
+       "section",
+       1007,
+       2355,
+       121,
+       29
+      ],
+      [
+       "12.2.3.1,",
+       1149,
+       2355,
+       186,
+       35
+      ],
+      [
+       "the",
+       1362,
+       2354,
+       53,
+       30
+      ],
+      [
+       "bottom",
+       1436,
+       2354,
+       130,
+       31
+      ],
+      [
+       "rear",
+       1587,
+       2366,
+       66,
+       19
+      ],
+      [
+       "portion",
+       1673,
+       2356,
+       130,
+       39
+      ],
+      [
+       "of",
+       1826,
+       2354,
+       40,
+       30
+      ]
+     ],
+     "text": "As indicated in the section 12.2.3.1, the bottom rear portion of",
+     "x0": 641,
+     "x1": 1866,
+     "y0": 2352,
+     "y1": 2395,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       550,
+       2412,
+       52,
+       31
+      ],
+      [
+       "frontal",
+       624,
+       2412,
+       110,
+       31
+      ],
+      [
+       "lobe",
+       761,
+       2413,
+       74,
+       31
+      ],
+      [
+       "(",
+       866,
+       2412,
+       12,
+       39
+      ],
+      [
+       "Broca’s",
+       894,
+       2414,
+       127,
+       30
+      ],
+      [
+       "area)",
+       1048,
+       2411,
+       91,
+       37
+      ],
+      [
+       "is",
+       1174,
+       2416,
+       23,
+       28
+      ],
+      [
+       "responsible",
+       1225,
+       2414,
+       192,
+       40
+      ],
+      [
+       "for",
+       1445,
+       2414,
+       48,
+       31
+      ],
+      [
+       "the",
+       1521,
+       2414,
+       52,
+       31
+      ],
+      [
+       "articulation",
+       1601,
+       2415,
+       196,
+       30
+      ],
+      [
+       "of",
+       1826,
+       2415,
+       40,
+       30
+      ]
+     ],
+     "text": "the frontal lobe ( Broca’s area) is responsible for the articulation of",
+     "x0": 550,
+     "x1": 1866,
+     "y0": 2411,
+     "y1": 2454,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech.",
+       549,
+       2473,
+       127,
+       40
+      ],
+      [
+       "Thus,",
+       706,
+       2473,
+       106,
+       37
+      ],
+      [
+       "damage",
+       834,
+       2474,
+       132,
+       40
+      ],
+      [
+       "to",
+       983,
+       2483,
+       33,
+       22
+      ],
+      [
+       "parts",
+       1033,
+       2483,
+       79,
+       32
+      ],
+      [
+       "of",
+       1129,
+       2474,
+       41,
+       31
+      ],
+      [
+       "the",
+       1180,
+       2475,
+       52,
+       30
+      ],
+      [
+       "brain",
+       1250,
+       2475,
+       87,
+       30
+      ],
+      [
+       "in",
+       1354,
+       2476,
+       30,
+       29
+      ],
+      [
+       "front",
+       1403,
+       2474,
+       85,
+       31
+      ],
+      [
+       "of",
+       1505,
+       2475,
+       39,
+       31
+      ],
+      [
+       "the",
+       1554,
+       2475,
+       53,
+       30
+      ],
+      [
+       "central",
+       1625,
+       2476,
+       115,
+       30
+      ],
+      [
+       "sulcus",
+       1757,
+       2475,
+       101,
+       31
+      ]
+     ],
+     "text": "speech. Thus, damage to parts of the brain in front of the central sulcus",
+     "x0": 549,
+     "x1": 1858,
+     "y0": 2473,
+     "y1": 2515,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "will",
+       549,
+       2533,
+       63,
+       31
+      ],
+      [
+       "cause",
+       636,
+       2545,
+       90,
+       19
+      ],
+      [
+       "non-fluent",
+       752,
+       2534,
+       207,
+       31
+      ],
+      [
+       "aphasia.",
+       984,
+       2535,
+       154,
+       40
+      ],
+      [
+       "Patients",
+       1177,
+       2536,
+       135,
+       30
+      ],
+      [
+       "who",
+       1338,
+       2536,
+       77,
+       30
+      ],
+      [
+       "suffer",
+       1441,
+       2535,
+       95,
+       31
+      ],
+      [
+       "from",
+       1563,
+       2535,
+       83,
+       31
+      ],
+      [
+       "non-fluent",
+       1673,
+       2536,
+       186,
+       31
+      ]
+     ],
+     "text": "will cause non-fluent aphasia. Patients who suffer from non-fluent",
+     "x0": 549,
+     "x1": 1859,
+     "y0": 2533,
+     "y1": 2575,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "aphasia",
+       549,
+       2594,
+       120,
+       40
+      ],
+      [
+       "show",
+       696,
+       2594,
+       92,
+       31
+      ],
+      [
+       "slow,",
+       818,
+       2595,
+       96,
+       37
+      ],
+      [
+       "short",
+       950,
+       2595,
+       86,
+       31
+      ],
+      [
+       "meaningful",
+       1067,
+       2596,
+       196,
+       40
+      ],
+      [
+       "speech",
+       1293,
+       2596,
+       115,
+       40
+      ],
+      [
+       "production",
+       1439,
+       2596,
+       194,
+       41
+      ],
+      [
+       "with",
+       1665,
+       2597,
+       79,
+       30
+      ],
+      [
+       "great",
+       1775,
+       2605,
+       85,
+       32
+      ]
+     ],
+     "text": "aphasia show slow, short meaningful speech production with great",
+     "x0": 549,
+     "x1": 1860,
+     "y0": 2594,
+     "y1": 2637,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "effort.",
+       550,
+       2654,
+       102,
+       31
+      ],
+      [
+       "The",
+       684,
+       2655,
+       70,
+       31
+      ],
+      [
+       "most",
+       773,
+       2664,
+       84,
+       22
+      ],
+      [
+       "severe",
+       875,
+       2667,
+       107,
+       20
+      ],
+      [
+       "form",
+       1003,
+       2656,
+       84,
+       31
+      ],
+      [
+       "of",
+       1107,
+       2656,
+       40,
+       31
+      ],
+      [
+       "non-fluent",
+       1161,
+       2656,
+       187,
+       31
+      ],
+      [
+       "aphasia",
+       1367,
+       2656,
+       121,
+       41
+      ],
+      [
+       "is",
+       1509,
+       2658,
+       22,
+       29
+      ],
+      [
+       "global",
+       1552,
+       2657,
+       120,
+       40
+      ],
+      [
+       "aphasia,",
+       1693,
+       2657,
+       160,
+       41
+      ]
+     ],
+     "text": "effort. The most severe form of non-fluent aphasia is global aphasia,",
+     "x0": 550,
+     "x1": 1853,
+     "y0": 2654,
+     "y1": 2698,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "suffering",
+       549,
+       2715,
+       151,
+       41
+      ],
+      [
+       "from",
+       715,
+       2716,
+       85,
+       31
+      ],
+      [
+       "which",
+       817,
+       2716,
+       107,
+       31
+      ],
+      [
+       "patients",
+       941,
+       2718,
+       132,
+       39
+      ],
+      [
+       "will",
+       1089,
+       2717,
+       64,
+       30
+      ],
+      [
+       "be",
+       1170,
+       2717,
+       40,
+       31
+      ],
+      [
+       "extremely",
+       1227,
+       2718,
+       174,
+       40
+      ],
+      [
+       "limited",
+       1417,
+       2717,
+       123,
+       31
+      ],
+      [
+       "in",
+       1556,
+       2719,
+       32,
+       29
+      ],
+      [
+       "their",
+       1607,
+       2718,
+       80,
+       30
+      ],
+      [
+       "ability",
+       1703,
+       2718,
+       105,
+       41
+      ],
+      [
+       "to",
+       1826,
+       2727,
+       32,
+       22
+      ]
+     ],
+     "text": "suffering from which patients will be extremely limited in their ability to",
+     "x0": 549,
+     "x1": 1858,
+     "y0": 2715,
+     "y1": 2759,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 641,
+   "x1": 1866,
+   "y0": 2352,
+   "y1": 2759,
+   "kind": "body",
+   "cells": [
+    [
+     641
+    ],
+    [
+     550
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     550
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "As indicated in the section 12.2.3.1, the bottom rear portion of the frontal lobe ( Broca’s area) is responsible for the articulation of speech. Thus, damage to parts of the brain in front of the central sulcus will cause non-fluent aphasia. Patients who suffer from non-fluent aphasia show slow, short meaningful speech production with great effort. The most severe form of non-fluent aphasia is global aphasia, suffering from which patients will be extremely limited in their ability to",
+   "size": 12.84,
+   "text": "As indicated in the section 12.2.3.1, the bottom rear portion of the frontal lobe ( Broca’s area) is responsible for the articulation of speech. Thus, damage to parts of the brain in front of the central sulcus will cause non-fluent aphasia. Patients who suffer from non-fluent aphasia show slow, short meaningful speech production with great effort. The most severe form of non-fluent aphasia is global aphasia, suffering from which patients will be extremely limited in their ability to",
+   "nlines": 7
+  }
+ ]
+}

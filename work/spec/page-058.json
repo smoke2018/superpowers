@@ -1,0 +1,3128 @@
+{
+ "page": 58,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1866,
+ "body_size": 13.01,
+ "leading": 60,
+ "gap_med": 20.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 221,
+   "x1": 913,
+   "y0": 2895,
+   "y1": 2927
+  },
+  {
+   "text": "172",
+   "x0": 95,
+   "x1": 159,
+   "y0": 2896,
+   "y1": 2924
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Figure",
+       641,
+       284,
+       105,
+       33
+      ],
+      [
+       "12-1",
+       761,
+       284,
+       80,
+       24
+      ]
+     ],
+     "text": "Figure 12-1",
+     "x0": 641,
+     "x1": 841,
+     "y0": 284,
+     "y1": 317,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 641,
+   "x1": 841,
+   "y0": 284,
+   "y1": 317,
+   "kind": "body",
+   "cells": [
+    [
+     641
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Figure 12-1",
+   "size": 13.01,
+   "text": "Figure 12-1",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Central",
+       1183,
+       350,
+       108,
+       26
+      ],
+      [
+       "Sulcus",
+       1305,
+       350,
+       93,
+       26
+      ]
+     ],
+     "text": "Central Sulcus",
+     "x0": 1183,
+     "x1": 1398,
+     "y0": 350,
+     "y1": 376,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1183,
+   "x1": 1398,
+   "y0": 350,
+   "y1": 376,
+   "kind": "body",
+   "cells": [
+    [
+     1183
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Central Sulcus",
+   "size": 10.42,
+   "text": "Central Sulcus",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Frontal",
+       915,
+       396,
+       102,
+       27
+      ]
+     ],
+     "text": "Frontal",
+     "x0": 915,
+     "x1": 1017,
+     "y0": 396,
+     "y1": 423,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 915,
+   "x1": 1017,
+   "y0": 396,
+   "y1": 423,
+   "kind": "body",
+   "cells": [
+    [
+     915
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Frontal",
+   "size": 13.01,
+   "text": "Frontal",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Parjetal",
+       1368,
+       452,
+       106,
+       27
+      ],
+      [
+       "Lobe",
+       1489,
+       453,
+       71,
+       25
+      ]
+     ],
+     "text": "Parjetal Lobe",
+     "x0": 1368,
+     "x1": 1560,
+     "y0": 452,
+     "y1": 479,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1368,
+   "x1": 1560,
+   "y0": 452,
+   "y1": 479,
+   "kind": "body",
+   "cells": [
+    [
+     1368
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Parjetal Lobe",
+   "size": 10.18,
+   "text": "Parjetal Lobe",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Wernicke’s",
+       1460,
+       500,
+       167,
+       26
+      ]
+     ],
+     "text": "Wernicke’s",
+     "x0": 1460,
+     "x1": 1627,
+     "y0": 500,
+     "y1": 526,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1460,
+   "x1": 1627,
+   "y0": 500,
+   "y1": 526,
+   "kind": "body",
+   "cells": [
+    [
+     1460
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Wernicke’s",
+   "size": 13.01,
+   "text": "Wernicke’s",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Area",
+       1501,
+       546,
+       67,
+       24
+      ]
+     ],
+     "text": "Area",
+     "x0": 1501,
+     "x1": 1568,
+     "y0": 546,
+     "y1": 570,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1501,
+   "x1": 1568,
+   "y0": 546,
+   "y1": 570,
+   "kind": "body",
+   "cells": [
+    [
+     1501
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Area",
+   "size": 13.01,
+   "text": "Area",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "angular",
+       1480,
+       598,
+       108,
+       33
+      ],
+      [
+       "gyrus",
+       1600,
+       607,
+       76,
+       25
+      ]
+     ],
+     "text": "angular gyrus",
+     "x0": 1480,
+     "x1": 1676,
+     "y0": 598,
+     "y1": 632,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1480,
+   "x1": 1676,
+   "y0": 598,
+   "y1": 632,
+   "kind": "body",
+   "cells": [
+    [
+     1480
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "angular gyrus",
+   "size": 10.18,
+   "text": "angular gyrus",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Occipital",
+       1480,
+       669,
+       134,
+       34
+      ]
+     ],
+     "text": "Occipital",
+     "x0": 1480,
+     "x1": 1614,
+     "y0": 669,
+     "y1": 703,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1480,
+   "x1": 1614,
+   "y0": 669,
+   "y1": 703,
+   "kind": "body",
+   "cells": [
+    [
+     1480
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Occipital",
+   "size": 13.01,
+   "text": "Occipital",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Lobe",
+       1514,
+       713,
+       72,
+       26
+      ]
+     ],
+     "text": "Lobe",
+     "x0": 1514,
+     "x1": 1586,
+     "y0": 713,
+     "y1": 739,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1514,
+   "x1": 1586,
+   "y0": 713,
+   "y1": 739,
+   "kind": "body",
+   "cells": [
+    [
+     1514
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Lobe",
+   "size": 13.01,
+   "text": "Lobe",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Temporal",
+       911,
+       772,
+       145,
+       34
+      ]
+     ],
+     "text": "Temporal",
+     "x0": 911,
+     "x1": 1056,
+     "y0": 772,
+     "y1": 806,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 911,
+   "x1": 1056,
+   "y0": 772,
+   "y1": 806,
+   "kind": "body",
+   "cells": [
+    [
+     911
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Temporal",
+   "size": 13.01,
+   "text": "Temporal",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Lobe",
+       945,
+       817,
+       71,
+       26
+      ],
+      [
+       "Cerebellum",
+       1454,
+       838,
+       173,
+       26
+      ]
+     ],
+     "text": "Lobe Cerebellum",
+     "x0": 945,
+     "x1": 1627,
+     "y0": 817,
+     "y1": 864,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 945,
+   "x1": 1627,
+   "y0": 817,
+   "y1": 864,
+   "kind": "body",
+   "cells": [
+    [
+     945,
+     1454
+    ]
+   ],
+   "col2_x": 1454,
+   "style": "table",
+   "num": null,
+   "title": "Lobe Cerebellum",
+   "size": 27.79,
+   "text": "Lobe Cerebellum",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(From",
+       1022,
+       938,
+       97,
+       31
+      ],
+      [
+       "www.",
+       1136,
+       948,
+       88,
+       15
+      ],
+      [
+       "hss.",
+       1238,
+       938,
+       48,
+       26
+      ],
+      [
+       "iitb.",
+       1298,
+       938,
+       55,
+       26
+      ],
+      [
+       "ac.",
+       1366,
+       947,
+       37,
+       17
+      ],
+      [
+       "in/...",
+       1416,
+       940,
+       77,
+       24
+      ],
+      [
+       "/",
+       1516,
+       940,
+       4,
+       23
+      ],
+      [
+       "Neurolinguistics.",
+       1525,
+       938,
+       243,
+       33
+      ],
+      [
+       "htm",
+       1782,
+       937,
+       73,
+       31
+      ],
+      [
+       ")",
+       1842,
+       933,
+       15,
+       43
+      ]
+     ],
+     "text": "(From www. hss. iitb. ac. in/... / Neurolinguistics. htm )",
+     "x0": 1022,
+     "x1": 1857,
+     "y0": 933,
+     "y1": 976,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1022,
+   "x1": 1857,
+   "y0": 933,
+   "y1": 976,
+   "kind": "body",
+   "cells": [
+    [
+     1022
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "(From www. hss. iitb. ac. in/... / Neurolinguistics. htm )",
+   "size": 13.01,
+   "text": "(From www. hss. iitb. ac. in/... / Neurolinguistics. htm )",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       643,
+       1018,
+       71,
+       31
+      ],
+      [
+       "cortex",
+       730,
+       1027,
+       110,
+       22
+      ],
+      [
+       "is",
+       856,
+       1020,
+       22,
+       28
+      ],
+      [
+       "separated",
+       894,
+       1018,
+       159,
+       40
+      ],
+      [
+       "by",
+       1068,
+       1018,
+       43,
+       40
+      ],
+      [
+       "the",
+       1127,
+       1018,
+       53,
+       30
+      ],
+      [
+       "longitudinal",
+       1194,
+       1018,
+       241,
+       40
+      ],
+      [
+       "fissure",
+       1450,
+       1018,
+       124,
+       30
+      ],
+      [
+       "into",
+       1591,
+       1019,
+       68,
+       29
+      ],
+      [
+       "two",
+       1675,
+       1026,
+       67,
+       22
+      ],
+      [
+       "parts;",
+       1758,
+       1026,
+       97,
+       32
+      ]
+     ],
+     "text": "The cortex is separated by the longitudinal fissure into two parts;",
+     "x0": 643,
+     "x1": 1855,
+     "y0": 1018,
+     "y1": 1058,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       551,
+       1078,
+       53,
+       31
+      ],
+      [
+       "left",
+       622,
+       1078,
+       54,
+       31
+      ],
+      [
+       "and",
+       695,
+       1079,
+       62,
+       30
+      ],
+      [
+       "right",
+       775,
+       1078,
+       83,
+       41
+      ],
+      [
+       "cerebral",
+       879,
+       1078,
+       158,
+       31
+      ],
+      [
+       "hemispheres",
+       1058,
+       1078,
+       246,
+       40
+      ],
+      [
+       "(often",
+       1329,
+       1077,
+       114,
+       39
+      ],
+      [
+       "referred",
+       1467,
+       1078,
+       136,
+       31
+      ],
+      [
+       "to",
+       1626,
+       1086,
+       33,
+       23
+      ],
+      [
+       "as",
+       1682,
+       1089,
+       28,
+       19
+      ],
+      [
+       "the",
+       1732,
+       1078,
+       53,
+       31
+      ],
+      [
+       "left",
+       1808,
+       1078,
+       54,
+       31
+      ]
+     ],
+     "text": "the left and right cerebral hemispheres (often referred to as the left",
+     "x0": 551,
+     "x1": 1862,
+     "y0": 1077,
+     "y1": 1119,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brain",
+       550,
+       1139,
+       88,
+       31
+      ],
+      [
+       "and",
+       658,
+       1139,
+       62,
+       31
+      ],
+      [
+       "the",
+       743,
+       1139,
+       53,
+       31
+      ],
+      [
+       "right",
+       820,
+       1139,
+       82,
+       41
+      ],
+      [
+       "brain)",
+       924,
+       1136,
+       111,
+       40
+      ],
+      [
+       ",",
+       1052,
+       1165,
+       7,
+       12
+      ],
+      [
+       "which",
+       1088,
+       1138,
+       109,
+       32
+      ],
+      [
+       "are",
+       1220,
+       1150,
+       50,
+       20
+      ],
+      [
+       "very",
+       1292,
+       1150,
+       77,
+       29
+      ],
+      [
+       "similar",
+       1392,
+       1138,
+       114,
+       32
+      ],
+      [
+       "in",
+       1528,
+       1140,
+       32,
+       29
+      ],
+      [
+       "outward",
+       1585,
+       1139,
+       146,
+       31
+      ],
+      [
+       "form.",
+       1754,
+       1138,
+       95,
+       32
+      ]
+     ],
+     "text": "brain and the right brain) , which are very similar in outward form.",
+     "x0": 550,
+     "x1": 1849,
+     "y0": 1136,
+     "y1": 1180,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "The",
+       550,
+       1200,
+       72,
+       31
+      ],
+      [
+       "main",
+       641,
+       1201,
+       86,
+       30
+      ],
+      [
+       "connection",
+       745,
+       1201,
+       197,
+       30
+      ],
+      [
+       "between",
+       960,
+       1200,
+       149,
+       31
+      ],
+      [
+       "them",
+       1129,
+       1200,
+       88,
+       30
+      ],
+      [
+       "is",
+       1238,
+       1201,
+       23,
+       29
+      ],
+      [
+       "a",
+       1280,
+       1211,
+       16,
+       19
+      ],
+      [
+       "bundle",
+       1315,
+       1200,
+       120,
+       31
+      ],
+      [
+       "of",
+       1456,
+       1200,
+       39,
+       30
+      ],
+      [
+       "nerve",
+       1508,
+       1211,
+       97,
+       20
+      ],
+      [
+       "fibres",
+       1626,
+       1200,
+       91,
+       31
+      ],
+      [
+       "known",
+       1738,
+       1200,
+       124,
+       31
+      ]
+     ],
+     "text": "The main connection between them is a bundle of nerve fibres known",
+     "x0": 550,
+     "x1": 1862,
+     "y0": 1200,
+     "y1": 1231,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "as",
+       551,
+       1272,
+       29,
+       19
+      ],
+      [
+       "the",
+       599,
+       1260,
+       53,
+       31
+      ],
+      [
+       "corpus",
+       672,
+       1271,
+       131,
+       30
+      ],
+      [
+       "callosum,",
+       824,
+       1260,
+       193,
+       38
+      ],
+      [
+       "a",
+       1044,
+       1272,
+       15,
+       19
+      ],
+      [
+       "pathway",
+       1080,
+       1260,
+       147,
+       41
+      ],
+      [
+       "leading",
+       1248,
+       1260,
+       126,
+       41
+      ],
+      [
+       "one",
+       1394,
+       1272,
+       63,
+       19
+      ],
+      [
+       "to",
+       1479,
+       1269,
+       34,
+       22
+      ],
+      [
+       "another,",
+       1534,
+       1260,
+       151,
+       37
+      ],
+      [
+       "allowing",
+       1712,
+       1260,
+       150,
+       41
+      ]
+     ],
+     "text": "as the corpus callosum, a pathway leading one to another, allowing",
+     "x0": 551,
+     "x1": 1862,
+     "y0": 1260,
+     "y1": 1301,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       551,
+       1322,
+       53,
+       30
+      ],
+      [
+       "two",
+       624,
+       1330,
+       67,
+       22
+      ],
+      [
+       "hemispheres",
+       710,
+       1321,
+       215,
+       41
+      ],
+      [
+       "to",
+       944,
+       1330,
+       33,
+       22
+      ],
+      [
+       "communicate",
+       997,
+       1323,
+       238,
+       29
+      ],
+      [
+       "with",
+       1254,
+       1322,
+       79,
+       30
+      ],
+      [
+       "each",
+       1352,
+       1321,
+       76,
+       31
+      ],
+      [
+       "other.",
+       1448,
+       1321,
+       102,
+       31
+      ]
+     ],
+     "text": "the two hemispheres to communicate with each other.",
+     "x0": 551,
+     "x1": 1550,
+     "y0": 1321,
+     "y1": 1362,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 643,
+   "x1": 1862,
+   "y0": 1018,
+   "y1": 1362,
+   "kind": "body",
+   "cells": [
+    [
+     643
+    ],
+    [
+     551
+    ],
+    [
+     550
+    ],
+    [
+     550
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The cortex is separated by the longitudinal fissure into two parts; the left and right cerebral hemispheres (often referred to as the left brain and the right brain) , which are very similar in outward form. The main connection between them is a bundle of nerve fibres known as the corpus callosum, a pathway leading one to another, allowing the two hemispheres to communicate with each other.",
+   "size": 13.17,
+   "text": "The cortex is separated by the longitudinal fissure into two parts; the left and right cerebral hemispheres (often referred to as the left brain and the right brain) , which are very similar in outward form. The main connection between them is a bundle of nerve fibres known as the corpus callosum, a pathway leading one to another, allowing the two hemispheres to communicate with each other.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Each",
+       644,
+       1382,
+       84,
+       31
+      ],
+      [
+       "hemisphere",
+       750,
+       1382,
+       201,
+       41
+      ],
+      [
+       "of",
+       976,
+       1382,
+       40,
+       30
+      ],
+      [
+       "the",
+       1036,
+       1382,
+       52,
+       30
+      ],
+      [
+       "human",
+       1114,
+       1382,
+       119,
+       30
+      ],
+      [
+       "brain",
+       1260,
+       1382,
+       87,
+       30
+      ],
+      [
+       "is",
+       1374,
+       1383,
+       23,
+       29
+      ],
+      [
+       "responsible",
+       1422,
+       1382,
+       193,
+       40
+      ],
+      [
+       "for",
+       1642,
+       1382,
+       48,
+       30
+      ],
+      [
+       "different",
+       1715,
+       1382,
+       147,
+       31
+      ]
+     ],
+     "text": "Each hemisphere of the human brain is responsible for different",
+     "x0": 644,
+     "x1": 1862,
+     "y0": 1382,
+     "y1": 1423,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "functions.",
+       552,
+       1442,
+       170,
+       31
+      ],
+      [
+       "An",
+       753,
+       1443,
+       52,
+       29
+      ],
+      [
+       "interesting",
+       824,
+       1444,
+       184,
+       38
+      ],
+      [
+       "fact",
+       1026,
+       1442,
+       60,
+       31
+      ],
+      [
+       "about",
+       1106,
+       1442,
+       98,
+       31
+      ],
+      [
+       "these",
+       1224,
+       1442,
+       86,
+       31
+      ],
+      [
+       "two",
+       1331,
+       1450,
+       68,
+       22
+      ],
+      [
+       "hemispheres",
+       1420,
+       1442,
+       215,
+       41
+      ],
+      [
+       "is",
+       1656,
+       1444,
+       22,
+       28
+      ],
+      [
+       "that",
+       1699,
+       1442,
+       66,
+       31
+      ],
+      [
+       "each",
+       1785,
+       1442,
+       77,
+       31
+      ]
+     ],
+     "text": "functions. An interesting fact about these two hemispheres is that each",
+     "x0": 552,
+     "x1": 1862,
+     "y0": 1442,
+     "y1": 1483,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "hemisphere",
+       552,
+       1502,
+       200,
+       41
+      ],
+      [
+       "controls",
+       772,
+       1502,
+       138,
+       31
+      ],
+      [
+       "the",
+       934,
+       1502,
+       53,
+       31
+      ],
+      [
+       "opposite",
+       1011,
+       1504,
+       147,
+       39
+      ],
+      [
+       "half",
+       1181,
+       1502,
+       69,
+       31
+      ],
+      [
+       "of",
+       1267,
+       1502,
+       40,
+       31
+      ],
+      [
+       "the",
+       1323,
+       1502,
+       53,
+       31
+      ],
+      [
+       "body",
+       1400,
+       1502,
+       88,
+       41
+      ],
+      [
+       "in",
+       1511,
+       1504,
+       33,
+       29
+      ],
+      [
+       "terms",
+       1568,
+       1511,
+       94,
+       22
+      ],
+      [
+       "of",
+       1686,
+       1502,
+       40,
+       31
+      ],
+      [
+       "muscle",
+       1742,
+       1502,
+       120,
+       31
+      ]
+     ],
+     "text": "hemisphere controls the opposite half of the body in terms of muscle",
+     "x0": 552,
+     "x1": 1862,
+     "y0": 1502,
+     "y1": 1543,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "movement",
+       552,
+       1571,
+       189,
+       22
+      ],
+      [
+       "and",
+       760,
+       1563,
+       61,
+       30
+      ],
+      [
+       "sensation.",
+       840,
+       1564,
+       167,
+       30
+      ],
+      [
+       "That",
+       1040,
+       1563,
+       83,
+       30
+      ],
+      [
+       "is,",
+       1144,
+       1564,
+       40,
+       37
+      ],
+      [
+       "if",
+       1210,
+       1562,
+       30,
+       31
+      ],
+      [
+       "you",
+       1253,
+       1574,
+       65,
+       29
+      ],
+      [
+       "scratch",
+       1339,
+       1563,
+       119,
+       31
+      ],
+      [
+       "your",
+       1479,
+       1575,
+       82,
+       28
+      ],
+      [
+       "nose",
+       1582,
+       1574,
+       77,
+       20
+      ],
+      [
+       "with",
+       1680,
+       1563,
+       80,
+       30
+      ],
+      [
+       "your",
+       1780,
+       1574,
+       84,
+       29
+      ]
+     ],
+     "text": "movement and sensation. That is, if you scratch your nose with your",
+     "x0": 552,
+     "x1": 1864,
+     "y0": 1562,
+     "y1": 1603,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "right",
+       552,
+       1624,
+       82,
+       40
+      ],
+      [
+       "hand,",
+       654,
+       1624,
+       102,
+       37
+      ],
+      [
+       "it",
+       787,
+       1625,
+       23,
+       29
+      ],
+      [
+       "is",
+       835,
+       1625,
+       23,
+       29
+      ],
+      [
+       "the",
+       884,
+       1624,
+       53,
+       30
+      ],
+      [
+       "left",
+       963,
+       1623,
+       53,
+       31
+      ],
+      [
+       "hemisphere",
+       1042,
+       1623,
+       201,
+       41
+      ],
+      [
+       "that",
+       1268,
+       1623,
+       66,
+       31
+      ],
+      [
+       "has",
+       1359,
+       1623,
+       52,
+       31
+      ],
+      [
+       "controlled",
+       1437,
+       1624,
+       179,
+       30
+      ],
+      [
+       "the",
+       1641,
+       1623,
+       53,
+       31
+      ],
+      [
+       "actions.",
+       1720,
+       1625,
+       130,
+       29
+      ]
+     ],
+     "text": "right hand, it is the left hemisphere that has controlled the actions.",
+     "x0": 552,
+     "x1": 1850,
+     "y0": 1623,
+     "y1": 1664,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "With",
+       552,
+       1684,
+       91,
+       31
+      ],
+      [
+       "respect",
+       663,
+       1692,
+       121,
+       32
+      ],
+      [
+       "to",
+       800,
+       1692,
+       33,
+       23
+      ],
+      [
+       "higher",
+       849,
+       1684,
+       113,
+       41
+      ],
+      [
+       "cognitive",
+       978,
+       1685,
+       161,
+       39
+      ],
+      [
+       "functions,",
+       1156,
+       1684,
+       178,
+       38
+      ],
+      [
+       "the",
+       1356,
+       1684,
+       53,
+       31
+      ],
+      [
+       "left",
+       1426,
+       1684,
+       54,
+       31
+      ],
+      [
+       "hemisphere",
+       1496,
+       1684,
+       200,
+       41
+      ],
+      [
+       "seems",
+       1712,
+       1696,
+       100,
+       19
+      ],
+      [
+       "to",
+       1829,
+       1693,
+       33,
+       22
+      ]
+     ],
+     "text": "With respect to higher cognitive functions, the left hemisphere seems to",
+     "x0": 552,
+     "x1": 1862,
+     "y0": 1684,
+     "y1": 1725,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "do",
+       552,
+       1744,
+       43,
+       31
+      ],
+      [
+       "better",
+       613,
+       1744,
+       103,
+       31
+      ],
+      [
+       "in",
+       734,
+       1746,
+       33,
+       28
+      ],
+      [
+       "language,",
+       786,
+       1744,
+       170,
+       40
+      ],
+      [
+       "rhythmic",
+       982,
+       1744,
+       160,
+       40
+      ],
+      [
+       "perception,",
+       1162,
+       1746,
+       206,
+       38
+      ],
+      [
+       "temporal-order",
+       1394,
+       1744,
+       268,
+       40
+      ],
+      [
+       "judgments",
+       1675,
+       1745,
+       188,
+       39
+      ]
+     ],
+     "text": "do better in language, rhythmic perception, temporal-order judgments",
+     "x0": 552,
+     "x1": 1863,
+     "y0": 1744,
+     "y1": 1784,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       552,
+       1805,
+       61,
+       30
+      ],
+      [
+       "mathematical",
+       643,
+       1804,
+       231,
+       31
+      ],
+      [
+       "thinking",
+       908,
+       1804,
+       148,
+       41
+      ],
+      [
+       "whereas",
+       1087,
+       1804,
+       140,
+       31
+      ],
+      [
+       "the",
+       1260,
+       1804,
+       53,
+       31
+      ],
+      [
+       "nght",
+       1346,
+       1804,
+       83,
+       41
+      ],
+      [
+       "hemisphere",
+       1461,
+       1804,
+       200,
+       41
+      ],
+      [
+       "excels",
+       1695,
+       1805,
+       103,
+       30
+      ],
+      [
+       "in",
+       1831,
+       1806,
+       30,
+       29
+      ]
+     ],
+     "text": "and mathematical thinking whereas the nght hemisphere excels in",
+     "x0": 552,
+     "x1": 1861,
+     "y0": 1804,
+     "y1": 1845,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "pattern-matching",
+       552,
+       1864,
+       304,
+       41
+      ],
+      [
+       "tasks,",
+       893,
+       1865,
+       95,
+       37
+      ],
+      [
+       "recognizing",
+       1035,
+       1866,
+       206,
+       39
+      ],
+      [
+       "faces",
+       1280,
+       1864,
+       80,
+       31
+      ],
+      [
+       "and_",
+       1401,
+       1865,
+       62,
+       30
+      ],
+      [
+       "spatial",
+       1503,
+       1864,
+       104,
+       41
+      ],
+      [
+       "orientation.",
+       1648,
+       1866,
+       203,
+       29
+      ]
+     ],
+     "text": "pattern-matching tasks, recognizing faces and_ spatial orientation.",
+     "x0": 552,
+     "x1": 1851,
+     "y0": 1864,
+     "y1": 1905,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Although",
+       552,
+       1925,
+       167,
+       40
+      ],
+      [
+       "the",
+       746,
+       1925,
+       53,
+       31
+      ],
+      [
+       "left",
+       829,
+       1925,
+       55,
+       31
+      ],
+      [
+       "and",
+       914,
+       1925,
+       61,
+       31
+      ],
+      [
+       "right",
+       1006,
+       1925,
+       82,
+       41
+      ],
+      [
+       "hemispheres",
+       1118,
+       1925,
+       215,
+       41
+      ],
+      [
+       "show",
+       1363,
+       1925,
+       92,
+       31
+      ],
+      [
+       "distinct",
+       1486,
+       1925,
+       126,
+       31
+      ],
+      [
+       "abilities",
+       1642,
+       1925,
+       129,
+       31
+      ],
+      [
+       "and",
+       1802,
+       1925,
+       62,
+       31
+      ]
+     ],
+     "text": "Although the left and right hemispheres show distinct abilities and",
+     "x0": 552,
+     "x1": 1864,
+     "y0": 1925,
+     "y1": 1966,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "responsibilities",
+       553,
+       1986,
+       253,
+       40
+      ],
+      [
+       ",",
+       826,
+       2012,
+       1,
+       12
+      ],
+      [
+       "complex",
+       848,
+       1986,
+       151,
+       41
+      ],
+      [
+       "mental",
+       1014,
+       1986,
+       118,
+       30
+      ],
+      [
+       "activities",
+       1148,
+       1987,
+       149,
+       30
+      ],
+      [
+       "such",
+       1312,
+       1986,
+       79,
+       30
+      ],
+      [
+       "as",
+       1406,
+       1997,
+       29,
+       20
+      ],
+      [
+       "language",
+       1450,
+       1986,
+       153,
+       40
+      ],
+      [
+       "do",
+       1619,
+       1986,
+       43,
+       31
+      ],
+      [
+       "not",
+       1678,
+       1995,
+       58,
+       22
+      ],
+      [
+       "always",
+       1752,
+       1986,
+       112,
+       41
+      ]
+     ],
+     "text": "responsibilities , complex mental activities such as language do not always",
+     "x0": 553,
+     "x1": 1864,
+     "y0": 1986,
+     "y1": 2027,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "fall",
+       552,
+       2046,
+       49,
+       32
+      ],
+      [
+       "neatly",
+       622,
+       2047,
+       102,
+       40
+      ],
+      [
+       "into",
+       741,
+       2048,
+       69,
+       30
+      ],
+      [
+       "one",
+       828,
+       2058,
+       64,
+       20
+      ],
+      [
+       "hemisphere",
+       910,
+       2047,
+       201,
+       41
+      ],
+      [
+       "or",
+       1129,
+       2058,
+       37,
+       20
+      ],
+      [
+       "the",
+       1182,
+       2047,
+       53,
+       31
+      ],
+      [
+       "other",
+       1253,
+       2047,
+       93,
+       31
+      ],
+      [
+       "but",
+       1362,
+       2047,
+       58,
+       31
+      ],
+      [
+       "involve",
+       1437,
+       2047,
+       129,
+       31
+      ],
+      [
+       "the",
+       1584,
+       2047,
+       53,
+       31
+      ],
+      [
+       "coordinated",
+       1656,
+       2048,
+       208,
+       30
+      ]
+     ],
+     "text": "fall neatly into one hemisphere or the other but involve the coordinated",
+     "x0": 552,
+     "x1": 1864,
+     "y0": 2046,
+     "y1": 2088,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "functioning",
+       552,
+       2107,
+       205,
+       41
+      ],
+      [
+       "of",
+       775,
+       2107,
+       40,
+       31
+      ],
+      [
+       "both",
+       826,
+       2107,
+       81,
+       31
+      ],
+      [
+       "hemispheres.",
+       926,
+       2107,
+       224,
+       41
+      ]
+     ],
+     "text": "functioning of both hemispheres.",
+     "x0": 552,
+     "x1": 1150,
+     "y0": 2107,
+     "y1": 2148,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 644,
+   "x1": 1864,
+   "y0": 1382,
+   "y1": 2148,
+   "kind": "body",
+   "cells": [
+    [
+     644
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     553
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Each hemisphere of the human brain is responsible for different functions. An interesting fact about these two hemispheres is that each hemisphere controls the opposite half of the body in terms of muscle movement and sensation. That is, if you scratch your nose with your right hand, it is the left hemisphere that has controlled the actions. With respect to higher cognitive functions, the left hemisphere seems to do better in language, rhythmic perception, temporal-order judgments and mathematical thinking whereas the nght hemisphere excels in pattern-matching tasks, recognizing faces and_ spatial orientation. Although the left and right hemispheres show distinct abilities and responsibilities , complex mental activities such as language do not always fall neatly into one hemisphere or the other but involve the coordinated functioning of both hemispheres.",
+   "size": 12.85,
+   "text": "Each hemisphere of the human brain is responsible for different functions. An interesting fact about these two hemispheres is that each hemisphere controls the opposite half of the body in terms of muscle movement and sensation. That is, if you scratch your nose with your right hand, it is the left hemisphere that has controlled the actions. With respect to higher cognitive functions, the left hemisphere seems to do better in language, rhythmic perception, temporal-order judgments and mathematical thinking whereas the nght hemisphere excels in pattern-matching tasks, recognizing faces and_ spatial orientation. Although the left and right hemispheres show distinct abilities and responsibilities , complex mental activities such as language do not always fall neatly into one hemisphere or the other but involve the coordinated functioning of both hemispheres.",
+   "nlines": 13
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "For",
+       646,
+       2169,
+       60,
+       29
+      ],
+      [
+       "example,",
+       734,
+       2168,
+       162,
+       40
+      ],
+      [
+       "most",
+       930,
+       2176,
+       84,
+       23
+      ],
+      [
+       "right-handed",
+       1041,
+       2168,
+       228,
+       40
+      ],
+      [
+       "individuals",
+       1296,
+       2168,
+       188,
+       31
+      ],
+      [
+       "are",
+       1511,
+       2180,
+       50,
+       19
+      ],
+      [
+       "said",
+       1590,
+       2169,
+       63,
+       30
+      ],
+      [
+       "to",
+       1681,
+       2177,
+       33,
+       22
+      ],
+      [
+       "be",
+       1742,
+       2169,
+       40,
+       30
+      ],
+      [
+       "left",
+       1811,
+       2168,
+       53,
+       31
+      ]
+     ],
+     "text": "For example, most right-handed individuals are said to be left",
+     "x0": 646,
+     "x1": 1864,
+     "y0": 2168,
+     "y1": 2208,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lateralized",
+       552,
+       2228,
+       176,
+       31
+      ],
+      [
+       "for",
+       747,
+       2228,
+       50,
+       31
+      ],
+      [
+       "language",
+       816,
+       2228,
+       152,
+       41
+      ],
+      [
+       "since",
+       988,
+       2230,
+       85,
+       29
+      ],
+      [
+       "they",
+       1095,
+       2228,
+       74,
+       41
+      ],
+      [
+       "have",
+       1190,
+       2229,
+       79,
+       30
+      ],
+      [
+       "language",
+       1288,
+       2229,
+       154,
+       41
+      ],
+      [
+       "represented",
+       1462,
+       2229,
+       202,
+       41
+      ],
+      [
+       "in",
+       1684,
+       2230,
+       33,
+       30
+      ],
+      [
+       "the",
+       1737,
+       2229,
+       53,
+       31
+      ],
+      [
+       "left",
+       1810,
+       2229,
+       55,
+       31
+      ]
+     ],
+     "text": "lateralized for language since they have language represented in the left",
+     "x0": 552,
+     "x1": 1865,
+     "y0": 2228,
+     "y1": 2270,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "hemisphere.",
+       554,
+       2289,
+       211,
+       41
+      ],
+      [
+       "However,",
+       798,
+       2291,
+       182,
+       36
+      ],
+      [
+       "not",
+       1008,
+       2298,
+       58,
+       22
+      ],
+      [
+       "every",
+       1088,
+       2300,
+       96,
+       30
+      ],
+      [
+       "aspect",
+       1205,
+       2298,
+       104,
+       32
+      ],
+      [
+       "of",
+       1331,
+       2289,
+       41,
+       31
+      ],
+      [
+       "language",
+       1386,
+       2290,
+       153,
+       40
+      ],
+      [
+       "is",
+       1562,
+       2291,
+       23,
+       29
+      ],
+      [
+       "represented",
+       1608,
+       2290,
+       202,
+       40
+      ],
+      [
+       "in",
+       1832,
+       2292,
+       32,
+       29
+      ]
+     ],
+     "text": "hemisphere. However, not every aspect of language is represented in",
+     "x0": 554,
+     "x1": 1864,
+     "y0": 2289,
+     "y1": 2330,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       554,
+       2350,
+       53,
+       30
+      ],
+      [
+       "left",
+       624,
+       2350,
+       54,
+       30
+      ],
+      [
+       "hemisphere.",
+       694,
+       2350,
+       212,
+       41
+      ],
+      [
+       "Adults",
+       934,
+       2350,
+       112,
+       31
+      ],
+      [
+       "who",
+       1062,
+       2351,
+       78,
+       30
+      ],
+      [
+       "have",
+       1156,
+       2351,
+       80,
+       30
+      ],
+      [
+       "had",
+       1253,
+       2350,
+       61,
+       31
+      ],
+      [
+       "their",
+       1330,
+       2351,
+       81,
+       30
+      ],
+      [
+       "left",
+       1426,
+       2351,
+       54,
+       30
+      ],
+      [
+       "cerebral",
+       1496,
+       2351,
+       137,
+       31
+      ],
+      [
+       "hemispheres",
+       1650,
+       2351,
+       215,
+       41
+      ]
+     ],
+     "text": "the left hemisphere. Adults who have had their left cerebral hemispheres",
+     "x0": 554,
+     "x1": 1865,
+     "y0": 2350,
+     "y1": 2392,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "surgically",
+       553,
+       2411,
+       163,
+       40
+      ],
+      [
+       "removed",
+       754,
+       2411,
+       156,
+       31
+      ],
+      [
+       "lose",
+       950,
+       2411,
+       66,
+       31
+      ],
+      [
+       "most,",
+       1058,
+       2420,
+       101,
+       29
+      ],
+      [
+       "but",
+       1206,
+       2411,
+       58,
+       31
+      ],
+      [
+       "not",
+       1306,
+       2420,
+       58,
+       22
+      ],
+      [
+       "all,",
+       1406,
+       2411,
+       54,
+       37
+      ],
+      [
+       "of",
+       1509,
+       2411,
+       40,
+       31
+      ],
+      [
+       "their",
+       1586,
+       2412,
+       81,
+       30
+      ],
+      [
+       "linguistic",
+       1708,
+       2412,
+       156,
+       40
+      ]
+     ],
+     "text": "surgically removed lose most, but not all, of their linguistic",
+     "x0": 553,
+     "x1": 1864,
+     "y0": 2411,
+     "y1": 2452,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "competence,",
+       554,
+       2480,
+       230,
+       32
+      ],
+      [
+       "typically",
+       807,
+       2472,
+       146,
+       40
+      ],
+      [
+       "the",
+       970,
+       2472,
+       53,
+       31
+      ],
+      [
+       "ability",
+       1041,
+       2472,
+       106,
+       40
+      ],
+      [
+       "to",
+       1164,
+       2480,
+       34,
+       23
+      ],
+      [
+       "speak",
+       1215,
+       2473,
+       94,
+       40
+      ],
+      [
+       "and",
+       1326,
+       2473,
+       62,
+       30
+      ],
+      [
+       "process",
+       1405,
+       2483,
+       125,
+       30
+      ],
+      [
+       "complex",
+       1547,
+       2473,
+       151,
+       40
+      ],
+      [
+       "syntactic",
+       1715,
+       2474,
+       149,
+       39
+      ]
+     ],
+     "text": "competence, typically the ability to speak and process complex syntactic",
+     "x0": 554,
+     "x1": 1864,
+     "y0": 2472,
+     "y1": 2513,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "patterns",
+       553,
+       2540,
+       136,
+       32
+      ],
+      [
+       "but",
+       707,
+       2532,
+       58,
+       30
+      ],
+      [
+       "retain",
+       783,
+       2534,
+       97,
+       29
+      ],
+      [
+       "some",
+       899,
+       2544,
+       90,
+       19
+      ],
+      [
+       "language",
+       1008,
+       2533,
+       152,
+       40
+      ],
+      [
+       "comprehension",
+       1179,
+       2533,
+       271,
+       40
+      ],
+      [
+       "ability.",
+       1470,
+       2533,
+       116,
+       41
+      ],
+      [
+       "Obviously,",
+       1619,
+       2533,
+       199,
+       41
+      ],
+      [
+       "it",
+       1843,
+       2535,
+       23,
+       29
+      ]
+     ],
+     "text": "patterns but retain some language comprehension ability. Obviously, it",
+     "x0": 553,
+     "x1": 1866,
+     "y0": 2532,
+     "y1": 2574,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "must",
+       554,
+       2601,
+       84,
+       22
+      ],
+      [
+       "be",
+       655,
+       2593,
+       40,
+       30
+      ],
+      [
+       "the",
+       716,
+       2593,
+       52,
+       31
+      ],
+      [
+       "nght",
+       790,
+       2593,
+       82,
+       40
+      ],
+      [
+       "hemisphere",
+       894,
+       2593,
+       200,
+       41
+      ],
+      [
+       "that",
+       1116,
+       2593,
+       65,
+       31
+      ],
+      [
+       "is",
+       1201,
+       2595,
+       23,
+       29
+      ],
+      [
+       "responsible",
+       1245,
+       2594,
+       193,
+       40
+      ],
+      [
+       "for",
+       1461,
+       2594,
+       48,
+       30
+      ],
+      [
+       "whatever",
+       1529,
+       2594,
+       164,
+       30
+      ],
+      [
+       "language",
+       1712,
+       2594,
+       153,
+       41
+      ]
+     ],
+     "text": "must be the nght hemisphere that is responsible for whatever language",
+     "x0": 554,
+     "x1": 1865,
+     "y0": 2593,
+     "y1": 2635,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "processing",
+       553,
+       2654,
+       183,
+       39
+      ],
+      [
+       "ability",
+       754,
+       2653,
+       106,
+       41
+      ],
+      [
+       "remains.",
+       882,
+       2655,
+       145,
+       29
+      ],
+      [
+       "The",
+       1062,
+       2653,
+       71,
+       31
+      ],
+      [
+       "case",
+       1156,
+       2665,
+       67,
+       19
+      ],
+      [
+       "with",
+       1246,
+       2654,
+       80,
+       30
+      ],
+      [
+       "left-handed",
+       1348,
+       2654,
+       201,
+       31
+      ],
+      [
+       "people",
+       1570,
+       2654,
+       117,
+       41
+      ],
+      [
+       "are",
+       1710,
+       2666,
+       50,
+       19
+      ],
+      [
+       "even",
+       1784,
+       2666,
+       81,
+       19
+      ]
+     ],
+     "text": "processing ability remains. The case with left-handed people are even",
+     "x0": 553,
+     "x1": 1865,
+     "y0": 2653,
+     "y1": 2695,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "more",
+       554,
+       2725,
+       91,
+       19
+      ],
+      [
+       "complex.",
+       664,
+       2714,
+       161,
+       40
+      ],
+      [
+       "Few",
+       857,
+       2715,
+       74,
+       30
+      ],
+      [
+       "left-handers",
+       949,
+       2714,
+       205,
+       31
+      ],
+      [
+       "have",
+       1173,
+       2714,
+       79,
+       31
+      ],
+      [
+       "language",
+       1271,
+       2714,
+       153,
+       41
+      ],
+      [
+       "localization",
+       1443,
+       2715,
+       197,
+       30
+      ],
+      [
+       "in",
+       1659,
+       2716,
+       33,
+       29
+      ],
+      [
+       "the",
+       1711,
+       2715,
+       53,
+       31
+      ],
+      [
+       "right",
+       1784,
+       2715,
+       82,
+       40
+      ]
+     ],
+     "text": "more complex. Few left-handers have language localization in the right",
+     "x0": 554,
+     "x1": 1866,
+     "y0": 2714,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 646,
+   "x1": 1866,
+   "y0": 2168,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     646
+    ],
+    [
+     552
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ],
+    [
+     553
+    ],
+    [
+     554
+    ],
+    [
+     553
+    ],
+    [
+     554
+    ],
+    [
+     553
+    ],
+    [
+     554
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "For example, most right-handed individuals are said to be left lateralized for language since they have language represented in the left hemisphere. However, not every aspect of language is represented in the left hemisphere. Adults who have had their left cerebral hemispheres surgically removed lose most, but not all, of their linguistic competence, typically the ability to speak and process complex syntactic patterns but retain some language comprehension ability. Obviously, it must be the nght hemisphere that is responsible for whatever language processing ability remains. The case with left-handed people are even more complex. Few left-handers have language localization in the right",
+   "size": 13.01,
+   "text": "For example, most right-handed individuals are said to be left lateralized for language since they have language represented in the left hemisphere. However, not every aspect of language is represented in the left hemisphere. Adults who have had their left cerebral hemispheres surgically removed lose most, but not all, of their linguistic competence, typically the ability to speak and process complex syntactic patterns but retain some language comprehension ability. Obviously, it must be the nght hemisphere that is responsible for whatever language processing ability remains. The case with left-handed people are even more complex. Few left-handers have language localization in the right",
+   "nlines": 10
+  }
+ ]
+}

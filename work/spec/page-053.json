@@ -1,0 +1,3623 @@
+{
+ "page": 53,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1867,
+ "body_size": 13.04,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "166 | A New Concise Course in Linguistics for Students of English",
+   "x0": 98,
+   "x1": 914,
+   "y0": 2890,
+   "y1": 2931
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "7.",
+       571,
+       274,
+       31,
+       29
+      ],
+      [
+       "Make",
+       640,
+       272,
+       99,
+       31
+      ],
+      [
+       "errors",
+       759,
+       283,
+       98,
+       20
+      ],
+      [
+       "work",
+       876,
+       271,
+       92,
+       32
+      ],
+      [
+       "for",
+       987,
+       271,
+       49,
+       31
+      ],
+      [
+       "them",
+       1054,
+       271,
+       90,
+       31
+      ],
+      [
+       "and",
+       1161,
+       271,
+       62,
+       31
+      ],
+      [
+       "not",
+       1240,
+       280,
+       58,
+       22
+      ],
+      [
+       "against",
+       1316,
+       272,
+       116,
+       40
+      ],
+      [
+       "them.",
+       1451,
+       271,
+       99,
+       30
+      ]
+     ],
+     "text": "7. Make errors work for them and not against them.",
+     "x0": 571,
+     "x1": 1550,
+     "y0": 271,
+     "y1": 312,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 571,
+   "x1": 1550,
+   "y0": 271,
+   "y1": 312,
+   "kind": "body",
+   "cells": [
+    [
+     571
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "7. Make errors work for them and not against them.",
+   "size": 13.48,
+   "text": "7. Make errors work for them and not against them.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.",
+       571,
+       334,
+       32,
+       30
+      ],
+      [
+       "Use",
+       652,
+       335,
+       66,
+       29
+      ],
+      [
+       "linguistic",
+       751,
+       333,
+       156,
+       40
+      ],
+      [
+       "knowledge,",
+       941,
+       332,
+       211,
+       40
+      ],
+      [
+       "including",
+       1190,
+       331,
+       165,
+       41
+      ],
+      [
+       "knowledge",
+       1387,
+       331,
+       193,
+       41
+      ],
+      [
+       "of",
+       1614,
+       331,
+       40,
+       31
+      ],
+      [
+       "their",
+       1681,
+       331,
+       81,
+       31
+      ],
+      [
+       "first",
+       1794,
+       331,
+       64,
+       31
+      ]
+     ],
+     "text": "8. Use linguistic knowledge, including knowledge of their first",
+     "x0": 571,
+     "x1": 1858,
+     "y0": 331,
+     "y1": 373,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 571,
+   "x1": 1858,
+   "y0": 331,
+   "y1": 373,
+   "kind": "body",
+   "cells": [
+    [
+     571
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "8. Use linguistic knowledge, including knowledge of their first",
+   "size": 13.04,
+   "text": "8. Use linguistic knowledge, including knowledge of their first",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "language,",
+       640,
+       392,
+       170,
+       41
+      ],
+      [
+       "in",
+       834,
+       393,
+       33,
+       29
+      ],
+      [
+       "learning",
+       885,
+       392,
+       142,
+       40
+      ],
+      [
+       "a",
+       1044,
+       403,
+       15,
+       19
+      ],
+      [
+       "second",
+       1077,
+       391,
+       120,
+       31
+      ],
+      [
+       "language.",
+       1214,
+       391,
+       163,
+       41
+      ]
+     ],
+     "text": "language, in learning a second language.",
+     "x0": 640,
+     "x1": 1377,
+     "y0": 391,
+     "y1": 433,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 640,
+   "x1": 1377,
+   "y0": 391,
+   "y1": 433,
+   "kind": "body",
+   "cells": [
+    [
+     640
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "language, in learning a second language.",
+   "size": 12.89,
+   "text": "language, in learning a second language.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "9.",
+       571,
+       453,
+       32,
+       29
+      ],
+      [
+       "Use",
+       641,
+       453,
+       66,
+       30
+      ],
+      [
+       "contextual",
+       727,
+       451,
+       183,
+       31
+      ],
+      [
+       "cues",
+       928,
+       462,
+       73,
+       20
+      ],
+      [
+       "to",
+       1020,
+       459,
+       33,
+       22
+      ],
+      [
+       "help",
+       1072,
+       450,
+       72,
+       42
+      ],
+      [
+       "them",
+       1164,
+       450,
+       90,
+       31
+      ],
+      [
+       "in",
+       1272,
+       451,
+       32,
+       30
+      ],
+      [
+       "comprehension.",
+       1322,
+       450,
+       281,
+       41
+      ]
+     ],
+     "text": "9. Use contextual cues to help them in comprehension.",
+     "x0": 571,
+     "x1": 1603,
+     "y0": 450,
+     "y1": 492,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 571,
+   "x1": 1603,
+   "y0": 450,
+   "y1": 492,
+   "kind": "body",
+   "cells": [
+    [
+     571
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "9. Use contextual cues to help them in comprehension.",
+   "size": 13.39,
+   "text": "9. Use contextual cues to help them in comprehension.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "10.",
+       552,
+       513,
+       51,
+       30
+      ],
+      [
+       "Learn",
+       641,
+       514,
+       98,
+       28
+      ],
+      [
+       "to",
+       759,
+       520,
+       33,
+       22
+      ],
+      [
+       "make",
+       811,
+       511,
+       92,
+       31
+      ],
+      [
+       "intelligent",
+       922,
+       511,
+       175,
+       41
+      ],
+      [
+       "guesses.",
+       1115,
+       522,
+       132,
+       29
+      ]
+     ],
+     "text": "10. Learn to make intelligent guesses.",
+     "x0": 552,
+     "x1": 1247,
+     "y0": 511,
+     "y1": 552,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 552,
+   "x1": 1247,
+   "y0": 511,
+   "y1": 552,
+   "kind": "body",
+   "cells": [
+    [
+     552
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "10. Learn to make intelligent guesses.",
+   "size": 13.04,
+   "text": "10. Learn to make intelligent guesses.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "11.",
+       552,
+       572,
+       51,
+       30
+      ],
+      [
+       "Learn",
+       640,
+       573,
+       99,
+       29
+      ],
+      [
+       "chunks",
+       756,
+       571,
+       122,
+       31
+      ],
+      [
+       "of",
+       896,
+       570,
+       40,
+       31
+      ],
+      [
+       "language",
+       944,
+       570,
+       152,
+       41
+      ],
+      [
+       "as",
+       1113,
+       582,
+       29,
+       19
+      ],
+      [
+       "wholes",
+       1159,
+       570,
+       121,
+       31
+      ],
+      [
+       "and",
+       1297,
+       570,
+       61,
+       31
+      ],
+      [
+       "formalized",
+       1376,
+       570,
+       184,
+       31
+      ],
+      [
+       "routines",
+       1576,
+       571,
+       140,
+       30
+      ],
+      [
+       "to",
+       1734,
+       578,
+       33,
+       23
+      ],
+      [
+       "help",
+       1784,
+       570,
+       73,
+       41
+      ]
+     ],
+     "text": "11. Learn chunks of language as wholes and formalized routines to help",
+     "x0": 552,
+     "x1": 1857,
+     "y0": 570,
+     "y1": 611,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 552,
+   "x1": 1857,
+   "y0": 570,
+   "y1": 611,
+   "kind": "body",
+   "cells": [
+    [
+     552
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "11. Learn chunks of language as wholes and formalized routines to help",
+   "size": 13.04,
+   "text": "11. Learn chunks of language as wholes and formalized routines to help",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "them",
+       643,
+       631,
+       90,
+       31
+      ],
+      [
+       "perform",
+       750,
+       630,
+       142,
+       41
+      ],
+      [
+       "“beyond",
+       911,
+       628,
+       156,
+       43
+      ],
+      [
+       "their",
+       1086,
+       630,
+       80,
+       31
+      ],
+      [
+       "competence.",
+       1184,
+       638,
+       222,
+       33
+      ],
+      [
+       "”",
+       1424,
+       627,
+       16,
+       11
+      ]
+     ],
+     "text": "them perform “beyond their competence. ”",
+     "x0": 643,
+     "x1": 1440,
+     "y0": 627,
+     "y1": 671,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 643,
+   "x1": 1440,
+   "y0": 627,
+   "y1": 671,
+   "kind": "body",
+   "cells": [
+    [
+     643
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "them perform “beyond their competence. ”",
+   "size": 13.19,
+   "text": "them perform “beyond their competence. ”",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.",
+       552,
+       692,
+       51,
+       29
+      ],
+      [
+       "Learn",
+       642,
+       692,
+       98,
+       29
+      ],
+      [
+       "certain",
+       759,
+       692,
+       117,
+       29
+      ],
+      [
+       "tricks",
+       895,
+       690,
+       92,
+       31
+      ],
+      [
+       "that",
+       1005,
+       690,
+       65,
+       31
+      ],
+      [
+       "help",
+       1088,
+       690,
+       73,
+       41
+      ],
+      [
+       "to",
+       1180,
+       698,
+       34,
+       23
+      ],
+      [
+       "keep",
+       1233,
+       690,
+       80,
+       41
+      ],
+      [
+       "conversations",
+       1333,
+       691,
+       235,
+       29
+      ],
+      [
+       "going.",
+       1587,
+       691,
+       108,
+       40
+      ]
+     ],
+     "text": "12. Learn certain tricks that help to keep conversations going.",
+     "x0": 552,
+     "x1": 1695,
+     "y0": 690,
+     "y1": 731,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 552,
+   "x1": 1695,
+   "y0": 690,
+   "y1": 731,
+   "kind": "body",
+   "cells": [
+    [
+     552
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "12. Learn certain tricks that help to keep conversations going.",
+   "size": 13.15,
+   "text": "12. Learn certain tricks that help to keep conversations going.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "13.",
+       552,
+       751,
+       52,
+       30
+      ],
+      [
+       "Learn",
+       646,
+       752,
+       98,
+       29
+      ],
+      [
+       "certain",
+       773,
+       751,
+       116,
+       30
+      ],
+      [
+       "production",
+       916,
+       750,
+       195,
+       41
+      ],
+      [
+       "strategies",
+       1138,
+       751,
+       155,
+       39
+      ],
+      [
+       "to",
+       1321,
+       758,
+       33,
+       22
+      ],
+      [
+       "fill",
+       1382,
+       749,
+       43,
+       31
+      ],
+      [
+       "in",
+       1452,
+       750,
+       33,
+       30
+      ],
+      [
+       "gaps",
+       1512,
+       761,
+       73,
+       30
+      ],
+      [
+       "in",
+       1613,
+       751,
+       32,
+       29
+      ],
+      [
+       "their",
+       1672,
+       749,
+       82,
+       31
+      ],
+      [
+       "own",
+       1781,
+       761,
+       77,
+       19
+      ]
+     ],
+     "text": "13. Learn certain production strategies to fill in gaps in their own",
+     "x0": 552,
+     "x1": 1858,
+     "y0": 749,
+     "y1": 791,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 552,
+   "x1": 1858,
+   "y0": 749,
+   "y1": 791,
+   "kind": "body",
+   "cells": [
+    [
+     552
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "13. Learn certain production strategies to fill in gaps in their own",
+   "size": 13.04,
+   "text": "13. Learn certain production strategies to fill in gaps in their own",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "competence.",
+       643,
+       818,
+       222,
+       32
+      ]
+     ],
+     "text": "competence.",
+     "x0": 643,
+     "x1": 865,
+     "y0": 818,
+     "y1": 850,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 643,
+   "x1": 865,
+   "y0": 818,
+   "y1": 850,
+   "kind": "body",
+   "cells": [
+    [
+     643
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "competence.",
+   "size": 13.04,
+   "text": "competence.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "14.",
+       553,
+       870,
+       51,
+       29
+      ],
+      [
+       "Learn",
+       643,
+       870,
+       98,
+       29
+      ],
+      [
+       "different",
+       759,
+       868,
+       147,
+       31
+      ],
+      [
+       "styles",
+       924,
+       869,
+       89,
+       40
+      ],
+      [
+       "of",
+       1032,
+       868,
+       40,
+       31
+      ],
+      [
+       "speech",
+       1085,
+       868,
+       115,
+       41
+      ],
+      [
+       "and",
+       1220,
+       869,
+       62,
+       30
+      ],
+      [
+       "writing",
+       1300,
+       869,
+       128,
+       40
+      ],
+      [
+       "and",
+       1447,
+       868,
+       61,
+       31
+      ],
+      [
+       "learn",
+       1526,
+       868,
+       85,
+       31
+      ],
+      [
+       "to",
+       1632,
+       877,
+       33,
+       22
+      ],
+      [
+       "vary",
+       1684,
+       880,
+       74,
+       28
+      ],
+      [
+       "their",
+       1779,
+       868,
+       81,
+       31
+      ]
+     ],
+     "text": "14. Learn different styles of speech and writing and learn to vary their",
+     "x0": 553,
+     "x1": 1860,
+     "y0": 868,
+     "y1": 909,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 553,
+   "x1": 1860,
+   "y0": 868,
+   "y1": 909,
+   "kind": "body",
+   "cells": [
+    [
+     553
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "14. Learn different styles of speech and writing and learn to vary their",
+   "size": 13.04,
+   "text": "14. Learn different styles of speech and writing and learn to vary their",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "language",
+       642,
+       928,
+       152,
+       41
+      ],
+      [
+       "according",
+       814,
+       928,
+       171,
+       40
+      ],
+      [
+       "to",
+       1003,
+       937,
+       33,
+       21
+      ],
+      [
+       "the",
+       1055,
+       928,
+       53,
+       31
+      ],
+      [
+       "formality",
+       1126,
+       928,
+       159,
+       40
+      ],
+      [
+       "of",
+       1303,
+       928,
+       41,
+       30
+      ],
+      [
+       "the",
+       1355,
+       928,
+       53,
+       30
+      ],
+      [
+       "situation.",
+       1426,
+       929,
+       159,
+       29
+      ]
+     ],
+     "text": "language according to the formality of the situation.",
+     "x0": 642,
+     "x1": 1585,
+     "y0": 928,
+     "y1": 969,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 642,
+   "x1": 1585,
+   "y0": 928,
+   "y1": 969,
+   "kind": "body",
+   "cells": [
+    [
+     642
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "language according to the formality of the situation.",
+   "size": 12.89,
+   "text": "language according to the formality of the situation.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Age",
+       643,
+       989,
+       78,
+       38
+      ],
+      [
+       "of",
+       744,
+       987,
+       45,
+       31
+      ],
+      [
+       "Acquisition",
+       802,
+       987,
+       228,
+       40
+      ],
+      [
+       "It",
+       1052,
+       989,
+       26,
+       28
+      ],
+      [
+       "has",
+       1099,
+       987,
+       52,
+       30
+      ],
+      [
+       "been",
+       1171,
+       987,
+       84,
+       30
+      ],
+      [
+       "generally",
+       1276,
+       986,
+       157,
+       41
+      ],
+      [
+       "observed",
+       1454,
+       987,
+       155,
+       30
+      ],
+      [
+       "that",
+       1631,
+       987,
+       64,
+       30
+      ],
+      [
+       "children",
+       1717,
+       987,
+       142,
+       30
+      ]
+     ],
+     "text": "Age of Acquisition It has been generally observed that children",
+     "x0": 643,
+     "x1": 1859,
+     "y0": 986,
+     "y1": 1027,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "from",
+       552,
+       1046,
+       85,
+       31
+      ],
+      [
+       "immigrant",
+       652,
+       1048,
+       183,
+       39
+      ],
+      [
+       "families",
+       850,
+       1046,
+       130,
+       31
+      ],
+      [
+       "achieve",
+       996,
+       1046,
+       129,
+       31
+      ],
+      [
+       "comparatively",
+       1142,
+       1046,
+       245,
+       41
+      ],
+      [
+       "higher",
+       1403,
+       1046,
+       113,
+       41
+      ],
+      [
+       "level",
+       1530,
+       1046,
+       81,
+       31
+      ],
+      [
+       "of",
+       1627,
+       1046,
+       40,
+       31
+      ],
+      [
+       "mastery",
+       1676,
+       1055,
+       134,
+       32
+      ],
+      [
+       "of",
+       1826,
+       1046,
+       41,
+       31
+      ]
+     ],
+     "text": "from immigrant families achieve comparatively higher level of mastery of",
+     "x0": 552,
+     "x1": 1867,
+     "y0": 1046,
+     "y1": 1087,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       553,
+       1106,
+       53,
+       30
+      ],
+      [
+       "new",
+       625,
+       1117,
+       74,
+       19
+      ],
+      [
+       "language",
+       717,
+       1106,
+       152,
+       40
+      ],
+      [
+       "than",
+       888,
+       1106,
+       74,
+       30
+      ],
+      [
+       "their",
+       981,
+       1106,
+       81,
+       30
+      ],
+      [
+       "parents",
+       1079,
+       1114,
+       122,
+       32
+      ],
+      [
+       "do.",
+       1220,
+       1106,
+       54,
+       30
+      ],
+      [
+       "Adult",
+       1304,
+       1106,
+       98,
+       30
+      ],
+      [
+       "second",
+       1419,
+       1106,
+       120,
+       30
+      ],
+      [
+       "language",
+       1556,
+       1106,
+       152,
+       40
+      ],
+      [
+       "learners",
+       1727,
+       1106,
+       132,
+       30
+      ]
+     ],
+     "text": "the new language than their parents do. Adult second language learners",
+     "x0": 553,
+     "x1": 1859,
+     "y0": 1106,
+     "y1": 1146,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "become",
+       552,
+       1165,
+       137,
+       30
+      ],
+      [
+       "capable",
+       710,
+       1165,
+       126,
+       40
+      ],
+      [
+       "of",
+       859,
+       1165,
+       40,
+       30
+      ],
+      [
+       "communicating",
+       915,
+       1166,
+       275,
+       39
+      ],
+      [
+       "successfully",
+       1211,
+       1164,
+       198,
+       41
+      ],
+      [
+       "in",
+       1432,
+       1166,
+       32,
+       29
+      ],
+      [
+       "the",
+       1487,
+       1165,
+       53,
+       30
+      ],
+      [
+       "target",
+       1564,
+       1173,
+       98,
+       32
+      ],
+      [
+       "language",
+       1684,
+       1165,
+       169,
+       40
+      ],
+      [
+       ",",
+       1838,
+       1160,
+       17,
+       49
+      ]
+     ],
+     "text": "become capable of communicating successfully in the target language ,",
+     "x0": 552,
+     "x1": 1855,
+     "y0": 1160,
+     "y1": 1209,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       552,
+       1224,
+       62,
+       30
+      ],
+      [
+       "there",
+       632,
+       1224,
+       88,
+       30
+      ],
+      [
+       "are",
+       739,
+       1235,
+       50,
+       19
+      ],
+      [
+       "always",
+       808,
+       1224,
+       111,
+       40
+      ],
+      [
+       "differences",
+       938,
+       1223,
+       185,
+       31
+      ],
+      [
+       "of",
+       1142,
+       1223,
+       40,
+       31
+      ],
+      [
+       "accent,",
+       1194,
+       1232,
+       127,
+       29
+      ],
+      [
+       "word",
+       1345,
+       1224,
+       94,
+       30
+      ],
+      [
+       "choice",
+       1458,
+       1224,
+       113,
+       30
+      ],
+      [
+       "or",
+       1592,
+       1235,
+       36,
+       19
+      ],
+      [
+       "grammatical",
+       1647,
+       1224,
+       213,
+       40
+      ]
+     ],
+     "text": "and there are always differences of accent, word choice or grammatical",
+     "x0": 552,
+     "x1": 1860,
+     "y0": 1223,
+     "y1": 1264,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "features",
+       553,
+       1283,
+       131,
+       31
+      ],
+      [
+       "that",
+       703,
+       1284,
+       65,
+       30
+      ],
+      [
+       "set",
+       786,
+       1292,
+       44,
+       22
+      ],
+      [
+       "them",
+       849,
+       1284,
+       89,
+       30
+      ],
+      [
+       "apart",
+       956,
+       1292,
+       84,
+       32
+      ],
+      [
+       "from",
+       1058,
+       1283,
+       84,
+       31
+      ],
+      [
+       "the",
+       1160,
+       1283,
+       53,
+       31
+      ],
+      [
+       "native-like",
+       1232,
+       1283,
+       184,
+       31
+      ],
+      [
+       "speakers.",
+       1435,
+       1284,
+       152,
+       40
+      ]
+     ],
+     "text": "features that set them apart from the native-like speakers.",
+     "x0": 553,
+     "x1": 1587,
+     "y0": 1283,
+     "y1": 1324,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 643,
+   "x1": 1867,
+   "y0": 986,
+   "y1": 1324,
+   "kind": "body",
+   "cells": [
+    [
+     643
+    ],
+    [
+     552
+    ],
+    [
+     553
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     553
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Age of Acquisition It has been generally observed that children from immigrant families achieve comparatively higher level of mastery of the new language than their parents do. Adult second language learners become capable of communicating successfully in the target language , and there are always differences of accent, word choice or grammatical features that set them apart from the native-like speakers.",
+   "size": 12.82,
+   "text": "Age of Acquisition It has been generally observed that children from immigrant families achieve comparatively higher level of mastery of the new language than their parents do. Adult second language learners become capable of communicating successfully in the target language , and there are always differences of accent, word choice or grammatical features that set them apart from the native-like speakers.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Despite",
+       644,
+       1344,
+       132,
+       40
+      ],
+      [
+       "the",
+       806,
+       1343,
+       53,
+       31
+      ],
+      [
+       "advantages",
+       888,
+       1343,
+       185,
+       41
+      ],
+      [
+       "and",
+       1101,
+       1343,
+       62,
+       31
+      ],
+      [
+       "disadvantages",
+       1191,
+       1343,
+       232,
+       40
+      ],
+      [
+       "of",
+       1452,
+       1343,
+       40,
+       30
+      ],
+      [
+       "children",
+       1514,
+       1343,
+       142,
+       30
+      ],
+      [
+       "and",
+       1685,
+       1343,
+       62,
+       30
+      ],
+      [
+       "adult",
+       1775,
+       1343,
+       85,
+       31
+      ]
+     ],
+     "text": "Despite the advantages and disadvantages of children and adult",
+     "x0": 644,
+     "x1": 1860,
+     "y0": 1343,
+     "y1": 1384,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "second",
+       553,
+       1403,
+       119,
+       30
+      ],
+      [
+       "language",
+       690,
+       1402,
+       152,
+       40
+      ],
+      [
+       "learners",
+       860,
+       1402,
+       133,
+       31
+      ],
+      [
+       "in",
+       1011,
+       1403,
+       33,
+       29
+      ],
+      [
+       "learning",
+       1061,
+       1402,
+       142,
+       40
+      ],
+      [
+       "capacity,",
+       1220,
+       1403,
+       156,
+       39
+      ],
+      [
+       "learning",
+       1399,
+       1402,
+       142,
+       40
+      ],
+      [
+       "rate",
+       1557,
+       1411,
+       63,
+       22
+      ],
+      [
+       "and",
+       1639,
+       1402,
+       61,
+       31
+      ],
+      [
+       "ultimate",
+       1718,
+       1402,
+       142,
+       31
+      ]
+     ],
+     "text": "second language learners in learning capacity, learning rate and ultimate",
+     "x0": 553,
+     "x1": 1860,
+     "y0": 1402,
+     "y1": 1442,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "achievement,",
+       553,
+       1462,
+       238,
+       37
+      ],
+      [
+       "does",
+       818,
+       1462,
+       77,
+       30
+      ],
+      [
+       "Critical",
+       916,
+       1461,
+       128,
+       31
+      ],
+      [
+       "Period",
+       1066,
+       1461,
+       115,
+       31
+      ],
+      [
+       "Hypothesis",
+       1201,
+       1461,
+       194,
+       41
+      ],
+      [
+       "exist",
+       1416,
+       1462,
+       78,
+       30
+      ],
+      [
+       "in",
+       1514,
+       1463,
+       33,
+       28
+      ],
+      [
+       "second",
+       1567,
+       1462,
+       120,
+       30
+      ],
+      [
+       "language",
+       1706,
+       1461,
+       154,
+       41
+      ]
+     ],
+     "text": "achievement, does Critical Period Hypothesis exist in second language",
+     "x0": 553,
+     "x1": 1860,
+     "y0": 1461,
+     "y1": 1502,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning?",
+       553,
+       1521,
+       156,
+       40
+      ],
+      [
+       "Are",
+       737,
+       1522,
+       63,
+       29
+      ],
+      [
+       "learners",
+       826,
+       1521,
+       132,
+       31
+      ],
+      [
+       "more",
+       984,
+       1532,
+       91,
+       19
+      ],
+      [
+       "likely",
+       1100,
+       1520,
+       95,
+       41
+      ],
+      [
+       "to",
+       1220,
+       1530,
+       34,
+       21
+      ],
+      [
+       "acquire",
+       1280,
+       1522,
+       126,
+       39
+      ],
+      [
+       "native",
+       1432,
+       1522,
+       104,
+       29
+      ],
+      [
+       "like",
+       1561,
+       1521,
+       62,
+       30
+      ],
+      [
+       "accents",
+       1650,
+       1530,
+       123,
+       21
+      ],
+      [
+       "and",
+       1799,
+       1521,
+       62,
+       30
+      ]
+     ],
+     "text": "learning? Are learners more likely to acquire native like accents and",
+     "x0": 553,
+     "x1": 1861,
+     "y0": 1520,
+     "y1": 1561,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "proficiency",
+       553,
+       1580,
+       196,
+       41
+      ],
+      [
+       "if",
+       768,
+       1580,
+       28,
+       31
+      ],
+      [
+       "they",
+       809,
+       1580,
+       75,
+       41
+      ],
+      [
+       "start",
+       904,
+       1589,
+       71,
+       22
+      ],
+      [
+       "learning",
+       994,
+       1580,
+       142,
+       41
+      ],
+      [
+       "a",
+       1156,
+       1592,
+       16,
+       19
+      ],
+      [
+       "second",
+       1193,
+       1580,
+       119,
+       31
+      ],
+      [
+       "language",
+       1333,
+       1580,
+       151,
+       41
+      ],
+      [
+       "before",
+       1505,
+       1580,
+       111,
+       31
+      ],
+      [
+       "puberty?",
+       1637,
+       1580,
+       152,
+       41
+      ],
+      [
+       "So",
+       1817,
+       1582,
+       43,
+       30
+      ]
+     ],
+     "text": "proficiency if they start learning a second language before puberty? So",
+     "x0": 553,
+     "x1": 1860,
+     "y0": 1580,
+     "y1": 1621,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "far,",
+       553,
+       1640,
+       60,
+       38
+      ],
+      [
+       "most",
+       637,
+       1648,
+       84,
+       23
+      ],
+      [
+       "study",
+       739,
+       1640,
+       92,
+       40
+      ],
+      [
+       "results",
+       852,
+       1640,
+       106,
+       31
+      ],
+      [
+       "support",
+       979,
+       1648,
+       131,
+       33
+      ],
+      [
+       "the",
+       1132,
+       1640,
+       53,
+       31
+      ],
+      [
+       "hypothesis",
+       1206,
+       1640,
+       182,
+       40
+      ],
+      [
+       "that",
+       1410,
+       1640,
+       65,
+       31
+      ],
+      [
+       "in",
+       1496,
+       1641,
+       32,
+       29
+      ],
+      [
+       "terms",
+       1550,
+       1648,
+       94,
+       23
+      ],
+      [
+       "of",
+       1666,
+       1640,
+       40,
+       31
+      ],
+      [
+       "learning",
+       1720,
+       1640,
+       142,
+       41
+      ]
+     ],
+     "text": "far, most study results support the hypothesis that in terms of learning",
+     "x0": 553,
+     "x1": 1862,
+     "y0": 1640,
+     "y1": 1681,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "achievement",
+       554,
+       1700,
+       221,
+       31
+      ],
+      [
+       "and",
+       800,
+       1700,
+       63,
+       31
+      ],
+      [
+       "grammaticality",
+       890,
+       1700,
+       258,
+       40
+      ],
+      [
+       "younger",
+       1175,
+       1711,
+       146,
+       29
+      ],
+      [
+       "learners",
+       1348,
+       1700,
+       133,
+       31
+      ],
+      [
+       "outperform",
+       1510,
+       1699,
+       202,
+       41
+      ],
+      [
+       "adults.",
+       1739,
+       1700,
+       109,
+       31
+      ]
+     ],
+     "text": "achievement and grammaticality younger learners outperform adults.",
+     "x0": 554,
+     "x1": 1848,
+     "y0": 1699,
+     "y1": 1740,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Meanwhile,",
+       554,
+       1759,
+       214,
+       38
+      ],
+      [
+       "the",
+       812,
+       1759,
+       53,
+       31
+      ],
+      [
+       "opportunity",
+       906,
+       1761,
+       209,
+       39
+      ],
+      [
+       "for",
+       1154,
+       1759,
+       51,
+       31
+      ],
+      [
+       "learning,",
+       1244,
+       1759,
+       157,
+       41
+      ],
+      [
+       "motivation",
+       1448,
+       1760,
+       190,
+       30
+      ],
+      [
+       "to",
+       1679,
+       1768,
+       34,
+       22
+      ],
+      [
+       "learn,",
+       1753,
+       1760,
+       102,
+       38
+      ]
+     ],
+     "text": "Meanwhile, the opportunity for learning, motivation to learn,",
+     "x0": 554,
+     "x1": 1855,
+     "y0": 1759,
+     "y1": 1800,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "individual",
+       554,
+       1819,
+       173,
+       30
+      ],
+      [
+       "differences",
+       775,
+       1818,
+       186,
+       31
+      ],
+      [
+       "in",
+       1010,
+       1820,
+       32,
+       29
+      ],
+      [
+       "language",
+       1090,
+       1819,
+       151,
+       40
+      ],
+      [
+       "aptitude",
+       1290,
+       1818,
+       140,
+       42
+      ],
+      [
+       "are",
+       1479,
+       1830,
+       49,
+       19
+      ],
+      [
+       "also",
+       1577,
+       1819,
+       62,
+       31
+      ],
+      [
+       "important",
+       1688,
+       1820,
+       173,
+       40
+      ]
+     ],
+     "text": "individual differences in language aptitude are also important",
+     "x0": 554,
+     "x1": 1861,
+     "y0": 1818,
+     "y1": 1860,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "determining",
+       554,
+       1879,
+       214,
+       40
+      ],
+      [
+       "factors",
+       806,
+       1878,
+       112,
+       32
+      ],
+      [
+       "in",
+       960,
+       1880,
+       32,
+       29
+      ],
+      [
+       "both",
+       1033,
+       1879,
+       80,
+       31
+      ],
+      [
+       "the",
+       1156,
+       1879,
+       53,
+       31
+      ],
+      [
+       "rate",
+       1252,
+       1887,
+       62,
+       23
+      ],
+      [
+       "of",
+       1357,
+       1878,
+       40,
+       32
+      ],
+      [
+       "learning",
+       1432,
+       1879,
+       142,
+       41
+      ],
+      [
+       "and",
+       1615,
+       1879,
+       61,
+       31
+      ],
+      [
+       "_",
+       1683,
+       1874,
+       5,
+       50
+      ],
+      [
+       "ultimate",
+       1719,
+       1879,
+       141,
+       31
+      ]
+     ],
+     "text": "determining factors in both the rate of learning and _ ultimate",
+     "x0": 554,
+     "x1": 1860,
+     "y0": 1874,
+     "y1": 1924,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "achievement",
+       554,
+       1938,
+       222,
+       31
+      ],
+      [
+       "in",
+       794,
+       1940,
+       32,
+       29
+      ],
+      [
+       "second",
+       844,
+       1939,
+       120,
+       30
+      ],
+      [
+       "language",
+       982,
+       1939,
+       151,
+       40
+      ],
+      [
+       "learning.",
+       1152,
+       1939,
+       150,
+       40
+      ]
+     ],
+     "text": "achievement in second language learning.",
+     "x0": 554,
+     "x1": 1302,
+     "y0": 1938,
+     "y1": 1979,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 644,
+   "x1": 1862,
+   "y0": 1343,
+   "y1": 1979,
+   "kind": "body",
+   "cells": [
+    [
+     644
+    ],
+    [
+     553
+    ],
+    [
+     553
+    ],
+    [
+     553
+    ],
+    [
+     553
+    ],
+    [
+     553
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Despite the advantages and disadvantages of children and adult second language learners in learning capacity, learning rate and ultimate achievement, does Critical Period Hypothesis exist in second language learning? Are learners more likely to acquire native like accents and proficiency if they start learning a second language before puberty? So far, most study results support the hypothesis that in terms of learning achievement and grammaticality younger learners outperform adults. Meanwhile, the opportunity for learning, motivation to learn, individual differences in language aptitude are also important determining factors in both the rate of learning and _ ultimate achievement in second language learning.",
+   "size": 12.69,
+   "text": "Despite the advantages and disadvantages of children and adult second language learners in learning capacity, learning rate and ultimate achievement, does Critical Period Hypothesis exist in second language learning? Are learners more likely to acquire native like accents and proficiency if they start learning a second language before puberty? So far, most study results support the hypothesis that in terms of learning achievement and grammaticality younger learners outperform adults. Meanwhile, the opportunity for learning, motivation to learn, individual differences in language aptitude are also important determining factors in both the rate of learning and _ ultimate achievement in second language learning.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Personality",
+       646,
+       1998,
+       221,
+       40
+      ],
+      [
+       "A",
+       888,
+       1999,
+       29,
+       29
+      ],
+      [
+       "number",
+       943,
+       1998,
+       137,
+       31
+      ],
+      [
+       "of",
+       1105,
+       1998,
+       41,
+       30
+      ],
+      [
+       "personality",
+       1164,
+       1998,
+       189,
+       41
+      ],
+      [
+       "traits",
+       1379,
+       2000,
+       81,
+       29
+      ],
+      [
+       "have",
+       1486,
+       1998,
+       79,
+       31
+      ],
+      [
+       "been",
+       1592,
+       1999,
+       83,
+       30
+      ],
+      [
+       "proposed",
+       1701,
+       1999,
+       161,
+       40
+      ]
+     ],
+     "text": "Personality A number of personality traits have been proposed",
+     "x0": 646,
+     "x1": 1862,
+     "y0": 1998,
+     "y1": 2039,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       554,
+       2057,
+       109,
+       31
+      ],
+      [
+       "are",
+       684,
+       2069,
+       50,
+       19
+      ],
+      [
+       "likely",
+       759,
+       2057,
+       95,
+       41
+      ],
+      [
+       "to",
+       880,
+       2066,
+       33,
+       22
+      ],
+      [
+       "affect",
+       939,
+       2057,
+       92,
+       31
+      ],
+      [
+       "second",
+       1056,
+       2058,
+       120,
+       30
+      ],
+      [
+       "language",
+       1201,
+       2058,
+       152,
+       40
+      ],
+      [
+       "learning,",
+       1379,
+       2058,
+       157,
+       40
+      ],
+      [
+       "but",
+       1568,
+       2058,
+       57,
+       30
+      ],
+      [
+       "it",
+       1651,
+       2059,
+       23,
+       29
+      ],
+      [
+       "has",
+       1700,
+       2058,
+       52,
+       31
+      ],
+      [
+       "been",
+       1778,
+       2058,
+       84,
+       31
+      ]
+     ],
+     "text": "which are likely to affect second language learning, but it has been",
+     "x0": 554,
+     "x1": 1862,
+     "y0": 2057,
+     "y1": 2098,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "equally",
+       555,
+       2117,
+       123,
+       41
+      ],
+      [
+       "difficult",
+       696,
+       2117,
+       134,
+       31
+      ],
+      [
+       "to",
+       850,
+       2126,
+       33,
+       22
+      ],
+      [
+       "demonstrate",
+       905,
+       2117,
+       213,
+       31
+      ],
+      [
+       "the",
+       1141,
+       2117,
+       52,
+       31
+      ],
+      [
+       "effects",
+       1216,
+       2117,
+       106,
+       31
+      ],
+      [
+       "in",
+       1344,
+       2119,
+       32,
+       29
+      ],
+      [
+       "empirical",
+       1399,
+       2118,
+       159,
+       40
+      ],
+      [
+       "studies.",
+       1581,
+       2118,
+       125,
+       30
+      ],
+      [
+       "This",
+       1740,
+       2118,
+       77,
+       30
+      ],
+      [
+       "is",
+       1838,
+       2119,
+       24,
+       30
+      ]
+     ],
+     "text": "equally difficult to demonstrate the effects in empirical studies. This is",
+     "x0": 555,
+     "x1": 1862,
+     "y0": 2117,
+     "y1": 2158,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "largely",
+       554,
+       2177,
+       115,
+       40
+      ],
+      [
+       "due",
+       710,
+       2177,
+       62,
+       30
+      ],
+      [
+       "to",
+       814,
+       2185,
+       33,
+       22
+      ],
+      [
+       "the",
+       890,
+       2177,
+       53,
+       30
+      ],
+      [
+       "difficulty",
+       984,
+       2176,
+       155,
+       41
+      ],
+      [
+       "in",
+       1180,
+       2178,
+       33,
+       29
+      ],
+      [
+       "identification",
+       1254,
+       2176,
+       230,
+       32
+      ],
+      [
+       "and",
+       1525,
+       2177,
+       62,
+       31
+      ],
+      [
+       "measurement",
+       1628,
+       2186,
+       234,
+       22
+      ]
+     ],
+     "text": "largely due to the difficulty in identification and measurement",
+     "x0": 554,
+     "x1": 1862,
+     "y0": 2176,
+     "y1": 2217,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "instruments.",
+       555,
+       2238,
+       212,
+       29
+      ],
+      [
+       "Despite",
+       798,
+       2237,
+       131,
+       39
+      ],
+      [
+       "the",
+       948,
+       2236,
+       53,
+       30
+      ],
+      [
+       "varied",
+       1019,
+       2236,
+       107,
+       31
+      ],
+      [
+       "results",
+       1144,
+       2236,
+       105,
+       31
+      ],
+      [
+       "produced",
+       1267,
+       2236,
+       165,
+       40
+      ],
+      [
+       "by",
+       1449,
+       2236,
+       43,
+       40
+      ],
+      [
+       "different",
+       1510,
+       2236,
+       146,
+       31
+      ],
+      [
+       "studies,",
+       1673,
+       2237,
+       133,
+       38
+      ],
+      [
+       "in",
+       1829,
+       2238,
+       33,
+       29
+      ]
+     ],
+     "text": "instruments. Despite the varied results produced by different studies, in",
+     "x0": 555,
+     "x1": 1862,
+     "y0": 2236,
+     "y1": 2276,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "terms",
+       555,
+       2304,
+       94,
+       22
+      ],
+      [
+       "of",
+       675,
+       2295,
+       40,
+       31
+      ],
+      [
+       "communicative",
+       737,
+       2297,
+       271,
+       30
+      ],
+      [
+       "ability",
+       1037,
+       2296,
+       105,
+       40
+      ],
+      [
+       "rather",
+       1171,
+       2296,
+       102,
+       31
+      ],
+      [
+       "than",
+       1301,
+       2296,
+       75,
+       31
+      ],
+      [
+       "grammatical",
+       1405,
+       2296,
+       212,
+       41
+      ],
+      [
+       "accuracy",
+       1646,
+       2308,
+       151,
+       29
+      ],
+      [
+       "or",
+       1826,
+       2308,
+       37,
+       19
+      ]
+     ],
+     "text": "terms of communicative ability rather than grammatical accuracy or",
+     "x0": 555,
+     "x1": 1863,
+     "y0": 2295,
+     "y1": 2337,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "knowledge",
+       555,
+       2355,
+       192,
+       41
+      ],
+      [
+       "of",
+       788,
+       2355,
+       40,
+       31
+      ],
+      [
+       "grammatical",
+       863,
+       2355,
+       211,
+       41
+      ],
+      [
+       "rules,",
+       1116,
+       2355,
+       97,
+       38
+      ],
+      [
+       "the",
+       1262,
+       2355,
+       53,
+       31
+      ],
+      [
+       "personality",
+       1357,
+       2356,
+       190,
+       40
+      ],
+      [
+       "traits",
+       1590,
+       2357,
+       80,
+       30
+      ],
+      [
+       "such",
+       1713,
+       2356,
+       77,
+       31
+      ],
+      [
+       "as",
+       1833,
+       2368,
+       29,
+       19
+      ]
+     ],
+     "text": "knowledge of grammatical rules, the personality traits such as",
+     "x0": 555,
+     "x1": 1862,
+     "y0": 2355,
+     "y1": 2396,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "extroversion",
+       555,
+       2416,
+       217,
+       29
+      ],
+      [
+       ",",
+       784,
+       2441,
+       7,
+       11
+      ],
+      [
+       "being",
+       814,
+       2415,
+       98,
+       40
+      ],
+      [
+       "talkative,",
+       930,
+       2415,
+       161,
+       38
+      ],
+      [
+       "self-esteem,",
+       1114,
+       2415,
+       208,
+       37
+      ],
+      [
+       "self-confidence",
+       1345,
+       2415,
+       263,
+       31
+      ],
+      [
+       "can",
+       1627,
+       2427,
+       57,
+       19
+      ],
+      [
+       "be",
+       1701,
+       2415,
+       41,
+       31
+      ],
+      [
+       "found",
+       1760,
+       2416,
+       103,
+       30
+      ]
+     ],
+     "text": "extroversion , being talkative, self-esteem, self-confidence can be found",
+     "x0": 555,
+     "x1": 1863,
+     "y0": 2415,
+     "y1": 2455,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       555,
+       2476,
+       32,
+       29
+      ],
+      [
+       "successful",
+       605,
+       2474,
+       166,
+       31
+      ],
+      [
+       "second",
+       792,
+       2475,
+       120,
+       30
+      ],
+      [
+       "language",
+       933,
+       2475,
+       152,
+       40
+      ],
+      [
+       "learners.",
+       1107,
+       2475,
+       142,
+       31
+      ],
+      [
+       "Certain",
+       1284,
+       2476,
+       129,
+       30
+      ],
+      [
+       "personality",
+       1435,
+       2475,
+       189,
+       41
+      ],
+      [
+       "traits",
+       1646,
+       2476,
+       82,
+       30
+      ],
+      [
+       "appear",
+       1749,
+       2486,
+       114,
+       30
+      ]
+     ],
+     "text": "in successful second language learners. Certain personality traits appear",
+     "x0": 555,
+     "x1": 1863,
+     "y0": 2474,
+     "y1": 2516,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "helpful",
+       555,
+       2534,
+       120,
+       41
+      ],
+      [
+       "in",
+       703,
+       2536,
+       32,
+       29
+      ],
+      [
+       "completing",
+       767,
+       2534,
+       199,
+       41
+      ],
+      [
+       "certain",
+       996,
+       2536,
+       116,
+       29
+      ],
+      [
+       "tasks",
+       1144,
+       2534,
+       78,
+       31
+      ],
+      [
+       "in",
+       1252,
+       2536,
+       34,
+       29
+      ],
+      [
+       "learning",
+       1316,
+       2535,
+       142,
+       40
+      ],
+      [
+       "a",
+       1488,
+       2546,
+       16,
+       19
+      ],
+      [
+       "second",
+       1536,
+       2535,
+       119,
+       31
+      ],
+      [
+       "language.",
+       1686,
+       2535,
+       164,
+       41
+      ]
+     ],
+     "text": "helpful in completing certain tasks in learning a second language.",
+     "x0": 555,
+     "x1": 1850,
+     "y0": 2534,
+     "y1": 2576,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Therefore",
+       555,
+       2593,
+       176,
+       31
+      ],
+      [
+       ",",
+       742,
+       2620,
+       7,
+       11
+      ],
+      [
+       "the",
+       771,
+       2593,
+       53,
+       31
+      ],
+      [
+       "personality",
+       841,
+       2594,
+       189,
+       40
+      ],
+      [
+       "factor",
+       1046,
+       2593,
+       99,
+       31
+      ],
+      [
+       "may",
+       1160,
+       2605,
+       74,
+       29
+      ],
+      [
+       "be",
+       1248,
+       2594,
+       40,
+       30
+      ],
+      [
+       "better",
+       1304,
+       2594,
+       103,
+       31
+      ],
+      [
+       "explored",
+       1423,
+       2594,
+       153,
+       41
+      ],
+      [
+       "in",
+       1592,
+       2596,
+       32,
+       28
+      ],
+      [
+       "combination",
+       1641,
+       2595,
+       221,
+       30
+      ]
+     ],
+     "text": "Therefore , the personality factor may be better explored in combination",
+     "x0": 555,
+     "x1": 1862,
+     "y0": 2593,
+     "y1": 2635,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "with",
+       555,
+       2653,
+       80,
+       30
+      ],
+      [
+       "other",
+       658,
+       2653,
+       93,
+       30
+      ],
+      [
+       "factors",
+       778,
+       2653,
+       111,
+       30
+      ],
+      [
+       "such",
+       917,
+       2653,
+       78,
+       31
+      ],
+      [
+       "as",
+       1022,
+       2664,
+       29,
+       20
+      ],
+      [
+       "the",
+       1079,
+       2653,
+       53,
+       31
+      ],
+      [
+       "task",
+       1160,
+       2653,
+       65,
+       31
+      ],
+      [
+       "type,",
+       1252,
+       2662,
+       91,
+       32
+      ],
+      [
+       "the",
+       1377,
+       2653,
+       53,
+       31
+      ],
+      [
+       "learning",
+       1458,
+       2653,
+       142,
+       41
+      ],
+      [
+       "context,",
+       1627,
+       2662,
+       148,
+       30
+      ],
+      [
+       "the",
+       1809,
+       2654,
+       53,
+       31
+      ]
+     ],
+     "text": "with other factors such as the task type, the learning context, the",
+     "x0": 555,
+     "x1": 1862,
+     "y0": 2653,
+     "y1": 2694,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "teacher",
+       556,
+       2713,
+       126,
+       30
+      ],
+      [
+       "or",
+       700,
+       2724,
+       36,
+       19
+      ],
+      [
+       "materials",
+       754,
+       2713,
+       151,
+       30
+      ],
+      [
+       "etc.",
+       925,
+       2721,
+       59,
+       23
+      ],
+      [
+       "that",
+       1015,
+       2713,
+       65,
+       31
+      ],
+      [
+       "contribute",
+       1098,
+       2713,
+       181,
+       31
+      ],
+      [
+       "to",
+       1298,
+       2721,
+       33,
+       23
+      ],
+      [
+       "second",
+       1350,
+       2713,
+       119,
+       31
+      ],
+      [
+       "language",
+       1487,
+       2713,
+       152,
+       41
+      ],
+      [
+       "learning.",
+       1657,
+       2714,
+       152,
+       41
+      ]
+     ],
+     "text": "teacher or materials etc. that contribute to second language learning.",
+     "x0": 556,
+     "x1": 1809,
+     "y0": 2713,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 646,
+   "x1": 1863,
+   "y0": 1998,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     646
+    ],
+    [
+     554
+    ],
+    [
+     555
+    ],
+    [
+     554
+    ],
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     556
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Personality A number of personality traits have been proposed which are likely to affect second language learning, but it has been equally difficult to demonstrate the effects in empirical studies. This is largely due to the difficulty in identification and measurement instruments. Despite the varied results produced by different studies, in terms of communicative ability rather than grammatical accuracy or knowledge of grammatical rules, the personality traits such as extroversion , being talkative, self-esteem, self-confidence can be found in successful second language learners. Certain personality traits appear helpful in completing certain tasks in learning a second language. Therefore , the personality factor may be better explored in combination with other factors such as the task type, the learning context, the teacher or materials etc. that contribute to second language learning.",
+   "size": 13.04,
+   "text": "Personality A number of personality traits have been proposed which are likely to affect second language learning, but it has been equally difficult to demonstrate the effects in empirical studies. This is largely due to the difficulty in identification and measurement instruments. Despite the varied results produced by different studies, in terms of communicative ability rather than grammatical accuracy or knowledge of grammatical rules, the personality traits such as extroversion , being talkative, self-esteem, self-confidence can be found in successful second language learners. Certain personality traits appear helpful in completing certain tasks in learning a second language. Therefore , the personality factor may be better explored in combination with other factors such as the task type, the learning context, the teacher or materials etc. that contribute to second language learning.",
+   "nlines": 13
+  }
+ ]
+}

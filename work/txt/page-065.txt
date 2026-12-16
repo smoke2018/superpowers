@@ -1,0 +1,52 @@
+“
+
+yes” or “no” or press the button labelled “yes” or “no” if doing it
+with a computer. The analysis is based on the time a subject takes to
+respond and whether or not the subject’s judgement is correct.
+Therefore, the lexical decision task can be used to measure the speed
+and accuracy with which words in the mental lexicon are accessed.
+
+Researchers have obtained the following findings. Firstly, subjects
+take less time (half a second) to make judgement on frequently used
+words than to judge (three-quarters of a second) less common words.
+This finding has been called the frequency effect. Secondly, subjects
+take longer time to respond to the pronounceable non-words than
+unpronounceable non-words. It seems that the subjects take the
+constraints on permissible combination of phonemes into account.
+Thirdly , non-words that sound like real words take longer to reject than
+stimuli that are non-words both visually and phonologically. Again this
+tells us that aspects of phonology are automatically activated during word
+reading.
+
+The priming experiment. The priming experiment is a
+technique for exploring how words are related in the mind. It involves
+the same procedure as the lexical decision task except that the word
+called the target here to be judged is preceded by another stimulus, a
+semantically related word, called prime. What is measured in the
+priming experiment is the extent to which the prime influences the
+subject’s lexical decision performance on the target stimulus. Priming
+tasks usually consist of two stages. In the first stage, the prime is
+presented, to which no response is usually required or recorded. In the
+second stage, the target is presented, to which the participant is
+required to give some response (e.g. by naming the word or deciding
+whether the string is a word) and the time taken to make this response
+is recorded. The times to respond to the target in the priming condition
+are then compared with a condition in which no priming stimulus or a
+different priming stimulus was presented.
+
+Research has shown that the time needed to classify the target
+varies with the prime. For example, if participants hear a prime such as
+butter, their subsequent response to the target like bread will be faster
+than to a semantically unrelated word such as nurse. This is called the
+priming effect. Results of this sort lead us to the view that
+semantically related words are located in the same part of the lexicon and
+once the “path” to a priming word is taken, it is easier to travel that
+way asecond time. Results may also lead us to reason that when a word
+such as butter is presented, its image is activated in the mind and the
+activation spreads to other words in the lexical network that are
+
+semantically related. Since the mental representation for bread has already
+
+Chapter 12 Language and the Brain
+
+181

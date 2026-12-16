@@ -1,0 +1,3641 @@
+{
+ "page": 60,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 525,
+ "right_margin": 1844,
+ "body_size": 13.54,
+ "leading": 59,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 202,
+   "x1": 893,
+   "y0": 2890,
+   "y1": 2928
+  },
+  {
+   "text": "174",
+   "x0": 73,
+   "x1": 138,
+   "y0": 2902,
+   "y1": 2928
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "of",
+       528,
+       280,
+       40,
+       31
+      ],
+      [
+       "the",
+       594,
+       280,
+       54,
+       31
+      ],
+      [
+       "behaviour",
+       680,
+       280,
+       178,
+       31
+      ],
+      [
+       "associated",
+       890,
+       280,
+       170,
+       30
+      ],
+      [
+       "with",
+       1092,
+       279,
+       80,
+       31
+      ],
+      [
+       "the",
+       1205,
+       279,
+       53,
+       31
+      ],
+      [
+       "brain.",
+       1292,
+       279,
+       99,
+       31
+      ],
+      [
+       "The",
+       1436,
+       279,
+       72,
+       31
+      ],
+      [
+       "former",
+       1542,
+       279,
+       119,
+       31
+      ],
+      [
+       "includes",
+       1694,
+       279,
+       142,
+       31
+      ]
+     ],
+     "text": "of the behaviour associated with the brain. The former includes",
+     "x0": 528,
+     "x1": 1836,
+     "y0": 279,
+     "y1": 311,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“Sodium",
+       529,
+       338,
+       181,
+       32
+      ],
+      [
+       "Amytal”",
+       759,
+       337,
+       185,
+       43
+      ],
+      [
+       "Test",
+       1005,
+       341,
+       85,
+       29
+      ],
+      [
+       "(SAT),",
+       1145,
+       340,
+       186,
+       38
+      ],
+      [
+       "Computerized",
+       1392,
+       339,
+       288,
+       40
+      ],
+      [
+       "Axial",
+       1732,
+       339,
+       104,
+       31
+      ]
+     ],
+     "text": "“Sodium Amytal” Test (SAT), Computerized Axial",
+     "x0": 529,
+     "x1": 1836,
+     "y0": 337,
+     "y1": 380,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Tomography",
+       527,
+       384,
+       263,
+       60
+      ],
+      [
+       "(CT",
+       811,
+       400,
+       90,
+       38
+      ],
+      [
+       "scanning)",
+       927,
+       399,
+       192,
+       40
+      ],
+      [
+       ",",
+       1136,
+       425,
+       7,
+       11
+      ],
+      [
+       "Positron",
+       1175,
+       399,
+       167,
+       30
+      ],
+      [
+       "Emission",
+       1366,
+       399,
+       181,
+       30
+      ],
+      [
+       "Tomography",
+       1573,
+       399,
+       263,
+       40
+      ]
+     ],
+     "text": "Tomography (CT scanning) , Positron Emission Tomography",
+     "x0": 527,
+     "x1": 1836,
+     "y0": 384,
+     "y1": 444,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "(PET),",
+       529,
+       460,
+       150,
+       37
+      ],
+      [
+       "Magnetic",
+       714,
+       459,
+       184,
+       40
+      ],
+      [
+       "Resonance",
+       929,
+       459,
+       213,
+       30
+      ],
+      [
+       "Imaging",
+       1175,
+       459,
+       167,
+       39
+      ],
+      [
+       "(MRI)",
+       1375,
+       459,
+       128,
+       37
+      ],
+      [
+       "and",
+       1542,
+       458,
+       63,
+       30
+      ],
+      [
+       "functional",
+       1635,
+       458,
+       201,
+       30
+      ]
+     ],
+     "text": "(PET), Magnetic Resonance Imaging (MRI) and functional",
+     "x0": 529,
+     "x1": 1836,
+     "y0": 458,
+     "y1": 499,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "MRI",
+       528,
+       520,
+       90,
+       29
+      ],
+      [
+       "(fMRI)",
+       636,
+       518,
+       141,
+       39
+      ],
+      [
+       "and",
+       808,
+       518,
+       62,
+       31
+      ],
+      [
+       "the",
+       893,
+       518,
+       53,
+       31
+      ],
+      [
+       "latter",
+       969,
+       518,
+       88,
+       31
+      ],
+      [
+       "includes",
+       1080,
+       518,
+       141,
+       30
+      ],
+      [
+       "dichotic",
+       1244,
+       518,
+       160,
+       30
+      ],
+      [
+       "listening",
+       1427,
+       518,
+       168,
+       40
+      ],
+      [
+       "studies",
+       1618,
+       518,
+       133,
+       30
+      ],
+      [
+       "and",
+       1775,
+       518,
+       62,
+       30
+      ]
+     ],
+     "text": "MRI (fMRI) and the latter includes dichotic listening studies and",
+     "x0": 528,
+     "x1": 1837,
+     "y0": 518,
+     "y1": 558,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "split",
+       528,
+       577,
+       81,
+       41
+      ],
+      [
+       "brain",
+       633,
+       577,
+       103,
+       31
+      ],
+      [
+       "studies.",
+       761,
+       577,
+       143,
+       31
+      ],
+      [
+       "We",
+       941,
+       579,
+       63,
+       29
+      ],
+      [
+       "shall",
+       1029,
+       577,
+       74,
+       31
+      ],
+      [
+       "introduce",
+       1127,
+       577,
+       168,
+       31
+      ],
+      [
+       "each",
+       1321,
+       577,
+       78,
+       31
+      ],
+      [
+       "one",
+       1424,
+       588,
+       62,
+       20
+      ],
+      [
+       "of",
+       1512,
+       577,
+       40,
+       31
+      ],
+      [
+       "the",
+       1571,
+       577,
+       53,
+       31
+      ],
+      [
+       "techniques",
+       1649,
+       577,
+       187,
+       41
+      ]
+     ],
+     "text": "split brain studies. We shall introduce each one of the techniques",
+     "x0": 528,
+     "x1": 1836,
+     "y0": 577,
+     "y1": 618,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "briefly",
+       528,
+       636,
+       111,
+       41
+      ],
+      [
+       "below.",
+       656,
+       637,
+       118,
+       30
+      ]
+     ],
+     "text": "briefly below.",
+     "x0": 528,
+     "x1": 774,
+     "y0": 636,
+     "y1": 677,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 528,
+   "x1": 1837,
+   "y0": 279,
+   "y1": 677,
+   "kind": "body",
+   "cells": [
+    [
+     528
+    ],
+    [
+     529
+    ],
+    [
+     527
+    ],
+    [
+     529
+    ],
+    [
+     528
+    ],
+    [
+     528
+    ],
+    [
+     528
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "of the behaviour associated with the brain. The former includes “Sodium Amytal” Test (SAT), Computerized Axial Tomography (CT scanning) , Positron Emission Tomography (PET), Magnetic Resonance Imaging (MRI) and functional MRI (fMRI) and the latter includes dichotic listening studies and split brain studies. We shall introduce each one of the techniques briefly below.",
+   "size": 12.46,
+   "text": "of the behaviour associated with the brain. The former includes “Sodium Amytal” Test (SAT), Computerized Axial Tomography (CT scanning) , Positron Emission Tomography (PET), Magnetic Resonance Imaging (MRI) and functional MRI (fMRI) and the latter includes dichotic listening studies and split brain studies. We shall introduce each one of the techniques briefly below.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "1)",
+       528,
+       757,
+       35,
+       37
+      ],
+      [
+       "Autopsy",
+       595,
+       757,
+       165,
+       39
+      ],
+      [
+       "studies",
+       779,
+       756,
+       132,
+       31
+      ]
+     ],
+     "text": "1) Autopsy studies",
+     "x0": 528,
+     "x1": 911,
+     "y0": 756,
+     "y1": 796,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 528,
+   "x1": 911,
+   "y0": 756,
+   "y1": 796,
+   "kind": "body",
+   "cells": [
+    [
+     528
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "1) Autopsy studies",
+   "size": 14.5,
+   "text": "1) Autopsy studies",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Autopsy",
+       620,
+       816,
+       146,
+       40
+      ],
+      [
+       "studies",
+       784,
+       816,
+       115,
+       30
+      ],
+      [
+       "have",
+       918,
+       816,
+       79,
+       30
+      ],
+      [
+       "been",
+       1014,
+       816,
+       82,
+       30
+      ],
+      [
+       "and",
+       1114,
+       816,
+       62,
+       30
+      ],
+      [
+       "continue",
+       1193,
+       816,
+       153,
+       30
+      ],
+      [
+       "to",
+       1364,
+       824,
+       33,
+       22
+      ],
+      [
+       "be",
+       1415,
+       816,
+       40,
+       30
+      ],
+      [
+       "an",
+       1473,
+       827,
+       38,
+       19
+      ],
+      [
+       "important",
+       1528,
+       817,
+       174,
+       39
+      ],
+      [
+       "tool",
+       1719,
+       816,
+       68,
+       30
+      ],
+      [
+       "in",
+       1804,
+       817,
+       33,
+       29
+      ]
+     ],
+     "text": "Autopsy studies have been and continue to be an important tool in",
+     "x0": 620,
+     "x1": 1837,
+     "y0": 816,
+     "y1": 856,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       529,
+       875,
+       53,
+       30
+      ],
+      [
+       "understanding",
+       609,
+       875,
+       249,
+       40
+      ],
+      [
+       "of",
+       888,
+       874,
+       40,
+       31
+      ],
+      [
+       "the",
+       953,
+       874,
+       53,
+       31
+      ],
+      [
+       "human",
+       1038,
+       874,
+       121,
+       31
+      ],
+      [
+       "brain.",
+       1189,
+       875,
+       99,
+       30
+      ],
+      [
+       "The",
+       1332,
+       874,
+       71,
+       31
+      ],
+      [
+       "technique",
+       1436,
+       874,
+       172,
+       41
+      ],
+      [
+       "is",
+       1640,
+       876,
+       22,
+       29
+      ],
+      [
+       "used",
+       1694,
+       875,
+       78,
+       30
+      ],
+      [
+       "to",
+       1803,
+       883,
+       33,
+       22
+      ]
+     ],
+     "text": "the understanding of the human brain. The technique is used to",
+     "x0": 529,
+     "x1": 1836,
+     "y0": 874,
+     "y1": 915,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "examine",
+       529,
+       936,
+       146,
+       29
+      ],
+      [
+       "the",
+       705,
+       935,
+       53,
+       30
+      ],
+      [
+       "brain",
+       792,
+       935,
+       88,
+       30
+      ],
+      [
+       "after",
+       914,
+       934,
+       77,
+       31
+      ],
+      [
+       "the",
+       1025,
+       934,
+       52,
+       30
+      ],
+      [
+       "patient’s",
+       1112,
+       934,
+       143,
+       40
+      ],
+      [
+       "death",
+       1290,
+       934,
+       94,
+       31
+      ],
+      [
+       "in",
+       1417,
+       936,
+       33,
+       28
+      ],
+      [
+       "order",
+       1485,
+       935,
+       94,
+       29
+      ],
+      [
+       "to",
+       1613,
+       942,
+       33,
+       22
+      ],
+      [
+       "find",
+       1681,
+       934,
+       69,
+       31
+      ],
+      [
+       "the",
+       1784,
+       934,
+       53,
+       31
+      ]
+     ],
+     "text": "examine the brain after the patient’s death in order to find the",
+     "x0": 529,
+     "x1": 1837,
+     "y0": 934,
+     "y1": 974,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "relationship",
+       529,
+       993,
+       201,
+       40
+      ],
+      [
+       "between",
+       749,
+       993,
+       149,
+       31
+      ],
+      [
+       "the",
+       917,
+       993,
+       53,
+       31
+      ],
+      [
+       "area",
+       990,
+       1004,
+       67,
+       20
+      ],
+      [
+       "of",
+       1078,
+       993,
+       40,
+       31
+      ],
+      [
+       "brain",
+       1130,
+       993,
+       89,
+       31
+      ],
+      [
+       "damage",
+       1239,
+       992,
+       131,
+       41
+      ],
+      [
+       "and",
+       1391,
+       993,
+       62,
+       31
+      ],
+      [
+       "the",
+       1473,
+       993,
+       53,
+       31
+      ],
+      [
+       "type",
+       1548,
+       1001,
+       73,
+       33
+      ],
+      [
+       "of",
+       1642,
+       993,
+       41,
+       31
+      ],
+      [
+       "disorder",
+       1696,
+       993,
+       142,
+       31
+      ]
+     ],
+     "text": "relationship between the area of brain damage and the type of disorder",
+     "x0": 529,
+     "x1": 1838,
+     "y0": 992,
+     "y1": 1034,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       529,
+       1052,
+       53,
+       31
+      ],
+      [
+       "patient",
+       603,
+       1054,
+       120,
+       38
+      ],
+      [
+       "displayed",
+       748,
+       1052,
+       160,
+       40
+      ],
+      [
+       "while",
+       932,
+       1052,
+       97,
+       31
+      ],
+      [
+       "alive.",
+       1055,
+       1052,
+       89,
+       31
+      ],
+      [
+       "A",
+       1182,
+       1053,
+       28,
+       29
+      ],
+      [
+       "famous",
+       1237,
+       1052,
+       123,
+       31
+      ],
+      [
+       "example",
+       1387,
+       1053,
+       144,
+       40
+      ],
+      [
+       "of",
+       1558,
+       1052,
+       41,
+       31
+      ],
+      [
+       "this",
+       1618,
+       1053,
+       58,
+       30
+      ],
+      [
+       "type",
+       1704,
+       1061,
+       73,
+       32
+      ],
+      [
+       "of",
+       1804,
+       1053,
+       40,
+       30
+      ]
+     ],
+     "text": "the patient displayed while alive. A famous example of this type of",
+     "x0": 529,
+     "x1": 1844,
+     "y0": 1052,
+     "y1": 1093,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "analysis",
+       529,
+       1112,
+       126,
+       40
+      ],
+      [
+       "was",
+       672,
+       1123,
+       62,
+       19
+      ],
+      [
+       "undertaken",
+       752,
+       1112,
+       197,
+       30
+      ],
+      [
+       "by",
+       965,
+       1112,
+       43,
+       40
+      ],
+      [
+       "a",
+       1024,
+       1123,
+       16,
+       19
+      ],
+      [
+       "nineteenth-century",
+       1056,
+       1112,
+       338,
+       40
+      ],
+      [
+       "French",
+       1412,
+       1112,
+       121,
+       31
+      ],
+      [
+       "neurologist",
+       1550,
+       1112,
+       196,
+       40
+      ],
+      [
+       "Paul",
+       1763,
+       1113,
+       74,
+       30
+      ]
+     ],
+     "text": "analysis was undertaken by a nineteenth-century French neurologist Paul",
+     "x0": 529,
+     "x1": 1837,
+     "y0": 1112,
+     "y1": 1152,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Broca.",
+       528,
+       1172,
+       113,
+       29
+      ],
+      [
+       "In",
+       672,
+       1173,
+       36,
+       28
+      ],
+      [
+       "1860,",
+       729,
+       1172,
+       102,
+       37
+      ],
+      [
+       "he",
+       859,
+       1171,
+       40,
+       30
+      ],
+      [
+       "observed",
+       921,
+       1171,
+       156,
+       30
+      ],
+      [
+       "a",
+       1098,
+       1183,
+       16,
+       19
+      ],
+      [
+       "patient",
+       1135,
+       1172,
+       118,
+       40
+      ],
+      [
+       "who",
+       1274,
+       1171,
+       78,
+       31
+      ],
+      [
+       "had",
+       1374,
+       1171,
+       62,
+       31
+      ],
+      [
+       "been",
+       1456,
+       1171,
+       84,
+       31
+      ],
+      [
+       "hospitalized",
+       1562,
+       1171,
+       206,
+       41
+      ],
+      [
+       "for",
+       1789,
+       1171,
+       49,
+       31
+      ]
+     ],
+     "text": "Broca. In 1860, he observed a patient who had been hospitalized for",
+     "x0": 528,
+     "x1": 1838,
+     "y0": 1171,
+     "y1": 1212,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "over",
+       530,
+       1242,
+       78,
+       19
+      ],
+      [
+       "twenty",
+       632,
+       1239,
+       121,
+       32
+      ],
+      [
+       "years",
+       780,
+       1242,
+       86,
+       29
+      ],
+      [
+       "in",
+       895,
+       1232,
+       33,
+       29
+      ],
+      [
+       "Paris",
+       956,
+       1232,
+       81,
+       29
+      ],
+      [
+       "almost",
+       1066,
+       1230,
+       111,
+       31
+      ],
+      [
+       "completely",
+       1206,
+       1231,
+       194,
+       40
+      ],
+      [
+       "unable",
+       1429,
+       1231,
+       113,
+       31
+      ],
+      [
+       "to",
+       1572,
+       1240,
+       33,
+       22
+      ],
+      [
+       "speak,",
+       1635,
+       1231,
+       110,
+       41
+      ],
+      [
+       "but",
+       1781,
+       1231,
+       57,
+       31
+      ]
+     ],
+     "text": "over twenty years in Paris almost completely unable to speak, but",
+     "x0": 530,
+     "x1": 1838,
+     "y0": 1230,
+     "y1": 1272,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "appeared",
+       530,
+       1291,
+       154,
+       40
+      ],
+      [
+       "to",
+       702,
+       1299,
+       34,
+       22
+      ],
+      [
+       "understand",
+       758,
+       1291,
+       192,
+       30
+      ],
+      [
+       "everything",
+       972,
+       1291,
+       188,
+       40
+      ],
+      [
+       "that",
+       1181,
+       1290,
+       65,
+       31
+      ],
+      [
+       "was",
+       1266,
+       1302,
+       64,
+       19
+      ],
+      [
+       "said",
+       1352,
+       1291,
+       64,
+       31
+      ],
+      [
+       "to",
+       1437,
+       1299,
+       34,
+       23
+      ],
+      [
+       "him.",
+       1494,
+       1291,
+       78,
+       31
+      ],
+      [
+       "Towards",
+       1607,
+       1291,
+       154,
+       31
+      ],
+      [
+       "the",
+       1784,
+       1291,
+       53,
+       31
+      ]
+     ],
+     "text": "appeared to understand everything that was said to him. Towards the",
+     "x0": 530,
+     "x1": 1837,
+     "y0": 1290,
+     "y1": 1331,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "end",
+       530,
+       1351,
+       62,
+       30
+      ],
+      [
+       "of",
+       609,
+       1351,
+       40,
+       31
+      ],
+      [
+       "his",
+       658,
+       1351,
+       46,
+       31
+      ],
+      [
+       "life,",
+       720,
+       1351,
+       69,
+       37
+      ],
+      [
+       "the",
+       812,
+       1351,
+       52,
+       31
+      ],
+      [
+       "patient",
+       880,
+       1352,
+       119,
+       39
+      ],
+      [
+       "also",
+       1015,
+       1351,
+       62,
+       31
+      ],
+      [
+       "developed",
+       1094,
+       1351,
+       178,
+       41
+      ],
+      [
+       "a",
+       1289,
+       1363,
+       15,
+       19
+      ],
+      [
+       "paralysis",
+       1320,
+       1351,
+       141,
+       41
+      ],
+      [
+       "of",
+       1477,
+       1351,
+       40,
+       31
+      ],
+      [
+       "the",
+       1527,
+       1351,
+       53,
+       31
+      ],
+      [
+       "right",
+       1596,
+       1351,
+       83,
+       41
+      ],
+      [
+       "arm",
+       1694,
+       1363,
+       67,
+       19
+      ],
+      [
+       "and",
+       1777,
+       1352,
+       61,
+       31
+      ]
+     ],
+     "text": "end of his life, the patient also developed a paralysis of the right arm and",
+     "x0": 530,
+     "x1": 1838,
+     "y0": 1351,
+     "y1": 1392,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "leg.",
+       528,
+       1410,
+       61,
+       41
+      ],
+      [
+       "Immediately",
+       622,
+       1410,
+       218,
+       40
+      ],
+      [
+       "after",
+       858,
+       1410,
+       76,
+       31
+      ],
+      [
+       "his",
+       952,
+       1410,
+       46,
+       30
+      ],
+      [
+       "death,",
+       1017,
+       1410,
+       110,
+       38
+      ],
+      [
+       "Broca",
+       1152,
+       1412,
+       101,
+       29
+      ],
+      [
+       "examined",
+       1272,
+       1411,
+       168,
+       30
+      ],
+      [
+       "the",
+       1459,
+       1411,
+       53,
+       30
+      ],
+      [
+       "brain.",
+       1531,
+       1411,
+       98,
+       30
+      ],
+      [
+       "It",
+       1662,
+       1413,
+       24,
+       28
+      ],
+      [
+       "showed",
+       1705,
+       1411,
+       134,
+       31
+      ]
+     ],
+     "text": "leg. Immediately after his death, Broca examined the brain. It showed",
+     "x0": 528,
+     "x1": 1839,
+     "y0": 1410,
+     "y1": 1451,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "severe",
+       529,
+       1481,
+       107,
+       19
+      ],
+      [
+       "damage",
+       656,
+       1469,
+       131,
+       41
+      ],
+      [
+       "(called",
+       807,
+       1468,
+       122,
+       39
+      ],
+      [
+       "a",
+       945,
+       1481,
+       15,
+       19
+      ],
+      [
+       "lesion)",
+       976,
+       1468,
+       133,
+       38
+      ],
+      [
+       "in",
+       1133,
+       1471,
+       33,
+       29
+      ],
+      [
+       "the",
+       1183,
+       1470,
+       53,
+       30
+      ],
+      [
+       "lower",
+       1251,
+       1470,
+       102,
+       30
+      ],
+      [
+       "rear",
+       1369,
+       1481,
+       66,
+       20
+      ],
+      [
+       "area",
+       1451,
+       1481,
+       67,
+       20
+      ],
+      [
+       "of",
+       1535,
+       1470,
+       40,
+       30
+      ],
+      [
+       "the",
+       1584,
+       1470,
+       54,
+       31
+      ],
+      [
+       "left",
+       1654,
+       1470,
+       55,
+       31
+      ],
+      [
+       "frontal",
+       1725,
+       1470,
+       113,
+       31
+      ]
+     ],
+     "text": "severe damage (called a lesion) in the lower rear area of the left frontal",
+     "x0": 529,
+     "x1": 1838,
+     "y0": 1468,
+     "y1": 1510,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lobe.",
+       528,
+       1529,
+       86,
+       31
+      ],
+      [
+       "Broca",
+       649,
+       1531,
+       103,
+       29
+      ],
+      [
+       "thus",
+       780,
+       1529,
+       70,
+       31
+      ],
+      [
+       "concluded",
+       879,
+       1529,
+       181,
+       31
+      ],
+      [
+       "that",
+       1087,
+       1529,
+       65,
+       31
+      ],
+      [
+       "because",
+       1179,
+       1529,
+       133,
+       31
+      ],
+      [
+       "the",
+       1342,
+       1529,
+       53,
+       31
+      ],
+      [
+       "patient",
+       1422,
+       1531,
+       120,
+       39
+      ],
+      [
+       "was",
+       1569,
+       1541,
+       63,
+       19
+      ],
+      [
+       "unable",
+       1661,
+       1530,
+       114,
+       31
+      ],
+      [
+       "to",
+       1804,
+       1538,
+       33,
+       22
+      ]
+     ],
+     "text": "lobe. Broca thus concluded that because the patient was unable to",
+     "x0": 528,
+     "x1": 1837,
+     "y0": 1529,
+     "y1": 1570,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speak,",
+       529,
+       1588,
+       111,
+       41
+      ],
+      [
+       "this",
+       667,
+       1589,
+       59,
+       30
+      ],
+      [
+       "part",
+       750,
+       1597,
+       67,
+       32
+      ],
+      [
+       "of",
+       842,
+       1588,
+       40,
+       31
+      ],
+      [
+       "the",
+       901,
+       1589,
+       52,
+       30
+      ],
+      [
+       "frontal",
+       980,
+       1588,
+       112,
+       31
+      ],
+      [
+       "lobe",
+       1117,
+       1589,
+       74,
+       30
+      ],
+      [
+       "must",
+       1216,
+       1597,
+       84,
+       22
+      ],
+      [
+       "normally",
+       1326,
+       1589,
+       154,
+       40
+      ],
+      [
+       "be",
+       1505,
+       1589,
+       40,
+       30
+      ],
+      [
+       "responsible",
+       1571,
+       1589,
+       193,
+       41
+      ],
+      [
+       "for",
+       1790,
+       1589,
+       49,
+       31
+      ]
+     ],
+     "text": "speak, this part of the frontal lobe must normally be responsible for",
+     "x0": 529,
+     "x1": 1839,
+     "y0": 1588,
+     "y1": 1630,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech",
+       530,
+       1648,
+       115,
+       40
+      ],
+      [
+       "production.",
+       664,
+       1648,
+       206,
+       40
+      ],
+      [
+       "Since",
+       905,
+       1649,
+       92,
+       29
+      ],
+      [
+       "that",
+       1021,
+       1648,
+       65,
+       30
+      ],
+      [
+       "time,",
+       1109,
+       1649,
+       93,
+       37
+      ],
+      [
+       "many",
+       1232,
+       1659,
+       96,
+       29
+      ],
+      [
+       "other",
+       1351,
+       1648,
+       92,
+       31
+      ],
+      [
+       "autopsy",
+       1465,
+       1656,
+       132,
+       32
+      ],
+      [
+       "studies",
+       1620,
+       1648,
+       115,
+       31
+      ],
+      [
+       "have",
+       1758,
+       1648,
+       79,
+       31
+      ]
+     ],
+     "text": "speech production. Since that time, many other autopsy studies have",
+     "x0": 530,
+     "x1": 1837,
+     "y0": 1648,
+     "y1": 1688,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "supported",
+       530,
+       1707,
+       174,
+       41
+      ],
+      [
+       "Broca’s",
+       720,
+       1708,
+       128,
+       30
+      ],
+      [
+       "conclusions.",
+       864,
+       1707,
+       211,
+       31
+      ],
+      [
+       "This",
+       1104,
+       1708,
+       76,
+       30
+      ],
+      [
+       "lower",
+       1195,
+       1708,
+       102,
+       30
+      ],
+      [
+       "rear",
+       1312,
+       1719,
+       65,
+       19
+      ],
+      [
+       "portion",
+       1392,
+       1709,
+       129,
+       39
+      ],
+      [
+       "of",
+       1538,
+       1708,
+       40,
+       30
+      ],
+      [
+       "the",
+       1587,
+       1708,
+       53,
+       31
+      ],
+      [
+       "left",
+       1656,
+       1708,
+       54,
+       31
+      ],
+      [
+       "frontal",
+       1725,
+       1708,
+       114,
+       31
+      ]
+     ],
+     "text": "supported Broca’s conclusions. This lower rear portion of the left frontal",
+     "x0": 530,
+     "x1": 1839,
+     "y0": 1707,
+     "y1": 1748,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lobe",
+       529,
+       1766,
+       74,
+       31
+      ],
+      [
+       "is",
+       622,
+       1768,
+       23,
+       29
+      ],
+      [
+       "now",
+       664,
+       1778,
+       78,
+       19
+      ],
+      [
+       "called",
+       761,
+       1767,
+       96,
+       30
+      ],
+      [
+       "Broca’s",
+       875,
+       1768,
+       148,
+       29
+      ],
+      [
+       "area",
+       1041,
+       1777,
+       80,
+       20
+      ],
+      [
+       "(See",
+       1144,
+       1765,
+       82,
+       40
+      ],
+      [
+       "Figure",
+       1246,
+       1768,
+       110,
+       39
+      ],
+      [
+       "12-1).",
+       1376,
+       1765,
+       129,
+       40
+      ]
+     ],
+     "text": "lobe is now called Broca’s area (See Figure 12-1).",
+     "x0": 529,
+     "x1": 1505,
+     "y0": 1765,
+     "y1": 1807,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 620,
+   "x1": 1844,
+   "y0": 816,
+   "y1": 1807,
+   "kind": "body",
+   "cells": [
+    [
+     620
+    ],
+    [
+     529
+    ],
+    [
+     529
+    ],
+    [
+     529
+    ],
+    [
+     529
+    ],
+    [
+     529
+    ],
+    [
+     528
+    ],
+    [
+     530
+    ],
+    [
+     530
+    ],
+    [
+     530
+    ],
+    [
+     528
+    ],
+    [
+     529
+    ],
+    [
+     528
+    ],
+    [
+     529
+    ],
+    [
+     530
+    ],
+    [
+     530
+    ],
+    [
+     529
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Autopsy studies have been and continue to be an important tool in the understanding of the human brain. The technique is used to examine the brain after the patient’s death in order to find the relationship between the area of brain damage and the type of disorder the patient displayed while alive. A famous example of this type of analysis was undertaken by a nineteenth-century French neurologist Paul Broca. In 1860, he observed a patient who had been hospitalized for over twenty years in Paris almost completely unable to speak, but appeared to understand everything that was said to him. Towards the end of his life, the patient also developed a paralysis of the right arm and leg. Immediately after his death, Broca examined the brain. It showed severe damage (called a lesion) in the lower rear area of the left frontal lobe. Broca thus concluded that because the patient was unable to speak, this part of the frontal lobe must normally be responsible for speech production. Since that time, many other autopsy studies have supported Broca’s conclusions. This lower rear portion of the left frontal lobe is now called Broca’s area (See Figure 12-1).",
+   "size": 13.81,
+   "text": "Autopsy studies have been and continue to be an important tool in the understanding of the human brain. The technique is used to examine the brain after the patient’s death in order to find the relationship between the area of brain damage and the type of disorder the patient displayed while alive. A famous example of this type of analysis was undertaken by a nineteenth-century French neurologist Paul Broca. In 1860, he observed a patient who had been hospitalized for over twenty years in Paris almost completely unable to speak, but appeared to understand everything that was said to him. Towards the end of his life, the patient also developed a paralysis of the right arm and leg. Immediately after his death, Broca examined the brain. It showed severe damage (called a lesion) in the lower rear area of the left frontal lobe. Broca thus concluded that because the patient was unable to speak, this part of the frontal lobe must normally be responsible for speech production. Since that time, many other autopsy studies have supported Broca’s conclusions. This lower rear portion of the left frontal lobe is now called Broca’s area (See Figure 12-1).",
+   "nlines": 17
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2)",
+       528,
+       1887,
+       37,
+       38
+      ],
+      [
+       "Methods",
+       598,
+       1886,
+       170,
+       31
+      ],
+      [
+       "to",
+       787,
+       1892,
+       38,
+       24
+      ],
+      [
+       "study",
+       845,
+       1886,
+       105,
+       40
+      ],
+      [
+       "the",
+       968,
+       1886,
+       59,
+       31
+      ],
+      [
+       "brain",
+       1046,
+       1886,
+       102,
+       31
+      ]
+     ],
+     "text": "2) Methods to study the brain",
+     "x0": 528,
+     "x1": 1148,
+     "y0": 1886,
+     "y1": 1926,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 528,
+   "x1": 1148,
+   "y0": 1886,
+   "y1": 1926,
+   "kind": "heading",
+   "cells": [
+    [
+     528
+    ]
+   ],
+   "style": "heading",
+   "num": "2)",
+   "title": "Methods to study the brain",
+   "size": 13.93,
+   "text": "2) Methods to study the brain",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       624,
+       1947,
+       34,
+       29
+      ],
+      [
+       "SAT",
+       682,
+       1946,
+       88,
+       30
+      ],
+      [
+       "the",
+       797,
+       1945,
+       53,
+       31
+      ],
+      [
+       "patient",
+       877,
+       1947,
+       119,
+       39
+      ],
+      [
+       "is",
+       1023,
+       1947,
+       22,
+       29
+      ],
+      [
+       "asked",
+       1072,
+       1945,
+       95,
+       31
+      ],
+      [
+       "to",
+       1193,
+       1954,
+       34,
+       22
+      ],
+      [
+       "count",
+       1255,
+       1954,
+       99,
+       22
+      ],
+      [
+       "out",
+       1382,
+       1954,
+       57,
+       22
+      ],
+      [
+       "aloud",
+       1466,
+       1946,
+       94,
+       30
+      ],
+      [
+       "while",
+       1587,
+       1946,
+       96,
+       30
+      ],
+      [
+       "sodium",
+       1711,
+       1946,
+       129,
+       31
+      ]
+     ],
+     "text": "In SAT the patient is asked to count out aloud while sodium",
+     "x0": 624,
+     "x1": 1840,
+     "y0": 1945,
+     "y1": 1986,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "amytal",
+       531,
+       2004,
+       112,
+       40
+      ],
+      [
+       "is",
+       662,
+       2006,
+       23,
+       29
+      ],
+      [
+       "injected",
+       702,
+       2005,
+       138,
+       40
+      ],
+      [
+       "into",
+       856,
+       2006,
+       69,
+       29
+      ],
+      [
+       "an",
+       943,
+       2016,
+       38,
+       19
+      ],
+      [
+       "artery",
+       999,
+       2013,
+       99,
+       32
+      ],
+      [
+       "carrying",
+       1116,
+       2006,
+       142,
+       39
+      ],
+      [
+       "blood",
+       1273,
+       2005,
+       102,
+       30
+      ],
+      [
+       "to",
+       1392,
+       2013,
+       33,
+       22
+      ],
+      [
+       "one",
+       1443,
+       2016,
+       63,
+       19
+      ],
+      [
+       "side",
+       1524,
+       2005,
+       64,
+       31
+      ],
+      [
+       "of",
+       1607,
+       2005,
+       40,
+       31
+      ],
+      [
+       "the",
+       1658,
+       2005,
+       52,
+       31
+      ],
+      [
+       "brain.",
+       1727,
+       2006,
+       99,
+       30
+      ]
+     ],
+     "text": "amytal is injected into an artery carrying blood to one side of the brain.",
+     "x0": 531,
+     "x1": 1826,
+     "y0": 2004,
+     "y1": 2045,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "If",
+       532,
+       2064,
+       31,
+       30
+      ],
+      [
+       "this",
+       574,
+       2064,
+       59,
+       30
+      ],
+      [
+       "is",
+       650,
+       2065,
+       23,
+       29
+      ],
+      [
+       "the",
+       691,
+       2064,
+       53,
+       30
+      ],
+      [
+       "hemisphere",
+       762,
+       2064,
+       200,
+       40
+      ],
+      [
+       "used",
+       981,
+       2064,
+       77,
+       30
+      ],
+      [
+       "in",
+       1074,
+       2065,
+       34,
+       29
+      ],
+      [
+       "speech,",
+       1125,
+       2064,
+       132,
+       40
+      ],
+      [
+       "the",
+       1281,
+       2064,
+       53,
+       31
+      ],
+      [
+       "patient",
+       1352,
+       2066,
+       119,
+       38
+      ],
+      [
+       "loses",
+       1488,
+       2064,
+       78,
+       31
+      ],
+      [
+       "all",
+       1584,
+       2064,
+       36,
+       31
+      ],
+      [
+       "track",
+       1640,
+       2064,
+       84,
+       31
+      ],
+      [
+       "of",
+       1742,
+       2065,
+       40,
+       30
+      ],
+      [
+       "his",
+       1792,
+       2065,
+       47,
+       31
+      ]
+     ],
+     "text": "If this is the hemisphere used in speech, the patient loses all track of his",
+     "x0": 532,
+     "x1": 1839,
+     "y0": 2064,
+     "y1": 2104,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "counting",
+       531,
+       2125,
+       157,
+       39
+      ],
+      [
+       "and",
+       704,
+       2124,
+       62,
+       30
+      ],
+      [
+       "experiences",
+       781,
+       2125,
+       203,
+       39
+      ],
+      [
+       "severe",
+       999,
+       2135,
+       107,
+       19
+      ],
+      [
+       "language",
+       1120,
+       2124,
+       153,
+       40
+      ],
+      [
+       "difficulties",
+       1289,
+       2112,
+       178,
+       43
+      ],
+      [
+       "for",
+       1483,
+       2124,
+       49,
+       31
+      ],
+      [
+       "several",
+       1547,
+       2124,
+       116,
+       31
+      ],
+      [
+       "minutes.",
+       1678,
+       2126,
+       148,
+       29
+      ]
+     ],
+     "text": "counting and experiences severe language difficulties for several minutes.",
+     "x0": 531,
+     "x1": 1826,
+     "y0": 2112,
+     "y1": 2164,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "If",
+       532,
+       2183,
+       31,
+       30
+      ],
+      [
+       "it",
+       576,
+       2184,
+       22,
+       30
+      ],
+      [
+       "is",
+       616,
+       2184,
+       22,
+       30
+      ],
+      [
+       "not,",
+       658,
+       2192,
+       73,
+       29
+      ],
+      [
+       "the",
+       755,
+       2183,
+       53,
+       31
+      ],
+      [
+       "patient",
+       826,
+       2185,
+       119,
+       39
+      ],
+      [
+       "can",
+       963,
+       2195,
+       57,
+       19
+      ],
+      [
+       "resume",
+       1038,
+       2194,
+       124,
+       20
+      ],
+      [
+       "normal",
+       1180,
+       2184,
+       122,
+       30
+      ],
+      [
+       "counting",
+       1321,
+       2185,
+       156,
+       39
+      ],
+      [
+       "almost",
+       1494,
+       2184,
+       111,
+       30
+      ],
+      [
+       "immediately",
+       1623,
+       2184,
+       217,
+       40
+      ]
+     ],
+     "text": "If it is not, the patient can resume normal counting almost immediately",
+     "x0": 532,
+     "x1": 1840,
+     "y0": 2183,
+     "y1": 2224,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "after",
+       531,
+       2242,
+       76,
+       31
+      ],
+      [
+       "the",
+       625,
+       2242,
+       53,
+       31
+      ],
+      [
+       "injection.",
+       696,
+       2244,
+       164,
+       39
+      ],
+      [
+       "Though",
+       892,
+       2242,
+       142,
+       41
+      ],
+      [
+       "effective,",
+       1053,
+       2242,
+       163,
+       38
+      ],
+      [
+       "the",
+       1240,
+       2243,
+       54,
+       30
+      ],
+      [
+       "test",
+       1312,
+       2251,
+       58,
+       22
+      ],
+      [
+       "is",
+       1388,
+       2244,
+       23,
+       29
+      ],
+      [
+       "risky.",
+       1430,
+       2243,
+       91,
+       40
+      ]
+     ],
+     "text": "after the injection. Though effective, the test is risky.",
+     "x0": 531,
+     "x1": 1521,
+     "y0": 2242,
+     "y1": 2283,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 624,
+   "x1": 1840,
+   "y0": 1945,
+   "y1": 2283,
+   "kind": "body",
+   "cells": [
+    [
+     624
+    ],
+    [
+     531
+    ],
+    [
+     532
+    ],
+    [
+     531
+    ],
+    [
+     532
+    ],
+    [
+     531
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In SAT the patient is asked to count out aloud while sodium amytal is injected into an artery carrying blood to one side of the brain. If this is the hemisphere used in speech, the patient loses all track of his counting and experiences severe language difficulties for several minutes. If it is not, the patient can resume normal counting almost immediately after the injection. Though effective, the test is risky.",
+   "size": 13.27,
+   "text": "In SAT the patient is asked to count out aloud while sodium amytal is injected into an artery carrying blood to one side of the brain. If this is the hemisphere used in speech, the patient loses all track of his counting and experiences severe language difficulties for several minutes. If it is not, the patient can resume normal counting almost immediately after the injection. Though effective, the test is risky.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "CT",
+       624,
+       2303,
+       64,
+       30
+      ],
+      [
+       "scanning",
+       706,
+       2303,
+       174,
+       40
+      ],
+      [
+       "uses",
+       898,
+       2313,
+       67,
+       20
+      ],
+      [
+       "a",
+       984,
+       2314,
+       16,
+       19
+      ],
+      [
+       "narrow",
+       1018,
+       2314,
+       125,
+       19
+      ],
+      [
+       "beam",
+       1160,
+       2303,
+       94,
+       30
+      ],
+      [
+       "of",
+       1273,
+       2303,
+       40,
+       30
+      ],
+      [
+       "X-ray",
+       1324,
+       2304,
+       102,
+       39
+      ],
+      [
+       "to",
+       1444,
+       2311,
+       33,
+       23
+      ],
+      [
+       "create",
+       1497,
+       2312,
+       101,
+       22
+      ],
+      [
+       "brain",
+       1616,
+       2303,
+       88,
+       31
+      ],
+      [
+       "images",
+       1722,
+       2305,
+       117,
+       39
+      ]
+     ],
+     "text": "CT scanning uses a narrow beam of X-ray to create brain images",
+     "x0": 624,
+     "x1": 1839,
+     "y0": 2303,
+     "y1": 2344,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       531,
+       2361,
+       65,
+       31
+      ],
+      [
+       "take",
+       615,
+       2361,
+       69,
+       31
+      ],
+      [
+       "the",
+       704,
+       2361,
+       53,
+       31
+      ],
+      [
+       "form",
+       776,
+       2361,
+       84,
+       31
+      ],
+      [
+       "of",
+       879,
+       2361,
+       40,
+       31
+      ],
+      [
+       "a",
+       931,
+       2373,
+       13,
+       19
+      ],
+      [
+       "series",
+       965,
+       2363,
+       91,
+       29
+      ],
+      [
+       "of",
+       1076,
+       2361,
+       40,
+       31
+      ],
+      [
+       "brain",
+       1128,
+       2362,
+       88,
+       30
+      ],
+      [
+       "slices.",
+       1236,
+       2362,
+       96,
+       30
+      ],
+      [
+       "That",
+       1364,
+       2362,
+       83,
+       30
+      ],
+      [
+       "makes",
+       1467,
+       2362,
+       106,
+       31
+      ],
+      [
+       "it",
+       1593,
+       2364,
+       23,
+       29
+      ],
+      [
+       "possible",
+       1635,
+       2363,
+       135,
+       40
+      ],
+      [
+       "for",
+       1790,
+       2363,
+       50,
+       30
+      ]
+     ],
+     "text": "that take the form of a series of brain slices. That makes it possible for",
+     "x0": 531,
+     "x1": 1840,
+     "y0": 2361,
+     "y1": 2403,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       531,
+       2420,
+       53,
+       31
+      ],
+      [
+       "researchers",
+       612,
+       2421,
+       188,
+       30
+      ],
+      [
+       "to",
+       832,
+       2429,
+       34,
+       22
+      ],
+      [
+       "look",
+       897,
+       2421,
+       79,
+       30
+      ],
+      [
+       "inside",
+       1007,
+       2421,
+       98,
+       30
+      ],
+      [
+       "a",
+       1138,
+       2432,
+       15,
+       19
+      ],
+      [
+       "living",
+       1184,
+       2421,
+       99,
+       41
+      ],
+      [
+       "brain.",
+       1312,
+       2421,
+       99,
+       31
+      ],
+      [
+       "It",
+       1456,
+       2423,
+       26,
+       29
+      ],
+      [
+       "is",
+       1513,
+       2423,
+       23,
+       29
+      ],
+      [
+       "very",
+       1567,
+       2433,
+       75,
+       29
+      ],
+      [
+       "useful",
+       1675,
+       2422,
+       99,
+       31
+      ],
+      [
+       "in",
+       1806,
+       2424,
+       34,
+       28
+      ]
+     ],
+     "text": "the researchers to look inside a living brain. It is very useful in",
+     "x0": 531,
+     "x1": 1840,
+     "y0": 2420,
+     "y1": 2462,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "identifying",
+       531,
+       2480,
+       190,
+       41
+      ],
+      [
+       "brain",
+       747,
+       2480,
+       89,
+       32
+      ],
+      [
+       "lesions",
+       866,
+       2480,
+       114,
+       32
+      ],
+      [
+       "and",
+       1012,
+       2481,
+       61,
+       31
+      ],
+      [
+       "tumours,",
+       1104,
+       2489,
+       161,
+       31
+      ],
+      [
+       "though",
+       1304,
+       2481,
+       125,
+       41
+      ],
+      [
+       "the",
+       1460,
+       2481,
+       53,
+       31
+      ],
+      [
+       "image",
+       1546,
+       2483,
+       102,
+       39
+      ],
+      [
+       "that",
+       1681,
+       2482,
+       65,
+       31
+      ],
+      [
+       "CT",
+       1779,
+       2483,
+       60,
+       30
+      ]
+     ],
+     "text": "identifying brain lesions and tumours, though the image that CT",
+     "x0": 531,
+     "x1": 1839,
+     "y0": 2480,
+     "y1": 2522,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "scanning",
+       531,
+       2542,
+       152,
+       39
+      ],
+      [
+       "provides",
+       700,
+       2541,
+       148,
+       41
+      ],
+      [
+       "is",
+       866,
+       2542,
+       23,
+       30
+      ],
+      [
+       "static.",
+       907,
+       2542,
+       97,
+       30
+      ]
+     ],
+     "text": "scanning provides is static.",
+     "x0": 531,
+     "x1": 1004,
+     "y0": 2541,
+     "y1": 2582,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 624,
+   "x1": 1840,
+   "y0": 2303,
+   "y1": 2582,
+   "kind": "body",
+   "cells": [
+    [
+     624
+    ],
+    [
+     531
+    ],
+    [
+     531
+    ],
+    [
+     531
+    ],
+    [
+     531
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "CT scanning uses a narrow beam of X-ray to create brain images that take the form of a series of brain slices. That makes it possible for the researchers to look inside a living brain. It is very useful in identifying brain lesions and tumours, though the image that CT scanning provides is static.",
+   "size": 12.47,
+   "text": "CT scanning uses a narrow beam of X-ray to create brain images that take the form of a series of brain slices. That makes it possible for the researchers to look inside a living brain. It is very useful in identifying brain lesions and tumours, though the image that CT scanning provides is static.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "PET,",
+       624,
+       2601,
+       106,
+       37
+      ],
+      [
+       "however,",
+       754,
+       2600,
+       171,
+       38
+      ],
+      [
+       "makes",
+       949,
+       2600,
+       106,
+       31
+      ],
+      [
+       "it",
+       1074,
+       2602,
+       22,
+       29
+      ],
+      [
+       "possible",
+       1114,
+       2600,
+       134,
+       41
+      ],
+      [
+       "to",
+       1267,
+       2608,
+       34,
+       23
+      ],
+      [
+       "study",
+       1321,
+       2601,
+       92,
+       40
+      ],
+      [
+       "the",
+       1432,
+       2601,
+       53,
+       31
+      ],
+      [
+       "brain",
+       1504,
+       2601,
+       88,
+       31
+      ],
+      [
+       "in",
+       1612,
+       2603,
+       34,
+       29
+      ],
+      [
+       "action.",
+       1665,
+       2603,
+       116,
+       29
+      ],
+      [
+       "It",
+       1814,
+       2604,
+       26,
+       28
+      ]
+     ],
+     "text": "PET, however, makes it possible to study the brain in action. It",
+     "x0": 624,
+     "x1": 1840,
+     "y0": 2600,
+     "y1": 2641,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "has",
+       532,
+       2659,
+       52,
+       31
+      ],
+      [
+       "been",
+       602,
+       2660,
+       83,
+       30
+      ],
+      [
+       "found",
+       704,
+       2659,
+       103,
+       31
+      ],
+      [
+       "that",
+       825,
+       2660,
+       65,
+       30
+      ],
+      [
+       "when",
+       907,
+       2660,
+       99,
+       30
+      ],
+      [
+       "subjects",
+       1024,
+       2660,
+       133,
+       40
+      ],
+      [
+       "speak,",
+       1175,
+       2660,
+       110,
+       41
+      ],
+      [
+       "much",
+       1311,
+       2660,
+       98,
+       31
+      ],
+      [
+       "blood",
+       1429,
+       2661,
+       101,
+       30
+      ],
+      [
+       "flows",
+       1548,
+       2661,
+       91,
+       30
+      ],
+      [
+       "to",
+       1659,
+       2669,
+       33,
+       22
+      ],
+      [
+       "the",
+       1712,
+       2661,
+       54,
+       31
+      ],
+      [
+       "left",
+       1785,
+       2661,
+       55,
+       31
+      ]
+     ],
+     "text": "has been found that when subjects speak, much blood flows to the left",
+     "x0": 532,
+     "x1": 1840,
+     "y0": 2659,
+     "y1": 2701,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "hemisphere",
+       532,
+       2719,
+       201,
+       41
+      ],
+      [
+       "of",
+       752,
+       2719,
+       40,
+       31
+      ],
+      [
+       "the",
+       809,
+       2720,
+       53,
+       30
+      ],
+      [
+       "cortex",
+       888,
+       2728,
+       110,
+       22
+      ],
+      [
+       "and",
+       1022,
+       2720,
+       61,
+       30
+      ],
+      [
+       "to",
+       1107,
+       2728,
+       34,
+       22
+      ],
+      [
+       "Broca’s",
+       1166,
+       2720,
+       127,
+       31
+      ],
+      [
+       "area",
+       1318,
+       2731,
+       68,
+       20
+      ],
+      [
+       "(See",
+       1414,
+       2718,
+       86,
+       40
+      ],
+      [
+       "Figure",
+       1526,
+       2722,
+       111,
+       39
+      ],
+      [
+       "12-1)",
+       1664,
+       2719,
+       110,
+       40
+      ],
+      [
+       "in",
+       1808,
+       2723,
+       32,
+       29
+      ]
+     ],
+     "text": "hemisphere of the cortex and to Broca’s area (See Figure 12-1) in",
+     "x0": 532,
+     "x1": 1840,
+     "y0": 2718,
+     "y1": 2761,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 624,
+   "x1": 1840,
+   "y0": 2600,
+   "y1": 2761,
+   "kind": "body",
+   "cells": [
+    [
+     624
+    ],
+    [
+     532
+    ],
+    [
+     532
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "PET, however, makes it possible to study the brain in action. It has been found that when subjects speak, much blood flows to the left hemisphere of the cortex and to Broca’s area (See Figure 12-1) in",
+   "size": 13.54,
+   "text": "PET, however, makes it possible to study the brain in action. It has been found that when subjects speak, much blood flows to the left hemisphere of the cortex and to Broca’s area (See Figure 12-1) in",
+   "nlines": 3
+  }
+ ]
+}

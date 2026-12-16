@@ -1,0 +1,2961 @@
+{
+ "page": 17,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1868,
+ "body_size": 13.24,
+ "leading": 60.0,
+ "gap_med": 18.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "122 | A New Concise Course in Linguistics for Students of English",
+   "x0": 94,
+   "x1": 908,
+   "y0": 2902,
+   "y1": 2944
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "It",
+       552,
+       559,
+       26,
+       29
+      ],
+      [
+       "has",
+       596,
+       557,
+       52,
+       31
+      ],
+      [
+       "been",
+       667,
+       557,
+       84,
+       31
+      ],
+      [
+       "observed",
+       772,
+       557,
+       156,
+       31
+      ],
+      [
+       "that",
+       948,
+       557,
+       65,
+       31
+      ],
+      [
+       "in",
+       1033,
+       558,
+       33,
+       30
+      ],
+      [
+       "some",
+       1087,
+       568,
+       89,
+       20
+      ],
+      [
+       "speech",
+       1197,
+       557,
+       115,
+       41
+      ],
+      [
+       "communities,",
+       1334,
+       559,
+       243,
+       37
+      ],
+      [
+       "two",
+       1605,
+       566,
+       66,
+       22
+      ],
+      [
+       "languages",
+       1693,
+       557,
+       166,
+       41
+      ]
+     ],
+     "text": "It has been observed that in some speech communities, two languages",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 557,
+     "y1": 598,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       552,
+       628,
+       50,
+       20
+      ],
+      [
+       "used",
+       622,
+       617,
+       77,
+       31
+      ],
+      [
+       "side",
+       723,
+       617,
+       65,
+       31
+      ],
+      [
+       "by",
+       812,
+       617,
+       44,
+       41
+      ],
+      [
+       "side",
+       880,
+       617,
+       64,
+       31
+      ],
+      [
+       "with",
+       969,
+       617,
+       80,
+       31
+      ],
+      [
+       "each",
+       1074,
+       617,
+       77,
+       31
+      ],
+      [
+       "having",
+       1176,
+       617,
+       117,
+       41
+      ],
+      [
+       "a",
+       1317,
+       629,
+       15,
+       19
+      ],
+      [
+       "different",
+       1357,
+       617,
+       147,
+       31
+      ],
+      [
+       "role",
+       1528,
+       617,
+       67,
+       31
+      ],
+      [
+       "to",
+       1620,
+       626,
+       34,
+       22
+      ],
+      [
+       "play;",
+       1680,
+       617,
+       87,
+       41
+      ],
+      [
+       "and",
+       1798,
+       618,
+       62,
+       31
+      ]
+     ],
+     "text": "are used side by side with each having a different role to play; and",
+     "x0": 552,
+     "x1": 1860,
+     "y0": 617,
+     "y1": 658,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       552,
+       677,
+       152,
+       41
+      ],
+      [
+       "switching",
+       722,
+       677,
+       170,
+       41
+      ],
+      [
+       "occurs",
+       909,
+       689,
+       111,
+       20
+      ],
+      [
+       "when",
+       1040,
+       678,
+       98,
+       30
+      ],
+      [
+       "the",
+       1158,
+       677,
+       53,
+       32
+      ],
+      [
+       "situation",
+       1232,
+       679,
+       148,
+       30
+      ],
+      [
+       "changes.",
+       1400,
+       678,
+       145,
+       40
+      ],
+      [
+       "This",
+       1578,
+       678,
+       77,
+       31
+      ],
+      [
+       "constitutes",
+       1676,
+       680,
+       183,
+       29
+      ]
+     ],
+     "text": "language switching occurs when the situation changes. This constitutes",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 677,
+     "y1": 718,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       552,
+       737,
+       54,
+       31
+      ],
+      [
+       "situation",
+       624,
+       739,
+       148,
+       29
+      ],
+      [
+       "of",
+       791,
+       737,
+       41,
+       31
+      ],
+      [
+       "bilingualism.",
+       842,
+       737,
+       254,
+       41
+      ]
+     ],
+     "text": "the situation of bilingualism.",
+     "x0": 552,
+     "x1": 1096,
+     "y0": 737,
+     "y1": 778,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 552,
+   "x1": 1860,
+   "y0": 557,
+   "y1": 778,
+   "kind": "body",
+   "cells": [
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "It has been observed that in some speech communities, two languages are used side by side with each having a different role to play; and language switching occurs when the situation changes. This constitutes the situation of bilingualism.",
+   "size": 13.44,
+   "text": "It has been observed that in some speech communities, two languages are used side by side with each having a different role to play; and language switching occurs when the situation changes. This constitutes the situation of bilingualism.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Paraguay",
+       644,
+       798,
+       158,
+       39
+      ],
+      [
+       "is",
+       819,
+       798,
+       24,
+       29
+      ],
+      [
+       "one",
+       866,
+       808,
+       64,
+       20
+      ],
+      [
+       "of",
+       953,
+       797,
+       41,
+       31
+      ],
+      [
+       "the",
+       1010,
+       797,
+       53,
+       31
+      ],
+      [
+       "places",
+       1086,
+       797,
+       101,
+       41
+      ],
+      [
+       "where",
+       1209,
+       797,
+       110,
+       31
+      ],
+      [
+       "research",
+       1342,
+       797,
+       141,
+       31
+      ],
+      [
+       "on",
+       1506,
+       808,
+       45,
+       20
+      ],
+      [
+       "bilingualism",
+       1573,
+       797,
+       212,
+       41
+      ],
+      [
+       "has",
+       1808,
+       797,
+       52,
+       31
+      ]
+     ],
+     "text": "Paraguay is one of the places where research on bilingualism has",
+     "x0": 644,
+     "x1": 1860,
+     "y0": 797,
+     "y1": 838,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "been",
+       552,
+       856,
+       84,
+       31
+      ],
+      [
+       "carried",
+       663,
+       856,
+       119,
+       31
+      ],
+      [
+       "out.",
+       813,
+       864,
+       67,
+       23
+      ],
+      [
+       "The",
+       924,
+       856,
+       72,
+       31
+      ],
+      [
+       "two",
+       1028,
+       864,
+       67,
+       24
+      ],
+      [
+       "languages",
+       1126,
+       856,
+       167,
+       42
+      ],
+      [
+       "used",
+       1324,
+       857,
+       78,
+       31
+      ],
+      [
+       "there",
+       1433,
+       856,
+       88,
+       32
+      ],
+      [
+       "are",
+       1553,
+       868,
+       50,
+       20
+      ],
+      [
+       "Spanish",
+       1635,
+       857,
+       132,
+       41
+      ],
+      [
+       "and",
+       1798,
+       857,
+       63,
+       31
+      ]
+     ],
+     "text": "been carried out. The two languages used there are Spanish and",
+     "x0": 552,
+     "x1": 1861,
+     "y0": 856,
+     "y1": 898,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Guarani,",
+       553,
+       917,
+       156,
+       38
+      ],
+      [
+       "an",
+       741,
+       928,
+       39,
+       19
+      ],
+      [
+       "American",
+       810,
+       918,
+       170,
+       29
+      ],
+      [
+       "Indian",
+       1012,
+       917,
+       110,
+       31
+      ],
+      [
+       "language.",
+       1151,
+       917,
+       163,
+       41
+      ],
+      [
+       "A",
+       1356,
+       918,
+       30,
+       29
+      ],
+      [
+       "high",
+       1415,
+       917,
+       78,
+       41
+      ],
+      [
+       "percentage",
+       1522,
+       925,
+       189,
+       33
+      ],
+      [
+       "of",
+       1742,
+       917,
+       41,
+       31
+      ],
+      [
+       "the",
+       1806,
+       917,
+       53,
+       31
+      ]
+     ],
+     "text": "Guarani, an American Indian language. A high percentage of the",
+     "x0": 553,
+     "x1": 1859,
+     "y0": 917,
+     "y1": 958,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "population",
+       552,
+       976,
+       189,
+       41
+      ],
+      [
+       "know",
+       768,
+       976,
+       101,
+       32
+      ],
+      [
+       "and",
+       900,
+       976,
+       62,
+       32
+      ],
+      [
+       "use",
+       993,
+       988,
+       54,
+       20
+      ],
+      [
+       "both.",
+       1078,
+       977,
+       90,
+       31
+      ],
+      [
+       "After",
+       1212,
+       976,
+       90,
+       32
+      ],
+      [
+       "an",
+       1333,
+       988,
+       39,
+       20
+      ],
+      [
+       "analysis",
+       1403,
+       977,
+       126,
+       41
+      ],
+      [
+       "of",
+       1561,
+       977,
+       40,
+       31
+      ],
+      [
+       "questionnaire",
+       1626,
+       979,
+       233,
+       39
+      ]
+     ],
+     "text": "population know and use both. After an analysis of questionnaire",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 976,
+     "y1": 1018,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "results,",
+       552,
+       1037,
+       124,
+       39
+      ],
+      [
+       "Rubin",
+       700,
+       1037,
+       115,
+       31
+      ],
+      [
+       "(1968)",
+       837,
+       1034,
+       129,
+       42
+      ],
+      [
+       "defines",
+       993,
+       1037,
+       119,
+       31
+      ],
+      [
+       "five",
+       1132,
+       1037,
+       63,
+       31
+      ],
+      [
+       "major",
+       1216,
+       1038,
+       101,
+       40
+      ],
+      [
+       "variables",
+       1336,
+       1037,
+       147,
+       32
+      ],
+      [
+       "to",
+       1504,
+       1046,
+       33,
+       23
+      ],
+      [
+       "be",
+       1558,
+       1037,
+       40,
+       31
+      ],
+      [
+       "considered",
+       1620,
+       1038,
+       188,
+       31
+      ],
+      [
+       "in",
+       1827,
+       1039,
+       33,
+       29
+      ]
+     ],
+     "text": "results, Rubin (1968) defines five major variables to be considered in",
+     "x0": 552,
+     "x1": 1860,
+     "y0": 1034,
+     "y1": 1078,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "predicting",
+       552,
+       1097,
+       179,
+       41
+      ],
+      [
+       "language",
+       747,
+       1097,
+       153,
+       41
+      ],
+      [
+       "usage",
+       919,
+       1109,
+       92,
+       29
+      ],
+      [
+       "in",
+       1030,
+       1099,
+       34,
+       29
+      ],
+      [
+       "Paraguay:",
+       1081,
+       1099,
+       173,
+       40
+      ]
+     ],
+     "text": "predicting language usage in Paraguay:",
+     "x0": 552,
+     "x1": 1254,
+     "y0": 1097,
+     "y1": 1139,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 644,
+   "x1": 1861,
+   "y0": 797,
+   "y1": 1139,
+   "kind": "body",
+   "cells": [
+    [
+     644
+    ],
+    [
+     552
+    ],
+    [
+     553
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Paraguay is one of the places where research on bilingualism has been carried out. The two languages used there are Spanish and Guarani, an American Indian language. A high percentage of the population know and use both. After an analysis of questionnaire results, Rubin (1968) defines five major variables to be considered in predicting language usage in Paraguay:",
+   "size": 12.69,
+   "text": "Paraguay is one of the places where research on bilingualism has been carried out. The two languages used there are Spanish and Guarani, an American Indian language. A high percentage of the population know and use both. After an analysis of questionnaire results, Rubin (1968) defines five major variables to be considered in predicting language usage in Paraguay:",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(1)",
+       648,
+       1178,
+       63,
+       41
+      ],
+      [
+       "location",
+       744,
+       1180,
+       141,
+       31
+      ],
+      [
+       "of",
+       903,
+       1180,
+       41,
+       31
+      ],
+      [
+       "the",
+       955,
+       1180,
+       53,
+       31
+      ],
+      [
+       "interaction",
+       1027,
+       1182,
+       188,
+       29
+      ]
+     ],
+     "text": "(1) location of the interaction",
+     "x0": 648,
+     "x1": 1215,
+     "y0": 1178,
+     "y1": 1219,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 1215,
+   "y0": 1178,
+   "y1": 1219,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "(1) location of the interaction",
+   "size": 13.74,
+   "text": "(1) location of the interaction",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(2)",
+       649,
+       1237,
+       62,
+       42
+      ],
+      [
+       "formality-informality",
+       744,
+       1240,
+       370,
+       42
+      ],
+      [
+       "of",
+       1133,
+       1240,
+       40,
+       32
+      ],
+      [
+       "the",
+       1184,
+       1240,
+       53,
+       32
+      ],
+      [
+       "interaction",
+       1256,
+       1242,
+       188,
+       30
+      ]
+     ],
+     "text": "(2) formality-informality of the interaction",
+     "x0": 649,
+     "x1": 1444,
+     "y0": 1237,
+     "y1": 1282,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1444,
+   "y0": 1237,
+   "y1": 1282,
+   "kind": "body",
+   "cells": [
+    [
+     649
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "(2) formality-informality of the interaction",
+   "size": 13.24,
+   "text": "(2) formality-informality of the interaction",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(3)",
+       649,
+       1298,
+       62,
+       41
+      ],
+      [
+       "degree",
+       745,
+       1301,
+       115,
+       40
+      ],
+      [
+       "of",
+       880,
+       1301,
+       40,
+       30
+      ],
+      [
+       "intimacy",
+       931,
+       1302,
+       151,
+       39
+      ],
+      [
+       "of",
+       1100,
+       1301,
+       40,
+       31
+      ],
+      [
+       "the",
+       1152,
+       1301,
+       53,
+       31
+      ],
+      [
+       "speakers",
+       1224,
+       1301,
+       141,
+       41
+      ]
+     ],
+     "text": "(3) degree of intimacy of the speakers",
+     "x0": 649,
+     "x1": 1365,
+     "y0": 1298,
+     "y1": 1342,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1365,
+   "y0": 1298,
+   "y1": 1342,
+   "kind": "body",
+   "cells": [
+    [
+     649
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "(3) degree of intimacy of the speakers",
+   "size": 13.41,
+   "text": "(3) degree of intimacy of the speakers",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(4)",
+       649,
+       1357,
+       62,
+       42
+      ],
+      [
+       "degree",
+       745,
+       1360,
+       115,
+       41
+      ],
+      [
+       "of",
+       880,
+       1360,
+       40,
+       31
+      ],
+      [
+       "seriousness",
+       931,
+       1362,
+       187,
+       30
+      ],
+      [
+       "of",
+       1137,
+       1360,
+       40,
+       31
+      ],
+      [
+       "the",
+       1189,
+       1360,
+       53,
+       32
+      ],
+      [
+       "discourse",
+       1260,
+       1361,
+       159,
+       31
+      ]
+     ],
+     "text": "(4) degree of seriousness of the discourse",
+     "x0": 649,
+     "x1": 1419,
+     "y0": 1357,
+     "y1": 1401,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1419,
+   "y0": 1357,
+   "y1": 1401,
+   "kind": "body",
+   "cells": [
+    [
+     649
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "(4) degree of seriousness of the discourse",
+   "size": 13.21,
+   "text": "(4) degree of seriousness of the discourse",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(5)",
+       649,
+       1417,
+       62,
+       42
+      ],
+      [
+       "sex",
+       745,
+       1432,
+       54,
+       19
+      ],
+      [
+       "of",
+       817,
+       1420,
+       40,
+       31
+      ],
+      [
+       "the",
+       869,
+       1420,
+       53,
+       31
+      ],
+      [
+       "participants",
+       941,
+       1422,
+       197,
+       39
+      ]
+     ],
+     "text": "(5) sex of the participants",
+     "x0": 649,
+     "x1": 1138,
+     "y0": 1417,
+     "y1": 1461,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 649,
+   "x1": 1138,
+   "y0": 1417,
+   "y1": 1461,
+   "kind": "body",
+   "cells": [
+    [
+     649
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "(5) sex of the participants",
+   "size": 13.59,
+   "text": "(5) sex of the participants",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "A",
+       644,
+       1504,
+       30,
+       30
+      ],
+      [
+       "typical",
+       695,
+       1503,
+       113,
+       41
+      ],
+      [
+       "example",
+       834,
+       1503,
+       144,
+       41
+      ],
+      [
+       "of",
+       1004,
+       1503,
+       40,
+       31
+      ],
+      [
+       "a",
+       1062,
+       1515,
+       15,
+       20
+      ],
+      [
+       "bilingual",
+       1101,
+       1504,
+       150,
+       40
+      ],
+      [
+       "community",
+       1277,
+       1505,
+       203,
+       39
+      ],
+      [
+       "is",
+       1504,
+       1505,
+       23,
+       30
+      ],
+      [
+       "an",
+       1552,
+       1515,
+       40,
+       20
+      ],
+      [
+       "ethnic",
+       1616,
+       1504,
+       107,
+       31
+      ],
+      [
+       "ghetto",
+       1749,
+       1504,
+       110,
+       41
+      ]
+     ],
+     "text": "A typical example of a bilingual community is an ethnic ghetto",
+     "x0": 644,
+     "x1": 1859,
+     "y0": 1503,
+     "y1": 1545,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "where",
+       552,
+       1563,
+       110,
+       31
+      ],
+      [
+       "most",
+       686,
+       1571,
+       84,
+       23
+      ],
+      [
+       "of",
+       799,
+       1563,
+       40,
+       31
+      ],
+      [
+       "the",
+       861,
+       1563,
+       53,
+       31
+      ],
+      [
+       "inhabitants",
+       942,
+       1563,
+       189,
+       32
+      ],
+      [
+       "are",
+       1159,
+       1575,
+       49,
+       20
+      ],
+      [
+       "either",
+       1238,
+       1564,
+       101,
+       31
+      ],
+      [
+       "immigrants",
+       1366,
+       1565,
+       195,
+       40
+      ],
+      [
+       "or",
+       1590,
+       1576,
+       37,
+       19
+      ],
+      [
+       "children",
+       1656,
+       1564,
+       141,
+       31
+      ],
+      [
+       "of",
+       1827,
+       1564,
+       40,
+       31
+      ]
+     ],
+     "text": "where most of the inhabitants are either immigrants or children of",
+     "x0": 552,
+     "x1": 1867,
+     "y0": 1563,
+     "y1": 1605,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "immigrants.",
+       552,
+       1624,
+       207,
+       40
+      ],
+      [
+       "Bilingualism",
+       797,
+       1623,
+       219,
+       41
+      ],
+      [
+       "also",
+       1045,
+       1624,
+       63,
+       31
+      ],
+      [
+       "occurs",
+       1139,
+       1635,
+       111,
+       20
+      ],
+      [
+       "in",
+       1280,
+       1625,
+       33,
+       30
+      ],
+      [
+       "countries",
+       1344,
+       1626,
+       159,
+       29
+      ],
+      [
+       "and",
+       1533,
+       1624,
+       63,
+       31
+      ],
+      [
+       "regions",
+       1625,
+       1626,
+       125,
+       39
+      ],
+      [
+       "with",
+       1781,
+       1625,
+       79,
+       31
+      ]
+     ],
+     "text": "immigrants. Bilingualism also occurs in countries and regions with",
+     "x0": 552,
+     "x1": 1860,
+     "y0": 1623,
+     "y1": 1665,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "substantial",
+       552,
+       1683,
+       179,
+       32
+      ],
+      [
+       "populations",
+       747,
+       1683,
+       203,
+       41
+      ],
+      [
+       "speaking",
+       965,
+       1684,
+       151,
+       41
+      ],
+      [
+       "different",
+       1130,
+       1683,
+       147,
+       32
+      ],
+      [
+       "languages",
+       1291,
+       1684,
+       166,
+       41
+      ],
+      [
+       "and",
+       1473,
+       1685,
+       62,
+       31
+      ],
+      [
+       "with",
+       1549,
+       1685,
+       80,
+       31
+      ],
+      [
+       "the",
+       1645,
+       1684,
+       53,
+       32
+      ],
+      [
+       "need",
+       1714,
+       1685,
+       83,
+       31
+      ],
+      [
+       "for",
+       1812,
+       1685,
+       49,
+       31
+      ]
+     ],
+     "text": "substantial populations speaking different languages and with the need for",
+     "x0": 552,
+     "x1": 1861,
+     "y0": 1683,
+     "y1": 1725,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "more",
+       552,
+       1755,
+       92,
+       19
+      ],
+      [
+       "than",
+       663,
+       1744,
+       75,
+       31
+      ],
+      [
+       "one",
+       757,
+       1755,
+       63,
+       20
+      ],
+      [
+       "standard",
+       839,
+       1744,
+       144,
+       31
+      ],
+      [
+       "language.",
+       1000,
+       1744,
+       163,
+       41
+      ],
+      [
+       "A",
+       1192,
+       1745,
+       30,
+       30
+      ],
+      [
+       "typical",
+       1241,
+       1745,
+       114,
+       41
+      ],
+      [
+       "example",
+       1374,
+       1745,
+       144,
+       41
+      ],
+      [
+       "is",
+       1537,
+       1746,
+       23,
+       30
+      ],
+      [
+       "Canada,",
+       1581,
+       1745,
+       145,
+       39
+      ],
+      [
+       "where",
+       1751,
+       1745,
+       109,
+       31
+      ]
+     ],
+     "text": "more than one standard language. A typical example is Canada, where",
+     "x0": 552,
+     "x1": 1860,
+     "y0": 1744,
+     "y1": 1786,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "both",
+       552,
+       1804,
+       81,
+       31
+      ],
+      [
+       "French",
+       658,
+       1804,
+       121,
+       31
+      ],
+      [
+       "and",
+       807,
+       1805,
+       62,
+       30
+      ],
+      [
+       "English",
+       895,
+       1804,
+       129,
+       41
+      ],
+      [
+       "are",
+       1051,
+       1816,
+       50,
+       20
+      ],
+      [
+       "recognized",
+       1129,
+       1805,
+       192,
+       41
+      ],
+      [
+       "as",
+       1349,
+       1816,
+       29,
+       20
+      ],
+      [
+       "official",
+       1406,
+       1805,
+       116,
+       32
+      ],
+      [
+       "languages.",
+       1549,
+       1805,
+       177,
+       42
+      ],
+      [
+       "So",
+       1767,
+       1807,
+       42,
+       30
+      ],
+      [
+       "is",
+       1837,
+       1808,
+       23,
+       29
+      ]
+     ],
+     "text": "both French and English are recognized as official languages. So is",
+     "x0": 552,
+     "x1": 1860,
+     "y0": 1804,
+     "y1": 1847,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Belgium,",
+       552,
+       1864,
+       166,
+       41
+      ],
+      [
+       "where",
+       748,
+       1864,
+       109,
+       31
+      ],
+      [
+       "French",
+       886,
+       1865,
+       122,
+       31
+      ],
+      [
+       "and",
+       1035,
+       1865,
+       62,
+       31
+      ],
+      [
+       "Flemish",
+       1124,
+       1865,
+       135,
+       31
+      ],
+      [
+       "Dutch",
+       1286,
+       1865,
+       112,
+       31
+      ],
+      [
+       "are",
+       1426,
+       1877,
+       49,
+       19
+      ],
+      [
+       "both",
+       1503,
+       1865,
+       81,
+       31
+      ],
+      [
+       "recognized",
+       1612,
+       1866,
+       192,
+       41
+      ],
+      [
+       "as",
+       1832,
+       1878,
+       28,
+       19
+      ]
+     ],
+     "text": "Belgium, where French and Flemish Dutch are both recognized as",
+     "x0": 552,
+     "x1": 1860,
+     "y0": 1864,
+     "y1": 1907,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "official",
+       554,
+       1924,
+       116,
+       31
+      ],
+      [
+       "languages.",
+       686,
+       1924,
+       178,
+       41
+      ],
+      [
+       "Other",
+       895,
+       1925,
+       107,
+       31
+      ],
+      [
+       "countries",
+       1022,
+       1926,
+       159,
+       30
+      ],
+      [
+       "and",
+       1202,
+       1926,
+       62,
+       30
+      ],
+      [
+       "regions",
+       1284,
+       1927,
+       124,
+       39
+      ],
+      [
+       "in",
+       1429,
+       1927,
+       33,
+       29
+      ],
+      [
+       "the",
+       1483,
+       1926,
+       53,
+       31
+      ],
+      [
+       "world",
+       1557,
+       1926,
+       104,
+       31
+      ],
+      [
+       "which",
+       1680,
+       1926,
+       110,
+       31
+      ],
+      [
+       "are",
+       1810,
+       1937,
+       50,
+       20
+      ]
+     ],
+     "text": "official languages. Other countries and regions in the world which are",
+     "x0": 554,
+     "x1": 1860,
+     "y0": 1924,
+     "y1": 1966,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "bilingual",
+       552,
+       1984,
+       152,
+       41
+      ],
+      [
+       "include",
+       721,
+       1984,
+       128,
+       31
+      ],
+      [
+       "Australia,",
+       867,
+       1985,
+       168,
+       38
+      ],
+      [
+       "Singapore,",
+       1060,
+       1986,
+       190,
+       40
+      ],
+      [
+       "Switzerland,",
+       1275,
+       1985,
+       221,
+       39
+      ],
+      [
+       "Pakistan,",
+       1520,
+       1985,
+       159,
+       39
+      ],
+      [
+       "Uganda,",
+       1703,
+       1986,
+       153,
+       41
+      ]
+     ],
+     "text": "bilingual include Australia, Singapore, Switzerland, Pakistan, Uganda,",
+     "x0": 552,
+     "x1": 1856,
+     "y0": 1984,
+     "y1": 2027,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       553,
+       2044,
+       62,
+       31
+      ],
+      [
+       "part",
+       634,
+       2052,
+       67,
+       33
+      ],
+      [
+       "of",
+       717,
+       2044,
+       41,
+       31
+      ],
+      [
+       "U.S.",
+       767,
+       2045,
+       90,
+       30
+      ],
+      [
+       "A.",
+       872,
+       2046,
+       40,
+       29
+      ],
+      [
+       "As",
+       940,
+       2046,
+       43,
+       29
+      ],
+      [
+       "a",
+       994,
+       2040,
+       14,
+       50
+      ],
+      [
+       "result",
+       1032,
+       2045,
+       94,
+       31
+      ],
+      [
+       "of",
+       1142,
+       2045,
+       41,
+       31
+      ],
+      [
+       "increasing",
+       1192,
+       2046,
+       175,
+       40
+      ],
+      [
+       "immigration",
+       1381,
+       2047,
+       218,
+       39
+      ],
+      [
+       "in",
+       1614,
+       2047,
+       34,
+       29
+      ],
+      [
+       "the",
+       1664,
+       2046,
+       54,
+       31
+      ],
+      [
+       "world,",
+       1734,
+       2046,
+       121,
+       39
+      ]
+     ],
+     "text": "and part of U.S. A. As a result of increasing immigration in the world,",
+     "x0": 553,
+     "x1": 1855,
+     "y0": 2040,
+     "y1": 2090,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "bilingualism",
+       552,
+       2104,
+       213,
+       41
+      ],
+      [
+       "is",
+       782,
+       2106,
+       23,
+       29
+      ],
+      [
+       "spreading.",
+       823,
+       2104,
+       175,
+       42
+      ]
+     ],
+     "text": "bilingualism is spreading.",
+     "x0": 552,
+     "x1": 998,
+     "y0": 2104,
+     "y1": 2146,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 644,
+   "x1": 1867,
+   "y0": 1503,
+   "y1": 2146,
+   "kind": "body",
+   "cells": [
+    [
+     644
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     552
+    ],
+    [
+     554
+    ],
+    [
+     552
+    ],
+    [
+     553
+    ],
+    [
+     552
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "A typical example of a bilingual community is an ethnic ghetto where most of the inhabitants are either immigrants or children of immigrants. Bilingualism also occurs in countries and regions with substantial populations speaking different languages and with the need for more than one standard language. A typical example is Canada, where both French and English are recognized as official languages. So is Belgium, where French and Flemish Dutch are both recognized as official languages. Other countries and regions in the world which are bilingual include Australia, Singapore, Switzerland, Pakistan, Uganda, and part of U.S. A. As a result of increasing immigration in the world, bilingualism is spreading.",
+   "size": 12.29,
+   "text": "A typical example of a bilingual community is an ethnic ghetto where most of the inhabitants are either immigrants or children of immigrants. Bilingualism also occurs in countries and regions with substantial populations speaking different languages and with the need for more than one standard language. A typical example is Canada, where both French and English are recognized as official languages. So is Belgium, where French and Flemish Dutch are both recognized as official languages. Other countries and regions in the world which are bilingual include Australia, Singapore, Switzerland, Pakistan, Uganda, and part of U.S. A. As a result of increasing immigration in the world, bilingualism is spreading.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       645,
+       2164,
+       72,
+       31
+      ],
+      [
+       "term",
+       736,
+       2173,
+       82,
+       23
+      ],
+      [
+       "diglossia,",
+       839,
+       2165,
+       185,
+       41
+      ],
+      [
+       "first",
+       1052,
+       2165,
+       64,
+       32
+      ],
+      [
+       "used",
+       1137,
+       2166,
+       77,
+       31
+      ],
+      [
+       "by",
+       1236,
+       2165,
+       43,
+       42
+      ],
+      [
+       "Ferguson",
+       1302,
+       2168,
+       160,
+       39
+      ],
+      [
+       "in",
+       1484,
+       2168,
+       33,
+       29
+      ],
+      [
+       "1959,",
+       1541,
+       2168,
+       102,
+       37
+      ],
+      [
+       "refers",
+       1672,
+       2166,
+       93,
+       32
+      ],
+      [
+       "to",
+       1788,
+       2175,
+       34,
+       23
+      ],
+      [
+       "a",
+       1845,
+       2179,
+       16,
+       19
+      ]
+     ],
+     "text": "The term diglossia, first used by Ferguson in 1959, refers to a",
+     "x0": 645,
+     "x1": 1861,
+     "y0": 2164,
+     "y1": 2207,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sociolinguistic",
+       553,
+       2224,
+       247,
+       42
+      ],
+      [
+       "situation",
+       828,
+       2227,
+       149,
+       30
+      ],
+      [
+       "similar",
+       1008,
+       2226,
+       114,
+       31
+      ],
+      [
+       "to",
+       1152,
+       2234,
+       34,
+       23
+      ],
+      [
+       "bilingualism.",
+       1217,
+       2226,
+       222,
+       42
+      ],
+      [
+       "But",
+       1481,
+       2228,
+       65,
+       30
+      ],
+      [
+       "instead",
+       1576,
+       2227,
+       120,
+       31
+      ],
+      [
+       "of",
+       1728,
+       2227,
+       40,
+       32
+      ],
+      [
+       "two",
+       1793,
+       2236,
+       67,
+       23
+      ]
+     ],
+     "text": "sociolinguistic situation similar to bilingualism. But instead of two",
+     "x0": 553,
+     "x1": 1860,
+     "y0": 2224,
+     "y1": 2268,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "different",
+       554,
+       2285,
+       147,
+       32
+      ],
+      [
+       "languages,",
+       718,
+       2286,
+       183,
+       41
+      ],
+      [
+       "in",
+       930,
+       2288,
+       33,
+       29
+      ],
+      [
+       "a",
+       985,
+       2298,
+       15,
+       20
+      ],
+      [
+       "diglossic",
+       1023,
+       2287,
+       144,
+       41
+      ],
+      [
+       "situation",
+       1190,
+       2288,
+       148,
+       31
+      ],
+      [
+       "two",
+       1360,
+       2296,
+       67,
+       23
+      ],
+      [
+       "varieties",
+       1449,
+       2289,
+       142,
+       30
+      ],
+      [
+       "of",
+       1614,
+       2288,
+       41,
+       31
+      ],
+      [
+       "a",
+       1670,
+       2300,
+       16,
+       19
+      ],
+      [
+       "language",
+       1708,
+       2288,
+       152,
+       42
+      ]
+     ],
+     "text": "different languages, in a diglossic situation two varieties of a language",
+     "x0": 554,
+     "x1": 1860,
+     "y0": 2285,
+     "y1": 2330,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "exist",
+       554,
+       2348,
+       77,
+       30
+      ],
+      [
+       "side",
+       656,
+       2347,
+       65,
+       31
+      ],
+      [
+       "by",
+       750,
+       2347,
+       42,
+       41
+      ],
+      [
+       "side",
+       822,
+       2347,
+       64,
+       32
+      ],
+      [
+       "throughout",
+       917,
+       2347,
+       200,
+       42
+      ],
+      [
+       "the",
+       1146,
+       2348,
+       53,
+       32
+      ],
+      [
+       "community,",
+       1229,
+       2350,
+       220,
+       40
+      ],
+      [
+       "with",
+       1484,
+       2349,
+       79,
+       31
+      ],
+      [
+       "each",
+       1593,
+       2349,
+       77,
+       32
+      ],
+      [
+       "having",
+       1699,
+       2349,
+       117,
+       42
+      ],
+      [
+       "a",
+       1845,
+       2361,
+       16,
+       20
+      ]
+     ],
+     "text": "exist side by side throughout the community, with each having a",
+     "x0": 554,
+     "x1": 1861,
+     "y0": 2347,
+     "y1": 2391,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "definite",
+       554,
+       2407,
+       130,
+       31
+      ],
+      [
+       "role",
+       701,
+       2408,
+       66,
+       30
+      ],
+      [
+       "to",
+       784,
+       2416,
+       33,
+       23
+      ],
+      [
+       "play.",
+       833,
+       2408,
+       81,
+       40
+      ],
+      [
+       "The",
+       943,
+       2408,
+       71,
+       31
+      ],
+      [
+       "language",
+       1029,
+       2408,
+       153,
+       41
+      ],
+      [
+       "which",
+       1198,
+       2409,
+       108,
+       31
+      ],
+      [
+       "Ferguson",
+       1323,
+       2411,
+       160,
+       38
+      ],
+      [
+       "used",
+       1499,
+       2410,
+       77,
+       30
+      ],
+      [
+       "as",
+       1591,
+       2421,
+       29,
+       20
+      ],
+      [
+       "examples",
+       1636,
+       2410,
+       158,
+       41
+      ],
+      [
+       "are",
+       1810,
+       2422,
+       50,
+       19
+      ]
+     ],
+     "text": "definite role to play. The language which Ferguson used as examples are",
+     "x0": 554,
+     "x1": 1860,
+     "y0": 2407,
+     "y1": 2451,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Arabic,",
+       552,
+       2466,
+       133,
+       39
+      ],
+      [
+       "Modern",
+       710,
+       2467,
+       144,
+       31
+      ],
+      [
+       "Greek,",
+       879,
+       2468,
+       124,
+       37
+      ],
+      [
+       "Swiss",
+       1034,
+       2469,
+       91,
+       30
+      ],
+      [
+       "German",
+       1150,
+       2469,
+       141,
+       30
+      ],
+      [
+       "and",
+       1315,
+       2469,
+       62,
+       30
+      ],
+      [
+       "Haitian",
+       1400,
+       2470,
+       128,
+       30
+      ],
+      [
+       "Creole.",
+       1553,
+       2469,
+       128,
+       31
+      ],
+      [
+       "Each",
+       1718,
+       2470,
+       85,
+       31
+      ],
+      [
+       "of",
+       1828,
+       2469,
+       40,
+       32
+      ]
+     ],
+     "text": "Arabic, Modern Greek, Swiss German and Haitian Creole. Each of",
+     "x0": 552,
+     "x1": 1868,
+     "y0": 2466,
+     "y1": 2505,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "these",
+       554,
+       2526,
+       86,
+       31
+      ],
+      [
+       "languages",
+       658,
+       2527,
+       166,
+       40
+      ],
+      [
+       "has",
+       846,
+       2527,
+       52,
+       31
+      ],
+      [
+       "two",
+       922,
+       2536,
+       66,
+       22
+      ],
+      [
+       "varieties:",
+       1012,
+       2529,
+       158,
+       35
+      ],
+      [
+       "the",
+       1200,
+       2528,
+       52,
+       31
+      ],
+      [
+       "high",
+       1277,
+       2528,
+       77,
+       41
+      ],
+      [
+       "variety",
+       1376,
+       2530,
+       118,
+       39
+      ],
+      [
+       "(H)",
+       1521,
+       2527,
+       82,
+       41
+      ],
+      [
+       "and",
+       1634,
+       2530,
+       62,
+       30
+      ],
+      [
+       "the",
+       1719,
+       2530,
+       53,
+       30
+      ],
+      [
+       "low",
+       1795,
+       2530,
+       66,
+       30
+      ]
+     ],
+     "text": "these languages has two varieties: the high variety (H) and the low",
+     "x0": 554,
+     "x1": 1861,
+     "y0": 2526,
+     "y1": 2569,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "variety",
+       552,
+       2587,
+       120,
+       40
+      ],
+      [
+       "(L).",
+       708,
+       2584,
+       103,
+       41
+      ],
+      [
+       "The",
+       861,
+       2587,
+       71,
+       31
+      ],
+      [
+       "two",
+       970,
+       2596,
+       67,
+       22
+      ],
+      [
+       "varieties",
+       1074,
+       2589,
+       141,
+       30
+      ],
+      [
+       "have",
+       1253,
+       2588,
+       79,
+       31
+      ],
+      [
+       "overt",
+       1370,
+       2597,
+       90,
+       22
+      ],
+      [
+       "recognition",
+       1497,
+       2590,
+       203,
+       40
+      ],
+      [
+       "in",
+       1736,
+       2591,
+       34,
+       29
+      ],
+      [
+       "the",
+       1807,
+       2590,
+       54,
+       31
+      ]
+     ],
+     "text": "variety (L). The two varieties have overt recognition in the",
+     "x0": 552,
+     "x1": 1861,
+     "y0": 2584,
+     "y1": 2630,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "community",
+       554,
+       2648,
+       204,
+       39
+      ],
+      [
+       "and",
+       776,
+       2647,
+       62,
+       30
+      ],
+      [
+       "have",
+       855,
+       2647,
+       80,
+       31
+      ],
+      [
+       "commonly",
+       954,
+       2648,
+       190,
+       40
+      ],
+      [
+       "known",
+       1162,
+       2648,
+       124,
+       31
+      ],
+      [
+       "and",
+       1304,
+       2648,
+       62,
+       31
+      ],
+      [
+       "used",
+       1383,
+       2648,
+       77,
+       32
+      ],
+      [
+       "labels:",
+       1477,
+       2648,
+       110,
+       36
+      ]
+     ],
+     "text": "community and have commonly known and used labels:",
+     "x0": 554,
+     "x1": 1587,
+     "y0": 2647,
+     "y1": 2688,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 645,
+   "x1": 1868,
+   "y0": 2164,
+   "y1": 2688,
+   "kind": "body",
+   "cells": [
+    [
+     645
+    ],
+    [
+     553
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ],
+    [
+     554
+    ],
+    [
+     552
+    ],
+    [
+     554
+    ],
+    [
+     552
+    ],
+    [
+     554
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The term diglossia, first used by Ferguson in 1959, refers to a sociolinguistic situation similar to bilingualism. But instead of two different languages, in a diglossic situation two varieties of a language exist side by side throughout the community, with each having a definite role to play. The language which Ferguson used as examples are Arabic, Modern Greek, Swiss German and Haitian Creole. Each of these languages has two varieties: the high variety (H) and the low variety (L). The two varieties have overt recognition in the community and have commonly known and used labels:",
+   "size": 13.03,
+   "text": "The term diglossia, first used by Ferguson in 1959, refers to a sociolinguistic situation similar to bilingualism. But instead of two different languages, in a diglossic situation two varieties of a language exist side by side throughout the community, with each having a definite role to play. The language which Ferguson used as examples are Arabic, Modern Greek, Swiss German and Haitian Creole. Each of these languages has two varieties: the high variety (H) and the low variety (L). The two varieties have overt recognition in the community and have commonly known and used labels:",
+   "nlines": 9
+  }
+ ]
+}

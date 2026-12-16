@@ -1,0 +1,3479 @@
+{
+ "page": 5,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1935,
+ "body_size": 13.94,
+ "leading": 60.0,
+ "gap_med": 18.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 7 Language Change",
+   "x0": 1470,
+   "x1": 1911,
+   "y0": 2906,
+   "y1": 2940
+  },
+  {
+   "text": "107",
+   "x0": 1965,
+   "x1": 2030,
+   "y0": 2907,
+   "y1": 2935
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "less",
+       618,
+       278,
+       56,
+       30
+      ],
+      [
+       "formal",
+       692,
+       277,
+       112,
+       31
+      ],
+      [
+       "style",
+       821,
+       278,
+       76,
+       40
+      ],
+      [
+       "is",
+       916,
+       279,
+       22,
+       29
+      ],
+      [
+       "usually",
+       957,
+       277,
+       117,
+       41
+      ],
+      [
+       "used",
+       1092,
+       277,
+       77,
+       31
+      ],
+      [
+       "with",
+       1187,
+       277,
+       79,
+       31
+      ],
+      [
+       "children.",
+       1285,
+       277,
+       152,
+       31
+      ],
+      [
+       "The",
+       1468,
+       277,
+       71,
+       31
+      ],
+      [
+       "next",
+       1557,
+       286,
+       77,
+       21
+      ],
+      [
+       "generation",
+       1651,
+       279,
+       186,
+       38
+      ],
+      [
+       "may",
+       1855,
+       288,
+       72,
+       29
+      ]
+     ],
+     "text": "less formal style is usually used with children. The next generation may",
+     "x0": 618,
+     "x1": 1927,
+     "y0": 277,
+     "y1": 318,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "use",
+       619,
+       349,
+       54,
+       20
+      ],
+      [
+       "only",
+       694,
+       338,
+       77,
+       40
+      ],
+      [
+       "the",
+       793,
+       338,
+       53,
+       31
+      ],
+      [
+       "“me”",
+       871,
+       335,
+       95,
+       34
+      ],
+      [
+       "form",
+       994,
+       337,
+       85,
+       31
+      ],
+      [
+       "of",
+       1101,
+       337,
+       40,
+       31
+      ],
+      [
+       "the",
+       1157,
+       337,
+       53,
+       31
+      ],
+      [
+       "pronoun",
+       1232,
+       348,
+       152,
+       30
+      ],
+      [
+       "in",
+       1406,
+       338,
+       34,
+       30
+      ],
+      [
+       "this",
+       1463,
+       337,
+       58,
+       31
+      ],
+      [
+       "construction.",
+       1544,
+       338,
+       229,
+       30
+      ],
+      [
+       "In",
+       1810,
+       338,
+       35,
+       30
+      ],
+      [
+       "this",
+       1868,
+       337,
+       59,
+       31
+      ]
+     ],
+     "text": "use only the “me” form of the pronoun in this construction. In this",
+     "x0": 619,
+     "x1": 1927,
+     "y0": 335,
+     "y1": 378,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "case,",
+       620,
+       408,
+       84,
+       27
+      ],
+      [
+       "the",
+       728,
+       397,
+       53,
+       31
+      ],
+      [
+       "grammar",
+       800,
+       408,
+       157,
+       30
+      ],
+      [
+       "is",
+       974,
+       398,
+       23,
+       30
+      ],
+      [
+       "changed.",
+       1016,
+       396,
+       154,
+       41
+      ]
+     ],
+     "text": "case, the grammar is changed.",
+     "x0": 620,
+     "x1": 1170,
+     "y0": 396,
+     "y1": 438,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 618,
+   "x1": 1927,
+   "y0": 277,
+   "y1": 438,
+   "kind": "body",
+   "cells": [
+    [
+     618
+    ],
+    [
+     619
+    ],
+    [
+     620
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "less formal style is usually used with children. The next generation may use only the “me” form of the pronoun in this construction. In this case, the grammar is changed.",
+   "size": 12.96,
+   "text": "less formal style is usually used with children. The next generation may use only the “me” form of the pronoun in this construction. In this case, the grammar is changed.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Another",
+       711,
+       457,
+       147,
+       31
+      ],
+      [
+       "cause",
+       876,
+       468,
+       90,
+       20
+      ],
+      [
+       "of",
+       986,
+       456,
+       40,
+       32
+      ],
+      [
+       "change",
+       1038,
+       457,
+       121,
+       41
+      ],
+      [
+       "may",
+       1177,
+       468,
+       73,
+       29
+      ],
+      [
+       "be",
+       1267,
+       456,
+       40,
+       32
+      ],
+      [
+       "due",
+       1327,
+       456,
+       63,
+       32
+      ],
+      [
+       "to",
+       1410,
+       465,
+       34,
+       23
+      ],
+      [
+       "“economy",
+       1466,
+       456,
+       189,
+       41
+      ],
+      [
+       "of",
+       1675,
+       456,
+       41,
+       32
+      ],
+      [
+       "memory”",
+       1728,
+       454,
+       170,
+       44
+      ],
+      [
+       ",",
+       1915,
+       483,
+       7,
+       12
+      ]
+     ],
+     "text": "Another cause of change may be due to “economy of memory” ,",
+     "x0": 711,
+     "x1": 1922,
+     "y0": 454,
+     "y1": 498,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       620,
+       517,
+       108,
+       31
+      ],
+      [
+       "results",
+       745,
+       517,
+       107,
+       31
+      ],
+      [
+       "in",
+       868,
+       519,
+       33,
+       29
+      ],
+      [
+       "grammar",
+       918,
+       528,
+       156,
+       30
+      ],
+      [
+       "simplification.",
+       1090,
+       517,
+       244,
+       41
+      ],
+      [
+       "Many",
+       1363,
+       519,
+       103,
+       39
+      ],
+      [
+       "exceptional",
+       1482,
+       517,
+       200,
+       41
+      ],
+      [
+       "morphemes",
+       1699,
+       517,
+       223,
+       41
+      ],
+      [
+       ",",
+       1906,
+       513,
+       17,
+       49
+      ]
+     ],
+     "text": "which results in grammar simplification. Many exceptional morphemes ,",
+     "x0": 620,
+     "x1": 1923,
+     "y0": 513,
+     "y1": 562,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "for",
+       619,
+       576,
+       50,
+       32
+      ],
+      [
+       "example,",
+       689,
+       576,
+       162,
+       41
+      ],
+      [
+       "lost",
+       880,
+       576,
+       60,
+       31
+      ],
+      [
+       "their",
+       964,
+       576,
+       81,
+       31
+      ],
+      [
+       "special",
+       1068,
+       576,
+       113,
+       41
+      ],
+      [
+       "status",
+       1204,
+       585,
+       92,
+       23
+      ],
+      [
+       "because",
+       1320,
+       576,
+       134,
+       32
+      ],
+      [
+       "of",
+       1479,
+       576,
+       40,
+       31
+      ],
+      [
+       "“",
+       1538,
+       575,
+       16,
+       11
+      ],
+      [
+       "linguistic",
+       1567,
+       576,
+       156,
+       41
+      ],
+      [
+       "laziness”",
+       1748,
+       576,
+       126,
+       32
+      ],
+      [
+       ".",
+       1906,
+       574,
+       9,
+       33
+      ]
+     ],
+     "text": "for example, lost their special status because of “ linguistic laziness” .",
+     "x0": 619,
+     "x1": 1915,
+     "y0": 574,
+     "y1": 617,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "This",
+       620,
+       637,
+       76,
+       30
+      ],
+      [
+       "kind",
+       715,
+       636,
+       78,
+       31
+      ],
+      [
+       "of",
+       811,
+       636,
+       40,
+       31
+      ],
+      [
+       "change",
+       864,
+       636,
+       121,
+       41
+      ],
+      [
+       "has",
+       1006,
+       636,
+       52,
+       31
+      ],
+      [
+       "been",
+       1078,
+       636,
+       84,
+       31
+      ],
+      [
+       "called",
+       1182,
+       636,
+       98,
+       31
+      ],
+      [
+       "internal",
+       1300,
+       637,
+       132,
+       30
+      ],
+      [
+       "borrowing",
+       1452,
+       637,
+       189,
+       40
+      ],
+      [
+       "—",
+       1660,
+       652,
+       44,
+       3
+      ],
+      [
+       "that",
+       1725,
+       637,
+       65,
+       30
+      ],
+      [
+       "is,",
+       1810,
+       638,
+       40,
+       37
+      ],
+      [
+       "we",
+       1877,
+       648,
+       51,
+       20
+      ]
+     ],
+     "text": "This kind of change has been called internal borrowing — that is, we",
+     "x0": 620,
+     "x1": 1928,
+     "y0": 636,
+     "y1": 677,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“borrow”",
+       622,
+       693,
+       177,
+       34
+      ],
+      [
+       "from",
+       820,
+       696,
+       86,
+       30
+      ],
+      [
+       "one",
+       921,
+       707,
+       63,
+       19
+      ],
+      [
+       "part",
+       1000,
+       704,
+       66,
+       32
+      ],
+      [
+       "of",
+       1082,
+       695,
+       40,
+       31
+      ],
+      [
+       "the",
+       1130,
+       696,
+       53,
+       30
+      ],
+      [
+       "grammar",
+       1200,
+       707,
+       156,
+       29
+      ],
+      [
+       "and",
+       1370,
+       696,
+       62,
+       31
+      ],
+      [
+       "apply",
+       1447,
+       696,
+       92,
+       40
+      ],
+      [
+       "the",
+       1556,
+       696,
+       52,
+       31
+      ],
+      [
+       "rule",
+       1625,
+       696,
+       65,
+       31
+      ],
+      [
+       "generally.",
+       1707,
+       696,
+       167,
+       40
+      ],
+      [
+       "It",
+       1904,
+       698,
+       24,
+       29
+      ]
+     ],
+     "text": "“borrow” from one part of the grammar and apply the rule generally. It",
+     "x0": 622,
+     "x1": 1928,
+     "y0": 693,
+     "y1": 736,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       620,
+       757,
+       23,
+       29
+      ],
+      [
+       "also",
+       661,
+       755,
+       63,
+       31
+      ],
+      [
+       "called",
+       743,
+       755,
+       98,
+       31
+      ],
+      [
+       "analogic",
+       858,
+       755,
+       142,
+       41
+      ],
+      [
+       "change.",
+       1020,
+       755,
+       131,
+       41
+      ],
+      [
+       "By",
+       1181,
+       757,
+       48,
+       38
+      ],
+      [
+       "analogy",
+       1248,
+       755,
+       133,
+       41
+      ],
+      [
+       "to",
+       1399,
+       764,
+       34,
+       22
+      ],
+      [
+       "foe/foes,",
+       1442,
+       755,
+       149,
+       41
+      ],
+      [
+       "and",
+       1615,
+       756,
+       62,
+       30
+      ],
+      [
+       "dog/dogs,",
+       1696,
+       756,
+       160,
+       40
+      ],
+      [
+       "for",
+       1880,
+       756,
+       49,
+       31
+      ]
+     ],
+     "text": "is also called analogic change. By analogy to foe/foes, and dog/dogs, for",
+     "x0": 620,
+     "x1": 1929,
+     "y0": 755,
+     "y1": 796,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "example,",
+       621,
+       815,
+       161,
+       40
+      ],
+      [
+       "speakers",
+       805,
+       814,
+       143,
+       41
+      ],
+      [
+       "started",
+       966,
+       815,
+       114,
+       30
+      ],
+      [
+       "saying",
+       1096,
+       816,
+       108,
+       39
+      ],
+      [
+       "cows",
+       1223,
+       826,
+       69,
+       19
+      ],
+      [
+       "as",
+       1312,
+       826,
+       29,
+       20
+      ],
+      [
+       "the",
+       1361,
+       815,
+       53,
+       30
+      ],
+      [
+       "plural",
+       1434,
+       814,
+       99,
+       41
+      ],
+      [
+       "of",
+       1552,
+       814,
+       41,
+       32
+      ],
+      [
+       "cow",
+       1605,
+       826,
+       58,
+       19
+      ],
+      [
+       "instead",
+       1681,
+       815,
+       120,
+       31
+      ],
+      [
+       "of",
+       1821,
+       815,
+       40,
+       31
+      ],
+      [
+       "the",
+       1875,
+       815,
+       53,
+       31
+      ]
+     ],
+     "text": "example, speakers started saying cows as the plural of cow instead of the",
+     "x0": 621,
+     "x1": 1928,
+     "y0": 814,
+     "y1": 855,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "earlier",
+       621,
+       874,
+       107,
+       31
+      ],
+      [
+       "plural",
+       745,
+       874,
+       98,
+       41
+      ],
+      [
+       "kine.",
+       862,
+       874,
+       76,
+       31
+      ]
+     ],
+     "text": "earlier plural kine.",
+     "x0": 621,
+     "x1": 938,
+     "y0": 874,
+     "y1": 915,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 711,
+   "x1": 1929,
+   "y0": 454,
+   "y1": 915,
+   "kind": "body",
+   "cells": [
+    [
+     711
+    ],
+    [
+     620
+    ],
+    [
+     619
+    ],
+    [
+     620
+    ],
+    [
+     622
+    ],
+    [
+     620
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Another cause of change may be due to “economy of memory” , which results in grammar simplification. Many exceptional morphemes , for example, lost their special status because of “ linguistic laziness” . This kind of change has been called internal borrowing — that is, we “borrow” from one part of the grammar and apply the rule generally. It is also called analogic change. By analogy to foe/foes, and dog/dogs, for example, speakers started saying cows as the plural of cow instead of the earlier plural kine.",
+   "size": 12.24,
+   "text": "Another cause of change may be due to “economy of memory” , which results in grammar simplification. Many exceptional morphemes , for example, lost their special status because of “ linguistic laziness” . This kind of change has been called internal borrowing — that is, we “borrow” from one part of the grammar and apply the rule generally. It is also called analogic change. By analogy to foe/foes, and dog/dogs, for example, speakers started saying cows as the plural of cow instead of the earlier plural kine.",
+   "nlines": 8
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Regularization",
+       713,
+       934,
+       260,
+       40
+      ],
+      [
+       "of",
+       1012,
+       934,
+       40,
+       31
+      ],
+      [
+       "exceptional",
+       1087,
+       934,
+       199,
+       41
+      ],
+      [
+       "plural",
+       1327,
+       934,
+       99,
+       40
+      ],
+      [
+       "forms",
+       1467,
+       934,
+       97,
+       31
+      ],
+      [
+       "provides",
+       1606,
+       935,
+       148,
+       40
+      ],
+      [
+       "another",
+       1796,
+       935,
+       134,
+       30
+      ]
+     ],
+     "text": "Regularization of exceptional plural forms provides another",
+     "x0": 713,
+     "x1": 1930,
+     "y0": 934,
+     "y1": 975,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "example",
+       621,
+       993,
+       144,
+       41
+      ],
+      [
+       "for",
+       792,
+       993,
+       50,
+       31
+      ],
+      [
+       "analogical",
+       872,
+       993,
+       171,
+       41
+      ],
+      [
+       "change.",
+       1074,
+       993,
+       132,
+       41
+      ],
+      [
+       "We",
+       1248,
+       995,
+       64,
+       29
+      ],
+      [
+       "borrow",
+       1342,
+       993,
+       132,
+       31
+      ],
+      [
+       "words",
+       1504,
+       994,
+       107,
+       30
+      ],
+      [
+       "like",
+       1642,
+       993,
+       62,
+       31
+      ],
+      [
+       "agendum",
+       1737,
+       994,
+       140,
+       40
+      ],
+      [
+       "/",
+       1906,
+       995,
+       29,
+       30
+      ]
+     ],
+     "text": "example for analogical change. We borrow words like agendum /",
+     "x0": 621,
+     "x1": 1935,
+     "y0": 993,
+     "y1": 1034,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "agenda,",
+       621,
+       1053,
+       124,
+       40
+      ],
+      [
+       "curriculum",
+       769,
+       1052,
+       161,
+       31
+      ],
+      [
+       "/",
+       947,
+       1053,
+       29,
+       31
+      ],
+      [
+       "curricula.",
+       988,
+       1053,
+       139,
+       31
+      ],
+      [
+       "Among",
+       1157,
+       1054,
+       134,
+       39
+      ],
+      [
+       "many",
+       1308,
+       1064,
+       95,
+       29
+      ],
+      [
+       "speakers",
+       1421,
+       1053,
+       142,
+       41
+      ],
+      [
+       "the",
+       1581,
+       1053,
+       53,
+       31
+      ],
+      [
+       "irregular",
+       1653,
+       1054,
+       148,
+       40
+      ],
+      [
+       "plurals",
+       1817,
+       1054,
+       112,
+       40
+      ]
+     ],
+     "text": "agenda, curriculum / curricula. Among many speakers the irregular plurals",
+     "x0": 621,
+     "x1": 1929,
+     "y0": 1052,
+     "y1": 1094,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       621,
+       1111,
+       40,
+       31
+      ],
+      [
+       "these",
+       685,
+       1112,
+       86,
+       30
+      ],
+      [
+       "nouns",
+       805,
+       1123,
+       104,
+       19
+      ],
+      [
+       "have",
+       944,
+       1112,
+       79,
+       30
+      ],
+      [
+       "been",
+       1056,
+       1112,
+       84,
+       31
+      ],
+      [
+       "replaced",
+       1174,
+       1112,
+       145,
+       40
+      ],
+      [
+       "by",
+       1352,
+       1112,
+       42,
+       40
+      ],
+      [
+       "regular",
+       1428,
+       1112,
+       121,
+       40
+      ],
+      [
+       "plurals;",
+       1582,
+       1112,
+       129,
+       40
+      ],
+      [
+       "agendums,",
+       1752,
+       1113,
+       171,
+       40
+      ]
+     ],
+     "text": "of these nouns have been replaced by regular plurals; agendums,",
+     "x0": 621,
+     "x1": 1923,
+     "y0": 1111,
+     "y1": 1153,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "curriculums.",
+       621,
+       1171,
+       186,
+       30
+      ],
+      [
+       "In",
+       840,
+       1172,
+       35,
+       29
+      ],
+      [
+       "fact",
+       899,
+       1170,
+       60,
+       31
+      ],
+      [
+       "many",
+       983,
+       1182,
+       96,
+       29
+      ],
+      [
+       "speakers",
+       1102,
+       1171,
+       142,
+       40
+      ],
+      [
+       "of",
+       1268,
+       1171,
+       41,
+       31
+      ],
+      [
+       "English",
+       1325,
+       1171,
+       128,
+       41
+      ],
+      [
+       "even",
+       1478,
+       1183,
+       82,
+       19
+      ],
+      [
+       "use",
+       1584,
+       1183,
+       53,
+       19
+      ],
+      [
+       "plurals",
+       1662,
+       1171,
+       112,
+       41
+      ],
+      [
+       "such",
+       1799,
+       1172,
+       76,
+       30
+      ],
+      [
+       "as",
+       1900,
+       1184,
+       29,
+       19
+      ]
+     ],
+     "text": "curriculums. In fact many speakers of English even use plurals such as",
+     "x0": 621,
+     "x1": 1929,
+     "y0": 1170,
+     "y1": 1212,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "dwarfs",
+       622,
+       1230,
+       99,
+       41
+      ],
+      [
+       "instead",
+       738,
+       1231,
+       120,
+       30
+      ],
+      [
+       "of",
+       876,
+       1230,
+       40,
+       31
+      ],
+      [
+       "dwarves.",
+       928,
+       1230,
+       133,
+       31
+      ]
+     ],
+     "text": "dwarfs instead of dwarves.",
+     "x0": 622,
+     "x1": 1061,
+     "y0": 1230,
+     "y1": 1271,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 713,
+   "x1": 1935,
+   "y0": 934,
+   "y1": 1271,
+   "kind": "body",
+   "cells": [
+    [
+     713
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ],
+    [
+     622
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Regularization of exceptional plural forms provides another example for analogical change. We borrow words like agendum / agenda, curriculum / curricula. Among many speakers the irregular plurals of these nouns have been replaced by regular plurals; agendums, curriculums. In fact many speakers of English even use plurals such as dwarfs instead of dwarves.",
+   "size": 11.63,
+   "text": "Regularization of exceptional plural forms provides another example for analogical change. We borrow words like agendum / agenda, curriculum / curricula. Among many speakers the irregular plurals of these nouns have been replaced by regular plurals; agendums, curriculums. In fact many speakers of English even use plurals such as dwarfs instead of dwarves.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "As",
+       712,
+       1291,
+       43,
+       29
+      ],
+      [
+       "a",
+       774,
+       1301,
+       16,
+       20
+      ],
+      [
+       "result",
+       807,
+       1290,
+       94,
+       31
+      ],
+      [
+       "of",
+       920,
+       1290,
+       40,
+       30
+      ],
+      [
+       "the",
+       973,
+       1290,
+       53,
+       31
+      ],
+      [
+       "“theory",
+       1048,
+       1288,
+       140,
+       42
+      ],
+      [
+       "of",
+       1208,
+       1290,
+       41,
+       31
+      ],
+      [
+       "least",
+       1261,
+       1290,
+       73,
+       31
+      ],
+      [
+       "effort”",
+       1354,
+       1288,
+       115,
+       33
+      ],
+      [
+       ",",
+       1485,
+       1317,
+       8,
+       11
+      ],
+      [
+       "cheap",
+       1519,
+       1291,
+       84,
+       40
+      ],
+      [
+       "is",
+       1624,
+       1292,
+       22,
+       29
+      ],
+      [
+       "always",
+       1667,
+       1291,
+       112,
+       40
+      ],
+      [
+       "used",
+       1800,
+       1291,
+       77,
+       31
+      ],
+      [
+       "in",
+       1896,
+       1292,
+       32,
+       29
+      ]
+     ],
+     "text": "As a result of the “theory of least effort” , cheap is always used in",
+     "x0": 712,
+     "x1": 1928,
+     "y0": 1288,
+     "y1": 1331,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       622,
+       1349,
+       53,
+       31
+      ],
+      [
+       "place",
+       693,
+       1349,
+       87,
+       41
+      ],
+      [
+       "of",
+       799,
+       1349,
+       40,
+       31
+      ],
+      [
+       "cheaply.",
+       851,
+       1349,
+       124,
+       41
+      ],
+      [
+       "In",
+       1008,
+       1351,
+       34,
+       29
+      ],
+      [
+       "theory",
+       1061,
+       1349,
+       113,
+       41
+      ],
+      [
+       "the",
+       1193,
+       1349,
+       53,
+       31
+      ],
+      [
+       "distinction",
+       1266,
+       1349,
+       183,
+       31
+      ],
+      [
+       "between",
+       1468,
+       1349,
+       150,
+       32
+      ],
+      [
+       "these",
+       1638,
+       1350,
+       86,
+       31
+      ],
+      [
+       "two",
+       1745,
+       1358,
+       67,
+       23
+      ],
+      [
+       "forms",
+       1832,
+       1350,
+       97,
+       31
+      ]
+     ],
+     "text": "the place of cheaply. In theory the distinction between these two forms",
+     "x0": 622,
+     "x1": 1929,
+     "y0": 1349,
+     "y1": 1390,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       621,
+       1410,
+       23,
+       29
+      ],
+      [
+       "clear;",
+       663,
+       1408,
+       96,
+       36
+      ],
+      [
+       "cheap",
+       784,
+       1408,
+       84,
+       41
+      ],
+      [
+       "is",
+       886,
+       1410,
+       22,
+       29
+      ],
+      [
+       "an",
+       927,
+       1420,
+       38,
+       19
+      ],
+      [
+       "adjective",
+       984,
+       1409,
+       153,
+       40
+      ],
+      [
+       "and",
+       1156,
+       1409,
+       62,
+       30
+      ],
+      [
+       "cheaply",
+       1235,
+       1409,
+       116,
+       40
+      ],
+      [
+       "an",
+       1368,
+       1420,
+       38,
+       20
+      ],
+      [
+       "adverb.",
+       1424,
+       1409,
+       128,
+       31
+      ]
+     ],
+     "text": "is clear; cheap is an adjective and cheaply an adverb.",
+     "x0": 621,
+     "x1": 1552,
+     "y0": 1408,
+     "y1": 1449,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 712,
+   "x1": 1929,
+   "y0": 1288,
+   "y1": 1449,
+   "kind": "body",
+   "cells": [
+    [
+     712
+    ],
+    [
+     622
+    ],
+    [
+     621
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "As a result of the “theory of least effort” , cheap is always used in the place of cheaply. In theory the distinction between these two forms is clear; cheap is an adjective and cheaply an adverb.",
+   "size": 12.5,
+   "text": "As a result of the “theory of least effort” , cheap is always used in the place of cheaply. In theory the distinction between these two forms is clear; cheap is an adjective and cheaply an adverb.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(7-8)",
+       717,
+       1488,
+       124,
+       40
+      ],
+      [
+       "Pat",
+       875,
+       1492,
+       54,
+       28
+      ],
+      [
+       "wanted",
+       947,
+       1490,
+       127,
+       30
+      ],
+      [
+       "to",
+       1093,
+       1499,
+       34,
+       21
+      ],
+      [
+       "buy",
+       1145,
+       1490,
+       66,
+       41
+      ],
+      [
+       "a",
+       1229,
+       1502,
+       15,
+       19
+      ],
+      [
+       "cheap",
+       1263,
+       1490,
+       99,
+       41
+      ],
+      [
+       "car.",
+       1381,
+       1502,
+       60,
+       19
+      ]
+     ],
+     "text": "(7-8) Pat wanted to buy a cheap car.",
+     "x0": 717,
+     "x1": 1441,
+     "y0": 1488,
+     "y1": 1531,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 717,
+   "x1": 1441,
+   "y0": 1488,
+   "y1": 1531,
+   "kind": "example",
+   "cells": [
+    [
+     717,
+     841
+    ]
+   ],
+   "style": "example",
+   "num": "7-8",
+   "title": "Pat wanted to buy a cheap car.",
+   "size": 14.24,
+   "text": "(7-8) Pat wanted to buy a cheap car.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(7-9)",
+       717,
+       1547,
+       124,
+       40
+      ],
+      [
+       "Peggy",
+       875,
+       1551,
+       107,
+       39
+      ],
+      [
+       "sold",
+       1000,
+       1550,
+       68,
+       30
+      ],
+      [
+       "it",
+       1086,
+       1551,
+       22,
+       29
+      ],
+      [
+       "cheaply",
+       1127,
+       1550,
+       131,
+       41
+      ],
+      [
+       "to",
+       1278,
+       1559,
+       32,
+       22
+      ],
+      [
+       "get",
+       1329,
+       1559,
+       52,
+       32
+      ],
+      [
+       "rid",
+       1400,
+       1551,
+       48,
+       30
+      ],
+      [
+       "of",
+       1466,
+       1550,
+       40,
+       31
+      ],
+      [
+       "it.",
+       1517,
+       1552,
+       32,
+       29
+      ]
+     ],
+     "text": "(7-9) Peggy sold it cheaply to get rid of it.",
+     "x0": 717,
+     "x1": 1549,
+     "y0": 1547,
+     "y1": 1591,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 717,
+   "x1": 1549,
+   "y0": 1547,
+   "y1": 1591,
+   "kind": "example",
+   "cells": [
+    [
+     717,
+     841
+    ]
+   ],
+   "style": "example",
+   "num": "7-9",
+   "title": "Peggy sold it cheaply to get rid of it.",
+   "size": 14.04,
+   "text": "(7-9) Peggy sold it cheaply to get rid of it.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Increasingly,",
+       623,
+       1632,
+       224,
+       41
+      ],
+      [
+       "however,",
+       888,
+       1632,
+       171,
+       38
+      ],
+      [
+       "cheap",
+       1099,
+       1632,
+       85,
+       41
+      ],
+      [
+       "is",
+       1218,
+       1634,
+       23,
+       29
+      ],
+      [
+       "used",
+       1276,
+       1633,
+       76,
+       31
+      ],
+      [
+       "as",
+       1387,
+       1644,
+       29,
+       20
+      ],
+      [
+       "an",
+       1450,
+       1644,
+       38,
+       20
+      ],
+      [
+       "adverb,",
+       1524,
+       1633,
+       134,
+       38
+      ],
+      [
+       "especially",
+       1699,
+       1634,
+       164,
+       40
+      ],
+      [
+       "in",
+       1897,
+       1635,
+       33,
+       29
+      ]
+     ],
+     "text": "Increasingly, however, cheap is used as an adverb, especially in",
+     "x0": 623,
+     "x1": 1930,
+     "y0": 1632,
+     "y1": 1674,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "colloquial",
+       623,
+       1692,
+       169,
+       41
+      ],
+      [
+       "English",
+       810,
+       1692,
+       144,
+       41
+      ],
+      [
+       ";",
+       945,
+       1688,
+       13,
+       49
+      ]
+     ],
+     "text": "colloquial English ;",
+     "x0": 623,
+     "x1": 958,
+     "y0": 1688,
+     "y1": 1737,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 623,
+   "x1": 1930,
+   "y0": 1632,
+   "y1": 1737,
+   "kind": "body",
+   "cells": [
+    [
+     623
+    ],
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Increasingly, however, cheap is used as an adverb, especially in colloquial English ;",
+   "size": 12.15,
+   "text": "Increasingly, however, cheap is used as an adverb, especially in colloquial English ;",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(7-10)",
+       718,
+       1772,
+       146,
+       40
+      ],
+      [
+       "Cathy",
+       898,
+       1774,
+       106,
+       41
+      ],
+      [
+       "got",
+       1022,
+       1783,
+       56,
+       32
+      ],
+      [
+       "it",
+       1096,
+       1776,
+       23,
+       29
+      ],
+      [
+       "cheap.",
+       1137,
+       1774,
+       109,
+       41
+      ]
+     ],
+     "text": "(7-10) Cathy got it cheap.",
+     "x0": 718,
+     "x1": 1246,
+     "y0": 1772,
+     "y1": 1815,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 718,
+   "x1": 1246,
+   "y0": 1772,
+   "y1": 1815,
+   "kind": "example",
+   "cells": [
+    [
+     718,
+     864
+    ]
+   ],
+   "style": "example",
+   "num": "7-10",
+   "title": "Cathy got it cheap.",
+   "size": 14.55,
+   "text": "(7-10) Cathy got it cheap.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "A",
+       621,
+       1857,
+       29,
+       29
+      ],
+      [
+       "number",
+       669,
+       1856,
+       138,
+       31
+      ],
+      [
+       "of",
+       824,
+       1856,
+       41,
+       31
+      ],
+      [
+       "young",
+       875,
+       1868,
+       113,
+       29
+      ],
+      [
+       "speakers",
+       1004,
+       1857,
+       142,
+       40
+      ],
+      [
+       "even",
+       1165,
+       1868,
+       81,
+       20
+      ],
+      [
+       "refuse",
+       1265,
+       1857,
+       101,
+       31
+      ],
+      [
+       "to",
+       1385,
+       1866,
+       33,
+       22
+      ],
+      [
+       "accept:",
+       1437,
+       1866,
+       125,
+       32
+      ]
+     ],
+     "text": "A number of young speakers even refuse to accept:",
+     "x0": 621,
+     "x1": 1562,
+     "y0": 1856,
+     "y1": 1898,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 621,
+   "x1": 1562,
+   "y0": 1856,
+   "y1": 1898,
+   "kind": "body",
+   "cells": [
+    [
+     621
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "A number of young speakers even refuse to accept:",
+   "size": 13.04,
+   "text": "A number of young speakers even refuse to accept:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(7-11)",
+       718,
+       1935,
+       146,
+       40
+      ],
+      [
+       "Cathy",
+       899,
+       1937,
+       105,
+       41
+      ],
+      [
+       "got",
+       1022,
+       1946,
+       56,
+       32
+      ],
+      [
+       "it",
+       1096,
+       1939,
+       23,
+       29
+      ],
+      [
+       "cheaply.",
+       1137,
+       1938,
+       142,
+       40
+      ]
+     ],
+     "text": "(7-11) Cathy got it cheaply.",
+     "x0": 718,
+     "x1": 1279,
+     "y0": 1935,
+     "y1": 1978,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 718,
+   "x1": 1279,
+   "y0": 1935,
+   "y1": 1978,
+   "kind": "example",
+   "cells": [
+    [
+     718,
+     864
+    ]
+   ],
+   "style": "example",
+   "num": "7-11",
+   "title": "Cathy got it cheaply.",
+   "size": 14.38,
+   "text": "(7-11) Cathy got it cheaply.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "It",
+       624,
+       2021,
+       25,
+       29
+      ],
+      [
+       "is",
+       675,
+       2021,
+       22,
+       29
+      ],
+      [
+       "possible",
+       728,
+       2019,
+       134,
+       41
+      ],
+      [
+       "that",
+       893,
+       2020,
+       64,
+       30
+      ],
+      [
+       "cheaply",
+       987,
+       2020,
+       115,
+       41
+      ],
+      [
+       "will",
+       1130,
+       2020,
+       65,
+       31
+      ],
+      [
+       "gradually",
+       1226,
+       2020,
+       157,
+       41
+      ],
+      [
+       "disappear",
+       1413,
+       2021,
+       161,
+       41
+      ],
+      [
+       "from",
+       1603,
+       2020,
+       85,
+       32
+      ],
+      [
+       "the",
+       1719,
+       2021,
+       53,
+       31
+      ],
+      [
+       "English",
+       1802,
+       2022,
+       128,
+       40
+      ]
+     ],
+     "text": "It is possible that cheaply will gradually disappear from the English",
+     "x0": 624,
+     "x1": 1930,
+     "y0": 2019,
+     "y1": 2062,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       622,
+       2079,
+       152,
+       41
+      ],
+      [
+       "and",
+       793,
+       2079,
+       61,
+       31
+      ],
+      [
+       "that",
+       872,
+       2079,
+       66,
+       31
+      ],
+      [
+       "the",
+       956,
+       2079,
+       53,
+       31
+      ],
+      [
+       "same",
+       1029,
+       2091,
+       83,
+       19
+      ],
+      [
+       "form",
+       1133,
+       2080,
+       84,
+       30
+      ],
+      [
+       "will",
+       1236,
+       2080,
+       65,
+       30
+      ],
+      [
+       "function",
+       1320,
+       2080,
+       147,
+       31
+      ],
+      [
+       "as",
+       1488,
+       2092,
+       28,
+       19
+      ],
+      [
+       "both",
+       1536,
+       2080,
+       80,
+       31
+      ],
+      [
+       "an",
+       1637,
+       2092,
+       39,
+       20
+      ],
+      [
+       "adjective",
+       1696,
+       2081,
+       153,
+       40
+      ],
+      [
+       "and",
+       1870,
+       2082,
+       61,
+       30
+      ]
+     ],
+     "text": "language and that the same form will function as both an adjective and",
+     "x0": 622,
+     "x1": 1931,
+     "y0": 2079,
+     "y1": 2121,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "an",
+       623,
+       2150,
+       39,
+       20
+      ],
+      [
+       "adverb,",
+       680,
+       2139,
+       133,
+       37
+      ],
+      [
+       "just",
+       831,
+       2140,
+       65,
+       39
+      ],
+      [
+       "like",
+       914,
+       2139,
+       62,
+       31
+      ],
+      [
+       "better",
+       996,
+       2139,
+       85,
+       31
+      ],
+      [
+       "do",
+       1096,
+       2140,
+       43,
+       30
+      ],
+      [
+       "at",
+       1158,
+       2148,
+       29,
+       22
+      ],
+      [
+       "present:",
+       1204,
+       2148,
+       142,
+       32
+      ]
+     ],
+     "text": "an adverb, just like better do at present:",
+     "x0": 623,
+     "x1": 1346,
+     "y0": 2139,
+     "y1": 2180,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 624,
+   "x1": 1931,
+   "y0": 2019,
+   "y1": 2180,
+   "kind": "body",
+   "cells": [
+    [
+     624
+    ],
+    [
+     622
+    ],
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "It is possible that cheaply will gradually disappear from the English language and that the same form will function as both an adjective and an adverb, just like better do at present:",
+   "size": 13.02,
+   "text": "It is possible that cheaply will gradually disappear from the English language and that the same form will function as both an adjective and an adverb, just like better do at present:",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(7-12)",
+       719,
+       2219,
+       146,
+       40
+      ],
+      [
+       "You",
+       898,
+       2223,
+       76,
+       28
+      ],
+      [
+       "couldn’t",
+       994,
+       2221,
+       145,
+       31
+      ],
+      [
+       "find",
+       1156,
+       2221,
+       68,
+       31
+      ],
+      [
+       "a",
+       1242,
+       2233,
+       15,
+       19
+      ],
+      [
+       "better",
+       1275,
+       2222,
+       103,
+       30
+      ],
+      [
+       "young",
+       1394,
+       2233,
+       112,
+       30
+      ],
+      [
+       "man.",
+       1523,
+       2233,
+       85,
+       20
+      ]
+     ],
+     "text": "(7-12) You couldn’t find a better young man.",
+     "x0": 719,
+     "x1": 1608,
+     "y0": 2219,
+     "y1": 2263,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 719,
+   "x1": 1608,
+   "y0": 2219,
+   "y1": 2263,
+   "kind": "example",
+   "cells": [
+    [
+     719,
+     865
+    ]
+   ],
+   "style": "example",
+   "num": "7-12",
+   "title": "You couldn’t find a better young man.",
+   "size": 13.94,
+   "text": "(7-12) You couldn’t find a better young man.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(7-13)",
+       719,
+       2279,
+       146,
+       39
+      ],
+      [
+       "He",
+       899,
+       2282,
+       53,
+       29
+      ],
+      [
+       "is",
+       970,
+       2282,
+       23,
+       30
+      ],
+      [
+       "getting",
+       1012,
+       2282,
+       122,
+       39
+      ],
+      [
+       "better",
+       1150,
+       2281,
+       102,
+       31
+      ],
+      [
+       "all",
+       1270,
+       2281,
+       36,
+       31
+      ],
+      [
+       "the",
+       1325,
+       2281,
+       53,
+       31
+      ],
+      [
+       "time.",
+       1397,
+       2283,
+       88,
+       29
+      ]
+     ],
+     "text": "(7-13) He is getting better all the time.",
+     "x0": 719,
+     "x1": 1485,
+     "y0": 2279,
+     "y1": 2321,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 719,
+   "x1": 1485,
+   "y0": 2279,
+   "y1": 2321,
+   "kind": "example",
+   "cells": [
+    [
+     719,
+     865
+    ]
+   ],
+   "style": "example",
+   "num": "7-13",
+   "title": "He is getting better all the time.",
+   "size": 14.14,
+   "text": "(7-13) He is getting better all the time.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "While",
+       715,
+       2362,
+       107,
+       31
+      ],
+      [
+       "the",
+       841,
+       2362,
+       53,
+       31
+      ],
+      [
+       "“theory",
+       915,
+       2360,
+       139,
+       43
+      ],
+      [
+       "of",
+       1073,
+       2362,
+       40,
+       31
+      ],
+      [
+       "least",
+       1124,
+       2363,
+       73,
+       30
+      ],
+      [
+       "effort”",
+       1216,
+       2361,
+       113,
+       33
+      ],
+      [
+       "and",
+       1354,
+       2363,
+       62,
+       31
+      ],
+      [
+       "“economy",
+       1435,
+       2361,
+       189,
+       43
+      ],
+      [
+       "of",
+       1642,
+       2364,
+       41,
+       30
+      ],
+      [
+       "memory”",
+       1694,
+       2362,
+       169,
+       43
+      ],
+      [
+       "do",
+       1888,
+       2365,
+       42,
+       31
+      ]
+     ],
+     "text": "While the “theory of least effort” and “economy of memory” do",
+     "x0": 715,
+     "x1": 1930,
+     "y0": 2360,
+     "y1": 2405,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "seem",
+       623,
+       2433,
+       87,
+       20
+      ],
+      [
+       "to",
+       728,
+       2431,
+       33,
+       22
+      ],
+      [
+       "account",
+       780,
+       2431,
+       137,
+       22
+      ],
+      [
+       "for",
+       935,
+       2422,
+       49,
+       31
+      ],
+      [
+       "some",
+       1002,
+       2434,
+       89,
+       19
+      ],
+      [
+       "linguistic",
+       1110,
+       2423,
+       155,
+       41
+      ],
+      [
+       "changes,",
+       1285,
+       2423,
+       152,
+       41
+      ],
+      [
+       "it",
+       1461,
+       2425,
+       23,
+       29
+      ],
+      [
+       "may",
+       1502,
+       2435,
+       72,
+       29
+      ],
+      [
+       "not",
+       1593,
+       2433,
+       58,
+       22
+      ],
+      [
+       "be",
+       1668,
+       2424,
+       40,
+       31
+      ],
+      [
+       "explanatory",
+       1728,
+       2425,
+       203,
+       40
+      ]
+     ],
+     "text": "seem to account for some linguistic changes, it may not be explanatory",
+     "x0": 623,
+     "x1": 1931,
+     "y0": 2422,
+     "y1": 2465,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "enough",
+       624,
+       2481,
+       131,
+       41
+      ],
+      [
+       "to",
+       782,
+       2491,
+       33,
+       21
+      ],
+      [
+       "account",
+       845,
+       2490,
+       138,
+       23
+      ],
+      [
+       "for",
+       1012,
+       2482,
+       56,
+       48
+      ],
+      [
+       "other",
+       1091,
+       2482,
+       93,
+       31
+      ],
+      [
+       "changes.",
+       1213,
+       2483,
+       146,
+       40
+      ],
+      [
+       "Simplification",
+       1403,
+       2483,
+       278,
+       41
+      ],
+      [
+       "of",
+       1712,
+       2484,
+       41,
+       30
+      ],
+      [
+       "grammar",
+       1776,
+       2495,
+       156,
+       30
+      ]
+     ],
+     "text": "enough to account for other changes. Simplification of grammar",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2481,
+     "y1": 2530,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "occurs,",
+       624,
+       2553,
+       128,
+       27
+      ],
+      [
+       "so",
+       793,
+       2553,
+       34,
+       19
+      ],
+      [
+       "does",
+       867,
+       2542,
+       77,
+       30
+      ],
+      [
+       "elaboration",
+       984,
+       2542,
+       223,
+       31
+      ],
+      [
+       "or",
+       1247,
+       2554,
+       37,
+       19
+      ],
+      [
+       "complication.",
+       1323,
+       2543,
+       272,
+       40
+      ],
+      [
+       "If",
+       1648,
+       2543,
+       32,
+       31
+      ],
+      [
+       "a",
+       1713,
+       2555,
+       15,
+       19
+      ],
+      [
+       "particular",
+       1768,
+       2544,
+       164,
+       40
+      ]
+     ],
+     "text": "occurs, so does elaboration or complication. If a particular",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2542,
+     "y1": 2584,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "grammatical",
+       624,
+       2601,
+       211,
+       40
+      ],
+      [
+       "feature",
+       860,
+       2600,
+       117,
+       31
+      ],
+      [
+       "is",
+       1007,
+       2603,
+       22,
+       29
+      ],
+      [
+       "lost,",
+       1058,
+       2601,
+       76,
+       38
+      ],
+      [
+       "some",
+       1168,
+       2613,
+       90,
+       19
+      ],
+      [
+       "feature",
+       1288,
+       2601,
+       117,
+       31
+      ],
+      [
+       "may",
+       1434,
+       2613,
+       73,
+       29
+      ],
+      [
+       "be",
+       1535,
+       2602,
+       40,
+       31
+      ],
+      [
+       "added",
+       1605,
+       2603,
+       103,
+       30
+      ],
+      [
+       "in",
+       1736,
+       2604,
+       32,
+       29
+      ],
+      [
+       "another",
+       1799,
+       2603,
+       133,
+       31
+      ]
+     ],
+     "text": "grammatical feature is lost, some feature may be added in another",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2600,
+     "y1": 2642,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "component",
+       624,
+       2668,
+       200,
+       32
+      ],
+      [
+       "of",
+       842,
+       2659,
+       40,
+       31
+      ],
+      [
+       "the",
+       894,
+       2660,
+       53,
+       30
+      ],
+      [
+       "grammar.",
+       965,
+       2671,
+       166,
+       29
+      ],
+      [
+       "English",
+       1161,
+       2661,
+       128,
+       40
+      ],
+      [
+       "provides",
+       1306,
+       2661,
+       148,
+       40
+      ],
+      [
+       "an",
+       1472,
+       2672,
+       40,
+       19
+      ],
+      [
+       "example",
+       1529,
+       2662,
+       145,
+       40
+      ],
+      [
+       "of",
+       1693,
+       2662,
+       40,
+       30
+      ],
+      [
+       "just",
+       1738,
+       2663,
+       66,
+       39
+      ],
+      [
+       "such",
+       1821,
+       2662,
+       77,
+       31
+      ],
+      [
+       "a",
+       1916,
+       2674,
+       16,
+       19
+      ]
+     ],
+     "text": "component of the grammar. English provides an example of just such a",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2659,
+     "y1": 2702,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "pair",
+       624,
+       2720,
+       65,
+       40
+      ],
+      [
+       "of",
+       714,
+       2719,
+       40,
+       31
+      ],
+      [
+       "related",
+       776,
+       2719,
+       116,
+       31
+      ],
+      [
+       "changes.",
+       923,
+       2719,
+       145,
+       41
+      ],
+      [
+       "When",
+       1110,
+       2720,
+       110,
+       31
+      ],
+      [
+       "English",
+       1249,
+       2720,
+       128,
+       41
+      ],
+      [
+       "lost",
+       1406,
+       2720,
+       60,
+       32
+      ],
+      [
+       "most",
+       1495,
+       2729,
+       84,
+       23
+      ],
+      [
+       "of",
+       1609,
+       2721,
+       40,
+       31
+      ],
+      [
+       "its",
+       1672,
+       2723,
+       35,
+       29
+      ],
+      [
+       "inflectional",
+       1738,
+       2721,
+       194,
+       32
+      ]
+     ],
+     "text": "pair of related changes. When English lost most of its inflectional",
+     "x0": 624,
+     "x1": 1932,
+     "y0": 2719,
+     "y1": 2761,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 715,
+   "x1": 1932,
+   "y0": 2360,
+   "y1": 2761,
+   "kind": "body",
+   "cells": [
+    [
+     715
+    ],
+    [
+     623
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ],
+    [
+     624
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "While the “theory of least effort” and “economy of memory” do seem to account for some linguistic changes, it may not be explanatory enough to account for other changes. Simplification of grammar occurs, so does elaboration or complication. If a particular grammatical feature is lost, some feature may be added in another component of the grammar. English provides an example of just such a pair of related changes. When English lost most of its inflectional",
+   "size": 13.94,
+   "text": "While the “theory of least effort” and “economy of memory” do seem to account for some linguistic changes, it may not be explanatory enough to account for other changes. Simplification of grammar occurs, so does elaboration or complication. If a particular grammatical feature is lost, some feature may be added in another component of the grammar. English provides an example of just such a pair of related changes. When English lost most of its inflectional",
+   "nlines": 7
+  }
+ ]
+}

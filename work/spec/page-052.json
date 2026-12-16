@@ -1,0 +1,3493 @@
+{
+ "page": 52,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 630,
+ "right_margin": 1945,
+ "body_size": 12.79,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "165",
+   "x0": 1979,
+   "x1": 2042,
+   "y0": 2886,
+   "y1": 2914
+  },
+  {
+   "text": "Chapter 11 Second Language Acquisition",
+   "x0": 1314,
+   "x1": 1916,
+   "y0": 2889,
+   "y1": 2924
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Metacognitive",
+       724,
+       259,
+       283,
+       40
+      ],
+      [
+       "strategies:",
+       1031,
+       259,
+       196,
+       40
+      ],
+      [
+       "the",
+       1272,
+       258,
+       45,
+       31
+      ],
+      [
+       "techniques",
+       1344,
+       258,
+       157,
+       41
+      ],
+      [
+       "in",
+       1529,
+       260,
+       28,
+       28
+      ],
+      [
+       "planning,",
+       1581,
+       258,
+       152,
+       41
+      ],
+      [
+       "monitoring",
+       1773,
+       260,
+       167,
+       38
+      ]
+     ],
+     "text": "Metacognitive strategies: the techniques in planning, monitoring",
+     "x0": 724,
+     "x1": 1940,
+     "y0": 258,
+     "y1": 299,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       633,
+       319,
+       59,
+       31
+      ],
+      [
+       "evaluating",
+       709,
+       319,
+       161,
+       41
+      ],
+      [
+       "one’s",
+       887,
+       320,
+       78,
+       30
+      ],
+      [
+       "learning",
+       984,
+       319,
+       124,
+       41
+      ]
+     ],
+     "text": "and evaluating one’s learning",
+     "x0": 633,
+     "x1": 1108,
+     "y0": 319,
+     "y1": 360,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 724,
+   "x1": 1940,
+   "y0": 258,
+   "y1": 360,
+   "kind": "body",
+   "cells": [
+    [
+     724
+    ],
+    [
+     633
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Metacognitive strategies: the techniques in planning, monitoring and evaluating one’s learning",
+   "size": 11.43,
+   "text": "Metacognitive strategies: the techniques in planning, monitoring and evaluating one’s learning",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Affect/social",
+       724,
+       378,
+       255,
+       32
+      ],
+      [
+       "strategies:",
+       1000,
+       379,
+       195,
+       40
+      ],
+      [
+       "dealing",
+       1238,
+       378,
+       111,
+       41
+      ],
+      [
+       "with",
+       1372,
+       378,
+       67,
+       31
+      ],
+      [
+       "the",
+       1466,
+       378,
+       45,
+       31
+      ],
+      [
+       "ways",
+       1535,
+       389,
+       76,
+       29
+      ],
+      [
+       "learners",
+       1636,
+       378,
+       116,
+       30
+      ],
+      [
+       "interact",
+       1778,
+       380,
+       110,
+       28
+      ],
+      [
+       "or",
+       1912,
+       389,
+       31,
+       19
+      ]
+     ],
+     "text": "Affect/social strategies: dealing with the ways learners interact or",
+     "x0": 724,
+     "x1": 1943,
+     "y0": 378,
+     "y1": 419,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "communicate",
+       633,
+       440,
+       201,
+       29
+      ],
+      [
+       "with",
+       852,
+       438,
+       67,
+       31
+      ],
+      [
+       "other",
+       937,
+       439,
+       78,
+       30
+      ],
+      [
+       "speakers,",
+       1029,
+       438,
+       138,
+       41
+      ],
+      [
+       "native",
+       1198,
+       440,
+       94,
+       29
+      ],
+      [
+       "or",
+       1309,
+       449,
+       31,
+       20
+      ],
+      [
+       "non-native.",
+       1356,
+       440,
+       179,
+       29
+      ]
+     ],
+     "text": "communicate with other speakers, native or non-native.",
+     "x0": 633,
+     "x1": 1535,
+     "y0": 438,
+     "y1": 479,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 724,
+   "x1": 1943,
+   "y0": 378,
+   "y1": 479,
+   "kind": "body",
+   "cells": [
+    [
+     724
+    ],
+    [
+     633
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Affect/social strategies: dealing with the ways learners interact or communicate with other speakers, native or non-native.",
+   "size": 11.53,
+   "text": "Affect/social strategies: dealing with the ways learners interact or communicate with other speakers, native or non-native.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Each",
+       725,
+       499,
+       85,
+       30
+      ],
+      [
+       "of",
+       842,
+       498,
+       41,
+       31
+      ],
+      [
+       "these",
+       908,
+       498,
+       86,
+       31
+      ],
+      [
+       "categories",
+       1027,
+       499,
+       170,
+       40
+      ],
+      [
+       "consists",
+       1230,
+       499,
+       128,
+       30
+      ],
+      [
+       "of",
+       1390,
+       498,
+       41,
+       31
+      ],
+      [
+       "some",
+       1456,
+       509,
+       89,
+       20
+      ],
+      [
+       "sub-categories.",
+       1577,
+       498,
+       258,
+       40
+      ],
+      [
+       "For",
+       1881,
+       499,
+       60,
+       29
+      ]
+     ],
+     "text": "Each of these categories consists of some sub-categories. For",
+     "x0": 725,
+     "x1": 1941,
+     "y0": 498,
+     "y1": 539,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "example,",
+       634,
+       558,
+       161,
+       41
+      ],
+      [
+       "cognitive",
+       834,
+       559,
+       160,
+       39
+      ],
+      [
+       "strategies",
+       1029,
+       559,
+       156,
+       39
+      ],
+      [
+       "include",
+       1220,
+       558,
+       127,
+       31
+      ],
+      [
+       "how",
+       1382,
+       558,
+       78,
+       30
+      ],
+      [
+       "to",
+       1496,
+       566,
+       33,
+       22
+      ],
+      [
+       "use",
+       1566,
+       569,
+       53,
+       19
+      ],
+      [
+       "target",
+       1655,
+       566,
+       97,
+       32
+      ],
+      [
+       "language",
+       1788,
+       557,
+       151,
+       41
+      ]
+     ],
+     "text": "example, cognitive strategies include how to use target language",
+     "x0": 634,
+     "x1": 1939,
+     "y0": 557,
+     "y1": 599,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reference",
+       634,
+       617,
+       160,
+       31
+      ],
+      [
+       "materials,",
+       811,
+       617,
+       168,
+       38
+      ],
+      [
+       "how",
+       1001,
+       617,
+       78,
+       31
+      ],
+      [
+       "to",
+       1096,
+       626,
+       33,
+       22
+      ],
+      [
+       "apply",
+       1146,
+       617,
+       92,
+       41
+      ],
+      [
+       "rules",
+       1254,
+       617,
+       80,
+       31
+      ],
+      [
+       "to",
+       1350,
+       627,
+       34,
+       21
+      ],
+      [
+       "understand",
+       1400,
+       617,
+       192,
+       31
+      ],
+      [
+       "or",
+       1609,
+       628,
+       37,
+       20
+      ],
+      [
+       "produce",
+       1661,
+       617,
+       143,
+       41
+      ],
+      [
+       "second",
+       1821,
+       617,
+       119,
+       31
+      ]
+     ],
+     "text": "reference materials, how to apply rules to understand or produce second",
+     "x0": 634,
+     "x1": 1940,
+     "y0": 617,
+     "y1": 658,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "or",
+       634,
+       689,
+       37,
+       19
+      ],
+      [
+       "foreign",
+       688,
+       677,
+       124,
+       41
+      ],
+      [
+       "language",
+       830,
+       677,
+       152,
+       41
+      ],
+      [
+       "sentences,",
+       999,
+       686,
+       179,
+       29
+      ],
+      [
+       "how",
+       1201,
+       677,
+       78,
+       31
+      ],
+      [
+       "to",
+       1296,
+       686,
+       34,
+       22
+      ],
+      [
+       "make",
+       1347,
+       677,
+       93,
+       31
+      ],
+      [
+       "up",
+       1458,
+       688,
+       42,
+       29
+      ],
+      [
+       "rules",
+       1518,
+       678,
+       80,
+       30
+      ],
+      [
+       "based",
+       1615,
+       677,
+       94,
+       31
+      ],
+      [
+       "on",
+       1727,
+       688,
+       43,
+       20
+      ],
+      [
+       "language",
+       1787,
+       677,
+       152,
+       41
+      ]
+     ],
+     "text": "or foreign language sentences, how to make up rules based on language",
+     "x0": 634,
+     "x1": 1939,
+     "y0": 677,
+     "y1": 718,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "analysis,",
+       634,
+       736,
+       143,
+       40
+      ],
+      [
+       "how",
+       801,
+       736,
+       78,
+       31
+      ],
+      [
+       "to",
+       900,
+       744,
+       33,
+       23
+      ],
+      [
+       "use",
+       957,
+       748,
+       53,
+       19
+      ],
+      [
+       "inference",
+       1032,
+       736,
+       160,
+       31
+      ],
+      [
+       "in",
+       1215,
+       738,
+       33,
+       29
+      ],
+      [
+       "learning",
+       1269,
+       736,
+       142,
+       41
+      ],
+      [
+       "and",
+       1432,
+       736,
+       61,
+       31
+      ],
+      [
+       "how",
+       1516,
+       736,
+       77,
+       31
+      ],
+      [
+       "to",
+       1616,
+       745,
+       34,
+       22
+      ],
+      [
+       "take",
+       1673,
+       736,
+       70,
+       31
+      ],
+      [
+       "notes",
+       1767,
+       745,
+       89,
+       22
+      ],
+      [
+       "and",
+       1879,
+       736,
+       62,
+       31
+      ]
+     ],
+     "text": "analysis, how to use inference in learning and how to take notes and",
+     "x0": 634,
+     "x1": 1941,
+     "y0": 736,
+     "y1": 777,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "make",
+       634,
+       796,
+       92,
+       30
+      ],
+      [
+       "summaries",
+       745,
+       797,
+       182,
+       29
+      ],
+      [
+       "etc.",
+       946,
+       804,
+       60,
+       22
+      ],
+      [
+       "Under",
+       1035,
+       796,
+       114,
+       31
+      ],
+      [
+       "Metacognitive",
+       1166,
+       797,
+       252,
+       40
+      ],
+      [
+       "categories",
+       1437,
+       797,
+       171,
+       39
+      ],
+      [
+       "are",
+       1624,
+       807,
+       51,
+       20
+      ],
+      [
+       "planning",
+       1692,
+       796,
+       152,
+       40
+      ],
+      [
+       "skills",
+       1860,
+       796,
+       80,
+       31
+      ]
+     ],
+     "text": "make summaries etc. Under Metacognitive categories are planning skills",
+     "x0": 634,
+     "x1": 1940,
+     "y0": 796,
+     "y1": 837,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "such",
+       634,
+       855,
+       77,
+       31
+      ],
+      [
+       "as",
+       751,
+       866,
+       29,
+       20
+      ],
+      [
+       "self-management,",
+       823,
+       855,
+       313,
+       41
+      ],
+      [
+       "paying",
+       1184,
+       857,
+       117,
+       39
+      ],
+      [
+       "attention",
+       1343,
+       856,
+       155,
+       30
+      ],
+      [
+       "to",
+       1543,
+       864,
+       33,
+       22
+      ],
+      [
+       "important",
+       1620,
+       856,
+       173,
+       40
+      ],
+      [
+       "things",
+       1837,
+       855,
+       104,
+       41
+      ]
+     ],
+     "text": "such as self-management, paying attention to important things",
+     "x0": 634,
+     "x1": 1941,
+     "y0": 855,
+     "y1": 896,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "selectively,",
+       634,
+       914,
+       194,
+       41
+      ],
+      [
+       "monitoring",
+       865,
+       916,
+       200,
+       40
+      ],
+      [
+       "skills",
+       1097,
+       915,
+       80,
+       30
+      ],
+      [
+       "such",
+       1210,
+       915,
+       78,
+       31
+      ],
+      [
+       "as",
+       1321,
+       926,
+       29,
+       19
+      ],
+      [
+       "checking",
+       1385,
+       915,
+       158,
+       40
+      ],
+      [
+       "one’s",
+       1577,
+       915,
+       88,
+       30
+      ],
+      [
+       "own",
+       1700,
+       927,
+       76,
+       19
+      ],
+      [
+       "reading",
+       1812,
+       915,
+       130,
+       41
+      ]
+     ],
+     "text": "selectively, monitoring skills such as checking one’s own reading",
+     "x0": 634,
+     "x1": 1942,
+     "y0": 914,
+     "y1": 956,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "comprehension",
+       635,
+       974,
+       269,
+       41
+      ],
+      [
+       "and",
+       935,
+       974,
+       62,
+       31
+      ],
+      [
+       "self-evaluation",
+       1030,
+       974,
+       250,
+       31
+      ],
+      [
+       "skills,",
+       1314,
+       974,
+       97,
+       38
+      ],
+      [
+       "which",
+       1451,
+       974,
+       109,
+       31
+      ],
+      [
+       "enable",
+       1595,
+       974,
+       110,
+       31
+      ],
+      [
+       "learners",
+       1739,
+       975,
+       133,
+       30
+      ],
+      [
+       "to",
+       1907,
+       983,
+       33,
+       22
+      ]
+     ],
+     "text": "comprehension and self-evaluation skills, which enable learners to",
+     "x0": 635,
+     "x1": 1940,
+     "y0": 974,
+     "y1": 1015,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "become",
+       633,
+       1034,
+       138,
+       30
+      ],
+      [
+       "more",
+       790,
+       1045,
+       90,
+       19
+      ],
+      [
+       "aware",
+       899,
+       1045,
+       101,
+       20
+      ],
+      [
+       "of",
+       1021,
+       1033,
+       40,
+       31
+      ],
+      [
+       "their",
+       1075,
+       1034,
+       80,
+       31
+      ],
+      [
+       "progress",
+       1174,
+       1045,
+       142,
+       30
+      ],
+      [
+       "and",
+       1336,
+       1034,
+       62,
+       31
+      ],
+      [
+       "weaknesses.",
+       1419,
+       1034,
+       204,
+       31
+      ],
+      [
+       "And",
+       1656,
+       1034,
+       74,
+       31
+      ],
+      [
+       "the",
+       1752,
+       1034,
+       53,
+       31
+      ],
+      [
+       "affect/",
+       1826,
+       1034,
+       113,
+       31
+      ]
+     ],
+     "text": "become more aware of their progress and weaknesses. And the affect/",
+     "x0": 633,
+     "x1": 1939,
+     "y0": 1033,
+     "y1": 1075,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "social",
+       634,
+       1094,
+       94,
+       30
+      ],
+      [
+       "strategies",
+       751,
+       1095,
+       156,
+       38
+      ],
+      [
+       "consist",
+       935,
+       1095,
+       114,
+       29
+      ],
+      [
+       "of",
+       1077,
+       1093,
+       40,
+       31
+      ],
+      [
+       "necessary",
+       1138,
+       1105,
+       160,
+       29
+      ],
+      [
+       "communication",
+       1326,
+       1095,
+       276,
+       29
+      ],
+      [
+       "strategies",
+       1630,
+       1095,
+       156,
+       39
+      ],
+      [
+       "so",
+       1813,
+       1105,
+       34,
+       19
+      ],
+      [
+       "that",
+       1876,
+       1093,
+       65,
+       31
+      ]
+     ],
+     "text": "social strategies consist of necessary communication strategies so that",
+     "x0": 634,
+     "x1": 1941,
+     "y0": 1093,
+     "y1": 1134,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learners",
+       634,
+       1152,
+       133,
+       30
+      ],
+      [
+       "can",
+       785,
+       1163,
+       58,
+       19
+      ],
+      [
+       "get",
+       861,
+       1160,
+       51,
+       32
+      ],
+      [
+       "the",
+       931,
+       1152,
+       53,
+       31
+      ],
+      [
+       "information",
+       1002,
+       1152,
+       207,
+       31
+      ],
+      [
+       "or",
+       1228,
+       1163,
+       37,
+       20
+      ],
+      [
+       "help",
+       1283,
+       1152,
+       72,
+       40
+      ],
+      [
+       "they",
+       1375,
+       1152,
+       75,
+       40
+      ],
+      [
+       "need.",
+       1469,
+       1153,
+       92,
+       30
+      ]
+     ],
+     "text": "learners can get the information or help they need.",
+     "x0": 634,
+     "x1": 1561,
+     "y0": 1152,
+     "y1": 1192,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 725,
+   "x1": 1942,
+   "y0": 498,
+   "y1": 1192,
+   "kind": "body",
+   "cells": [
+    [
+     725
+    ],
+    [
+     634
+    ],
+    [
+     634
+    ],
+    [
+     634
+    ],
+    [
+     634
+    ],
+    [
+     634
+    ],
+    [
+     634
+    ],
+    [
+     634
+    ],
+    [
+     635
+    ],
+    [
+     633
+    ],
+    [
+     634
+    ],
+    [
+     634
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Each of these categories consists of some sub-categories. For example, cognitive strategies include how to use target language reference materials, how to apply rules to understand or produce second or foreign language sentences, how to make up rules based on language analysis, how to use inference in learning and how to take notes and make summaries etc. Under Metacognitive categories are planning skills such as self-management, paying attention to important things selectively, monitoring skills such as checking one’s own reading comprehension and self-evaluation skills, which enable learners to become more aware of their progress and weaknesses. And the affect/ social strategies consist of necessary communication strategies so that learners can get the information or help they need.",
+   "size": 13.08,
+   "text": "Each of these categories consists of some sub-categories. For example, cognitive strategies include how to use target language reference materials, how to apply rules to understand or produce second or foreign language sentences, how to make up rules based on language analysis, how to use inference in learning and how to take notes and make summaries etc. Under Metacognitive categories are planning skills such as self-management, paying attention to important things selectively, monitoring skills such as checking one’s own reading comprehension and self-evaluation skills, which enable learners to become more aware of their progress and weaknesses. And the affect/ social strategies consist of necessary communication strategies so that learners can get the information or help they need.",
+   "nlines": 12
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "With",
+       726,
+       1211,
+       90,
+       31
+      ],
+      [
+       "the",
+       835,
+       1211,
+       53,
+       30
+      ],
+      [
+       "development",
+       906,
+       1211,
+       229,
+       40
+      ],
+      [
+       "of",
+       1152,
+       1211,
+       40,
+       31
+      ],
+      [
+       "learning",
+       1201,
+       1211,
+       141,
+       40
+      ],
+      [
+       "strategy",
+       1358,
+       1219,
+       133,
+       32
+      ],
+      [
+       "studies,",
+       1507,
+       1211,
+       132,
+       37
+      ],
+      [
+       "Cohen",
+       1664,
+       1211,
+       119,
+       31
+      ],
+      [
+       "(1998",
+       1804,
+       1209,
+       129,
+       39
+      ],
+      [
+       ")",
+       1920,
+       1205,
+       18,
+       51
+      ]
+     ],
+     "text": "With the development of learning strategy studies, Cohen (1998 )",
+     "x0": 726,
+     "x1": 1938,
+     "y0": 1205,
+     "y1": 1256,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "further",
+       635,
+       1270,
+       120,
+       31
+      ],
+      [
+       "distinguishes",
+       783,
+       1270,
+       217,
+       41
+      ],
+      [
+       "language",
+       1032,
+       1270,
+       151,
+       41
+      ],
+      [
+       "learning",
+       1214,
+       1270,
+       142,
+       41
+      ],
+      [
+       "strategies",
+       1386,
+       1272,
+       156,
+       39
+      ],
+      [
+       "and",
+       1573,
+       1271,
+       61,
+       30
+      ],
+      [
+       "language",
+       1666,
+       1271,
+       152,
+       40
+      ],
+      [
+       "using",
+       1851,
+       1272,
+       91,
+       39
+      ]
+     ],
+     "text": "further distinguishes language learning strategies and language using",
+     "x0": 635,
+     "x1": 1942,
+     "y0": 1270,
+     "y1": 1311,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "strategies.",
+       634,
+       1331,
+       166,
+       39
+      ],
+      [
+       "While",
+       843,
+       1329,
+       109,
+       31
+      ],
+      [
+       "language",
+       987,
+       1330,
+       151,
+       40
+      ],
+      [
+       "learning",
+       1173,
+       1330,
+       142,
+       40
+      ],
+      [
+       "strategies",
+       1348,
+       1331,
+       156,
+       39
+      ],
+      [
+       "include",
+       1539,
+       1330,
+       128,
+       30
+      ],
+      [
+       "strategies",
+       1702,
+       1331,
+       155,
+       39
+      ],
+      [
+       "for",
+       1893,
+       1330,
+       49,
+       30
+      ]
+     ],
+     "text": "strategies. While language learning strategies include strategies for",
+     "x0": 634,
+     "x1": 1942,
+     "y0": 1329,
+     "y1": 1370,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "identifying",
+       635,
+       1388,
+       189,
+       41
+      ],
+      [
+       "the",
+       848,
+       1389,
+       53,
+       31
+      ],
+      [
+       "material",
+       930,
+       1389,
+       137,
+       31
+      ],
+      [
+       "to",
+       1097,
+       1397,
+       33,
+       23
+      ],
+      [
+       "be",
+       1160,
+       1389,
+       39,
+       31
+      ],
+      [
+       "learnt,",
+       1228,
+       1389,
+       115,
+       38
+      ],
+      [
+       "distinguishing",
+       1378,
+       1389,
+       242,
+       41
+      ],
+      [
+       "it",
+       1648,
+       1391,
+       23,
+       29
+      ],
+      [
+       "from",
+       1700,
+       1389,
+       84,
+       31
+      ],
+      [
+       "others,",
+       1813,
+       1389,
+       123,
+       38
+      ]
+     ],
+     "text": "identifying the material to be learnt, distinguishing it from others,",
+     "x0": 635,
+     "x1": 1936,
+     "y0": 1388,
+     "y1": 1430,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "grouping",
+       635,
+       1450,
+       160,
+       39
+      ],
+      [
+       "it",
+       810,
+       1450,
+       24,
+       29
+      ],
+      [
+       "for",
+       848,
+       1448,
+       50,
+       31
+      ],
+      [
+       "easier",
+       913,
+       1450,
+       95,
+       29
+      ],
+      [
+       "learning,",
+       1022,
+       1448,
+       157,
+       41
+      ],
+      [
+       "committing",
+       1201,
+       1450,
+       205,
+       39
+      ],
+      [
+       "the",
+       1421,
+       1448,
+       53,
+       32
+      ],
+      [
+       "material",
+       1490,
+       1449,
+       138,
+       31
+      ],
+      [
+       "to",
+       1644,
+       1457,
+       34,
+       23
+      ],
+      [
+       "memory",
+       1694,
+       1460,
+       148,
+       29
+      ],
+      [
+       "etc.,",
+       1858,
+       1458,
+       78,
+       29
+      ]
+     ],
+     "text": "grouping it for easier learning, committing the material to memory etc.,",
+     "x0": 635,
+     "x1": 1936,
+     "y0": 1448,
+     "y1": 1489,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       636,
+       1508,
+       52,
+       31
+      ],
+      [
+       "language",
+       711,
+       1508,
+       151,
+       41
+      ],
+      [
+       "using",
+       886,
+       1510,
+       91,
+       39
+      ],
+      [
+       "strategies",
+       998,
+       1510,
+       155,
+       39
+      ],
+      [
+       "include",
+       1176,
+       1509,
+       126,
+       30
+      ],
+      [
+       "four",
+       1326,
+       1508,
+       72,
+       31
+      ],
+      [
+       "subsets;",
+       1419,
+       1509,
+       134,
+       35
+      ],
+      [
+       "retrieval,",
+       1582,
+       1509,
+       159,
+       37
+      ],
+      [
+       "rehearsal,",
+       1769,
+       1509,
+       167,
+       37
+      ]
+     ],
+     "text": "the language using strategies include four subsets; retrieval, rehearsal,",
+     "x0": 636,
+     "x1": 1936,
+     "y0": 1508,
+     "y1": 1549,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cover",
+       636,
+       1579,
+       96,
+       20
+      ],
+      [
+       "and",
+       750,
+       1568,
+       61,
+       31
+      ],
+      [
+       "communication",
+       830,
+       1569,
+       276,
+       30
+      ],
+      [
+       "strategies.",
+       1124,
+       1569,
+       165,
+       40
+      ]
+     ],
+     "text": "cover and communication strategies.",
+     "x0": 636,
+     "x1": 1289,
+     "y0": 1568,
+     "y1": 1609,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 726,
+   "x1": 1942,
+   "y0": 1205,
+   "y1": 1609,
+   "kind": "body",
+   "cells": [
+    [
+     726
+    ],
+    [
+     635
+    ],
+    [
+     634
+    ],
+    [
+     635
+    ],
+    [
+     635
+    ],
+    [
+     636
+    ],
+    [
+     636
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "With the development of learning strategy studies, Cohen (1998 ) further distinguishes language learning strategies and language using strategies. While language learning strategies include strategies for identifying the material to be learnt, distinguishing it from others, grouping it for easier learning, committing the material to memory etc., the language using strategies include four subsets; retrieval, rehearsal, cover and communication strategies.",
+   "size": 12.65,
+   "text": "With the development of learning strategy studies, Cohen (1998 ) further distinguishes language learning strategies and language using strategies. While language learning strategies include strategies for identifying the material to be learnt, distinguishing it from others, grouping it for easier learning, committing the material to memory etc., the language using strategies include four subsets; retrieval, rehearsal, cover and communication strategies.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Since",
+       728,
+       1629,
+       92,
+       30
+      ],
+      [
+       "all",
+       839,
+       1627,
+       36,
+       32
+      ],
+      [
+       "learners,",
+       891,
+       1628,
+       149,
+       38
+      ],
+      [
+       "good",
+       1062,
+       1628,
+       88,
+       41
+      ],
+      [
+       "learners",
+       1166,
+       1628,
+       132,
+       31
+      ],
+      [
+       "and",
+       1314,
+       1628,
+       62,
+       31
+      ],
+      [
+       "underachievers",
+       1392,
+       1628,
+       280,
+       37
+      ],
+      [
+       ",",
+       1669,
+       1623,
+       14,
+       50
+      ],
+      [
+       "use",
+       1695,
+       1640,
+       53,
+       19
+      ],
+      [
+       "somewhat",
+       1765,
+       1628,
+       177,
+       31
+      ]
+     ],
+     "text": "Since all learners, good learners and underachievers , use somewhat",
+     "x0": 728,
+     "x1": 1942,
+     "y0": 1623,
+     "y1": 1673,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "similar",
+       635,
+       1687,
+       114,
+       31
+      ],
+      [
+       "strategies,",
+       766,
+       1689,
+       173,
+       39
+      ],
+      [
+       "it",
+       960,
+       1689,
+       23,
+       29
+      ],
+      [
+       "has",
+       999,
+       1688,
+       52,
+       31
+      ],
+      [
+       "been",
+       1066,
+       1688,
+       83,
+       30
+      ],
+      [
+       "notoriously",
+       1166,
+       1688,
+       198,
+       40
+      ],
+      [
+       "difficult",
+       1380,
+       1688,
+       134,
+       31
+      ],
+      [
+       "for",
+       1530,
+       1688,
+       49,
+       30
+      ],
+      [
+       "researchers",
+       1595,
+       1688,
+       188,
+       31
+      ],
+      [
+       "to",
+       1800,
+       1697,
+       33,
+       22
+      ],
+      [
+       "reach",
+       1850,
+       1688,
+       91,
+       31
+      ]
+     ],
+     "text": "similar strategies, it has been notoriously difficult for researchers to reach",
+     "x0": 635,
+     "x1": 1941,
+     "y0": 1687,
+     "y1": 1728,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       635,
+       1758,
+       16,
+       19
+      ],
+      [
+       "consensus",
+       675,
+       1758,
+       170,
+       19
+      ],
+      [
+       "on",
+       875,
+       1758,
+       43,
+       19
+      ],
+      [
+       "the",
+       950,
+       1747,
+       52,
+       30
+      ],
+      [
+       "role",
+       1033,
+       1747,
+       65,
+       31
+      ],
+      [
+       "of",
+       1129,
+       1747,
+       40,
+       30
+      ],
+      [
+       "these",
+       1192,
+       1747,
+       86,
+       31
+      ],
+      [
+       "strategies.",
+       1308,
+       1748,
+       166,
+       40
+      ],
+      [
+       "So",
+       1516,
+       1748,
+       43,
+       30
+      ],
+      [
+       "far",
+       1589,
+       1747,
+       44,
+       31
+      ],
+      [
+       "what",
+       1662,
+       1747,
+       86,
+       31
+      ],
+      [
+       "has",
+       1778,
+       1748,
+       51,
+       30
+      ],
+      [
+       "been",
+       1859,
+       1747,
+       83,
+       31
+      ]
+     ],
+     "text": "a consensus on the role of these strategies. So far what has been",
+     "x0": 635,
+     "x1": 1942,
+     "y0": 1747,
+     "y1": 1788,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "accepted",
+       635,
+       1806,
+       151,
+       41
+      ],
+      [
+       "is",
+       805,
+       1807,
+       22,
+       30
+      ],
+      [
+       "that",
+       849,
+       1806,
+       65,
+       31
+      ],
+      [
+       "successful",
+       936,
+       1806,
+       166,
+       31
+      ],
+      [
+       "learners",
+       1124,
+       1806,
+       132,
+       32
+      ],
+      [
+       "tend",
+       1279,
+       1807,
+       75,
+       31
+      ],
+      [
+       "to",
+       1378,
+       1815,
+       33,
+       22
+      ],
+      [
+       "use",
+       1434,
+       1818,
+       54,
+       20
+      ],
+      [
+       "more",
+       1511,
+       1818,
+       91,
+       20
+      ],
+      [
+       "strategies",
+       1625,
+       1808,
+       156,
+       40
+      ],
+      [
+       "and",
+       1804,
+       1807,
+       60,
+       31
+      ],
+      [
+       "use",
+       1888,
+       1819,
+       54,
+       19
+      ]
+     ],
+     "text": "accepted is that successful learners tend to use more strategies and use",
+     "x0": 635,
+     "x1": 1942,
+     "y0": 1806,
+     "y1": 1848,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "them",
+       636,
+       1866,
+       88,
+       30
+      ],
+      [
+       "more",
+       747,
+       1877,
+       91,
+       20
+      ],
+      [
+       "selectively",
+       864,
+       1866,
+       178,
+       41
+      ],
+      [
+       "and",
+       1068,
+       1867,
+       60,
+       30
+      ],
+      [
+       "flexibly.",
+       1155,
+       1866,
+       138,
+       41
+      ],
+      [
+       "For",
+       1333,
+       1868,
+       59,
+       29
+      ],
+      [
+       "example,",
+       1418,
+       1867,
+       162,
+       40
+      ],
+      [
+       "they",
+       1613,
+       1867,
+       75,
+       40
+      ],
+      [
+       "use",
+       1715,
+       1878,
+       53,
+       20
+      ],
+      [
+       "different",
+       1796,
+       1867,
+       147,
+       31
+      ]
+     ],
+     "text": "them more selectively and flexibly. For example, they use different",
+     "x0": 636,
+     "x1": 1943,
+     "y0": 1866,
+     "y1": 1907,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "strategies",
+       636,
+       1927,
+       155,
+       39
+      ],
+      [
+       "at",
+       809,
+       1934,
+       29,
+       22
+      ],
+      [
+       "different",
+       856,
+       1925,
+       147,
+       31
+      ],
+      [
+       "learning",
+       1021,
+       1926,
+       141,
+       40
+      ],
+      [
+       "stages;",
+       1181,
+       1935,
+       113,
+       31
+      ],
+      [
+       "they",
+       1321,
+       1926,
+       74,
+       40
+      ],
+      [
+       "are",
+       1416,
+       1937,
+       50,
+       20
+      ],
+      [
+       "also",
+       1487,
+       1926,
+       62,
+       31
+      ],
+      [
+       "adept",
+       1570,
+       1926,
+       93,
+       40
+      ],
+      [
+       "at",
+       1684,
+       1935,
+       28,
+       22
+      ],
+      [
+       "using",
+       1733,
+       1928,
+       91,
+       39
+      ],
+      [
+       "meta-",
+       1844,
+       1935,
+       101,
+       22
+      ]
+     ],
+     "text": "strategies at different learning stages; they are also adept at using meta-",
+     "x0": 636,
+     "x1": 1945,
+     "y0": 1925,
+     "y1": 1967,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cognitive",
+       636,
+       1986,
+       161,
+       39
+      ],
+      [
+       "strategies",
+       815,
+       1986,
+       156,
+       39
+      ],
+      [
+       "to",
+       990,
+       1993,
+       33,
+       23
+      ],
+      [
+       "manage",
+       1042,
+       1996,
+       132,
+       30
+      ],
+      [
+       "their",
+       1193,
+       1985,
+       81,
+       31
+      ],
+      [
+       "learning.",
+       1290,
+       1985,
+       152,
+       41
+      ]
+     ],
+     "text": "cognitive strategies to manage their learning.",
+     "x0": 636,
+     "x1": 1442,
+     "y0": 1985,
+     "y1": 2026,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 728,
+   "x1": 1945,
+   "y0": 1623,
+   "y1": 2026,
+   "kind": "body",
+   "cells": [
+    [
+     728
+    ],
+    [
+     635
+    ],
+    [
+     635
+    ],
+    [
+     635
+    ],
+    [
+     636
+    ],
+    [
+     636
+    ],
+    [
+     636
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Since all learners, good learners and underachievers , use somewhat similar strategies, it has been notoriously difficult for researchers to reach a consensus on the role of these strategies. So far what has been accepted is that successful learners tend to use more strategies and use them more selectively and flexibly. For example, they use different strategies at different learning stages; they are also adept at using meta- cognitive strategies to manage their learning.",
+   "size": 12.72,
+   "text": "Since all learners, good learners and underachievers , use somewhat similar strategies, it has been notoriously difficult for researchers to reach a consensus on the role of these strategies. So far what has been accepted is that successful learners tend to use more strategies and use them more selectively and flexibly. For example, they use different strategies at different learning stages; they are also adept at using meta- cognitive strategies to manage their learning.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Listed",
+       728,
+       2045,
+       103,
+       30
+      ],
+      [
+       "below",
+       854,
+       2045,
+       107,
+       30
+      ],
+      [
+       "are",
+       988,
+       2056,
+       50,
+       20
+      ],
+      [
+       "some",
+       1065,
+       2056,
+       90,
+       20
+      ],
+      [
+       "strategies",
+       1183,
+       2046,
+       155,
+       40
+      ],
+      [
+       "which",
+       1365,
+       2045,
+       109,
+       31
+      ],
+      [
+       "are",
+       1501,
+       2057,
+       50,
+       19
+      ],
+      [
+       "used",
+       1579,
+       2046,
+       77,
+       30
+      ],
+      [
+       "commonly",
+       1684,
+       2046,
+       190,
+       40
+      ],
+      [
+       "by",
+       1901,
+       2046,
+       42,
+       40
+      ]
+     ],
+     "text": "Listed below are some strategies which are used commonly by",
+     "x0": 728,
+     "x1": 1943,
+     "y0": 2045,
+     "y1": 2086,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "successful",
+       636,
+       2104,
+       164,
+       31
+      ],
+      [
+       "learners.",
+       819,
+       2104,
+       143,
+       32
+      ]
+     ],
+     "text": "successful learners.",
+     "x0": 636,
+     "x1": 962,
+     "y0": 2104,
+     "y1": 2136,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 728,
+   "x1": 1943,
+   "y0": 2045,
+   "y1": 2136,
+   "kind": "body",
+   "cells": [
+    [
+     728
+    ],
+    [
+     636
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Listed below are some strategies which are used commonly by successful learners.",
+   "size": 11.91,
+   "text": "Listed below are some strategies which are used commonly by successful learners.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "1.",
+       661,
+       2165,
+       27,
+       29
+      ],
+      [
+       "Find",
+       728,
+       2164,
+       78,
+       31
+      ],
+      [
+       "their",
+       825,
+       2164,
+       80,
+       31
+      ],
+      [
+       "own",
+       923,
+       2176,
+       77,
+       19
+      ],
+      [
+       "way,",
+       1018,
+       2176,
+       87,
+       29
+      ],
+      [
+       "taking",
+       1130,
+       2165,
+       107,
+       40
+      ],
+      [
+       "charge",
+       1255,
+       2165,
+       113,
+       41
+      ],
+      [
+       "of",
+       1387,
+       2164,
+       40,
+       32
+      ],
+      [
+       "their",
+       1440,
+       2165,
+       80,
+       31
+      ],
+      [
+       "learning.",
+       1537,
+       2165,
+       151,
+       40
+      ]
+     ],
+     "text": "1. Find their own way, taking charge of their learning.",
+     "x0": 661,
+     "x1": 1688,
+     "y0": 2164,
+     "y1": 2206,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 661,
+   "x1": 1688,
+   "y0": 2164,
+   "y1": 2206,
+   "kind": "body",
+   "cells": [
+    [
+     661
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "1. Find their own way, taking charge of their learning.",
+   "size": 13.47,
+   "text": "1. Find their own way, taking charge of their learning.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2.",
+       657,
+       2224,
+       32,
+       30
+      ],
+      [
+       "Organize",
+       728,
+       2225,
+       160,
+       39
+      ],
+      [
+       "information",
+       906,
+       2224,
+       206,
+       31
+      ],
+      [
+       "about",
+       1132,
+       2224,
+       98,
+       31
+      ],
+      [
+       "language.",
+       1247,
+       2224,
+       163,
+       41
+      ]
+     ],
+     "text": "2. Organize information about language.",
+     "x0": 657,
+     "x1": 1410,
+     "y0": 2224,
+     "y1": 2265,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 657,
+   "x1": 1410,
+   "y0": 2224,
+   "y1": 2265,
+   "kind": "body",
+   "cells": [
+    [
+     657
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "2. Organize information about language.",
+   "size": 13.19,
+   "text": "2. Organize information about language.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "3.",
+       657,
+       2284,
+       32,
+       30
+      ],
+      [
+       "Are",
+       727,
+       2284,
+       63,
+       30
+      ],
+      [
+       "creative,",
+       832,
+       2285,
+       151,
+       36
+      ],
+      [
+       "developing",
+       1033,
+       2284,
+       194,
+       41
+      ],
+      [
+       "a",
+       1269,
+       2296,
+       16,
+       19
+      ],
+      [
+       "“",
+       1331,
+       2283,
+       16,
+       10
+      ],
+      [
+       "feel”",
+       1369,
+       2282,
+       95,
+       33
+      ],
+      [
+       "for",
+       1514,
+       2284,
+       49,
+       31
+      ],
+      [
+       "the",
+       1608,
+       2284,
+       52,
+       31
+      ],
+      [
+       "language",
+       1705,
+       2285,
+       151,
+       40
+      ],
+      [
+       "by",
+       1902,
+       2285,
+       41,
+       40
+      ]
+     ],
+     "text": "3. Are creative, developing a “ feel” for the language by",
+     "x0": 657,
+     "x1": 1943,
+     "y0": 2282,
+     "y1": 2325,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 657,
+   "x1": 1943,
+   "y0": 2282,
+   "y1": 2325,
+   "kind": "heading",
+   "cells": [
+    [
+     657
+    ]
+   ],
+   "style": "heading",
+   "num": "3.",
+   "title": "Are creative, developing a “ feel” for the language by",
+   "size": 15.47,
+   "text": "3. Are creative, developing a “ feel” for the language by",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "experimenting",
+       728,
+       2344,
+       255,
+       39
+      ],
+      [
+       "with",
+       1000,
+       2344,
+       80,
+       30
+      ],
+      [
+       "its",
+       1098,
+       2345,
+       35,
+       29
+      ],
+      [
+       "grammar",
+       1152,
+       2355,
+       156,
+       29
+      ],
+      [
+       "and",
+       1326,
+       2344,
+       61,
+       30
+      ],
+      [
+       "words.",
+       1406,
+       2344,
+       115,
+       30
+      ]
+     ],
+     "text": "experimenting with its grammar and words.",
+     "x0": 728,
+     "x1": 1521,
+     "y0": 2344,
+     "y1": 2384,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 728,
+   "x1": 1521,
+   "y0": 2344,
+   "y1": 2384,
+   "kind": "body",
+   "cells": [
+    [
+     728
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "experimenting with its grammar and words.",
+   "size": 12.87,
+   "text": "experimenting with its grammar and words.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "4.",
+       657,
+       2403,
+       31,
+       29
+      ],
+      [
+       ".Make",
+       717,
+       2402,
+       109,
+       30
+      ],
+      [
+       "their",
+       850,
+       2402,
+       81,
+       30
+      ],
+      [
+       "own",
+       954,
+       2414,
+       77,
+       19
+      ],
+      [
+       "opportunities",
+       1056,
+       2404,
+       231,
+       39
+      ],
+      [
+       "for",
+       1312,
+       2403,
+       49,
+       30
+      ],
+      [
+       "practice",
+       1384,
+       2404,
+       134,
+       39
+      ],
+      [
+       "in",
+       1542,
+       2404,
+       34,
+       29
+      ],
+      [
+       "using",
+       1600,
+       2404,
+       91,
+       39
+      ],
+      [
+       "the",
+       1714,
+       2403,
+       53,
+       30
+      ],
+      [
+       "language",
+       1792,
+       2403,
+       151,
+       40
+      ]
+     ],
+     "text": "4. .Make their own opportunities for practice in using the language",
+     "x0": 657,
+     "x1": 1943,
+     "y0": 2402,
+     "y1": 2443,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 657,
+   "x1": 1943,
+   "y0": 2402,
+   "y1": 2443,
+   "kind": "body",
+   "cells": [
+    [
+     657
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "4. .Make their own opportunities for practice in using the language",
+   "size": 12.79,
+   "text": "4. .Make their own opportunities for practice in using the language",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "inside",
+       727,
+       2461,
+       99,
+       31
+      ],
+      [
+       "and",
+       845,
+       2462,
+       61,
+       30
+      ],
+      [
+       "outside",
+       925,
+       2462,
+       123,
+       31
+      ],
+      [
+       "the",
+       1068,
+       2462,
+       52,
+       30
+      ],
+      [
+       "classroom.",
+       1140,
+       2462,
+       179,
+       31
+      ]
+     ],
+     "text": "inside and outside the classroom.",
+     "x0": 727,
+     "x1": 1319,
+     "y0": 2461,
+     "y1": 2493,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 727,
+   "x1": 1319,
+   "y0": 2461,
+   "y1": 2493,
+   "kind": "body",
+   "cells": [
+    [
+     727
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "inside and outside the classroom.",
+   "size": 12.69,
+   "text": "inside and outside the classroom.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "5.",
+       658,
+       2522,
+       31,
+       29
+      ],
+      [
+       "Learn",
+       732,
+       2522,
+       98,
+       29
+      ],
+      [
+       "to",
+       857,
+       2529,
+       33,
+       23
+      ],
+      [
+       "live",
+       918,
+       2522,
+       60,
+       30
+      ],
+      [
+       "with",
+       1006,
+       2521,
+       78,
+       31
+      ],
+      [
+       "uncertainty",
+       1112,
+       2523,
+       198,
+       39
+      ],
+      [
+       "by",
+       1336,
+       2521,
+       42,
+       41
+      ],
+      [
+       "not",
+       1406,
+       2531,
+       58,
+       21
+      ],
+      [
+       "getting",
+       1491,
+       2523,
+       122,
+       39
+      ],
+      [
+       "fluttered",
+       1640,
+       2522,
+       146,
+       31
+      ],
+      [
+       "and",
+       1814,
+       2522,
+       61,
+       31
+      ],
+      [
+       "by",
+       1902,
+       2522,
+       42,
+       41
+      ]
+     ],
+     "text": "5. Learn to live with uncertainty by not getting fluttered and by",
+     "x0": 658,
+     "x1": 1944,
+     "y0": 2521,
+     "y1": 2563,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 658,
+   "x1": 1944,
+   "y0": 2521,
+   "y1": 2563,
+   "kind": "body",
+   "cells": [
+    [
+     658
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "5. Learn to live with uncertainty by not getting fluttered and by",
+   "size": 12.79,
+   "text": "5. Learn to live with uncertainty by not getting fluttered and by",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "continuing",
+       728,
+       2581,
+       191,
+       40
+      ],
+      [
+       "to",
+       936,
+       2589,
+       34,
+       22
+      ],
+      [
+       "talk",
+       989,
+       2580,
+       61,
+       31
+      ],
+      [
+       "or",
+       1069,
+       2592,
+       37,
+       20
+      ],
+      [
+       "listen",
+       1123,
+       2581,
+       89,
+       31
+      ],
+      [
+       "without",
+       1230,
+       2581,
+       139,
+       31
+      ],
+      [
+       "understanding",
+       1388,
+       2582,
+       248,
+       40
+      ],
+      [
+       "every",
+       1654,
+       2593,
+       94,
+       29
+      ],
+      [
+       "word.",
+       1767,
+       2582,
+       103,
+       30
+      ]
+     ],
+     "text": "continuing to talk or listen without understanding every word.",
+     "x0": 728,
+     "x1": 1870,
+     "y0": 2580,
+     "y1": 2622,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 728,
+   "x1": 1870,
+   "y0": 2580,
+   "y1": 2622,
+   "kind": "body",
+   "cells": [
+    [
+     728
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "continuing to talk or listen without understanding every word.",
+   "size": 13.08,
+   "text": "continuing to talk or listen without understanding every word.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "6.",
+       657,
+       2640,
+       32,
+       30
+      ],
+      [
+       "Use",
+       730,
+       2641,
+       66,
+       29
+      ],
+      [
+       "mnemonics",
+       822,
+       2642,
+       201,
+       29
+      ],
+      [
+       "and",
+       1048,
+       2641,
+       61,
+       30
+      ],
+      [
+       "other",
+       1135,
+       2640,
+       92,
+       31
+      ],
+      [
+       "memory",
+       1251,
+       2652,
+       148,
+       29
+      ],
+      [
+       "strategies",
+       1424,
+       2642,
+       156,
+       40
+      ],
+      [
+       "to",
+       1606,
+       2650,
+       33,
+       22
+      ],
+      [
+       "recall",
+       1666,
+       2641,
+       90,
+       31
+      ],
+      [
+       "what",
+       1782,
+       2641,
+       85,
+       31
+      ],
+      [
+       "has",
+       1892,
+       2642,
+       52,
+       30
+      ]
+     ],
+     "text": "6. Use mnemonics and other memory strategies to recall what has",
+     "x0": 657,
+     "x1": 1944,
+     "y0": 2640,
+     "y1": 2682,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 657,
+   "x1": 1944,
+   "y0": 2640,
+   "y1": 2682,
+   "kind": "body",
+   "cells": [
+    [
+     657
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "6. Use mnemonics and other memory strategies to recall what has",
+   "size": 12.79,
+   "text": "6. Use mnemonics and other memory strategies to recall what has",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "been",
+       728,
+       2699,
+       82,
+       32
+      ],
+      [
+       "learned.",
+       828,
+       2700,
+       137,
+       31
+      ]
+     ],
+     "text": "been learned.",
+     "x0": 728,
+     "x1": 965,
+     "y0": 2699,
+     "y1": 2731,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 728,
+   "x1": 965,
+   "y0": 2699,
+   "y1": 2731,
+   "kind": "body",
+   "cells": [
+    [
+     728
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "been learned.",
+   "size": 12.63,
+   "text": "been learned.",
+   "nlines": 1
+  }
+ ]
+}

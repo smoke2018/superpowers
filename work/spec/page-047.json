@@ -1,0 +1,2817 @@
+{
+ "page": 47,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1933,
+ "body_size": 13.93,
+ "leading": 67.0,
+ "gap_med": 39,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 11 Second Language Acquisition | 159",
+   "x0": 1306,
+   "x1": 2029,
+   "y0": 2888,
+   "y1": 2932
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "language.",
+       615,
+       272,
+       163,
+       41
+      ],
+      [
+       "For",
+       810,
+       274,
+       60,
+       29
+      ],
+      [
+       "example,",
+       888,
+       271,
+       162,
+       41
+      ]
+     ],
+     "text": "language. For example,",
+     "x0": 615,
+     "x1": 1050,
+     "y0": 271,
+     "y1": 313,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 615,
+   "x1": 1050,
+   "y0": 271,
+   "y1": 313,
+   "kind": "body",
+   "cells": [
+    [
+     615
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "language. For example,",
+   "size": 13.16,
+   "text": "language. For example,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-1)",
+       712,
+       353,
+       146,
+       41
+      ],
+      [
+       "Jane",
+       886,
+       357,
+       77,
+       39
+      ],
+      [
+       "advised",
+       982,
+       355,
+       127,
+       31
+      ],
+      [
+       "me",
+       1127,
+       366,
+       53,
+       20
+      ],
+      [
+       "to",
+       1200,
+       363,
+       32,
+       23
+      ],
+      [
+       "give",
+       1251,
+       356,
+       71,
+       40
+      ],
+      [
+       "up",
+       1341,
+       365,
+       43,
+       30
+      ],
+      [
+       "smoking.",
+       1403,
+       354,
+       159,
+       41
+      ]
+     ],
+     "text": "(11-1) Jane advised me to give up smoking.",
+     "x0": 712,
+     "x1": 1562,
+     "y0": 353,
+     "y1": 396,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 712,
+   "x1": 1562,
+   "y0": 353,
+   "y1": 396,
+   "kind": "example",
+   "cells": [
+    [
+     712,
+     858
+    ]
+   ],
+   "style": "example",
+   "num": "11-1",
+   "title": "Jane advised me to give up smoking.",
+   "size": 13.8,
+   "text": "(11-1) Jane advised me to give up smoking.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       616,
+       439,
+       71,
+       31
+      ],
+      [
+       "learner",
+       705,
+       439,
+       121,
+       31
+      ],
+      [
+       "may",
+       843,
+       450,
+       72,
+       29
+      ],
+      [
+       "infer",
+       933,
+       438,
+       81,
+       31
+      ]
+     ],
+     "text": "The learner may infer",
+     "x0": 616,
+     "x1": 1014,
+     "y0": 438,
+     "y1": 479,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 616,
+   "x1": 1014,
+   "y0": 438,
+   "y1": 479,
+   "kind": "body",
+   "cells": [
+    [
+     616
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The learner may infer",
+   "size": 13.01,
+   "text": "The learner may infer",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-2)",
+       712,
+       520,
+       147,
+       40
+      ],
+      [
+       "Jane",
+       886,
+       523,
+       78,
+       39
+      ],
+      [
+       "told",
+       983,
+       521,
+       68,
+       31
+      ],
+      [
+       "me",
+       1069,
+       532,
+       53,
+       20
+      ],
+      [
+       "to",
+       1140,
+       529,
+       34,
+       22
+      ],
+      [
+       "give",
+       1192,
+       522,
+       72,
+       39
+      ],
+      [
+       "up",
+       1283,
+       532,
+       42,
+       29
+      ],
+      [
+       "smoking.",
+       1344,
+       521,
+       160,
+       40
+      ]
+     ],
+     "text": "(11-2) Jane told me to give up smoking.",
+     "x0": 712,
+     "x1": 1504,
+     "y0": 520,
+     "y1": 562,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 712,
+   "x1": 1504,
+   "y0": 520,
+   "y1": 562,
+   "kind": "example",
+   "cells": [
+    [
+     712,
+     859
+    ]
+   ],
+   "style": "example",
+   "num": "11-2",
+   "title": "Jane told me to give up smoking.",
+   "size": 14.06,
+   "text": "(11-2) Jane told me to give up smoking.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Yet",
+       616,
+       606,
+       63,
+       29
+      ],
+      [
+       "it",
+       696,
+       605,
+       24,
+       29
+      ],
+      [
+       "will",
+       738,
+       604,
+       64,
+       30
+      ],
+      [
+       "be",
+       819,
+       604,
+       41,
+       31
+      ],
+      [
+       "misleading",
+       879,
+       604,
+       185,
+       40
+      ],
+      [
+       "and",
+       1082,
+       603,
+       62,
+       31
+      ],
+      [
+       "inappropriate",
+       1161,
+       605,
+       232,
+       39
+      ],
+      [
+       "to",
+       1412,
+       612,
+       33,
+       22
+      ],
+      [
+       "infer",
+       1464,
+       603,
+       81,
+       31
+      ]
+     ],
+     "text": "Yet it will be misleading and inappropriate to infer",
+     "x0": 616,
+     "x1": 1545,
+     "y0": 603,
+     "y1": 644,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 616,
+   "x1": 1545,
+   "y0": 603,
+   "y1": 644,
+   "kind": "body",
+   "cells": [
+    [
+     616
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Yet it will be misleading and inappropriate to infer",
+   "size": 12.98,
+   "text": "Yet it will be misleading and inappropriate to infer",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-3)",
+       713,
+       696,
+       146,
+       40
+      ],
+      [
+       "*Jane",
+       905,
+       695,
+       105,
+       43
+      ],
+      [
+       "suggested",
+       1029,
+       698,
+       166,
+       40
+      ],
+      [
+       "me",
+       1213,
+       709,
+       52,
+       19
+      ],
+      [
+       "to",
+       1284,
+       705,
+       33,
+       23
+      ],
+      [
+       "give",
+       1336,
+       699,
+       72,
+       39
+      ],
+      [
+       "up",
+       1427,
+       708,
+       42,
+       30
+      ],
+      [
+       "smoking.",
+       1488,
+       697,
+       160,
+       41
+      ]
+     ],
+     "text": "(11-3) *Jane suggested me to give up smoking.",
+     "x0": 713,
+     "x1": 1648,
+     "y0": 695,
+     "y1": 738,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 713,
+   "x1": 1648,
+   "y0": 695,
+   "y1": 738,
+   "kind": "example",
+   "cells": [
+    [
+     713,
+     859
+    ]
+   ],
+   "style": "example",
+   "num": "11-3",
+   "title": "*Jane suggested me to give up smoking.",
+   "size": 14.06,
+   "text": "(11-3) *Jane suggested me to give up smoking.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "For",
+       618,
+       782,
+       60,
+       29
+      ],
+      [
+       "more",
+       696,
+       792,
+       90,
+       19
+      ],
+      [
+       "examples:",
+       805,
+       780,
+       175,
+       41
+      ]
+     ],
+     "text": "For more examples:",
+     "x0": 618,
+     "x1": 980,
+     "y0": 780,
+     "y1": 821,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 618,
+   "x1": 980,
+   "y0": 780,
+   "y1": 821,
+   "kind": "body",
+   "cells": [
+    [
+     618
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "For more examples:",
+   "size": 12.85,
+   "text": "For more examples:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-4)",
+       713,
+       861,
+       146,
+       41
+      ],
+      [
+       "The",
+       893,
+       863,
+       71,
+       31
+      ],
+      [
+       "girl",
+       983,
+       863,
+       57,
+       40
+      ],
+      [
+       "is",
+       1058,
+       864,
+       23,
+       30
+      ],
+      [
+       "in",
+       1099,
+       864,
+       33,
+       29
+      ],
+      [
+       "a",
+       1150,
+       874,
+       16,
+       19
+      ],
+      [
+       "blue",
+       1184,
+       863,
+       73,
+       31
+      ],
+      [
+       "ski",
+       1275,
+       863,
+       45,
+       30
+      ],
+      [
+       "jacket.",
+       1333,
+       863,
+       118,
+       41
+      ]
+     ],
+     "text": "(11-4) The girl is in a blue ski jacket.",
+     "x0": 713,
+     "x1": 1451,
+     "y0": 861,
+     "y1": 904,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 713,
+   "x1": 1451,
+   "y0": 861,
+   "y1": 904,
+   "kind": "example",
+   "cells": [
+    [
+     713,
+     859
+    ]
+   ],
+   "style": "example",
+   "num": "11-4",
+   "title": "The girl is in a blue ski jacket.",
+   "size": 14.11,
+   "text": "(11-4) The girl is in a blue ski jacket.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-5)",
+       713,
+       920,
+       146,
+       41
+      ],
+      [
+       "The",
+       893,
+       923,
+       71,
+       30
+      ],
+      [
+       "girl",
+       983,
+       923,
+       57,
+       40
+      ],
+      [
+       "is",
+       1058,
+       924,
+       23,
+       29
+      ],
+      [
+       "dressed",
+       1099,
+       923,
+       125,
+       31
+      ],
+      [
+       "in",
+       1242,
+       924,
+       32,
+       29
+      ],
+      [
+       "a",
+       1292,
+       934,
+       16,
+       20
+      ],
+      [
+       "blue",
+       1325,
+       923,
+       75,
+       31
+      ],
+      [
+       "ski",
+       1418,
+       923,
+       46,
+       30
+      ],
+      [
+       "jacket.",
+       1476,
+       923,
+       117,
+       40
+      ]
+     ],
+     "text": "(11-5) The girl is dressed in a blue ski jacket.",
+     "x0": 713,
+     "x1": 1593,
+     "y0": 920,
+     "y1": 963,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 713,
+   "x1": 1593,
+   "y0": 920,
+   "y1": 963,
+   "kind": "example",
+   "cells": [
+    [
+     713,
+     859
+    ]
+   ],
+   "style": "example",
+   "num": "11-5",
+   "title": "The girl is dressed in a blue ski jacket.",
+   "size": 13.8,
+   "text": "(11-5) The girl is dressed in a blue ski jacket.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-6)",
+       713,
+       992,
+       147,
+       40
+      ],
+      [
+       "*",
+       906,
+       991,
+       18,
+       19
+      ],
+      [
+       "The",
+       940,
+       994,
+       71,
+       31
+      ],
+      [
+       "girl",
+       1030,
+       994,
+       56,
+       41
+      ],
+      [
+       "is",
+       1104,
+       995,
+       23,
+       30
+      ],
+      [
+       "worn",
+       1144,
+       1006,
+       95,
+       19
+      ],
+      [
+       "in",
+       1256,
+       995,
+       33,
+       29
+      ],
+      [
+       "a",
+       1307,
+       1006,
+       16,
+       19
+      ],
+      [
+       "blue",
+       1341,
+       994,
+       73,
+       31
+      ],
+      [
+       "ski",
+       1433,
+       994,
+       45,
+       31
+      ],
+      [
+       "jacket.",
+       1491,
+       994,
+       117,
+       40
+      ]
+     ],
+     "text": "(11-6) * The girl is worn in a blue ski jacket.",
+     "x0": 713,
+     "x1": 1608,
+     "y0": 991,
+     "y1": 1035,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 713,
+   "x1": 1608,
+   "y0": 991,
+   "y1": 1035,
+   "kind": "example",
+   "cells": [
+    [
+     713,
+     860
+    ]
+   ],
+   "style": "example",
+   "num": "11-6",
+   "title": "* The girl is worn in a blue ski jacket.",
+   "size": 14.19,
+   "text": "(11-6) * The girl is worn in a blue ski jacket.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Clearly",
+       618,
+       1078,
+       125,
+       40
+      ],
+      [
+       "these",
+       765,
+       1078,
+       87,
+       30
+      ],
+      [
+       "mistakes",
+       879,
+       1078,
+       144,
+       30
+      ],
+      [
+       "are",
+       1050,
+       1089,
+       50,
+       19
+      ],
+      [
+       "not",
+       1128,
+       1086,
+       57,
+       22
+      ],
+      [
+       "due",
+       1212,
+       1078,
+       63,
+       30
+      ],
+      [
+       "to",
+       1302,
+       1086,
+       33,
+       22
+      ],
+      [
+       "the",
+       1363,
+       1077,
+       53,
+       31
+      ],
+      [
+       "interference",
+       1443,
+       1077,
+       209,
+       31
+      ],
+      [
+       "of",
+       1680,
+       1078,
+       40,
+       30
+      ],
+      [
+       "the",
+       1740,
+       1077,
+       53,
+       31
+      ],
+      [
+       "native",
+       1821,
+       1079,
+       104,
+       30
+      ]
+     ],
+     "text": "Clearly these mistakes are not due to the interference of the native",
+     "x0": 618,
+     "x1": 1925,
+     "y0": 1077,
+     "y1": 1118,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language,",
+       617,
+       1138,
+       170,
+       40
+      ],
+      [
+       "but",
+       816,
+       1137,
+       58,
+       32
+      ],
+      [
+       "largely",
+       901,
+       1137,
+       115,
+       41
+      ],
+      [
+       "due",
+       1044,
+       1138,
+       62,
+       30
+      ],
+      [
+       "to",
+       1136,
+       1146,
+       32,
+       22
+      ],
+      [
+       "what",
+       1197,
+       1137,
+       86,
+       31
+      ],
+      [
+       "the",
+       1312,
+       1137,
+       52,
+       31
+      ],
+      [
+       "learners",
+       1392,
+       1137,
+       133,
+       32
+      ],
+      [
+       "know",
+       1554,
+       1137,
+       101,
+       32
+      ],
+      [
+       "of",
+       1684,
+       1137,
+       40,
+       32
+      ],
+      [
+       "the",
+       1746,
+       1138,
+       53,
+       31
+      ],
+      [
+       "target",
+       1828,
+       1146,
+       98,
+       33
+      ]
+     ],
+     "text": "language, but largely due to what the learners know of the target",
+     "x0": 617,
+     "x1": 1926,
+     "y0": 1137,
+     "y1": 1179,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language,",
+       618,
+       1199,
+       169,
+       40
+      ],
+      [
+       "or",
+       837,
+       1210,
+       37,
+       19
+      ],
+      [
+       "caused",
+       921,
+       1199,
+       113,
+       30
+      ],
+      [
+       "by",
+       1080,
+       1198,
+       43,
+       41
+      ],
+      [
+       "their",
+       1170,
+       1198,
+       82,
+       32
+      ],
+      [
+       "intuitions,",
+       1297,
+       1200,
+       183,
+       37
+      ],
+      [
+       "or",
+       1533,
+       1210,
+       37,
+       20
+      ],
+      [
+       "even",
+       1617,
+       1210,
+       82,
+       20
+      ],
+      [
+       "by",
+       1745,
+       1199,
+       44,
+       41
+      ],
+      [
+       "some",
+       1835,
+       1210,
+       90,
+       20
+      ]
+     ],
+     "text": "language, or caused by their intuitions, or even by some",
+     "x0": 618,
+     "x1": 1925,
+     "y0": 1198,
+     "y1": 1240,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "communication",
+       619,
+       1260,
+       277,
+       29
+      ],
+      [
+       "strategies",
+       914,
+       1260,
+       155,
+       39
+      ],
+      [
+       "in",
+       1088,
+       1260,
+       32,
+       29
+      ],
+      [
+       "other",
+       1139,
+       1258,
+       93,
+       31
+      ],
+      [
+       "situations.",
+       1249,
+       1260,
+       171,
+       30
+      ]
+     ],
+     "text": "communication strategies in other situations.",
+     "x0": 619,
+     "x1": 1420,
+     "y0": 1258,
+     "y1": 1299,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 618,
+   "x1": 1926,
+   "y0": 1077,
+   "y1": 1299,
+   "kind": "body",
+   "cells": [
+    [
+     618
+    ],
+    [
+     617
+    ],
+    [
+     618
+    ],
+    [
+     619
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Clearly these mistakes are not due to the interference of the native language, but largely due to what the learners know of the target language, or caused by their intuitions, or even by some communication strategies in other situations.",
+   "size": 12.7,
+   "text": "Clearly these mistakes are not due to the interference of the native language, but largely due to what the learners know of the target language, or caused by their intuitions, or even by some communication strategies in other situations.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2)",
+       616,
+       1379,
+       37,
+       37
+      ],
+      [
+       "Cross-association",
+       687,
+       1378,
+       341,
+       30
+      ]
+     ],
+     "text": "2) Cross-association",
+     "x0": 616,
+     "x1": 1028,
+     "y0": 1378,
+     "y1": 1416,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 616,
+   "x1": 1028,
+   "y0": 1378,
+   "y1": 1416,
+   "kind": "body",
+   "cells": [
+    [
+     616
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "2) Cross-association",
+   "size": 14.38,
+   "text": "2) Cross-association",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       712,
+       1439,
+       35,
+       29
+      ],
+      [
+       "English",
+       766,
+       1437,
+       128,
+       41
+      ],
+      [
+       "we",
+       911,
+       1449,
+       50,
+       19
+      ],
+      [
+       "sometimes",
+       978,
+       1439,
+       183,
+       29
+      ],
+      [
+       "may",
+       1178,
+       1448,
+       72,
+       29
+      ],
+      [
+       "come",
+       1268,
+       1449,
+       94,
+       19
+      ],
+      [
+       "across",
+       1380,
+       1449,
+       100,
+       19
+      ],
+      [
+       "words",
+       1497,
+       1438,
+       106,
+       30
+      ],
+      [
+       "which",
+       1619,
+       1437,
+       109,
+       31
+      ],
+      [
+       "are",
+       1746,
+       1449,
+       49,
+       19
+      ],
+      [
+       "similar",
+       1813,
+       1438,
+       114,
+       30
+      ]
+     ],
+     "text": "In English we sometimes may come across words which are similar",
+     "x0": 712,
+     "x1": 1927,
+     "y0": 1437,
+     "y1": 1478,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       619,
+       1499,
+       33,
+       29
+      ],
+      [
+       "meaning.",
+       670,
+       1499,
+       160,
+       39
+      ],
+      [
+       "Their",
+       861,
+       1497,
+       99,
+       31
+      ],
+      [
+       "spelling",
+       977,
+       1496,
+       132,
+       42
+      ],
+      [
+       "and",
+       1127,
+       1497,
+       61,
+       31
+      ],
+      [
+       "pronunciation",
+       1208,
+       1498,
+       248,
+       40
+      ],
+      [
+       "are",
+       1475,
+       1509,
+       50,
+       19
+      ],
+      [
+       "also",
+       1545,
+       1497,
+       63,
+       31
+      ],
+      [
+       "alike.",
+       1628,
+       1497,
+       90,
+       31
+      ],
+      [
+       "The",
+       1750,
+       1497,
+       71,
+       31
+      ],
+      [
+       "close",
+       1842,
+       1497,
+       83,
+       31
+      ]
+     ],
+     "text": "in meaning. Their spelling and pronunciation are also alike. The close",
+     "x0": 619,
+     "x1": 1925,
+     "y0": 1496,
+     "y1": 1538,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "association",
+       619,
+       1558,
+       185,
+       30
+      ],
+      [
+       "of",
+       825,
+       1557,
+       41,
+       31
+      ],
+      [
+       "the",
+       884,
+       1557,
+       53,
+       31
+      ],
+      [
+       "two",
+       963,
+       1565,
+       67,
+       23
+      ],
+      [
+       "often",
+       1057,
+       1557,
+       89,
+       31
+      ],
+      [
+       "leads",
+       1170,
+       1557,
+       82,
+       31
+      ],
+      [
+       "to",
+       1279,
+       1565,
+       33,
+       23
+      ],
+      [
+       "confusion.",
+       1339,
+       1557,
+       180,
+       31
+      ],
+      [
+       "Such",
+       1558,
+       1557,
+       84,
+       31
+      ],
+      [
+       "interference",
+       1669,
+       1557,
+       208,
+       31
+      ],
+      [
+       "is",
+       1904,
+       1559,
+       22,
+       29
+      ]
+     ],
+     "text": "association of the two often leads to confusion. Such interference is",
+     "x0": 619,
+     "x1": 1926,
+     "y0": 1557,
+     "y1": 1588,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "often",
+       619,
+       1617,
+       90,
+       31
+      ],
+      [
+       "referred",
+       728,
+       1617,
+       137,
+       31
+      ],
+      [
+       "as",
+       887,
+       1628,
+       29,
+       20
+      ],
+      [
+       "cross-association.",
+       939,
+       1618,
+       296,
+       30
+      ],
+      [
+       "Cross-association",
+       1271,
+       1618,
+       299,
+       31
+      ],
+      [
+       "may",
+       1592,
+       1629,
+       72,
+       29
+      ],
+      [
+       "operate",
+       1687,
+       1626,
+       128,
+       33
+      ],
+      [
+       "at",
+       1838,
+       1626,
+       29,
+       23
+      ],
+      [
+       "all",
+       1890,
+       1618,
+       36,
+       31
+      ]
+     ],
+     "text": "often referred as cross-association. Cross-association may operate at all",
+     "x0": 619,
+     "x1": 1926,
+     "y0": 1617,
+     "y1": 1659,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "levels",
+       619,
+       1677,
+       94,
+       32
+      ],
+      [
+       "of",
+       731,
+       1677,
+       41,
+       32
+      ],
+      [
+       "language",
+       782,
+       1678,
+       153,
+       40
+      ],
+      [
+       "from",
+       953,
+       1677,
+       85,
+       31
+      ],
+      [
+       "phonological",
+       1056,
+       1677,
+       227,
+       41
+      ],
+      [
+       "to",
+       1302,
+       1686,
+       32,
+       23
+      ],
+      [
+       "syntactic.",
+       1354,
+       1679,
+       160,
+       39
+      ],
+      [
+       "Other/another,",
+       1549,
+       1678,
+       247,
+       38
+      ],
+      [
+       "much/",
+       1823,
+       1678,
+       110,
+       31
+      ]
+     ],
+     "text": "levels of language from phonological to syntactic. Other/another, much/",
+     "x0": 619,
+     "x1": 1933,
+     "y0": 1677,
+     "y1": 1718,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "many,",
+       621,
+       1749,
+       103,
+       29
+      ],
+      [
+       "stalagmite/stalagtite",
+       748,
+       1738,
+       318,
+       40
+      ],
+      [
+       "are",
+       1083,
+       1749,
+       50,
+       20
+      ],
+      [
+       "some",
+       1153,
+       1749,
+       89,
+       20
+      ],
+      [
+       "pairs.",
+       1264,
+       1739,
+       88,
+       39
+      ],
+      [
+       "Take",
+       1384,
+       1738,
+       88,
+       31
+      ],
+      [
+       "the",
+       1494,
+       1738,
+       53,
+       31
+      ],
+      [
+       "too",
+       1570,
+       1746,
+       44,
+       23
+      ],
+      [
+       "+",
+       1648,
+       1742,
+       24,
+       23
+      ],
+      [
+       "adj.",
+       1698,
+       1738,
+       57,
+       41
+      ],
+      [
+       "+",
+       1786,
+       1742,
+       24,
+       24
+      ],
+      [
+       "to",
+       1838,
+       1745,
+       26,
+       24
+      ],
+      [
+       "+",
+       1898,
+       1742,
+       23,
+       24
+      ]
+     ],
+     "text": "many, stalagmite/stalagtite are some pairs. Take the too + adj. + to +",
+     "x0": 621,
+     "x1": 1921,
+     "y0": 1738,
+     "y1": 1779,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "verb",
+       621,
+       1798,
+       61,
+       30
+      ],
+      [
+       "structure",
+       700,
+       1806,
+       153,
+       22
+      ],
+      [
+       "for",
+       872,
+       1797,
+       49,
+       31
+      ],
+      [
+       "example.",
+       939,
+       1798,
+       156,
+       40
+      ]
+     ],
+     "text": "verb structure for example.",
+     "x0": 621,
+     "x1": 1095,
+     "y0": 1797,
+     "y1": 1838,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 712,
+   "x1": 1933,
+   "y0": 1437,
+   "y1": 1838,
+   "kind": "body",
+   "cells": [
+    [
+     712
+    ],
+    [
+     619
+    ],
+    [
+     619
+    ],
+    [
+     619
+    ],
+    [
+     619
+    ],
+    [
+     621
+    ],
+    [
+     621
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In English we sometimes may come across words which are similar in meaning. Their spelling and pronunciation are also alike. The close association of the two often leads to confusion. Such interference is often referred as cross-association. Cross-association may operate at all levels of language from phonological to syntactic. Other/another, much/ many, stalagmite/stalagtite are some pairs. Take the too + adj. + to + verb structure for example.",
+   "size": 12.43,
+   "text": "In English we sometimes may come across words which are similar in meaning. Their spelling and pronunciation are also alike. The close association of the two often leads to confusion. Such interference is often referred as cross-association. Cross-association may operate at all levels of language from phonological to syntactic. Other/another, much/ many, stalagmite/stalagtite are some pairs. Take the too + adj. + to + verb structure for example.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-7)",
+       716,
+       1877,
+       146,
+       40
+      ],
+      [
+       "The",
+       896,
+       1879,
+       71,
+       31
+      ],
+      [
+       "coffee",
+       986,
+       1879,
+       104,
+       31
+      ],
+      [
+       "is",
+       1108,
+       1881,
+       23,
+       29
+      ],
+      [
+       "very",
+       1149,
+       1891,
+       76,
+       29
+      ],
+      [
+       "hot.",
+       1243,
+       1880,
+       68,
+       30
+      ]
+     ],
+     "text": "(11-7) The coffee is very hot.",
+     "x0": 716,
+     "x1": 1311,
+     "y0": 1877,
+     "y1": 1920,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 716,
+   "x1": 1311,
+   "y0": 1877,
+   "y1": 1920,
+   "kind": "example",
+   "cells": [
+    [
+     716,
+     862
+    ]
+   ],
+   "style": "example",
+   "num": "11-7",
+   "title": "The coffee is very hot.",
+   "size": 14.35,
+   "text": "(11-7) The coffee is very hot.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "I",
+       897,
+       1941,
+       10,
+       28
+      ],
+      [
+       "can’t",
+       928,
+       1939,
+       82,
+       31
+      ],
+      [
+       "drink",
+       1029,
+       1939,
+       93,
+       31
+      ],
+      [
+       "it.",
+       1139,
+       1940,
+       33,
+       29
+      ]
+     ],
+     "text": "I can’t drink it.",
+     "x0": 897,
+     "x1": 1172,
+     "y0": 1939,
+     "y1": 1970,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 897,
+   "x1": 1172,
+   "y0": 1939,
+   "y1": 1970,
+   "kind": "body",
+   "cells": [
+    [
+     897
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "I can’t drink it.",
+   "size": 13.02,
+   "text": "I can’t drink it.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "If",
+       621,
+       2022,
+       32,
+       30
+      ],
+      [
+       "we",
+       664,
+       2033,
+       51,
+       19
+      ],
+      [
+       "join",
+       728,
+       2023,
+       72,
+       39
+      ],
+      [
+       "them",
+       819,
+       2021,
+       89,
+       31
+      ],
+      [
+       "together,",
+       927,
+       2022,
+       162,
+       41
+      ],
+      [
+       "it",
+       1113,
+       2023,
+       23,
+       30
+      ],
+      [
+       "will",
+       1154,
+       2022,
+       64,
+       30
+      ],
+      [
+       "be",
+       1235,
+       2022,
+       41,
+       31
+      ],
+      [
+       "like:",
+       1294,
+       2022,
+       79,
+       36
+      ]
+     ],
+     "text": "If we join them together, it will be like:",
+     "x0": 621,
+     "x1": 1373,
+     "y0": 2021,
+     "y1": 2063,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 621,
+   "x1": 1373,
+   "y0": 2021,
+   "y1": 2063,
+   "kind": "body",
+   "cells": [
+    [
+     621
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "If we join them together, it will be like:",
+   "size": 13.56,
+   "text": "If we join them together, it will be like:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-8)",
+       717,
+       2103,
+       146,
+       40
+      ],
+      [
+       "The",
+       896,
+       2105,
+       72,
+       30
+      ],
+      [
+       "coffee",
+       987,
+       2104,
+       103,
+       32
+      ],
+      [
+       "is",
+       1108,
+       2106,
+       24,
+       30
+      ],
+      [
+       "too",
+       1151,
+       2113,
+       56,
+       23
+      ],
+      [
+       "hot",
+       1226,
+       2105,
+       58,
+       31
+      ],
+      [
+       "to",
+       1302,
+       2114,
+       33,
+       22
+      ],
+      [
+       "drink.",
+       1354,
+       2105,
+       103,
+       31
+      ]
+     ],
+     "text": "(11-8) The coffee is too hot to drink.",
+     "x0": 717,
+     "x1": 1457,
+     "y0": 2103,
+     "y1": 2143,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 717,
+   "x1": 1457,
+   "y0": 2103,
+   "y1": 2143,
+   "kind": "example",
+   "cells": [
+    [
+     717,
+     863
+    ]
+   ],
+   "style": "example",
+   "num": "11-8",
+   "title": "The coffee is too hot to drink.",
+   "size": 14.33,
+   "text": "(11-8) The coffee is too hot to drink.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "If",
+       623,
+       2188,
+       30,
+       31
+      ],
+      [
+       "students",
+       664,
+       2188,
+       140,
+       31
+      ],
+      [
+       "are",
+       822,
+       2199,
+       50,
+       20
+      ],
+      [
+       "asked",
+       891,
+       2188,
+       94,
+       31
+      ],
+      [
+       "to",
+       1003,
+       2196,
+       33,
+       23
+      ],
+      [
+       "join",
+       1049,
+       2190,
+       73,
+       39
+      ],
+      [
+       "the",
+       1142,
+       2188,
+       52,
+       31
+      ],
+      [
+       "following",
+       1213,
+       2188,
+       168,
+       41
+      ],
+      [
+       "in",
+       1398,
+       2190,
+       32,
+       29
+      ],
+      [
+       "a",
+       1449,
+       2200,
+       15,
+       19
+      ],
+      [
+       "similar",
+       1483,
+       2188,
+       114,
+       31
+      ],
+      [
+       "way,",
+       1614,
+       2200,
+       87,
+       29
+      ]
+     ],
+     "text": "If students are asked to join the following in a similar way,",
+     "x0": 623,
+     "x1": 1701,
+     "y0": 2188,
+     "y1": 2229,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 623,
+   "x1": 1701,
+   "y0": 2188,
+   "y1": 2229,
+   "kind": "body",
+   "cells": [
+    [
+     623
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "If students are asked to join the following in a similar way,",
+   "size": 13.0,
+   "text": "If students are asked to join the following in a similar way,",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-9)",
+       717,
+       2269,
+       146,
+       40
+      ],
+      [
+       "The",
+       897,
+       2271,
+       71,
+       31
+      ],
+      [
+       "apricot",
+       987,
+       2272,
+       120,
+       40
+      ],
+      [
+       "is",
+       1125,
+       2272,
+       23,
+       30
+      ],
+      [
+       "sour.",
+       1166,
+       2283,
+       84,
+       20
+      ]
+     ],
+     "text": "(11-9) The apricot is sour.",
+     "x0": 717,
+     "x1": 1250,
+     "y0": 2269,
+     "y1": 2312,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 717,
+   "x1": 1250,
+   "y0": 2269,
+   "y1": 2312,
+   "kind": "example",
+   "cells": [
+    [
+     717,
+     863
+    ]
+   ],
+   "style": "example",
+   "num": "11-9",
+   "title": "The apricot is sour.",
+   "size": 14.46,
+   "text": "(11-9) The apricot is sour.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "I",
+       898,
+       2333,
+       11,
+       30
+      ],
+      [
+       "can’t",
+       929,
+       2332,
+       83,
+       31
+      ],
+      [
+       "eat",
+       1030,
+       2340,
+       48,
+       23
+      ],
+      [
+       "it.",
+       1096,
+       2333,
+       33,
+       30
+      ]
+     ],
+     "text": "I can’t eat it.",
+     "x0": 898,
+     "x1": 1129,
+     "y0": 2332,
+     "y1": 2363,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 898,
+   "x1": 1129,
+   "y0": 2332,
+   "y1": 2363,
+   "kind": "body",
+   "cells": [
+    [
+     898
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "I can’t eat it.",
+   "size": 12.98,
+   "text": "I can’t eat it.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Most",
+       621,
+       2417,
+       90,
+       29
+      ],
+      [
+       "probably",
+       729,
+       2415,
+       153,
+       41
+      ],
+      [
+       "some",
+       900,
+       2427,
+       90,
+       19
+      ],
+      [
+       "students",
+       1008,
+       2416,
+       140,
+       30
+      ],
+      [
+       "may",
+       1166,
+       2427,
+       73,
+       29
+      ],
+      [
+       "produce",
+       1256,
+       2416,
+       144,
+       40
+      ],
+      [
+       "“hybrid”",
+       1420,
+       2413,
+       160,
+       43
+      ],
+      [
+       "sentences",
+       1604,
+       2424,
+       163,
+       23
+      ],
+      [
+       "like:",
+       1785,
+       2416,
+       79,
+       36
+      ]
+     ],
+     "text": "Most probably some students may produce “hybrid” sentences like:",
+     "x0": 621,
+     "x1": 1864,
+     "y0": 2413,
+     "y1": 2456,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 621,
+   "x1": 1864,
+   "y0": 2413,
+   "y1": 2456,
+   "kind": "body",
+   "cells": [
+    [
+     621
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Most probably some students may produce “hybrid” sentences like:",
+   "size": 13.05,
+   "text": "Most probably some students may produce “hybrid” sentences like:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(11-9)",
+       718,
+       2507,
+       146,
+       40
+      ],
+      [
+       "*",
+       910,
+       2506,
+       18,
+       19
+      ],
+      [
+       "The",
+       944,
+       2509,
+       71,
+       31
+      ],
+      [
+       "apricot",
+       1034,
+       2511,
+       120,
+       39
+      ],
+      [
+       "is",
+       1172,
+       2511,
+       22,
+       30
+      ],
+      [
+       "too",
+       1214,
+       2518,
+       56,
+       22
+      ],
+      [
+       "sour",
+       1289,
+       2521,
+       74,
+       20
+      ],
+      [
+       "to",
+       1380,
+       2518,
+       34,
+       23
+      ],
+      [
+       "eat",
+       1433,
+       2518,
+       48,
+       23
+      ],
+      [
+       "it.",
+       1499,
+       2512,
+       33,
+       29
+      ]
+     ],
+     "text": "(11-9) * The apricot is too sour to eat it.",
+     "x0": 718,
+     "x1": 1532,
+     "y0": 2506,
+     "y1": 2550,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 718,
+   "x1": 1532,
+   "y0": 2506,
+   "y1": 2550,
+   "kind": "example",
+   "cells": [
+    [
+     718,
+     864
+    ]
+   ],
+   "style": "example",
+   "num": "11-9",
+   "title": "* The apricot is too sour to eat it.",
+   "size": 14.45,
+   "text": "(11-9) * The apricot is too sour to eat it.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Linked",
+       714,
+       2593,
+       123,
+       30
+      ],
+      [
+       "with",
+       896,
+       2593,
+       79,
+       30
+      ],
+      [
+       "the",
+       1038,
+       2592,
+       53,
+       31
+      ],
+      [
+       "division",
+       1154,
+       2593,
+       136,
+       31
+      ],
+      [
+       "between",
+       1352,
+       2593,
+       150,
+       31
+      ],
+      [
+       "competence",
+       1564,
+       2600,
+       241,
+       33
+      ],
+      [
+       "and",
+       1868,
+       2594,
+       62,
+       30
+      ]
+     ],
+     "text": "Linked with the division between competence and",
+     "x0": 714,
+     "x1": 1930,
+     "y0": 2592,
+     "y1": 2633,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "performance,",
+       622,
+       2652,
+       270,
+       41
+      ],
+      [
+       "errors",
+       916,
+       2663,
+       114,
+       20
+      ],
+      [
+       "and",
+       1048,
+       2653,
+       61,
+       31
+      ],
+      [
+       "mistakes",
+       1125,
+       2653,
+       170,
+       30
+      ],
+      [
+       "were",
+       1312,
+       2664,
+       86,
+       19
+      ],
+      [
+       "further",
+       1416,
+       2653,
+       120,
+       31
+      ],
+      [
+       "distinguished.",
+       1553,
+       2653,
+       238,
+       41
+      ],
+      [
+       "While",
+       1821,
+       2654,
+       108,
+       30
+      ]
+     ],
+     "text": "performance, errors and mistakes were further distinguished. While",
+     "x0": 622,
+     "x1": 1929,
+     "y0": 2652,
+     "y1": 2694,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "errors,",
+       623,
+       2723,
+       116,
+       27
+      ],
+      [
+       "defined",
+       764,
+       2712,
+       130,
+       31
+      ],
+      [
+       "as",
+       916,
+       2723,
+       29,
+       20
+      ],
+      [
+       "unintentional",
+       968,
+       2712,
+       232,
+       31
+      ],
+      [
+       "deviants",
+       1224,
+       2712,
+       140,
+       31
+      ],
+      [
+       "from",
+       1387,
+       2712,
+       85,
+       32
+      ],
+      [
+       "the",
+       1495,
+       2713,
+       53,
+       31
+      ],
+      [
+       "target",
+       1572,
+       2721,
+       98,
+       33
+      ],
+      [
+       "language",
+       1692,
+       2713,
+       153,
+       41
+      ],
+      [
+       "and",
+       1868,
+       2714,
+       62,
+       30
+      ]
+     ],
+     "text": "errors, defined as unintentional deviants from the target language and",
+     "x0": 623,
+     "x1": 1930,
+     "y0": 2712,
+     "y1": 2754,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 714,
+   "x1": 1930,
+   "y0": 2592,
+   "y1": 2754,
+   "kind": "body",
+   "cells": [
+    [
+     714
+    ],
+    [
+     622
+    ],
+    [
+     623
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Linked with the division between competence and performance, errors and mistakes were further distinguished. While errors, defined as unintentional deviants from the target language and",
+   "size": 13.93,
+   "text": "Linked with the division between competence and performance, errors and mistakes were further distinguished. While errors, defined as unintentional deviants from the target language and",
+   "nlines": 3
+  }
+ ]
+}

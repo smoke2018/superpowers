@@ -1,0 +1,1820 @@
+{
+ "page": 6,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1860,
+ "body_size": 12.44,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 216,
+   "x1": 905,
+   "y0": 2906,
+   "y1": 2939
+  },
+  {
+   "text": "108",
+   "x0": 92,
+   "x1": 156,
+   "y0": 2910,
+   "y1": 2938
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "endings",
+       545,
+       278,
+       132,
+       41
+      ],
+      [
+       "through",
+       697,
+       278,
+       140,
+       41
+      ],
+      [
+       "the",
+       861,
+       277,
+       53,
+       31
+      ],
+      [
+       "deletion",
+       938,
+       277,
+       141,
+       31
+      ],
+      [
+       "of",
+       1103,
+       277,
+       40,
+       31
+      ],
+      [
+       "certain",
+       1160,
+       278,
+       116,
+       30
+      ],
+      [
+       "final",
+       1300,
+       277,
+       73,
+       31
+      ],
+      [
+       "syllables",
+       1396,
+       276,
+       138,
+       42
+      ],
+      [
+       "by",
+       1557,
+       277,
+       43,
+       40
+      ],
+      [
+       "phonological",
+       1623,
+       276,
+       227,
+       42
+      ]
+     ],
+     "text": "endings through the deletion of certain final syllables by phonological",
+     "x0": 545,
+     "x1": 1850,
+     "y0": 276,
+     "y1": 319,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "rules,",
+       545,
+       339,
+       97,
+       37
+      ],
+      [
+       "it",
+       666,
+       340,
+       22,
+       29
+      ],
+      [
+       "was",
+       706,
+       350,
+       63,
+       20
+      ],
+      [
+       "no",
+       787,
+       350,
+       43,
+       19
+      ],
+      [
+       "longer",
+       848,
+       339,
+       112,
+       40
+      ],
+      [
+       "possible",
+       978,
+       338,
+       134,
+       41
+      ],
+      [
+       "to",
+       1130,
+       347,
+       34,
+       22
+      ],
+      [
+       "identify",
+       1182,
+       337,
+       133,
+       42
+      ],
+      [
+       "the",
+       1333,
+       338,
+       53,
+       31
+      ],
+      [
+       "functional",
+       1404,
+       337,
+       175,
+       32
+      ],
+      [
+       "roles",
+       1597,
+       337,
+       80,
+       31
+      ],
+      [
+       "of",
+       1696,
+       337,
+       40,
+       31
+      ],
+      [
+       "nouns",
+       1747,
+       349,
+       104,
+       19
+      ]
+     ],
+     "text": "rules, it was no longer possible to identify the functional roles of nouns",
+     "x0": 545,
+     "x1": 1851,
+     "y0": 337,
+     "y1": 379,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "(subject",
+       549,
+       397,
+       144,
+       42
+      ],
+      [
+       "or",
+       710,
+       410,
+       36,
+       19
+      ],
+      [
+       "object)",
+       762,
+       396,
+       126,
+       43
+      ],
+      [
+       "by",
+       911,
+       398,
+       43,
+       41
+      ],
+      [
+       "their",
+       970,
+       398,
+       81,
+       31
+      ],
+      [
+       "grammatical",
+       1066,
+       398,
+       212,
+       41
+      ],
+      [
+       "endings.",
+       1295,
+       398,
+       142,
+       41
+      ],
+      [
+       "To",
+       1466,
+       399,
+       51,
+       29
+      ],
+      [
+       "avoid",
+       1534,
+       398,
+       94,
+       30
+      ],
+      [
+       "confusions",
+       1645,
+       397,
+       201,
+       38
+      ],
+      [
+       ",",
+       1832,
+       392,
+       18,
+       51
+      ]
+     ],
+     "text": "(subject or object) by their grammatical endings. To avoid confusions ,",
+     "x0": 549,
+     "x1": 1850,
+     "y0": 392,
+     "y1": 443,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "strict",
+       545,
+       460,
+       84,
+       29
+      ],
+      [
+       "word-order-constraints",
+       654,
+       458,
+       405,
+       31
+      ],
+      [
+       "are",
+       1085,
+       470,
+       49,
+       19
+      ],
+      [
+       "thus",
+       1160,
+       458,
+       71,
+       31
+      ],
+      [
+       "placed",
+       1256,
+       458,
+       111,
+       41
+      ],
+      [
+       "on",
+       1392,
+       469,
+       43,
+       19
+      ],
+      [
+       "the",
+       1461,
+       457,
+       53,
+       31
+      ],
+      [
+       "grammar.",
+       1540,
+       469,
+       166,
+       29
+      ],
+      [
+       "While",
+       1743,
+       457,
+       108,
+       31
+      ]
+     ],
+     "text": "strict word-order-constraints are thus placed on the grammar. While",
+     "x0": 545,
+     "x1": 1851,
+     "y0": 457,
+     "y1": 499,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "there",
+       546,
+       519,
+       87,
+       30
+      ],
+      [
+       "is",
+       651,
+       520,
+       23,
+       29
+      ],
+      [
+       "a",
+       690,
+       530,
+       16,
+       19
+      ],
+      [
+       "tendency",
+       722,
+       519,
+       160,
+       40
+      ],
+      [
+       "toward",
+       898,
+       518,
+       123,
+       31
+      ],
+      [
+       "greater",
+       1037,
+       526,
+       120,
+       33
+      ],
+      [
+       "simplification,",
+       1171,
+       517,
+       251,
+       42
+      ],
+      [
+       "a",
+       1444,
+       529,
+       16,
+       19
+      ],
+      [
+       "countertendency",
+       1477,
+       518,
+       296,
+       40
+      ],
+      [
+       "also",
+       1789,
+       518,
+       62,
+       30
+      ]
+     ],
+     "text": "there is a tendency toward greater simplification, a countertendency also",
+     "x0": 546,
+     "x1": 1851,
+     "y0": 517,
+     "y1": 559,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "appears,",
+       546,
+       589,
+       143,
+       30
+      ],
+      [
+       "the",
+       712,
+       578,
+       53,
+       31
+      ],
+      [
+       "desire",
+       782,
+       578,
+       98,
+       31
+      ],
+      [
+       "to",
+       897,
+       586,
+       34,
+       22
+      ],
+      [
+       "be",
+       947,
+       578,
+       40,
+       30
+      ],
+      [
+       "intelligible.",
+       1003,
+       577,
+       195,
+       41
+      ],
+      [
+       "Another",
+       1225,
+       577,
+       148,
+       31
+      ],
+      [
+       "change",
+       1389,
+       578,
+       120,
+       40
+      ],
+      [
+       "in",
+       1526,
+       579,
+       33,
+       29
+      ],
+      [
+       "English",
+       1575,
+       577,
+       128,
+       41
+      ],
+      [
+       "was",
+       1720,
+       589,
+       62,
+       19
+      ],
+      [
+       "the",
+       1799,
+       577,
+       52,
+       31
+      ]
+     ],
+     "text": "appears, the desire to be intelligible. Another change in English was the",
+     "x0": 546,
+     "x1": 1851,
+     "y0": 577,
+     "y1": 619,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "loss",
+       545,
+       638,
+       59,
+       31
+      ],
+      [
+       "of",
+       624,
+       638,
+       40,
+       30
+      ],
+      [
+       "the",
+       681,
+       638,
+       54,
+       31
+      ],
+      [
+       "morphological",
+       758,
+       637,
+       254,
+       41
+      ],
+      [
+       "rule",
+       1035,
+       638,
+       66,
+       30
+      ],
+      [
+       "creating",
+       1125,
+       639,
+       139,
+       39
+      ],
+      [
+       "causative",
+       1286,
+       639,
+       154,
+       29
+      ],
+      [
+       "verbs",
+       1463,
+       637,
+       91,
+       31
+      ],
+      [
+       "from",
+       1577,
+       637,
+       85,
+       31
+      ],
+      [
+       "adjectives",
+       1686,
+       637,
+       166,
+       41
+      ]
+     ],
+     "text": "loss of the morphological rule creating causative verbs from adjectives",
+     "x0": 545,
+     "x1": 1852,
+     "y0": 637,
+     "y1": 678,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "(",
+       550,
+       696,
+       12,
+       40
+      ],
+      [
+       "blacken",
+       576,
+       697,
+       112,
+       31
+      ],
+      [
+       "from",
+       704,
+       697,
+       84,
+       31
+      ],
+      [
+       "black).",
+       804,
+       695,
+       115,
+       41
+      ],
+      [
+       "We",
+       946,
+       699,
+       62,
+       29
+      ],
+      [
+       "did",
+       1024,
+       697,
+       55,
+       31
+      ],
+      [
+       "not",
+       1094,
+       706,
+       58,
+       22
+      ],
+      [
+       "thereby",
+       1168,
+       697,
+       131,
+       41
+      ],
+      [
+       "simultaneously",
+       1314,
+       697,
+       258,
+       41
+      ],
+      [
+       "lose",
+       1586,
+       697,
+       65,
+       31
+      ],
+      [
+       "the",
+       1668,
+       697,
+       53,
+       31
+      ],
+      [
+       "notion",
+       1737,
+       698,
+       115,
+       30
+      ]
+     ],
+     "text": "( blacken from black). We did not thereby simultaneously lose the notion",
+     "x0": 550,
+     "x1": 1852,
+     "y0": 695,
+     "y1": 738,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       547,
+       758,
+       40,
+       31
+      ],
+      [
+       "causation,",
+       599,
+       759,
+       175,
+       37
+      ],
+      [
+       "or",
+       804,
+       769,
+       36,
+       20
+      ],
+      [
+       "even",
+       863,
+       769,
+       81,
+       20
+      ],
+      [
+       "the",
+       968,
+       757,
+       52,
+       32
+      ],
+      [
+       "possibility",
+       1043,
+       757,
+       173,
+       41
+      ],
+      [
+       "of",
+       1239,
+       757,
+       40,
+       32
+      ],
+      [
+       "expressing",
+       1295,
+       759,
+       180,
+       40
+      ],
+      [
+       "a",
+       1497,
+       769,
+       15,
+       19
+      ],
+      [
+       "causative",
+       1535,
+       759,
+       154,
+       29
+      ],
+      [
+       "form",
+       1712,
+       757,
+       85,
+       31
+      ],
+      [
+       "of",
+       1820,
+       757,
+       40,
+       32
+      ]
+     ],
+     "text": "of causation, or even the possibility of expressing a causative form of",
+     "x0": 547,
+     "x1": 1860,
+     "y0": 757,
+     "y1": 799,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "adjectives,",
+       546,
+       818,
+       184,
+       41
+      ],
+      [
+       "since",
+       754,
+       819,
+       85,
+       30
+      ],
+      [
+       "we",
+       856,
+       829,
+       52,
+       19
+      ],
+      [
+       "can",
+       927,
+       829,
+       57,
+       19
+      ],
+      [
+       "still",
+       1001,
+       818,
+       57,
+       30
+      ],
+      [
+       "say",
+       1075,
+       829,
+       50,
+       29
+      ],
+      [
+       "things",
+       1142,
+       817,
+       103,
+       41
+      ],
+      [
+       "like",
+       1261,
+       818,
+       62,
+       30
+      ],
+      [
+       "to",
+       1342,
+       825,
+       26,
+       23
+      ],
+      [
+       "cause",
+       1384,
+       829,
+       80,
+       19
+      ],
+      [
+       "to",
+       1481,
+       825,
+       26,
+       23
+      ],
+      [
+       "be",
+       1525,
+       817,
+       31,
+       31
+      ],
+      [
+       "red",
+       1573,
+       818,
+       46,
+       30
+      ],
+      [
+       "or",
+       1634,
+       829,
+       37,
+       19
+      ],
+      [
+       "to",
+       1689,
+       825,
+       25,
+       23
+      ],
+      [
+       "cause",
+       1731,
+       829,
+       80,
+       19
+      ],
+      [
+       "to",
+       1828,
+       825,
+       26,
+       23
+      ]
+     ],
+     "text": "adjectives, since we can still say things like to cause to be red or to cause to",
+     "x0": 546,
+     "x1": 1854,
+     "y0": 817,
+     "y1": 859,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "be",
+       548,
+       878,
+       32,
+       31
+      ],
+      [
+       "blue,",
+       604,
+       878,
+       79,
+       37
+      ],
+      [
+       "an",
+       718,
+       889,
+       38,
+       19
+      ],
+      [
+       "example",
+       786,
+       878,
+       144,
+       40
+      ],
+      [
+       "of",
+       960,
+       877,
+       40,
+       31
+      ],
+      [
+       "how",
+       1022,
+       878,
+       78,
+       30
+      ],
+      [
+       "languages",
+       1128,
+       878,
+       166,
+       40
+      ],
+      [
+       "maintain",
+       1323,
+       879,
+       151,
+       30
+      ],
+      [
+       "a",
+       1503,
+       889,
+       15,
+       19
+      ],
+      [
+       "balance",
+       1546,
+       878,
+       129,
+       30
+      ],
+      [
+       "between",
+       1704,
+       878,
+       148,
+       31
+      ]
+     ],
+     "text": "be blue, an example of how languages maintain a balance between",
+     "x0": 548,
+     "x1": 1852,
+     "y0": 877,
+     "y1": 918,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "expressibility",
+       547,
+       938,
+       225,
+       40
+      ],
+      [
+       "and",
+       790,
+       938,
+       62,
+       30
+      ],
+      [
+       "grammatical",
+       870,
+       938,
+       211,
+       40
+      ],
+      [
+       "complexity.",
+       1100,
+       938,
+       206,
+       40
+      ]
+     ],
+     "text": "expressibility and grammatical complexity.",
+     "x0": 547,
+     "x1": 1306,
+     "y0": 938,
+     "y1": 978,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 545,
+   "x1": 1860,
+   "y0": 276,
+   "y1": 978,
+   "kind": "body",
+   "cells": [
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     549
+    ],
+    [
+     545
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     545
+    ],
+    [
+     550
+    ],
+    [
+     547
+    ],
+    [
+     546
+    ],
+    [
+     548
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "endings through the deletion of certain final syllables by phonological rules, it was no longer possible to identify the functional roles of nouns (subject or object) by their grammatical endings. To avoid confusions , strict word-order-constraints are thus placed on the grammar. While there is a tendency toward greater simplification, a countertendency also appears, the desire to be intelligible. Another change in English was the loss of the morphological rule creating causative verbs from adjectives ( blacken from black). We did not thereby simultaneously lose the notion of causation, or even the possibility of expressing a causative form of adjectives, since we can still say things like to cause to be red or to cause to be blue, an example of how languages maintain a balance between expressibility and grammatical complexity.",
+   "size": 12.44,
+   "text": "endings through the deletion of certain final syllables by phonological rules, it was no longer possible to identify the functional roles of nouns (subject or object) by their grammatical endings. To avoid confusions , strict word-order-constraints are thus placed on the grammar. While there is a tendency toward greater simplification, a countertendency also appears, the desire to be intelligible. Another change in English was the loss of the morphological rule creating causative verbs from adjectives ( blacken from black). We did not thereby simultaneously lose the notion of causation, or even the possibility of expressing a causative form of adjectives, since we can still say things like to cause to be red or to cause to be blue, an example of how languages maintain a balance between expressibility and grammatical complexity.",
+   "nlines": 12
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "There",
+       639,
+       997,
+       106,
+       31
+      ],
+      [
+       "is",
+       783,
+       998,
+       22,
+       30
+      ],
+      [
+       "undoubtedly",
+       843,
+       997,
+       223,
+       41
+      ],
+      [
+       "no",
+       1103,
+       1009,
+       43,
+       19
+      ],
+      [
+       "single",
+       1184,
+       997,
+       98,
+       41
+      ],
+      [
+       "cause",
+       1320,
+       1009,
+       90,
+       19
+      ],
+      [
+       "of",
+       1448,
+       997,
+       40,
+       31
+      ],
+      [
+       "language",
+       1519,
+       997,
+       152,
+       41
+      ],
+      [
+       "change.",
+       1710,
+       998,
+       131,
+       40
+      ]
+     ],
+     "text": "There is undoubtedly no single cause of language change.",
+     "x0": 639,
+     "x1": 1841,
+     "y0": 997,
+     "y1": 1038,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Certainly",
+       548,
+       1057,
+       161,
+       41
+      ],
+      [
+       "it",
+       728,
+       1059,
+       22,
+       29
+      ],
+      [
+       "is",
+       768,
+       1059,
+       22,
+       29
+      ],
+      [
+       "difficult",
+       809,
+       1057,
+       134,
+       31
+      ],
+      [
+       "to",
+       960,
+       1066,
+       34,
+       22
+      ],
+      [
+       "exclude",
+       1012,
+       1057,
+       134,
+       31
+      ],
+      [
+       "a",
+       1164,
+       1069,
+       16,
+       19
+      ],
+      [
+       "variety",
+       1197,
+       1059,
+       119,
+       39
+      ],
+      [
+       "of",
+       1333,
+       1057,
+       41,
+       31
+      ],
+      [
+       "factors",
+       1384,
+       1057,
+       112,
+       31
+      ],
+      [
+       "from",
+       1514,
+       1057,
+       85,
+       31
+      ],
+      [
+       "any",
+       1616,
+       1069,
+       60,
+       29
+      ],
+      [
+       "account.",
+       1694,
+       1066,
+       147,
+       22
+      ]
+     ],
+     "text": "Certainly it is difficult to exclude a variety of factors from any account.",
+     "x0": 548,
+     "x1": 1841,
+     "y0": 1057,
+     "y1": 1098,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Many",
+       547,
+       1120,
+       101,
+       38
+      ],
+      [
+       "factors",
+       680,
+       1117,
+       111,
+       31
+      ],
+      [
+       "may",
+       826,
+       1129,
+       73,
+       29
+      ],
+      [
+       "contribute",
+       934,
+       1118,
+       180,
+       30
+      ],
+      [
+       "to",
+       1150,
+       1126,
+       34,
+       22
+      ],
+      [
+       "the",
+       1219,
+       1118,
+       53,
+       30
+      ],
+      [
+       "change",
+       1308,
+       1118,
+       122,
+       40
+      ],
+      [
+       "—",
+       1464,
+       1133,
+       45,
+       3
+      ],
+      [
+       "lexical",
+       1544,
+       1118,
+       108,
+       31
+      ],
+      [
+       "addition,",
+       1688,
+       1118,
+       160,
+       38
+      ]
+     ],
+     "text": "Many factors may contribute to the change — lexical addition,",
+     "x0": 547,
+     "x1": 1848,
+     "y0": 1117,
+     "y1": 1158,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "borrowing,",
+       547,
+       1177,
+       204,
+       41
+      ],
+      [
+       "simplification",
+       792,
+       1177,
+       235,
+       41
+      ],
+      [
+       "of",
+       1066,
+       1177,
+       40,
+       31
+      ],
+      [
+       "grammars,",
+       1137,
+       1189,
+       186,
+       29
+      ],
+      [
+       "elaboration",
+       1368,
+       1178,
+       194,
+       30
+      ],
+      [
+       "(to",
+       1606,
+       1176,
+       57,
+       40
+      ],
+      [
+       "maintain",
+       1704,
+       1179,
+       150,
+       30
+      ]
+     ],
+     "text": "borrowing, simplification of grammars, elaboration (to maintain",
+     "x0": 547,
+     "x1": 1854,
+     "y0": 1176,
+     "y1": 1218,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "intelligibility",
+       547,
+       1236,
+       242,
+       41
+      ],
+      [
+       ")",
+       784,
+       1232,
+       18,
+       50
+      ],
+      [
+       ",",
+       813,
+       1264,
+       1,
+       11
+      ],
+      [
+       "to",
+       836,
+       1245,
+       33,
+       23
+      ],
+      [
+       "name",
+       886,
+       1248,
+       93,
+       20
+      ],
+      [
+       "only",
+       995,
+       1237,
+       77,
+       40
+      ],
+      [
+       "a",
+       1086,
+       1249,
+       16,
+       19
+      ],
+      [
+       "few.",
+       1117,
+       1237,
+       74,
+       31
+      ],
+      [
+       "Perhaps",
+       1219,
+       1237,
+       134,
+       41
+      ],
+      [
+       "we",
+       1368,
+       1249,
+       51,
+       19
+      ],
+      [
+       "can",
+       1436,
+       1249,
+       57,
+       19
+      ],
+      [
+       "say",
+       1508,
+       1249,
+       51,
+       29
+      ],
+      [
+       "that",
+       1575,
+       1237,
+       65,
+       31
+      ],
+      [
+       "like",
+       1654,
+       1237,
+       62,
+       31
+      ],
+      [
+       "change",
+       1733,
+       1238,
+       121,
+       40
+      ]
+     ],
+     "text": "intelligibility ) , to name only a few. Perhaps we can say that like change",
+     "x0": 547,
+     "x1": 1854,
+     "y0": 1232,
+     "y1": 1282,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       547,
+       1298,
+       34,
+       29
+      ],
+      [
+       "general,",
+       599,
+       1296,
+       141,
+       41
+      ],
+      [
+       "linguistic",
+       764,
+       1297,
+       156,
+       41
+      ],
+      [
+       "change",
+       939,
+       1297,
+       121,
+       41
+      ],
+      [
+       "is",
+       1079,
+       1298,
+       23,
+       30
+      ],
+      [
+       "complex",
+       1121,
+       1297,
+       150,
+       41
+      ],
+      [
+       "rather",
+       1290,
+       1297,
+       103,
+       31
+      ],
+      [
+       "than",
+       1411,
+       1297,
+       75,
+       31
+      ],
+      [
+       "simple",
+       1506,
+       1297,
+       110,
+       41
+      ],
+      [
+       "to",
+       1637,
+       1305,
+       33,
+       23
+      ],
+      [
+       "describe.",
+       1691,
+       1298,
+       151,
+       31
+      ]
+     ],
+     "text": "in general, linguistic change is complex rather than simple to describe.",
+     "x0": 547,
+     "x1": 1842,
+     "y0": 1296,
+     "y1": 1338,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "The",
+       548,
+       1356,
+       71,
+       31
+      ],
+      [
+       "exact",
+       638,
+       1365,
+       89,
+       22
+      ],
+      [
+       "reasons",
+       747,
+       1368,
+       123,
+       20
+      ],
+      [
+       "for",
+       892,
+       1356,
+       50,
+       31
+      ],
+      [
+       "language",
+       962,
+       1357,
+       151,
+       40
+      ],
+      [
+       "change",
+       1136,
+       1357,
+       121,
+       40
+      ],
+      [
+       "are",
+       1280,
+       1368,
+       49,
+       20
+      ],
+      [
+       "still",
+       1351,
+       1357,
+       57,
+       31
+      ],
+      [
+       "elusive",
+       1431,
+       1357,
+       117,
+       31
+      ],
+      [
+       "and",
+       1570,
+       1358,
+       62,
+       30
+      ],
+      [
+       "need",
+       1654,
+       1358,
+       82,
+       30
+      ],
+      [
+       "to",
+       1759,
+       1366,
+       33,
+       23
+      ],
+      [
+       "be",
+       1814,
+       1358,
+       40,
+       31
+      ]
+     ],
+     "text": "The exact reasons for language change are still elusive and need to be",
+     "x0": 548,
+     "x1": 1854,
+     "y0": 1356,
+     "y1": 1397,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "further",
+       548,
+       1417,
+       121,
+       31
+      ],
+      [
+       "investigated.",
+       686,
+       1416,
+       216,
+       42
+      ]
+     ],
+     "text": "further investigated.",
+     "x0": 548,
+     "x1": 902,
+     "y0": 1416,
+     "y1": 1458,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 639,
+   "x1": 1854,
+   "y0": 997,
+   "y1": 1458,
+   "kind": "body",
+   "cells": [
+    [
+     639
+    ],
+    [
+     548
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "There is undoubtedly no single cause of language change. Certainly it is difficult to exclude a variety of factors from any account. Many factors may contribute to the change — lexical addition, borrowing, simplification of grammars, elaboration (to maintain intelligibility ) , to name only a few. Perhaps we can say that like change in general, linguistic change is complex rather than simple to describe. The exact reasons for language change are still elusive and need to be further investigated.",
+   "size": 12.48,
+   "text": "There is undoubtedly no single cause of language change. Certainly it is difficult to exclude a variety of factors from any account. Many factors may contribute to the change — lexical addition, borrowing, simplification of grammars, elaboration (to maintain intelligibility ) , to name only a few. Perhaps we can say that like change in general, linguistic change is complex rather than simple to describe. The exact reasons for language change are still elusive and need to be further investigated.",
+   "nlines": 8
+  }
+ ]
+}

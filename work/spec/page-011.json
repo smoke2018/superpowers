@@ -1,0 +1,3555 @@
+{
+ "page": 11,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1926,
+ "body_size": 12.84,
+ "leading": 60.0,
+ "gap_med": 19.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 8 Language and Society",
+   "x0": 1410,
+   "x1": 1905,
+   "y0": 2885,
+   "y1": 2919
+  },
+  {
+   "text": "115",
+   "x0": 1960,
+   "x1": 2024,
+   "y0": 2892,
+   "y1": 2920
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "be",
+       610,
+       267,
+       40,
+       31
+      ],
+      [
+       "in",
+       668,
+       268,
+       33,
+       30
+      ],
+      [
+       "the",
+       720,
+       267,
+       53,
+       31
+      ],
+      [
+       "Broad",
+       794,
+       267,
+       106,
+       31
+      ],
+      [
+       "or",
+       921,
+       278,
+       37,
+       20
+      ],
+      [
+       "General",
+       979,
+       266,
+       137,
+       32
+      ],
+      [
+       "categories,",
+       1137,
+       268,
+       188,
+       39
+      ],
+      [
+       "i.e.",
+       1351,
+       268,
+       52,
+       29
+      ],
+      [
+       "the",
+       1438,
+       266,
+       53,
+       31
+      ],
+      [
+       "less",
+       1512,
+       266,
+       56,
+       31
+      ],
+      [
+       "cultivated",
+       1589,
+       266,
+       170,
+       31
+      ],
+      [
+       "and",
+       1780,
+       266,
+       61,
+       31
+      ],
+      [
+       "less",
+       1862,
+       266,
+       55,
+       31
+      ]
+     ],
+     "text": "be in the Broad or General categories, i.e. the less cultivated and less",
+     "x0": 610,
+     "x1": 1917,
+     "y0": 266,
+     "y1": 307,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "educated",
+       611,
+       328,
+       155,
+       31
+      ],
+      [
+       "categories.",
+       786,
+       328,
+       182,
+       40
+      ],
+      [
+       "The",
+       1004,
+       327,
+       72,
+       31
+      ],
+      [
+       "proportion",
+       1099,
+       328,
+       191,
+       40
+      ],
+      [
+       "of",
+       1316,
+       327,
+       40,
+       30
+      ],
+      [
+       "girls",
+       1373,
+       327,
+       70,
+       40
+      ],
+      [
+       "classed",
+       1469,
+       327,
+       115,
+       30
+      ],
+      [
+       "under",
+       1608,
+       326,
+       102,
+       31
+      ],
+      [
+       "Cultivated",
+       1735,
+       326,
+       183,
+       31
+      ]
+     ],
+     "text": "educated categories. The proportion of girls classed under Cultivated",
+     "x0": 611,
+     "x1": 1918,
+     "y0": 326,
+     "y1": 368,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Australians",
+       610,
+       387,
+       187,
+       31
+      ],
+      [
+       "was",
+       816,
+       399,
+       62,
+       19
+      ],
+      [
+       "about",
+       896,
+       387,
+       98,
+       31
+      ],
+      [
+       "8",
+       1010,
+       388,
+       19,
+       29
+      ],
+      [
+       "times",
+       1049,
+       388,
+       91,
+       30
+      ],
+      [
+       "that",
+       1159,
+       386,
+       65,
+       31
+      ],
+      [
+       "of",
+       1242,
+       386,
+       41,
+       31
+      ],
+      [
+       "boys.",
+       1293,
+       386,
+       90,
+       40
+      ]
+     ],
+     "text": "Australians was about 8 times that of boys.",
+     "x0": 610,
+     "x1": 1383,
+     "y0": 386,
+     "y1": 426,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 610,
+   "x1": 1918,
+   "y0": 266,
+   "y1": 426,
+   "kind": "body",
+   "cells": [
+    [
+     610
+    ],
+    [
+     611
+    ],
+    [
+     610
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "be in the Broad or General categories, i.e. the less cultivated and less educated categories. The proportion of girls classed under Cultivated Australians was about 8 times that of boys.",
+   "size": 12.75,
+   "text": "be in the Broad or General categories, i.e. the less cultivated and less educated categories. The proportion of girls classed under Cultivated Australians was about 8 times that of boys.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Male",
+       702,
+       447,
+       87,
+       31
+      ],
+      [
+       "and",
+       807,
+       447,
+       62,
+       31
+      ],
+      [
+       "female",
+       886,
+       447,
+       114,
+       31
+      ],
+      [
+       "speeches",
+       1018,
+       446,
+       149,
+       41
+      ],
+      [
+       "are",
+       1184,
+       457,
+       51,
+       20
+      ],
+      [
+       "also",
+       1253,
+       446,
+       62,
+       31
+      ],
+      [
+       "found",
+       1335,
+       446,
+       104,
+       31
+      ],
+      [
+       "to",
+       1458,
+       454,
+       33,
+       23
+      ],
+      [
+       "be",
+       1510,
+       446,
+       41,
+       31
+      ],
+      [
+       "different",
+       1572,
+       445,
+       147,
+       32
+      ],
+      [
+       "in",
+       1738,
+       447,
+       33,
+       29
+      ],
+      [
+       "the",
+       1791,
+       445,
+       53,
+       31
+      ],
+      [
+       "use",
+       1864,
+       457,
+       53,
+       19
+      ]
+     ],
+     "text": "Male and female speeches are also found to be different in the use",
+     "x0": 702,
+     "x1": 1917,
+     "y0": 445,
+     "y1": 487,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       611,
+       507,
+       41,
+       31
+      ],
+      [
+       "intonations.",
+       677,
+       508,
+       205,
+       30
+      ],
+      [
+       "The",
+       926,
+       507,
+       71,
+       30
+      ],
+      [
+       "female",
+       1029,
+       506,
+       114,
+       32
+      ],
+      [
+       "tend",
+       1176,
+       506,
+       77,
+       31
+      ],
+      [
+       "to",
+       1284,
+       514,
+       34,
+       23
+      ],
+      [
+       "have",
+       1351,
+       506,
+       80,
+       31
+      ],
+      [
+       "a",
+       1464,
+       517,
+       16,
+       20
+      ],
+      [
+       "wider",
+       1511,
+       506,
+       102,
+       31
+      ],
+      [
+       "range",
+       1645,
+       517,
+       94,
+       30
+      ],
+      [
+       "in",
+       1772,
+       507,
+       33,
+       29
+      ],
+      [
+       "their",
+       1838,
+       505,
+       81,
+       31
+      ]
+     ],
+     "text": "of intonations. The female tend to have a wider range in their",
+     "x0": 611,
+     "x1": 1919,
+     "y0": 505,
+     "y1": 547,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "intonation;",
+       610,
+       568,
+       199,
+       37
+      ],
+      [
+       "this",
+       840,
+       567,
+       59,
+       31
+      ],
+      [
+       "makes",
+       928,
+       566,
+       106,
+       32
+      ],
+      [
+       "their",
+       1064,
+       566,
+       81,
+       31
+      ],
+      [
+       "speech",
+       1173,
+       566,
+       115,
+       41
+      ],
+      [
+       "sound",
+       1318,
+       566,
+       105,
+       31
+      ],
+      [
+       "somewhat",
+       1451,
+       566,
+       178,
+       31
+      ],
+      [
+       "affected.",
+       1658,
+       565,
+       144,
+       32
+      ],
+      [
+       "And",
+       1844,
+       566,
+       75,
+       30
+      ]
+     ],
+     "text": "intonation; this makes their speech sound somewhat affected. And",
+     "x0": 610,
+     "x1": 1919,
+     "y0": 565,
+     "y1": 607,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "female",
+       611,
+       627,
+       113,
+       31
+      ],
+      [
+       "speakers",
+       742,
+       627,
+       141,
+       40
+      ],
+      [
+       "are",
+       902,
+       638,
+       50,
+       19
+      ],
+      [
+       "heard",
+       970,
+       626,
+       97,
+       31
+      ],
+      [
+       "to",
+       1084,
+       634,
+       34,
+       23
+      ],
+      [
+       "use",
+       1137,
+       638,
+       54,
+       19
+      ],
+      [
+       "the",
+       1210,
+       626,
+       53,
+       31
+      ],
+      [
+       "low-rise",
+       1281,
+       626,
+       142,
+       31
+      ],
+      [
+       "intonation",
+       1440,
+       627,
+       183,
+       30
+      ],
+      [
+       "with",
+       1640,
+       625,
+       80,
+       32
+      ],
+      [
+       "statements",
+       1739,
+       634,
+       179,
+       23
+      ]
+     ],
+     "text": "female speakers are heard to use the low-rise intonation with statements",
+     "x0": 611,
+     "x1": 1918,
+     "y0": 625,
+     "y1": 667,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "much",
+       611,
+       687,
+       99,
+       32
+      ],
+      [
+       "more",
+       728,
+       699,
+       92,
+       20
+      ],
+      [
+       "frequently",
+       838,
+       687,
+       178,
+       41
+      ],
+      [
+       "than",
+       1035,
+       687,
+       75,
+       31
+      ],
+      [
+       "male",
+       1128,
+       687,
+       81,
+       31
+      ],
+      [
+       "speakers.",
+       1227,
+       687,
+       152,
+       41
+      ]
+     ],
+     "text": "much more frequently than male speakers.",
+     "x0": 611,
+     "x1": 1379,
+     "y0": 687,
+     "y1": 728,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 702,
+   "x1": 1919,
+   "y0": 445,
+   "y1": 728,
+   "kind": "body",
+   "cells": [
+    [
+     702
+    ],
+    [
+     611
+    ],
+    [
+     610
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Male and female speeches are also found to be different in the use of intonations. The female tend to have a wider range in their intonation; this makes their speech sound somewhat affected. And female speakers are heard to use the low-rise intonation with statements much more frequently than male speakers.",
+   "size": 12.84,
+   "text": "Male and female speeches are also found to be different in the use of intonations. The female tend to have a wider range in their intonation; this makes their speech sound somewhat affected. And female speakers are heard to use the low-rise intonation with statements much more frequently than male speakers.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Gender",
+       704,
+       748,
+       132,
+       31
+      ],
+      [
+       "differentiation",
+       853,
+       747,
+       247,
+       31
+      ],
+      [
+       "is",
+       1118,
+       749,
+       23,
+       29
+      ],
+      [
+       "also",
+       1161,
+       747,
+       63,
+       31
+      ],
+      [
+       "reflected",
+       1245,
+       747,
+       149,
+       31
+      ],
+      [
+       "in",
+       1414,
+       748,
+       34,
+       29
+      ],
+      [
+       "the",
+       1468,
+       747,
+       53,
+       31
+      ],
+      [
+       "use",
+       1542,
+       758,
+       55,
+       20
+      ],
+      [
+       "of",
+       1618,
+       746,
+       40,
+       31
+      ],
+      [
+       "certain",
+       1673,
+       748,
+       117,
+       30
+      ],
+      [
+       "lexical",
+       1809,
+       747,
+       111,
+       30
+      ]
+     ],
+     "text": "Gender differentiation is also reflected in the use of certain lexical",
+     "x0": 704,
+     "x1": 1920,
+     "y0": 746,
+     "y1": 779,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "items.",
+       611,
+       809,
+       101,
+       29
+      ],
+      [
+       "While",
+       743,
+       807,
+       108,
+       31
+      ],
+      [
+       "the",
+       870,
+       807,
+       53,
+       31
+      ],
+      [
+       "word",
+       942,
+       807,
+       93,
+       31
+      ],
+      [
+       "girls",
+       1048,
+       807,
+       66,
+       41
+      ],
+      [
+       "is",
+       1133,
+       808,
+       23,
+       30
+      ],
+      [
+       "commonly",
+       1176,
+       807,
+       190,
+       41
+      ],
+      [
+       "used",
+       1385,
+       807,
+       77,
+       31
+      ],
+      [
+       "by",
+       1480,
+       807,
+       43,
+       40
+      ],
+      [
+       "females",
+       1542,
+       806,
+       127,
+       32
+      ],
+      [
+       "to",
+       1690,
+       814,
+       33,
+       23
+      ],
+      [
+       "females",
+       1744,
+       806,
+       126,
+       31
+      ],
+      [
+       "as",
+       1890,
+       818,
+       29,
+       19
+      ]
+     ],
+     "text": "items. While the word girls is commonly used by females to females as",
+     "x0": 611,
+     "x1": 1919,
+     "y0": 806,
+     "y1": 848,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "an",
+       612,
+       879,
+       38,
+       19
+      ],
+      [
+       "address",
+       673,
+       867,
+       122,
+       31
+      ],
+      [
+       "form",
+       822,
+       867,
+       85,
+       31
+      ],
+      [
+       "regardless",
+       932,
+       867,
+       166,
+       41
+      ],
+      [
+       "of",
+       1126,
+       867,
+       40,
+       31
+      ],
+      [
+       "the",
+       1186,
+       867,
+       54,
+       31
+      ],
+      [
+       "age",
+       1267,
+       878,
+       57,
+       30
+      ],
+      [
+       "of",
+       1351,
+       867,
+       41,
+       31
+      ],
+      [
+       "the",
+       1412,
+       867,
+       54,
+       31
+      ],
+      [
+       "addressee,",
+       1493,
+       867,
+       179,
+       38
+      ],
+      [
+       "men",
+       1704,
+       878,
+       77,
+       19
+      ],
+      [
+       "would",
+       1808,
+       867,
+       112,
+       31
+      ]
+     ],
+     "text": "an address form regardless of the age of the addressee, men would",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 867,
+     "y1": 908,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "mainly",
+       612,
+       927,
+       118,
+       41
+      ],
+      [
+       "use",
+       763,
+       938,
+       54,
+       20
+      ],
+      [
+       "ladies.",
+       855,
+       927,
+       95,
+       31
+      ],
+      [
+       "Some",
+       1000,
+       928,
+       98,
+       30
+      ],
+      [
+       "adjectives",
+       1135,
+       927,
+       167,
+       41
+      ],
+      [
+       "of",
+       1339,
+       927,
+       41,
+       31
+      ],
+      [
+       "evaluation",
+       1410,
+       926,
+       179,
+       32
+      ],
+      [
+       "are",
+       1626,
+       938,
+       50,
+       20
+      ],
+      [
+       "used",
+       1714,
+       926,
+       78,
+       32
+      ],
+      [
+       "more",
+       1828,
+       938,
+       92,
+       19
+      ]
+     ],
+     "text": "mainly use ladies. Some adjectives of evaluation are used more",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 926,
+     "y1": 968,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "frequently",
+       612,
+       987,
+       179,
+       41
+      ],
+      [
+       "by",
+       808,
+       987,
+       43,
+       41
+      ],
+      [
+       "females",
+       868,
+       987,
+       127,
+       31
+      ],
+      [
+       "than",
+       1015,
+       987,
+       76,
+       31
+      ],
+      [
+       "by",
+       1109,
+       987,
+       43,
+       41
+      ],
+      [
+       "males,",
+       1172,
+       987,
+       113,
+       38
+      ],
+      [
+       "such",
+       1310,
+       987,
+       78,
+       31
+      ],
+      [
+       "as",
+       1408,
+       998,
+       29,
+       20
+      ],
+      [
+       "nice,",
+       1459,
+       989,
+       74,
+       36
+      ],
+      [
+       "lovely,",
+       1560,
+       986,
+       106,
+       41
+      ],
+      [
+       "cute,",
+       1692,
+       993,
+       76,
+       32
+      ],
+      [
+       "fantastic",
+       1785,
+       986,
+       138,
+       41
+      ]
+     ],
+     "text": "frequently by females than by males, such as nice, lovely, cute, fantastic",
+     "x0": 612,
+     "x1": 1923,
+     "y0": 986,
+     "y1": 1028,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       612,
+       1048,
+       62,
+       31
+      ],
+      [
+       "also",
+       692,
+       1048,
+       62,
+       31
+      ],
+      [
+       "some",
+       773,
+       1059,
+       89,
+       20
+      ],
+      [
+       "intensifiers,",
+       880,
+       1047,
+       203,
+       39
+      ],
+      [
+       "such",
+       1107,
+       1048,
+       77,
+       31
+      ],
+      [
+       "as",
+       1202,
+       1059,
+       30,
+       20
+      ],
+      [
+       "awfully,",
+       1251,
+       1047,
+       131,
+       41
+      ],
+      [
+       "terribly.",
+       1408,
+       1047,
+       117,
+       41
+      ]
+     ],
+     "text": "and also some intensifiers, such as awfully, terribly.",
+     "x0": 612,
+     "x1": 1525,
+     "y0": 1047,
+     "y1": 1088,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 704,
+   "x1": 1923,
+   "y0": 746,
+   "y1": 1088,
+   "kind": "body",
+   "cells": [
+    [
+     704
+    ],
+    [
+     611
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Gender differentiation is also reflected in the use of certain lexical items. While the word girls is commonly used by females to females as an address form regardless of the age of the addressee, men would mainly use ladies. Some adjectives of evaluation are used more frequently by females than by males, such as nice, lovely, cute, fantastic and also some intensifiers, such as awfully, terribly.",
+   "size": 12.48,
+   "text": "Gender differentiation is also reflected in the use of certain lexical items. While the word girls is commonly used by females to females as an address form regardless of the age of the addressee, men would mainly use ladies. Some adjectives of evaluation are used more frequently by females than by males, such as nice, lovely, cute, fantastic and also some intensifiers, such as awfully, terribly.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Female",
+       705,
+       1108,
+       124,
+       31
+      ],
+      [
+       "speech",
+       847,
+       1108,
+       116,
+       40
+      ],
+      [
+       "is,",
+       981,
+       1109,
+       40,
+       37
+      ],
+      [
+       "on",
+       1046,
+       1119,
+       45,
+       19
+      ],
+      [
+       "the",
+       1111,
+       1107,
+       53,
+       31
+      ],
+      [
+       "whole,",
+       1184,
+       1107,
+       126,
+       39
+      ],
+      [
+       "less",
+       1335,
+       1107,
+       56,
+       31
+      ],
+      [
+       "assertive",
+       1412,
+       1109,
+       143,
+       29
+      ],
+      [
+       "and",
+       1575,
+       1107,
+       62,
+       31
+      ],
+      [
+       "thus",
+       1658,
+       1107,
+       70,
+       31
+      ],
+      [
+       "sounds",
+       1748,
+       1107,
+       118,
+       31
+      ],
+      [
+       "to",
+       1886,
+       1116,
+       34,
+       22
+      ]
+     ],
+     "text": "Female speech is, on the whole, less assertive and thus sounds to",
+     "x0": 705,
+     "x1": 1920,
+     "y0": 1107,
+     "y1": 1148,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "be",
+       612,
+       1167,
+       40,
+       31
+      ],
+      [
+       "more",
+       672,
+       1178,
+       91,
+       20
+      ],
+      [
+       "polite",
+       787,
+       1167,
+       98,
+       41
+      ],
+      [
+       "than",
+       910,
+       1167,
+       75,
+       31
+      ],
+      [
+       "male",
+       1008,
+       1167,
+       81,
+       31
+      ],
+      [
+       "speech.",
+       1114,
+       1167,
+       126,
+       41
+      ],
+      [
+       "Female",
+       1278,
+       1167,
+       122,
+       31
+      ],
+      [
+       "speakers",
+       1424,
+       1167,
+       143,
+       40
+      ],
+      [
+       "tend",
+       1591,
+       1167,
+       77,
+       30
+      ],
+      [
+       "to",
+       1693,
+       1175,
+       32,
+       22
+      ],
+      [
+       "use",
+       1751,
+       1178,
+       53,
+       19
+      ],
+      [
+       "more",
+       1829,
+       1178,
+       91,
+       19
+      ]
+     ],
+     "text": "be more polite than male speech. Female speakers tend to use more",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 1167,
+     "y1": 1208,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "often",
+       613,
+       1226,
+       91,
+       32
+      ],
+      [
+       "the",
+       721,
+       1227,
+       53,
+       30
+      ],
+      [
+       "question",
+       793,
+       1228,
+       148,
+       39
+      ],
+      [
+       "tag,",
+       959,
+       1235,
+       67,
+       32
+      ],
+      [
+       "and",
+       1048,
+       1227,
+       61,
+       30
+      ],
+      [
+       "such",
+       1125,
+       1227,
+       78,
+       30
+      ],
+      [
+       "syntactic",
+       1219,
+       1228,
+       149,
+       39
+      ],
+      [
+       "forms",
+       1385,
+       1226,
+       98,
+       31
+      ],
+      [
+       "as",
+       1500,
+       1238,
+       29,
+       19
+      ],
+      [
+       "I’m",
+       1546,
+       1227,
+       56,
+       30
+      ],
+      [
+       "afraid",
+       1619,
+       1226,
+       89,
+       41
+      ],
+      [
+       "...",
+       1726,
+       1252,
+       32,
+       4
+      ],
+      [
+       "and",
+       1787,
+       1226,
+       62,
+       31
+      ],
+      [
+       "I’m",
+       1866,
+       1227,
+       54,
+       29
+      ]
+     ],
+     "text": "often the question tag, and such syntactic forms as I’m afraid ... and I’m",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 1226,
+     "y1": 1267,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "not",
+       614,
+       1294,
+       49,
+       24
+      ],
+      [
+       "sure",
+       678,
+       1298,
+       63,
+       19
+      ],
+      [
+       "but",
+       759,
+       1287,
+       50,
+       30
+      ],
+      [
+       "...",
+       828,
+       1312,
+       33,
+       5
+      ]
+     ],
+     "text": "not sure but ...",
+     "x0": 614,
+     "x1": 861,
+     "y0": 1287,
+     "y1": 1318,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 705,
+   "x1": 1920,
+   "y0": 1107,
+   "y1": 1318,
+   "kind": "body",
+   "cells": [
+    [
+     705
+    ],
+    [
+     612
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Female speech is, on the whole, less assertive and thus sounds to be more polite than male speech. Female speakers tend to use more often the question tag, and such syntactic forms as I’m afraid ... and I’m not sure but ...",
+   "size": 12.26,
+   "text": "Female speech is, on the whole, less assertive and thus sounds to be more polite than male speech. Female speakers tend to use more often the question tag, and such syntactic forms as I’m afraid ... and I’m not sure but ...",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.2.1.4",
+       419,
+       1403,
+       149,
+       28
+      ]
+     ],
+     "text": "8.2.1.4",
+     "x0": 419,
+     "x1": 568,
+     "y0": 1403,
+     "y1": 1431,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Language",
+       612,
+       1403,
+       182,
+       37
+      ],
+      [
+       "and",
+       812,
+       1401,
+       68,
+       29
+      ],
+      [
+       "age",
+       898,
+       1411,
+       62,
+       28
+      ]
+     ],
+     "text": "Language and age",
+     "x0": 612,
+     "x1": 960,
+     "y0": 1401,
+     "y1": 1440,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 419,
+   "x1": 960,
+   "y0": 1403,
+   "y1": 1440,
+   "kind": "heading",
+   "num_x0": 419,
+   "title_x0": 612,
+   "merged_num": true,
+   "cells": [
+    [
+     419
+    ],
+    [
+     612
+    ]
+   ],
+   "style": "heading",
+   "num": "8.2.1.4",
+   "title": "Language and age",
+   "size": 12.7,
+   "text": "8.2.1.4 Language and age",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "It",
+       614,
+       1488,
+       26,
+       30
+      ],
+      [
+       "has",
+       658,
+       1487,
+       52,
+       31
+      ],
+      [
+       "been",
+       728,
+       1487,
+       83,
+       31
+      ],
+      [
+       "noticed",
+       830,
+       1487,
+       130,
+       31
+      ],
+      [
+       "that",
+       978,
+       1486,
+       65,
+       32
+      ],
+      [
+       "in",
+       1061,
+       1488,
+       33,
+       29
+      ],
+      [
+       "many",
+       1112,
+       1498,
+       96,
+       29
+      ],
+      [
+       "communities",
+       1227,
+       1488,
+       226,
+       30
+      ],
+      [
+       "the",
+       1472,
+       1486,
+       53,
+       32
+      ],
+      [
+       "language",
+       1542,
+       1486,
+       153,
+       41
+      ],
+      [
+       "used",
+       1714,
+       1486,
+       77,
+       31
+      ],
+      [
+       "by",
+       1808,
+       1486,
+       42,
+       41
+      ],
+      [
+       "the",
+       1868,
+       1486,
+       54,
+       31
+      ]
+     ],
+     "text": "It has been noticed that in many communities the language used by the",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1486,
+     "y1": 1527,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "older",
+       614,
+       1547,
+       90,
+       32
+      ],
+      [
+       "generation",
+       723,
+       1549,
+       186,
+       39
+      ],
+      [
+       "differs",
+       934,
+       1547,
+       104,
+       31
+      ],
+      [
+       "from",
+       1062,
+       1547,
+       85,
+       31
+      ],
+      [
+       "that",
+       1172,
+       1547,
+       65,
+       31
+      ],
+      [
+       "used",
+       1261,
+       1547,
+       78,
+       31
+      ],
+      [
+       "by",
+       1362,
+       1547,
+       43,
+       40
+      ],
+      [
+       "the",
+       1429,
+       1547,
+       54,
+       31
+      ],
+      [
+       "younger",
+       1507,
+       1558,
+       148,
+       30
+      ],
+      [
+       "generation",
+       1678,
+       1548,
+       186,
+       40
+      ],
+      [
+       "in",
+       1889,
+       1548,
+       33,
+       29
+      ]
+     ],
+     "text": "older generation differs from that used by the younger generation in",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1547,
+     "y1": 1588,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "certain",
+       614,
+       1608,
+       117,
+       30
+      ],
+      [
+       "ways.",
+       750,
+       1618,
+       95,
+       30
+      ],
+      [
+       "Certain",
+       882,
+       1608,
+       130,
+       30
+      ],
+      [
+       "linguistic",
+       1034,
+       1607,
+       157,
+       41
+      ],
+      [
+       "features",
+       1215,
+       1607,
+       132,
+       31
+      ],
+      [
+       "occur",
+       1371,
+       1618,
+       99,
+       20
+      ],
+      [
+       "more",
+       1493,
+       1618,
+       91,
+       20
+      ],
+      [
+       "frequently",
+       1609,
+       1606,
+       179,
+       41
+      ],
+      [
+       "in",
+       1811,
+       1608,
+       34,
+       29
+      ],
+      [
+       "the",
+       1869,
+       1606,
+       53,
+       31
+      ]
+     ],
+     "text": "certain ways. Certain linguistic features occur more frequently in the",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1606,
+     "y1": 1648,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech",
+       613,
+       1667,
+       116,
+       41
+      ],
+      [
+       "of",
+       748,
+       1666,
+       41,
+       32
+      ],
+      [
+       "one",
+       801,
+       1678,
+       63,
+       20
+      ],
+      [
+       "generation",
+       886,
+       1668,
+       184,
+       39
+      ],
+      [
+       "than",
+       1092,
+       1666,
+       75,
+       32
+      ],
+      [
+       "in",
+       1188,
+       1668,
+       33,
+       29
+      ],
+      [
+       "that",
+       1243,
+       1666,
+       65,
+       31
+      ],
+      [
+       "of",
+       1329,
+       1666,
+       40,
+       31
+      ],
+      [
+       "the",
+       1384,
+       1666,
+       53,
+       31
+      ],
+      [
+       "other.",
+       1458,
+       1666,
+       103,
+       31
+      ],
+      [
+       "The",
+       1594,
+       1666,
+       72,
+       31
+      ],
+      [
+       "most",
+       1688,
+       1675,
+       84,
+       22
+      ],
+      [
+       "striking",
+       1793,
+       1666,
+       131,
+       41
+      ]
+     ],
+     "text": "speech of one generation than in that of the other. The most striking",
+     "x0": 613,
+     "x1": 1924,
+     "y0": 1666,
+     "y1": 1708,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "difference",
+       614,
+       1727,
+       172,
+       31
+      ],
+      [
+       "is",
+       815,
+       1728,
+       23,
+       29
+      ],
+      [
+       "found",
+       872,
+       1727,
+       102,
+       31
+      ],
+      [
+       "at",
+       1007,
+       1735,
+       29,
+       22
+      ],
+      [
+       "the",
+       1069,
+       1726,
+       53,
+       31
+      ],
+      [
+       "lexical",
+       1155,
+       1726,
+       109,
+       31
+      ],
+      [
+       "level.",
+       1296,
+       1726,
+       92,
+       31
+      ],
+      [
+       "Lexical",
+       1432,
+       1726,
+       124,
+       31
+      ],
+      [
+       "variation",
+       1589,
+       1727,
+       153,
+       30
+      ],
+      [
+       "is",
+       1774,
+       1727,
+       24,
+       30
+      ],
+      [
+       "more",
+       1831,
+       1737,
+       91,
+       20
+      ]
+     ],
+     "text": "difference is found at the lexical level. Lexical variation is more",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1726,
+     "y1": 1758,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "noticeable",
+       614,
+       1786,
+       178,
+       32
+      ],
+      [
+       "across",
+       812,
+       1798,
+       100,
+       20
+      ],
+      [
+       "three-generation",
+       936,
+       1786,
+       292,
+       42
+      ],
+      [
+       "time",
+       1252,
+       1787,
+       76,
+       30
+      ],
+      [
+       "span",
+       1352,
+       1797,
+       76,
+       30
+      ],
+      [
+       "than",
+       1451,
+       1786,
+       76,
+       31
+      ],
+      [
+       "two-generation",
+       1550,
+       1787,
+       272,
+       40
+      ],
+      [
+       "time",
+       1845,
+       1787,
+       77,
+       30
+      ]
+     ],
+     "text": "noticeable across three-generation time span than two-generation time",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1786,
+     "y1": 1828,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "span.",
+       614,
+       1858,
+       86,
+       30
+      ],
+      [
+       "For",
+       731,
+       1849,
+       61,
+       29
+      ],
+      [
+       "example,",
+       809,
+       1847,
+       162,
+       41
+      ],
+      [
+       "an",
+       997,
+       1858,
+       38,
+       20
+      ],
+      [
+       "elderly",
+       1055,
+       1847,
+       117,
+       41
+      ],
+      [
+       "man",
+       1192,
+       1858,
+       75,
+       20
+      ],
+      [
+       "who",
+       1286,
+       1847,
+       78,
+       31
+      ],
+      [
+       "still",
+       1384,
+       1847,
+       58,
+       31
+      ],
+      [
+       "talks",
+       1462,
+       1847,
+       75,
+       31
+      ],
+      [
+       "about",
+       1557,
+       1847,
+       99,
+       31
+      ],
+      [
+       "the",
+       1676,
+       1847,
+       53,
+       31
+      ],
+      [
+       "“icebox”",
+       1752,
+       1844,
+       165,
+       34
+      ]
+     ],
+     "text": "span. For example, an elderly man who still talks about the “icebox”",
+     "x0": 614,
+     "x1": 1917,
+     "y0": 1844,
+     "y1": 1888,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "or",
+       615,
+       1919,
+       37,
+       19
+      ],
+      [
+       "the",
+       671,
+       1907,
+       53,
+       31
+      ],
+      [
+       "“wireless”",
+       743,
+       1905,
+       181,
+       33
+      ],
+      [
+       "may",
+       947,
+       1918,
+       73,
+       30
+      ],
+      [
+       "be",
+       1035,
+       1907,
+       40,
+       31
+      ],
+      [
+       "confused",
+       1092,
+       1907,
+       155,
+       31
+      ],
+      [
+       "by",
+       1262,
+       1907,
+       42,
+       41
+      ],
+      [
+       "some",
+       1320,
+       1918,
+       90,
+       20
+      ],
+      [
+       "of",
+       1427,
+       1906,
+       41,
+       32
+      ],
+      [
+       "the",
+       1477,
+       1907,
+       53,
+       31
+      ],
+      [
+       "speech",
+       1546,
+       1907,
+       118,
+       41
+      ],
+      [
+       "of",
+       1679,
+       1907,
+       41,
+       31
+      ],
+      [
+       "his",
+       1729,
+       1907,
+       46,
+       31
+      ],
+      [
+       "teenage",
+       1792,
+       1915,
+       131,
+       32
+      ]
+     ],
+     "text": "or the “wireless” may be confused by some of the speech of his teenage",
+     "x0": 615,
+     "x1": 1923,
+     "y0": 1905,
+     "y1": 1948,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "granddaughter",
+       615,
+       1967,
+       254,
+       41
+      ],
+      [
+       "who",
+       885,
+       1967,
+       78,
+       31
+      ],
+      [
+       "likes",
+       980,
+       1967,
+       76,
+       31
+      ],
+      [
+       "to",
+       1072,
+       1975,
+       34,
+       23
+      ],
+      [
+       "“pig",
+       1124,
+       1965,
+       80,
+       42
+      ],
+      [
+       "out”",
+       1220,
+       1964,
+       78,
+       34
+      ],
+      [
+       "whatever",
+       1320,
+       1967,
+       163,
+       31
+      ],
+      [
+       "she",
+       1498,
+       1967,
+       54,
+       31
+      ],
+      [
+       "sees",
+       1568,
+       1978,
+       65,
+       20
+      ],
+      [
+       "in",
+       1649,
+       1968,
+       33,
+       29
+      ],
+      [
+       "the",
+       1698,
+       1966,
+       54,
+       32
+      ],
+      [
+       "“",
+       1770,
+       1964,
+       16,
+       12
+      ],
+      [
+       "fridge”",
+       1796,
+       1964,
+       121,
+       43
+      ]
+     ],
+     "text": "granddaughter who likes to “pig out” whatever she sees in the “ fridge”",
+     "x0": 615,
+     "x1": 1917,
+     "y0": 1964,
+     "y1": 2008,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "while",
+       614,
+       2027,
+       97,
+       31
+      ],
+      [
+       "listening",
+       729,
+       2027,
+       147,
+       41
+      ],
+      [
+       "to",
+       894,
+       2035,
+       33,
+       23
+      ],
+      [
+       "her",
+       946,
+       2027,
+       57,
+       31
+      ],
+      [
+       "“boombox”",
+       1022,
+       2024,
+       234,
+       34
+      ],
+      [
+       ".",
+       1242,
+       2020,
+       18,
+       52
+      ]
+     ],
+     "text": "while listening to her “boombox” .",
+     "x0": 614,
+     "x1": 1260,
+     "y0": 2020,
+     "y1": 2072,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 614,
+   "x1": 1924,
+   "y0": 1486,
+   "y1": 2072,
+   "kind": "body",
+   "cells": [
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "It has been noticed that in many communities the language used by the older generation differs from that used by the younger generation in certain ways. Certain linguistic features occur more frequently in the speech of one generation than in that of the other. The most striking difference is found at the lexical level. Lexical variation is more noticeable across three-generation time span than two-generation time span. For example, an elderly man who still talks about the “icebox” or the “wireless” may be confused by some of the speech of his teenage granddaughter who likes to “pig out” whatever she sees in the “ fridge” while listening to her “boombox” .",
+   "size": 13.21,
+   "text": "It has been noticed that in many communities the language used by the older generation differs from that used by the younger generation in certain ways. Certain linguistic features occur more frequently in the speech of one generation than in that of the other. The most striking difference is found at the lexical level. Lexical variation is more noticeable across three-generation time span than two-generation time span. For example, an elderly man who still talks about the “icebox” or the “wireless” may be confused by some of the speech of his teenage granddaughter who likes to “pig out” whatever she sees in the “ fridge” while listening to her “boombox” .",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       707,
+       2087,
+       72,
+       31
+      ],
+      [
+       "causes",
+       798,
+       2099,
+       104,
+       20
+      ],
+      [
+       "of",
+       921,
+       2087,
+       40,
+       31
+      ],
+      [
+       "such",
+       974,
+       2087,
+       78,
+       31
+      ],
+      [
+       "differentiation",
+       1072,
+       2087,
+       247,
+       31
+      ],
+      [
+       "are",
+       1339,
+       2098,
+       50,
+       20
+      ],
+      [
+       "complex.",
+       1410,
+       2087,
+       161,
+       41
+      ],
+      [
+       "The",
+       1603,
+       2087,
+       72,
+       31
+      ],
+      [
+       "root",
+       1696,
+       2096,
+       73,
+       22
+      ],
+      [
+       "cause",
+       1790,
+       2098,
+       90,
+       20
+      ],
+      [
+       "is",
+       1901,
+       2089,
+       23,
+       29
+      ]
+     ],
+     "text": "The causes of such differentiation are complex. The root cause is",
+     "x0": 707,
+     "x1": 1924,
+     "y0": 2087,
+     "y1": 2128,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       616,
+       2147,
+       64,
+       32
+      ],
+      [
+       "society",
+       703,
+       2149,
+       120,
+       39
+      ],
+      [
+       "is",
+       845,
+       2149,
+       23,
+       29
+      ],
+      [
+       "changing,",
+       891,
+       2147,
+       175,
+       41
+      ],
+      [
+       "and",
+       1095,
+       2147,
+       62,
+       31
+      ],
+      [
+       "this",
+       1179,
+       2147,
+       59,
+       31
+      ],
+      [
+       "causes",
+       1262,
+       2158,
+       103,
+       20
+      ],
+      [
+       "difference",
+       1389,
+       2147,
+       172,
+       31
+      ],
+      [
+       "in",
+       1584,
+       2148,
+       33,
+       30
+      ],
+      [
+       "social",
+       1640,
+       2147,
+       94,
+       31
+      ],
+      [
+       "attitudes,",
+       1756,
+       2147,
+       162,
+       38
+      ]
+     ],
+     "text": "that society is changing, and this causes difference in social attitudes,",
+     "x0": 616,
+     "x1": 1918,
+     "y0": 2147,
+     "y1": 2188,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "value",
+       615,
+       2208,
+       91,
+       31
+      ],
+      [
+       "judgments,",
+       720,
+       2208,
+       204,
+       40
+      ],
+      [
+       "etc.",
+       954,
+       2216,
+       60,
+       23
+      ],
+      [
+       "between",
+       1049,
+       2207,
+       150,
+       32
+      ],
+      [
+       "the",
+       1223,
+       2207,
+       53,
+       31
+      ],
+      [
+       "two",
+       1301,
+       2216,
+       66,
+       22
+      ],
+      [
+       "generations.",
+       1392,
+       2208,
+       209,
+       41
+      ],
+      [
+       "In",
+       1639,
+       2209,
+       35,
+       29
+      ],
+      [
+       "general,",
+       1698,
+       2207,
+       142,
+       41
+      ],
+      [
+       "old",
+       1871,
+       2208,
+       54,
+       31
+      ]
+     ],
+     "text": "value judgments, etc. between the two generations. In general, old",
+     "x0": 615,
+     "x1": 1925,
+     "y0": 2207,
+     "y1": 2249,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "people",
+       616,
+       2268,
+       115,
+       41
+      ],
+      [
+       "tend",
+       752,
+       2268,
+       77,
+       31
+      ],
+      [
+       "to",
+       853,
+       2276,
+       34,
+       23
+      ],
+      [
+       "be",
+       911,
+       2268,
+       40,
+       31
+      ],
+      [
+       "more",
+       976,
+       2279,
+       91,
+       20
+      ],
+      [
+       "conservative",
+       1092,
+       2269,
+       217,
+       30
+      ],
+      [
+       "than",
+       1334,
+       2268,
+       74,
+       31
+      ],
+      [
+       "the",
+       1434,
+       2268,
+       53,
+       31
+      ],
+      [
+       "younger",
+       1510,
+       2279,
+       148,
+       30
+      ],
+      [
+       "generation",
+       1682,
+       2269,
+       185,
+       40
+      ],
+      [
+       "in",
+       1892,
+       2269,
+       33,
+       30
+      ]
+     ],
+     "text": "people tend to be more conservative than the younger generation in",
+     "x0": 616,
+     "x1": 1925,
+     "y0": 2268,
+     "y1": 2309,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "their",
+       616,
+       2328,
+       82,
+       32
+      ],
+      [
+       "speech",
+       718,
+       2328,
+       116,
+       41
+      ],
+      [
+       "habits,",
+       855,
+       2328,
+       116,
+       39
+      ],
+      [
+       "and",
+       999,
+       2329,
+       62,
+       31
+      ],
+      [
+       "feel",
+       1082,
+       2328,
+       60,
+       32
+      ],
+      [
+       "more",
+       1163,
+       2340,
+       92,
+       20
+      ],
+      [
+       "at",
+       1276,
+       2337,
+       30,
+       23
+      ],
+      [
+       "home",
+       1327,
+       2328,
+       99,
+       32
+      ],
+      [
+       "using",
+       1448,
+       2330,
+       92,
+       39
+      ],
+      [
+       "old",
+       1561,
+       2328,
+       54,
+       32
+      ],
+      [
+       "words,",
+       1636,
+       2329,
+       123,
+       38
+      ],
+      [
+       "and",
+       1787,
+       2329,
+       61,
+       31
+      ],
+      [
+       "less",
+       1869,
+       2328,
+       56,
+       32
+      ]
+     ],
+     "text": "their speech habits, and feel more at home using old words, and less",
+     "x0": 616,
+     "x1": 1925,
+     "y0": 2328,
+     "y1": 2369,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ready",
+       616,
+       2388,
+       95,
+       41
+      ],
+      [
+       "to",
+       729,
+       2396,
+       33,
+       23
+      ],
+      [
+       "incorporate",
+       781,
+       2390,
+       201,
+       39
+      ],
+      [
+       "new",
+       1001,
+       2400,
+       74,
+       19
+      ],
+      [
+       "terms",
+       1093,
+       2397,
+       95,
+       22
+      ],
+      [
+       "into",
+       1206,
+       2390,
+       69,
+       29
+      ],
+      [
+       "their",
+       1294,
+       2388,
+       81,
+       31
+      ],
+      [
+       "vocabulary.",
+       1392,
+       2389,
+       201,
+       39
+      ]
+     ],
+     "text": "ready to incorporate new terms into their vocabulary.",
+     "x0": 616,
+     "x1": 1593,
+     "y0": 2388,
+     "y1": 2429,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 707,
+   "x1": 1925,
+   "y0": 2087,
+   "y1": 2429,
+   "kind": "body",
+   "cells": [
+    [
+     707
+    ],
+    [
+     616
+    ],
+    [
+     615
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The causes of such differentiation are complex. The root cause is that society is changing, and this causes difference in social attitudes, value judgments, etc. between the two generations. In general, old people tend to be more conservative than the younger generation in their speech habits, and feel more at home using old words, and less ready to incorporate new terms into their vocabulary.",
+   "size": 13.05,
+   "text": "The causes of such differentiation are complex. The root cause is that society is changing, and this causes difference in social attitudes, value judgments, etc. between the two generations. In general, old people tend to be more conservative than the younger generation in their speech habits, and feel more at home using old words, and less ready to incorporate new terms into their vocabulary.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.2.1.5",
+       423,
+       2504,
+       148,
+       28
+      ]
+     ],
+     "text": "8.2.1.5",
+     "x0": 423,
+     "x1": 571,
+     "y0": 2504,
+     "y1": 2532,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Idiolect",
+       616,
+       2502,
+       142,
+       29
+      ]
+     ],
+     "text": "Idiolect",
+     "x0": 616,
+     "x1": 758,
+     "y0": 2502,
+     "y1": 2531,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 423,
+   "x1": 758,
+   "y0": 2504,
+   "y1": 2532,
+   "kind": "heading",
+   "num_x0": 423,
+   "title_x0": 616,
+   "merged_num": true,
+   "cells": [
+    [
+     423
+    ],
+    [
+     616
+    ]
+   ],
+   "style": "heading",
+   "num": "8.2.1.5",
+   "title": "Idiolect",
+   "size": 12.52,
+   "text": "8.2.1.5 Idiolect",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Idiolect",
+       618,
+       2588,
+       132,
+       31
+      ],
+      [
+       "is",
+       773,
+       2589,
+       23,
+       30
+      ],
+      [
+       "a",
+       824,
+       2600,
+       16,
+       19
+      ],
+      [
+       "personal",
+       867,
+       2588,
+       144,
+       41
+      ],
+      [
+       "dialect",
+       1040,
+       2588,
+       112,
+       31
+      ],
+      [
+       "of",
+       1180,
+       2588,
+       40,
+       31
+      ],
+      [
+       "an",
+       1241,
+       2600,
+       39,
+       19
+      ],
+      [
+       "individual",
+       1308,
+       2588,
+       174,
+       31
+      ],
+      [
+       "speaker",
+       1510,
+       2588,
+       129,
+       41
+      ],
+      [
+       "that",
+       1667,
+       2588,
+       65,
+       31
+      ],
+      [
+       "combines",
+       1760,
+       2588,
+       166,
+       31
+      ]
+     ],
+     "text": "Idiolect is a personal dialect of an individual speaker that combines",
+     "x0": 618,
+     "x1": 1926,
+     "y0": 2588,
+     "y1": 2629,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "elements",
+       618,
+       2648,
+       152,
+       31
+      ],
+      [
+       "regarding",
+       795,
+       2648,
+       166,
+       41
+      ],
+      [
+       "regional,",
+       989,
+       2648,
+       157,
+       40
+      ],
+      [
+       "social,",
+       1180,
+       2648,
+       111,
+       38
+      ],
+      [
+       "gender,",
+       1325,
+       2648,
+       136,
+       41
+      ],
+      [
+       "and",
+       1496,
+       2648,
+       62,
+       31
+      ],
+      [
+       "age",
+       1586,
+       2659,
+       57,
+       30
+      ],
+      [
+       "variations.",
+       1672,
+       2649,
+       176,
+       30
+      ],
+      [
+       "In",
+       1891,
+       2650,
+       35,
+       29
+      ]
+     ],
+     "text": "elements regarding regional, social, gender, and age variations. In",
+     "x0": 618,
+     "x1": 1926,
+     "y0": 2648,
+     "y1": 2689,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "other",
+       618,
+       2708,
+       93,
+       31
+      ],
+      [
+       "words,",
+       731,
+       2708,
+       123,
+       38
+      ],
+      [
+       "an",
+       885,
+       2719,
+       39,
+       20
+      ],
+      [
+       "individual",
+       948,
+       2708,
+       174,
+       31
+      ],
+      [
+       "speaker’s",
+       1146,
+       2708,
+       154,
+       41
+      ],
+      [
+       "regional",
+       1325,
+       2708,
+       140,
+       41
+      ],
+      [
+       "and",
+       1490,
+       2708,
+       62,
+       31
+      ],
+      [
+       "social",
+       1576,
+       2708,
+       94,
+       31
+      ],
+      [
+       "background,",
+       1694,
+       2708,
+       226,
+       41
+      ]
+     ],
+     "text": "other words, an individual speaker’s regional and social background,",
+     "x0": 618,
+     "x1": 1920,
+     "y0": 2708,
+     "y1": 2749,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 618,
+   "x1": 1926,
+   "y0": 2588,
+   "y1": 2749,
+   "kind": "body",
+   "cells": [
+    [
+     618
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Idiolect is a personal dialect of an individual speaker that combines elements regarding regional, social, gender, and age variations. In other words, an individual speaker’s regional and social background,",
+   "size": 12.84,
+   "text": "Idiolect is a personal dialect of an individual speaker that combines elements regarding regional, social, gender, and age variations. In other words, an individual speaker’s regional and social background,",
+   "nlines": 3
+  }
+ ]
+}

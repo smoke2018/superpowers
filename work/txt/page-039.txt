@@ -1,0 +1,56 @@
+150
+
+10.5.3
+
+it. For example, the child may get confused hearing the color of white
+used for paper when he/she first thought it as the word for snow. The
+common denial that birds are animals among very young children is also
+a typical example of under-extension.
+
+2) Over-extension
+
+Overextension happens when a child takes a property of an object
+and generalizes it. It is likely to occur later rather than immediately
+following the acquisition of a word. Over-extension is based on both
+the extension of categories (apple for all fruit) or analogies ( apple for
+anything round) and the extension of family resemblances such as clocks
+extended both to bracelet and to the sound of dripping of water, which
+sounds like tick, tick, tick. Take the word “daddy” for example. At the
+very beginning a young child calls all adults “ Daddy”. In this case
+“Daddy” has the meaning feature [ + Adult]. If the child calls all men
+“Daddy” , and refers to women in some other way, we can say that for
+him “ Daddy” means
+
+| + Adult}
+
+| + Male}
+
+In other words, children “ over-extend” the meanings of early
+words. Later the child will acquire the conventional meaning of
+“Daddy” , i.e.
+
+| + Adult}
+
+| + Male}
+
+| + Parent}
+and in speech he will formally distinguish his father from all other adult
+males.
+
+In addition to the above semantic features analysis theory, lexical
+contrast and prototype theories are also proposed to explain how
+children acquire their vocabulary or lexicon. The lexical contrast theory
+holds that children have conventional words for things. They use
+conventional words for something else when a proper word is available ,
+then they contrast it with other word(s). The prototype theory
+believes that children may begin a word with a prototype and extend its
+features later.
+
+Grammatical development
+
+Around the age of two, children begin to produce two-word
+utterances. They are typically examples of telegraphic speech. This
+kind of speech contains content words which provide listeners with
+some information and lack the function elements, or function words
+
+A New Concise Course in Linguistics for Students of English

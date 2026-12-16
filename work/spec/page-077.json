@@ -1,0 +1,5480 @@
+{
+ "page": 77,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 1110,
+ "right_margin": 1925,
+ "body_size": 10.68,
+ "leading": 52.0,
+ "gap_med": 14.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A Glossary in English and Chinese",
+   "x0": 1423,
+   "x1": 1904,
+   "y0": 2895,
+   "y1": 2928
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "metalinguistic",
+       1107,
+       273,
+       197,
+       33
+      ],
+      [
+       "function",
+       1320,
+       272,
+       120,
+       26
+      ],
+      [
+       "JCI",
+       1456,
+       268,
+       184,
+       34
+      ],
+      [
+       "&",
+       1540,
+       264,
+       12,
+       46
+      ],
+      [
+       "DIRE",
+       1570,
+       268,
+       70,
+       34
+      ]
+     ],
+     "text": "metalinguistic function JCI & DIRE",
+     "x0": 1107,
+     "x1": 1640,
+     "y0": 264,
+     "y1": 310,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1107,
+   "x1": 1640,
+   "y0": 264,
+   "y1": 310,
+   "kind": "body",
+   "cells": [
+    [
+     1107
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "metalinguistic function JCI & DIRE",
+   "size": 10.44,
+   "text": "metalinguistic function JCI & DIRE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "language",
+       257,
+       276,
+       124,
+       34
+      ],
+      [
+       "aptitude",
+       397,
+       275,
+       115,
+       34
+      ],
+      [
+       "i@",
+       528,
+       267,
+       32,
+       49
+      ],
+      [
+       "&",
+       575,
+       272,
+       13,
+       33
+      ],
+      [
+       "BEV)",
+       603,
+       271,
+       87,
+       35
+      ],
+      [
+       "(",
+       677,
+       267,
+       13,
+       49
+      ],
+      [
+       "{HAT",
+       700,
+       271,
+       89,
+       34
+      ],
+      [
+       ")",
+       779,
+       267,
+       13,
+       49
+      ]
+     ],
+     "text": "language aptitude i@ & BEV) ( {HAT )",
+     "x0": 257,
+     "x1": 792,
+     "y0": 267,
+     "y1": 316,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 792,
+   "y0": 267,
+   "y1": 316,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "language aptitude i@ & BEV) ( {HAT )",
+   "size": 9.44,
+   "text": "language aptitude i@ & BEV) ( {HAT )",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Middle",
+       1108,
+       329,
+       101,
+       25
+      ],
+      [
+       "English",
+       1224,
+       328,
+       104,
+       34
+      ],
+      [
+       "\"PtH",
+       1346,
+       317,
+       63,
+       53
+      ],
+      [
+       "223218",
+       1426,
+       317,
+       105,
+       53
+      ]
+     ],
+     "text": "Middle English \"PtH 223218",
+     "x0": 1108,
+     "x1": 1531,
+     "y0": 317,
+     "y1": 370,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1531,
+   "y0": 317,
+   "y1": 370,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Middle English \"PtH 223218",
+   "size": 10.3,
+   "text": "Middle English \"PtH 223218",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "language",
+       257,
+       332,
+       125,
+       33
+      ],
+      [
+       "behaviour",
+       396,
+       331,
+       146,
+       26
+      ],
+      [
+       "if",
+       559,
+       323,
+       32,
+       46
+      ],
+      [
+       "a",
+       605,
+       328,
+       13,
+       33
+      ],
+      [
+       "1TH",
+       632,
+       327,
+       70,
+       34
+      ]
+     ],
+     "text": "language behaviour if a 1TH",
+     "x0": 257,
+     "x1": 702,
+     "y0": 323,
+     "y1": 369,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 702,
+   "y0": 323,
+   "y1": 369,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "language behaviour if a 1TH",
+   "size": 10.99,
+   "text": "language behaviour if a 1TH",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "minimal",
+       1108,
+       385,
+       118,
+       26
+      ],
+      [
+       "attachment",
+       1241,
+       384,
+       159,
+       26
+      ],
+      [
+       "#26934",
+       1414,
+       379,
+       394,
+       37
+      ],
+      [
+       "He",
+       1532,
+       375,
+       27,
+       53
+      ],
+      [
+       ";",
+       1567,
+       375,
+       10,
+       53
+      ],
+      [
+       "Be",
+       1594,
+       375,
+       27,
+       53
+      ],
+      [
+       "(K",
+       1625,
+       375,
+       27,
+       53
+      ],
+      [
+       "PRE",
+       1664,
+       379,
+       144,
+       37
+      ]
+     ],
+     "text": "minimal attachment #26934 He ; Be (K PRE",
+     "x0": 1108,
+     "x1": 1808,
+     "y0": 375,
+     "y1": 428,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1808,
+   "y0": 375,
+   "y1": 428,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "minimal attachment #26934 He ; Be (K PRE",
+   "size": 11.1,
+   "text": "minimal attachment #26934 He ; Be (K PRE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "language",
+       257,
+       388,
+       125,
+       34
+      ],
+      [
+       "transfer",
+       397,
+       387,
+       105,
+       26
+      ],
+      [
+       "if",
+       519,
+       379,
+       32,
+       47
+      ],
+      [
+       "LB",
+       555,
+       383,
+       109,
+       35
+      ]
+     ],
+     "text": "language transfer if LB",
+     "x0": 257,
+     "x1": 664,
+     "y0": 379,
+     "y1": 426,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 257,
+   "x1": 664,
+   "y0": 379,
+   "y1": 426,
+   "kind": "body",
+   "cells": [
+    [
+     257
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "language transfer if LB",
+   "size": 12.43,
+   "text": "language transfer if LB",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "minimal",
+       1108,
+       440,
+       118,
+       26
+      ],
+      [
+       "pair",
+       1241,
+       441,
+       54,
+       32
+      ],
+      [
+       "Re/|\\",
+       1309,
+       436,
+       186,
+       34
+      ],
+      [
+       "Xt",
+       1392,
+       432,
+       24,
+       45
+      ],
+      [
+       "37",
+       1426,
+       432,
+       23,
+       45
+      ],
+      [
+       "1K",
+       1464,
+       432,
+       34,
+       45
+      ]
+     ],
+     "text": "minimal pair Re/|\\ Xt 37 1K",
+     "x0": 1108,
+     "x1": 1498,
+     "y0": 432,
+     "y1": 477,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1498,
+   "y0": 432,
+   "y1": 477,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "minimal pair Re/|\\ Xt 37 1K",
+   "size": 9.87,
+   "text": "minimal pair Re/|\\ Xt 37 1K",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "langue",
+       258,
+       444,
+       93,
+       33
+      ],
+      [
+       "HH;",
+       366,
+       440,
+       87,
+       34
+      ],
+      [
+       "aR",
+       472,
+       439,
+       149,
+       34
+      ]
+     ],
+     "text": "langue HH; aR",
+     "x0": 258,
+     "x1": 621,
+     "y0": 439,
+     "y1": 477,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 621,
+   "y0": 439,
+   "y1": 477,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "langue HH; aR",
+   "size": 17.19,
+   "text": "langue HH; aR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "minor",
+       1108,
+       497,
+       88,
+       25
+      ],
+      [
+       "lexical",
+       1210,
+       496,
+       89,
+       25
+      ],
+      [
+       "category",
+       1315,
+       503,
+       120,
+       26
+      ],
+      [
+       "KB",
+       1460,
+       492,
+       51,
+       33
+      ],
+      [
+       "ial",
+       1526,
+       487,
+       35,
+       46
+      ],
+      [
+       "yl",
+       1567,
+       487,
+       24,
+       46
+      ],
+      [
+       "He",
+       1625,
+       491,
+       50,
+       34
+      ]
+     ],
+     "text": "minor lexical category KB ial yl He",
+     "x0": 1108,
+     "x1": 1675,
+     "y0": 487,
+     "y1": 533,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1108,
+   "x1": 1675,
+   "y0": 487,
+   "y1": 533,
+   "kind": "body",
+   "cells": [
+    [
+     1108
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "minor lexical category KB ial yl He",
+   "size": 11.24,
+   "text": "minor lexical category KB ial yl He",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "larynx",
+       258,
+       499,
+       88,
+       33
+      ],
+      [
+       "MR",
+       361,
+       496,
+       34,
+       33
+      ]
+     ],
+     "text": "larynx MR",
+     "x0": 258,
+     "x1": 395,
+     "y0": 496,
+     "y1": 532,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 395,
+   "y0": 496,
+   "y1": 532,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "larynx MR",
+   "size": 10.68,
+   "text": "larynx MR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Modern",
+       1109,
+       552,
+       115,
+       25
+      ],
+      [
+       "English",
+       1240,
+       552,
+       104,
+       33
+      ],
+      [
+       "AURIS",
+       1360,
+       547,
+       148,
+       35
+      ]
+     ],
+     "text": "Modern English AURIS",
+     "x0": 1109,
+     "x1": 1508,
+     "y0": 547,
+     "y1": 585,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1508,
+   "y0": 547,
+   "y1": 585,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Modern English AURIS",
+   "size": 11.66,
+   "text": "Modern English AURIS",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "late",
+       258,
+       555,
+       48,
+       26
+      ],
+      [
+       "closure",
+       322,
+       555,
+       99,
+       25
+      ],
+      [
+       "Rt",
+       437,
+       551,
+       107,
+       33
+      ],
+      [
+       ",",
+       555,
+       575,
+       6,
+       10
+      ],
+      [
+       "EA",
+       570,
+       550,
+       106,
+       34
+      ]
+     ],
+     "text": "late closure Rt , EA",
+     "x0": 258,
+     "x1": 676,
+     "y0": 550,
+     "y1": 585,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 676,
+   "y0": 550,
+   "y1": 585,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "late closure Rt , EA",
+   "size": 15.11,
+   "text": "late closure Rt , EA",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "modifier",
+       1109,
+       607,
+       122,
+       25
+      ],
+      [
+       "(Eii",
+       1246,
+       603,
+       71,
+       35
+      ],
+      [
+       "Kt",
+       1330,
+       603,
+       61,
+       34
+      ],
+      [
+       "The",
+       1434,
+       599,
+       92,
+       52
+      ]
+     ],
+     "text": "modifier (Eii Kt The",
+     "x0": 1109,
+     "x1": 1526,
+     "y0": 599,
+     "y1": 651,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1526,
+   "y0": 599,
+   "y1": 651,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "modifier (Eii Kt The",
+   "size": 14.36,
+   "text": "modifier (Eii Kt The",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "lateral",
+       258,
+       610,
+       84,
+       25
+      ],
+      [
+       "fissure",
+       357,
+       609,
+       87,
+       26
+      ],
+      [
+       "4h",
+       464,
+       606,
+       27,
+       34
+      ],
+      [
+       "4M)",
+       497,
+       601,
+       33,
+       45
+      ],
+      [
+       "39",
+       542,
+       601,
+       27,
+       45
+      ]
+     ],
+     "text": "lateral fissure 4h 4M) 39",
+     "x0": 258,
+     "x1": 569,
+     "y0": 601,
+     "y1": 646,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 258,
+   "x1": 569,
+   "y0": 601,
+   "y1": 646,
+   "kind": "body",
+   "cells": [
+    [
+     258
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "lateral fissure 4h 4M) 39",
+   "size": 8.93,
+   "text": "lateral fissure 4h 4M) 39",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "modifying",
+       1109,
+       662,
+       148,
+       34
+      ],
+      [
+       "predication",
+       1270,
+       663,
+       160,
+       33
+      ],
+      [
+       "(Hite",
+       1446,
+       658,
+       261,
+       35
+      ],
+      [
+       "if",
+       1601,
+       654,
+       24,
+       48
+      ],
+      [
+       "24",
+       1641,
+       654,
+       24,
+       48
+      ],
+      [
+       "14",
+       1677,
+       654,
+       32,
+       48
+      ]
+     ],
+     "text": "modifying predication (Hite if 24 14",
+     "x0": 1109,
+     "x1": 1709,
+     "y0": 654,
+     "y1": 702,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1709,
+   "y0": 654,
+   "y1": 702,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "modifying predication (Hite if 24 14",
+   "size": 11.69,
+   "text": "modifying predication (Hite if 24 14",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "lateralization",
+       259,
+       665,
+       179,
+       26
+      ],
+      [
+       "{ii",
+       454,
+       656,
+       35,
+       51
+      ],
+      [
+       "MUTE",
+       492,
+       661,
+       72,
+       35
+      ],
+      [
+       "tain",
+       586,
+       656,
+       65,
+       51
+      ],
+      [
+       "EH",
+       680,
+       660,
+       54,
+       35
+      ]
+     ],
+     "text": "lateralization {ii MUTE tain EH",
+     "x0": 259,
+     "x1": 734,
+     "y0": 656,
+     "y1": 707,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 734,
+   "y0": 656,
+   "y1": 707,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "lateralization {ii MUTE tain EH",
+   "size": 10.44,
+   "text": "lateralization {ii MUTE tain EH",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "leaning",
+       259,
+       721,
+       116,
+       33
+      ],
+      [
+       "24",
+       390,
+       714,
+       30,
+       44
+      ],
+      [
+       ">J",
+       431,
+       714,
+       26,
+       44
+      ]
+     ],
+     "text": "leaning 24 >J",
+     "x0": 259,
+     "x1": 457,
+     "y0": 714,
+     "y1": 758,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 457,
+   "y0": 714,
+   "y1": 758,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "leaning 24 >J",
+   "size": 10.42,
+   "text": "leaning 24 >J",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "module",
+       1109,
+       719,
+       108,
+       25
+      ],
+      [
+       "fa",
+       1232,
+       715,
+       72,
+       34
+      ],
+      [
+       ",",
+       1313,
+       740,
+       7,
+       10
+      ],
+      [
+       "AR",
+       1327,
+       715,
+       71,
+       33
+      ]
+     ],
+     "text": "module fa , AR",
+     "x0": 1109,
+     "x1": 1398,
+     "y0": 715,
+     "y1": 750,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1109,
+   "x1": 1398,
+   "y0": 715,
+   "y1": 750,
+   "kind": "body",
+   "cells": [
+    [
+     1109
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "module fa , AR",
+   "size": 13.31,
+   "text": "module fa , AR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "learning",
+       259,
+       777,
+       116,
+       33
+      ],
+      [
+       "strategies",
+       389,
+       777,
+       126,
+       33
+      ],
+      [
+       "4",
+       530,
+       773,
+       35,
+       33
+      ],
+      [
+       ">J",
+       570,
+       774,
+       29,
+       31
+      ],
+      [
+       "$a",
+       615,
+       767,
+       24,
+       47
+      ],
+      [
+       "BS",
+       646,
+       767,
+       33,
+       47
+      ]
+     ],
+     "text": "learning strategies 4 >J $a BS",
+     "x0": 259,
+     "x1": 679,
+     "y0": 767,
+     "y1": 814,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 259,
+   "x1": 679,
+   "y0": 767,
+   "y1": 814,
+   "kind": "body",
+   "cells": [
+    [
+     259
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "learning strategies 4 >J $a BS",
+   "size": 10.0,
+   "text": "learning strategies 4 >J $a BS",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "monophthong",
+       1110,
+       774,
+       208,
+       34
+      ],
+      [
+       "47077",
+       1332,
+       770,
+       109,
+       35
+      ]
+     ],
+     "text": "monophthong 47077",
+     "x0": 1110,
+     "x1": 1441,
+     "y0": 770,
+     "y1": 808,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1110,
+   "x1": 1441,
+   "y0": 770,
+   "y1": 808,
+   "kind": "body",
+   "cells": [
+    [
+     1110
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "monophthong 47077",
+   "size": 11.32,
+   "text": "monophthong 47077",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "morpheme",
+       1110,
+       830,
+       157,
+       34
+      ],
+      [
+       "if]",
+       1282,
+       826,
+       72,
+       35
+      ],
+      [
+       "#",
+       1332,
+       822,
+       24,
+       46
+      ]
+     ],
+     "text": "morpheme if] #",
+     "x0": 1110,
+     "x1": 1356,
+     "y0": 822,
+     "y1": 868,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1110,
+   "x1": 1356,
+   "y0": 822,
+   "y1": 868,
+   "kind": "body",
+   "cells": [
+    [
+     1110
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "morpheme if] #",
+   "size": 11.23,
+   "text": "morpheme if] #",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "lesion",
+       260,
+       833,
+       81,
+       26
+      ],
+      [
+       "Etta",
+       356,
+       829,
+       71,
+       34
+      ],
+      [
+       ",",
+       440,
+       854,
+       3,
+       10
+      ],
+      [
+       "ja",
+       450,
+       828,
+       72,
+       35
+      ]
+     ],
+     "text": "lesion Etta , ja",
+     "x0": 260,
+     "x1": 522,
+     "y0": 828,
+     "y1": 864,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 260,
+   "x1": 522,
+   "y0": 828,
+   "y1": 864,
+   "kind": "body",
+   "cells": [
+    [
+     260
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "lesion Etta , ja",
+   "size": 13.01,
+   "text": "lesion Etta , ja",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "morphological",
+       1110,
+       886,
+       208,
+       34
+      ],
+      [
+       "rule",
+       1334,
+       886,
+       53,
+       25
+      ],
+      [
+       "1]",
+       1407,
+       882,
+       67,
+       35
+      ],
+      [
+       "(WAL",
+       1521,
+       878,
+       67,
+       47
+      ],
+      [
+       "M",
+       1595,
+       882,
+       29,
+       34
+      ]
+     ],
+     "text": "morphological rule 1] (WAL M",
+     "x0": 1110,
+     "x1": 1624,
+     "y0": 878,
+     "y1": 925,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1110,
+   "x1": 1624,
+   "y0": 878,
+   "y1": 925,
+   "kind": "body",
+   "cells": [
+    [
+     1110
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "morphological rule 1] (WAL M",
+   "size": 11.48,
+   "text": "morphological rule 1] (WAL M",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "level",
+       260,
+       888,
+       65,
+       26
+      ],
+      [
+       "2",
+       340,
+       885,
+       33,
+       33
+      ]
+     ],
+     "text": "level 2",
+     "x0": 260,
+     "x1": 373,
+     "y0": 885,
+     "y1": 918,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 260,
+   "x1": 373,
+   "y0": 885,
+   "y1": 918,
+   "kind": "body",
+   "cells": [
+    [
+     260
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "level 2",
+   "size": 10.68,
+   "text": "level 2",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "morphology",
+       1110,
+       942,
+       178,
+       33
+      ],
+      [
+       "#28“",
+       1304,
+       938,
+       108,
+       34
+      ]
+     ],
+     "text": "morphology #28“",
+     "x0": 1110,
+     "x1": 1412,
+     "y0": 938,
+     "y1": 975,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1110,
+   "x1": 1412,
+   "y0": 938,
+   "y1": 975,
+   "kind": "body",
+   "cells": [
+    [
+     1110
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "morphology #28“",
+   "size": 12.11,
+   "text": "morphology #28“",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "level",
+       260,
+       944,
+       65,
+       26
+      ],
+      [
+       "of",
+       340,
+       944,
+       34,
+       25
+      ],
+      [
+       "language",
+       382,
+       944,
+       124,
+       34
+      ],
+      [
+       "AB",
+       539,
+       940,
+       51,
+       33
+      ],
+      [
+       "EK",
+       608,
+       940,
+       62,
+       33
+      ]
+     ],
+     "text": "level of language AB EK",
+     "x0": 260,
+     "x1": 670,
+     "y0": 940,
+     "y1": 978,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 260,
+   "x1": 670,
+   "y0": 940,
+   "y1": 978,
+   "kind": "body",
+   "cells": [
+    [
+     260
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "level of language AB EK",
+   "size": 11.52,
+   "text": "level of language AB EK",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "motherese",
+       1111,
+       997,
+       146,
+       26
+      ],
+      [
+       "(RUSKIA",
+       1273,
+       993,
+       185,
+       34
+      ],
+      [
+       "A",
+       1435,
+       989,
+       24,
+       48
+      ]
+     ],
+     "text": "motherese (RUSKIA A",
+     "x0": 1111,
+     "x1": 1459,
+     "y0": 989,
+     "y1": 1037,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1111,
+   "x1": 1459,
+   "y0": 989,
+   "y1": 1037,
+   "kind": "body",
+   "cells": [
+    [
+     1111
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "motherese (RUSKIA A",
+   "size": 10.53,
+   "text": "motherese (RUSKIA A",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "lexical",
+       260,
+       999,
+       89,
+       26
+      ],
+      [
+       "structure",
+       364,
+       1006,
+       125,
+       19
+      ],
+      [
+       "1AJ7L",
+       504,
+       995,
+       147,
+       34
+      ],
+      [
+       "4",
+       586,
+       991,
+       19,
+       45
+      ],
+      [
+       "#9",
+       619,
+       991,
+       35,
+       45
+      ]
+     ],
+     "text": "lexical structure 1AJ7L 4 #9",
+     "x0": 260,
+     "x1": 654,
+     "y0": 991,
+     "y1": 1036,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 260,
+   "x1": 654,
+   "y0": 991,
+   "y1": 1036,
+   "kind": "body",
+   "cells": [
+    [
+     260
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "lexical structure 1AJ7L 4 #9",
+   "size": 9.83,
+   "text": "lexical structure 1AJ7L 4 #9",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "motivation",
+       1111,
+       1053,
+       156,
+       24
+      ],
+      [
+       "Z#L",
+       1284,
+       1049,
+       71,
+       33
+      ]
+     ],
+     "text": "motivation Z#L",
+     "x0": 1111,
+     "x1": 1355,
+     "y0": 1049,
+     "y1": 1082,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1111,
+   "x1": 1355,
+   "y0": 1049,
+   "y1": 1082,
+   "kind": "body",
+   "cells": [
+    [
+     1111
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "motivation Z#L",
+   "size": 10.99,
+   "text": "motivation Z#L",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "lexicon",
+       260,
+       1055,
+       104,
+       25
+      ],
+      [
+       "AJ",
+       379,
+       1052,
+       34,
+       31
+      ],
+      [
+       "YL",
+       418,
+       1052,
+       33,
+       31
+      ]
+     ],
+     "text": "lexicon AJ YL",
+     "x0": 260,
+     "x1": 451,
+     "y0": 1052,
+     "y1": 1083,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 260,
+   "x1": 451,
+   "y0": 1052,
+   "y1": 1083,
+   "kind": "body",
+   "cells": [
+    [
+     260
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "lexicon AJ YL",
+   "size": 9.21,
+   "text": "lexicon AJ YL",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "lexical",
+       261,
+       1109,
+       88,
+       26
+      ],
+      [
+       "decision",
+       365,
+       1109,
+       115,
+       26
+      ],
+      [
+       "i]",
+       496,
+       1100,
+       34,
+       46
+      ],
+      [
+       "1]",
+       540,
+       1105,
+       64,
+       34
+      ],
+      [
+       "It",
+       617,
+       1100,
+       27,
+       46
+      ],
+      [
+       ";",
+       652,
+       1120,
+       6,
+       20
+      ],
+      [
+       "IL",
+       690,
+       1105,
+       47,
+       33
+      ],
+      [
+       "HAE",
+       747,
+       1100,
+       59,
+       46
+      ],
+      [
+       "HE",
+       820,
+       1100,
+       31,
+       46
+      ]
+     ],
+     "text": "lexical decision i] 1] It ; IL HAE HE",
+     "x0": 261,
+     "x1": 851,
+     "y0": 1100,
+     "y1": 1146,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 261,
+   "x1": 851,
+   "y0": 1100,
+   "y1": 1146,
+   "kind": "body",
+   "cells": [
+    [
+     261
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "lexical decision i] 1] It ; IL HAE HE",
+   "size": 11.43,
+   "text": "lexical decision i] 1] It ; IL HAE HE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "move",
+       1112,
+       1117,
+       78,
+       16
+      ],
+      [
+       "(",
+       1209,
+       1106,
+       10,
+       33
+      ],
+      [
+       "fH)",
+       1229,
+       1104,
+       88,
+       34
+      ]
+     ],
+     "text": "move ( fH)",
+     "x0": 1112,
+     "x1": 1317,
+     "y0": 1104,
+     "y1": 1139,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1112,
+   "x1": 1317,
+   "y0": 1104,
+   "y1": 1139,
+   "kind": "body",
+   "cells": [
+    [
+     1112
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "move ( fH)",
+   "size": 10.68,
+   "text": "move ( fH)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "naming",
+       1112,
+       1164,
+       107,
+       33
+      ],
+      [
+       "theory",
+       1233,
+       1163,
+       93,
+       34
+      ],
+      [
+       "474",
+       1340,
+       1159,
+       35,
+       35
+      ],
+      [
+       "ie",
+       1379,
+       1160,
+       71,
+       34
+      ]
+     ],
+     "text": "naming theory 474 ie",
+     "x0": 1112,
+     "x1": 1450,
+     "y0": 1159,
+     "y1": 1197,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1112,
+   "x1": 1450,
+   "y0": 1159,
+   "y1": 1197,
+   "kind": "body",
+   "cells": [
+    [
+     1112
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "naming theory 474 ie",
+   "size": 11.26,
+   "text": "naming theory 474 ie",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "linear",
+       261,
+       1165,
+       79,
+       26
+      ],
+      [
+       "APEAY",
+       354,
+       1162,
+       108,
+       34
+      ]
+     ],
+     "text": "linear APEAY",
+     "x0": 261,
+     "x1": 462,
+     "y0": 1162,
+     "y1": 1196,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 261,
+   "x1": 462,
+   "y0": 1162,
+   "y1": 1196,
+   "kind": "body",
+   "cells": [
+    [
+     261
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "linear APEAY",
+   "size": 10.68,
+   "text": "linear APEAY",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "narrow",
+       1112,
+       1216,
+       102,
+       29
+      ],
+      [
+       "transcription",
+       1229,
+       1220,
+       179,
+       32
+      ],
+      [
+       "7“",
+       1430,
+       1211,
+       28,
+       45
+      ],
+      [
+       "xtépty",
+       1462,
+       1215,
+       109,
+       34
+      ]
+     ],
+     "text": "narrow transcription 7“ xtépty",
+     "x0": 1112,
+     "x1": 1571,
+     "y0": 1211,
+     "y1": 1256,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1112,
+   "x1": 1571,
+   "y0": 1211,
+   "y1": 1256,
+   "kind": "body",
+   "cells": [
+    [
+     1112
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "narrow transcription 7“ xtépty",
+   "size": 10.79,
+   "text": "narrow transcription 7“ xtépty",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "linguistic",
+       261,
+       1221,
+       127,
+       34
+      ],
+      [
+       "imperialism",
+       404,
+       1220,
+       165,
+       34
+      ],
+      [
+       "if",
+       583,
+       1212,
+       34,
+       49
+      ],
+      [
+       "3",
+       632,
+       1217,
+       13,
+       33
+      ],
+      [
+       "24",
+       661,
+       1212,
+       29,
+       49
+      ],
+      [
+       "PAY",
+       710,
+       1212,
+       58,
+       49
+      ],
+      [
+       "7",
+       787,
+       1216,
+       18,
+       35
+      ],
+      [
+       "BE",
+       816,
+       1216,
+       62,
+       34
+      ]
+     ],
+     "text": "linguistic imperialism if 3 24 PAY 7 BE",
+     "x0": 261,
+     "x1": 878,
+     "y0": 1212,
+     "y1": 1261,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 261,
+   "x1": 878,
+   "y0": 1212,
+   "y1": 1261,
+   "kind": "body",
+   "cells": [
+    [
+     261
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "linguistic imperialism if 3 24 PAY 7 BE",
+   "size": 10.86,
+   "text": "linguistic imperialism if 3 24 PAY 7 BE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "linguistic",
+       261,
+       1277,
+       127,
+       33
+      ],
+      [
+       "nationalism",
+       404,
+       1276,
+       163,
+       26
+      ],
+      [
+       "if",
+       582,
+       1268,
+       36,
+       46
+      ],
+      [
+       "3",
+       632,
+       1272,
+       22,
+       34
+      ],
+      [
+       "PAY",
+       709,
+       1268,
+       58,
+       46
+      ],
+      [
+       "RARE",
+       774,
+       1272,
+       144,
+       34
+      ],
+      [
+       "XL",
+       897,
+       1268,
+       24,
+       46
+      ]
+     ],
+     "text": "linguistic nationalism if 3 PAY RARE XL",
+     "x0": 261,
+     "x1": 921,
+     "y0": 1268,
+     "y1": 1314,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 261,
+   "x1": 921,
+   "y0": 1268,
+   "y1": 1314,
+   "kind": "body",
+   "cells": [
+    [
+     261
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "linguistic nationalism if 3 PAY RARE XL",
+   "size": 11.03,
+   "text": "linguistic nationalism if 3 PAY RARE XL",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "narrowing",
+       1112,
+       1276,
+       150,
+       32
+      ],
+      [
+       "of",
+       1275,
+       1274,
+       33,
+       26
+      ],
+      [
+       "meaning",
+       1317,
+       1275,
+       124,
+       33
+      ],
+      [
+       "iA]",
+       1456,
+       1272,
+       33,
+       32
+      ],
+      [
+       "2",
+       1505,
+       1272,
+       20,
+       32
+      ],
+      [
+       "44/)\\",
+       1530,
+       1271,
+       73,
+       33
+      ]
+     ],
+     "text": "narrowing of meaning iA] 2 44/)\\",
+     "x0": 1112,
+     "x1": 1603,
+     "y0": 1271,
+     "y1": 1308,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1112,
+   "x1": 1603,
+   "y0": 1271,
+   "y1": 1308,
+   "kind": "body",
+   "cells": [
+    [
+     1112
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "narrowing of meaning iA] 2 44/)\\",
+   "size": 10.44,
+   "text": "narrowing of meaning iA] 2 44/)\\",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "linguistic",
+       262,
+       1333,
+       127,
+       33
+      ],
+      [
+       "relativity",
+       404,
+       1332,
+       124,
+       33
+      ],
+      [
+       "i8",
+       547,
+       1324,
+       33,
+       47
+      ],
+      [
+       "&",
+       594,
+       1329,
+       13,
+       33
+      ],
+      [
+       "AT",
+       619,
+       1328,
+       109,
+       34
+      ],
+      [
+       "FE",
+       700,
+       1324,
+       32,
+       47
+      ]
+     ],
+     "text": "linguistic relativity i8 & AT FE",
+     "x0": 262,
+     "x1": 732,
+     "y0": 1324,
+     "y1": 1371,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 262,
+   "x1": 732,
+   "y0": 1324,
+   "y1": 1371,
+   "kind": "body",
+   "cells": [
+    [
+     262
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "linguistic relativity i8 & AT FE",
+   "size": 10.56,
+   "text": "linguistic relativity i8 & AT FE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "nasal",
+       1112,
+       1330,
+       66,
+       27
+      ],
+      [
+       "cavity",
+       1193,
+       1332,
+       83,
+       32
+      ],
+      [
+       "SARE",
+       1291,
+       1327,
+       72,
+       35
+      ]
+     ],
+     "text": "nasal cavity SARE",
+     "x0": 1112,
+     "x1": 1363,
+     "y0": 1327,
+     "y1": 1364,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1112,
+   "x1": 1363,
+   "y0": 1327,
+   "y1": 1364,
+   "kind": "body",
+   "cells": [
+    [
+     1112
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "nasal cavity SARE",
+   "size": 9.44,
+   "text": "nasal cavity SARE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "linguistic",
+       262,
+       1388,
+       127,
+       34
+      ],
+      [
+       "repertoire",
+       404,
+       1389,
+       140,
+       33
+      ],
+      [
+       "(",
+       562,
+       1387,
+       9,
+       31
+      ],
+      [
+       "{#14",
+       581,
+       1384,
+       128,
+       34
+      ],
+      [
+       ")",
+       695,
+       1378,
+       18,
+       53
+      ],
+      [
+       "#iBH)",
+       718,
+       1382,
+       336,
+       36
+      ],
+      [
+       "4",
+       841,
+       1378,
+       18,
+       53
+      ],
+      [
+       "Pid",
+       876,
+       1378,
+       58,
+       53
+      ],
+      [
+       "BK",
+       955,
+       1382,
+       99,
+       36
+      ]
+     ],
+     "text": "linguistic repertoire ( {#14 ) #iBH) 4 Pid BK",
+     "x0": 262,
+     "x1": 1054,
+     "y0": 1378,
+     "y1": 1431,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 262,
+   "x1": 1054,
+   "y0": 1378,
+   "y1": 1431,
+   "kind": "body",
+   "cells": [
+    [
+     262
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "linguistic repertoire ( {#14 ) #iBH) 4 Pid BK",
+   "size": 12.51,
+   "text": "linguistic repertoire ( {#14 ) #iBH) 4 Pid BK",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "nasality",
+       1112,
+       1386,
+       103,
+       34
+      ],
+      [
+       "Fo",
+       1230,
+       1382,
+       111,
+       36
+      ],
+      [
+       "tt",
+       1306,
+       1378,
+       37,
+       53
+      ]
+     ],
+     "text": "nasality Fo tt",
+     "x0": 1112,
+     "x1": 1343,
+     "y0": 1378,
+     "y1": 1431,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1112,
+   "x1": 1343,
+   "y0": 1378,
+   "y1": 1431,
+   "kind": "body",
+   "cells": [
+    [
+     1112
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "nasality Fo tt",
+   "size": 12.56,
+   "text": "nasality Fo tt",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "neurolinguistics",
+       1112,
+       1442,
+       224,
+       34
+      ],
+      [
+       "#AiZ",
+       1364,
+       1438,
+       93,
+       35
+      ],
+      [
+       "SS",
+       1476,
+       1439,
+       60,
+       33
+      ]
+     ],
+     "text": "neurolinguistics #AiZ SS",
+     "x0": 1112,
+     "x1": 1536,
+     "y0": 1438,
+     "y1": 1476,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1112,
+   "x1": 1536,
+   "y0": 1438,
+   "y1": 1476,
+   "kind": "body",
+   "cells": [
+    [
+     1112
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "neurolinguistics #AiZ SS",
+   "size": 11.91,
+   "text": "neurolinguistics #AiZ SS",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "linguistics",
+       262,
+       1444,
+       138,
+       34
+      ],
+      [
+       "i",
+       416,
+       1441,
+       34,
+       33
+      ],
+      [
+       "BF",
+       455,
+       1440,
+       70,
+       34
+      ]
+     ],
+     "text": "linguistics i BF",
+     "x0": 262,
+     "x1": 525,
+     "y0": 1440,
+     "y1": 1478,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 262,
+   "x1": 525,
+   "y0": 1440,
+   "y1": 1478,
+   "kind": "body",
+   "cells": [
+    [
+     262
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "linguistics i BF",
+   "size": 12.22,
+   "text": "linguistics i BF",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "neuron",
+       1112,
+       1508,
+       103,
+       17
+      ],
+      [
+       "#124",
+       1230,
+       1495,
+       148,
+       35
+      ],
+      [
+       "Ad",
+       1344,
+       1491,
+       34,
+       49
+      ],
+      [
+       ",",
+       1389,
+       1520,
+       4,
+       10
+      ],
+      [
+       "ATC",
+       1401,
+       1495,
+       109,
+       35
+      ]
+     ],
+     "text": "neuron #124 Ad , ATC",
+     "x0": 1112,
+     "x1": 1510,
+     "y0": 1491,
+     "y1": 1540,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1112,
+   "x1": 1510,
+   "y0": 1491,
+   "y1": 1540,
+   "kind": "body",
+   "cells": [
+    [
+     1112
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "neuron #124 Ad , ATC",
+   "size": 12.22,
+   "text": "neuron #124 Ad , ATC",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "liquid",
+       262,
+       1500,
+       82,
+       34
+      ],
+      [
+       "jit",
+       360,
+       1497,
+       70,
+       34
+      ]
+     ],
+     "text": "liquid jit",
+     "x0": 262,
+     "x1": 430,
+     "y0": 1497,
+     "y1": 1534,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 262,
+   "x1": 430,
+   "y0": 1497,
+   "y1": 1534,
+   "kind": "body",
+   "cells": [
+    [
+     262
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "liquid jit",
+   "size": 10.68,
+   "text": "liquid jit",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "no-place",
+       1113,
+       1555,
+       122,
+       34
+      ],
+      [
+       "predication",
+       1250,
+       1555,
+       159,
+       34
+      ],
+      [
+       "28",
+       1426,
+       1546,
+       28,
+       47
+      ],
+      [
+       "{WZiRiB",
+       1464,
+       1550,
+       185,
+       36
+      ],
+      [
+       "ZA",
+       1582,
+       1546,
+       25,
+       47
+      ],
+      [
+       "TY",
+       1618,
+       1546,
+       36,
+       47
+      ]
+     ],
+     "text": "no-place predication 28 {WZiRiB ZA TY",
+     "x0": 1113,
+     "x1": 1654,
+     "y0": 1546,
+     "y1": 1593,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1113,
+   "x1": 1654,
+   "y0": 1546,
+   "y1": 1593,
+   "kind": "body",
+   "cells": [
+    [
+     1113
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "no-place predication 28 {WZiRiB ZA TY",
+   "size": 9.16,
+   "text": "no-place predication 28 {WZiRiB ZA TY",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "loan",
+       262,
+       1557,
+       60,
+       25
+      ],
+      [
+       "word",
+       336,
+       1556,
+       77,
+       26
+      ],
+      [
+       "fia]",
+       428,
+       1552,
+       70,
+       36
+      ],
+      [
+       ";",
+       511,
+       1568,
+       3,
+       20
+      ],
+      [
+       "pial",
+       522,
+       1552,
+       109,
+       36
+      ]
+     ],
+     "text": "loan word fia] ; pial",
+     "x0": 262,
+     "x1": 631,
+     "y0": 1552,
+     "y1": 1588,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 262,
+   "x1": 631,
+   "y0": 1552,
+   "y1": 1588,
+   "kind": "body",
+   "cells": [
+    [
+     262
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "loan word fia] ; pial",
+   "size": 13.2,
+   "text": "loan word fia] ; pial",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "lobe",
+       262,
+       1613,
+       60,
+       25
+      ],
+      [
+       "FEE",
+       340,
+       1609,
+       106,
+       34
+      ],
+      [
+       "th",
+       456,
+       1603,
+       23,
+       53
+      ],
+      [
+       "BB",
+       496,
+       1603,
+       28,
+       53
+      ]
+     ],
+     "text": "lobe FEE th BB",
+     "x0": 262,
+     "x1": 524,
+     "y0": 1603,
+     "y1": 1656,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 262,
+   "x1": 524,
+   "y0": 1603,
+   "y1": 1656,
+   "kind": "body",
+   "cells": [
+    [
+     262
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "lobe FEE th BB",
+   "size": 11.7,
+   "text": "lobe FEE th BB",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "non-fluent",
+       1113,
+       1611,
+       152,
+       26
+      ],
+      [
+       "aphasia",
+       1279,
+       1611,
+       100,
+       34
+      ],
+      [
+       "4F",
+       1396,
+       1608,
+       30,
+       33
+      ],
+      [
+       "jt",
+       1438,
+       1608,
+       29,
+       33
+      ],
+      [
+       "Fl",
+       1479,
+       1608,
+       24,
+       34
+      ],
+      [
+       "iA",
+       1533,
+       1608,
+       39,
+       33
+      ],
+      [
+       "AE",
+       1583,
+       1603,
+       31,
+       50
+      ],
+      [
+       ";",
+       1627,
+       1623,
+       6,
+       19
+      ],
+      [
+       "AEWA",
+       1650,
+       1607,
+       100,
+       34
+      ],
+      [
+       "tE",
+       1759,
+       1603,
+       30,
+       50
+      ],
+      [
+       "KE",
+       1804,
+       1607,
+       98,
+       34
+      ]
+     ],
+     "text": "non-fluent aphasia 4F jt Fl iA AE ; AEWA tE KE",
+     "x0": 1113,
+     "x1": 1902,
+     "y0": 1603,
+     "y1": 1653,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "observational",
+       1113,
+       1667,
+       188,
+       26
+      ],
+      [
+       "adequacy",
+       1316,
+       1667,
+       132,
+       33
+      ],
+      [
+       "WHIG",
+       1472,
+       1663,
+       100,
+       34
+      ],
+      [
+       "STE",
+       1589,
+       1659,
+       59,
+       45
+      ]
+     ],
+     "text": "observational adequacy WHIG STE",
+     "x0": 1113,
+     "x1": 1648,
+     "y0": 1659,
+     "y1": 1704,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1113,
+   "x1": 1902,
+   "y0": 1603,
+   "y1": 1704,
+   "kind": "body",
+   "cells": [
+    [
+     1113
+    ],
+    [
+     1113
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "non-fluent aphasia 4F jt Fl iA AE ; AEWA tE KE observational adequacy WHIG STE",
+   "size": 10.54,
+   "text": "non-fluent aphasia 4F jt Fl iA AE ; AEWA tE KE observational adequacy WHIG STE",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "locutionary",
+       262,
+       1668,
+       164,
+       33
+      ],
+      [
+       "act",
+       441,
+       1675,
+       39,
+       19
+      ],
+      [
+       "BATH.",
+       496,
+       1664,
+       172,
+       34
+      ]
+     ],
+     "text": "locutionary act BATH.",
+     "x0": 262,
+     "x1": 668,
+     "y0": 1664,
+     "y1": 1701,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 262,
+   "x1": 668,
+   "y0": 1664,
+   "y1": 1701,
+   "kind": "body",
+   "cells": [
+    [
+     262
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "locutionary act BATH.",
+   "size": 12.54,
+   "text": "locutionary act BATH.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "logical",
+       263,
+       1724,
+       91,
+       34
+      ],
+      [
+       "problem",
+       369,
+       1724,
+       120,
+       34
+      ],
+      [
+       "i244",
+       504,
+       1720,
+       148,
+       34
+      ],
+      [
+       "[a]",
+       580,
+       1716,
+       36,
+       47
+      ]
+     ],
+     "text": "logical problem i244 [a]",
+     "x0": 263,
+     "x1": 652,
+     "y0": 1716,
+     "y1": 1763,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 263,
+   "x1": 652,
+   "y0": 1716,
+   "y1": 1763,
+   "kind": "body",
+   "cells": [
+    [
+     263
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "logical problem i244 [a]",
+   "size": 11.4,
+   "text": "logical problem i244 [a]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "occipital",
+       1113,
+       1723,
+       119,
+       33
+      ],
+      [
+       "lobe",
+       1247,
+       1723,
+       60,
+       25
+      ],
+      [
+       "(Pt",
+       1323,
+       1719,
+       71,
+       34
+      ]
+     ],
+     "text": "occipital lobe (Pt",
+     "x0": 1113,
+     "x1": 1394,
+     "y0": 1719,
+     "y1": 1756,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1113,
+   "x1": 1394,
+   "y0": 1719,
+   "y1": 1756,
+   "kind": "body",
+   "cells": [
+    [
+     1113
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "occipital lobe (Pt",
+   "size": 11.68,
+   "text": "occipital lobe (Pt",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Old",
+       1113,
+       1779,
+       55,
+       25
+      ],
+      [
+       "English",
+       1183,
+       1779,
+       104,
+       33
+      ],
+      [
+       "7h",
+       1305,
+       1768,
+       25,
+       49
+      ],
+      [
+       "(2818",
+       1342,
+       1775,
+       109,
+       35
+      ]
+     ],
+     "text": "Old English 7h (2818",
+     "x0": 1113,
+     "x1": 1451,
+     "y0": 1768,
+     "y1": 1817,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1113,
+   "x1": 1451,
+   "y0": 1768,
+   "y1": 1817,
+   "kind": "body",
+   "cells": [
+    [
+     1113
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Old English 7h (2818",
+   "size": 11.11,
+   "text": "Old English 7h (2818",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "longitudinal",
+       263,
+       1780,
+       171,
+       34
+      ],
+      [
+       "fissure",
+       449,
+       1779,
+       87,
+       26
+      ],
+      [
+       "439",
+       551,
+       1776,
+       71,
+       34
+      ]
+     ],
+     "text": "longitudinal fissure 439",
+     "x0": 263,
+     "x1": 622,
+     "y0": 1776,
+     "y1": 1814,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 263,
+   "x1": 622,
+   "y0": 1776,
+   "y1": 1814,
+   "kind": "body",
+   "cells": [
+    [
+     263
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "longitudinal fissure 439",
+   "size": 10.73,
+   "text": "longitudinal fissure 439",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "one-place",
+       1113,
+       1834,
+       139,
+       34
+      ],
+      [
+       "predication",
+       1267,
+       1834,
+       160,
+       34
+      ],
+      [
+       "—{ZiRi8",
+       1457,
+       1826,
+       130,
+       47
+      ],
+      [
+       "Zita",
+       1606,
+       1826,
+       60,
+       47
+      ]
+     ],
+     "text": "one-place predication —{ZiRi8 Zita",
+     "x0": 1113,
+     "x1": 1666,
+     "y0": 1826,
+     "y1": 1873,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1113,
+   "x1": 1666,
+   "y0": 1826,
+   "y1": 1873,
+   "kind": "body",
+   "cells": [
+    [
+     1113
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "one-place predication —{ZiRi8 Zita",
+   "size": 10.79,
+   "text": "one-place predication —{ZiRi8 Zita",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "loss",
+       263,
+       1836,
+       48,
+       25
+      ],
+      [
+       "of",
+       326,
+       1835,
+       34,
+       26
+      ],
+      [
+       "words",
+       368,
+       1835,
+       87,
+       26
+      ],
+      [
+       "imJ",
+       470,
+       1832,
+       71,
+       33
+      ],
+      [
+       "IMA)",
+       512,
+       1827,
+       69,
+       46
+      ],
+      [
+       "RF",
+       583,
+       1831,
+       73,
+       34
+      ]
+     ],
+     "text": "loss of words imJ IMA) RF",
+     "x0": 263,
+     "x1": 656,
+     "y0": 1827,
+     "y1": 1873,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 263,
+   "x1": 656,
+   "y0": 1827,
+   "y1": 1873,
+   "kind": "body",
+   "cells": [
+    [
+     263
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "loss of words imJ IMA) RF",
+   "size": 10.12,
+   "text": "loss of words imJ IMA) RF",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "open",
+       1114,
+       1899,
+       70,
+       25
+      ],
+      [
+       "class",
+       1199,
+       1890,
+       59,
+       26
+      ],
+      [
+       "word",
+       1273,
+       1890,
+       76,
+       26
+      ],
+      [
+       "FFE",
+       1368,
+       1886,
+       103,
+       34
+      ],
+      [
+       "IZ",
+       1478,
+       1886,
+       70,
+       35
+      ]
+     ],
+     "text": "open class word FFE IZ",
+     "x0": 1114,
+     "x1": 1548,
+     "y0": 1886,
+     "y1": 1924,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1114,
+   "x1": 1548,
+   "y0": 1886,
+   "y1": 1924,
+   "kind": "body",
+   "cells": [
+    [
+     1114
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "open class word FFE IZ",
+   "size": 12.83,
+   "text": "open class word FFE IZ",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "manner",
+       264,
+       1900,
+       109,
+       17
+      ],
+      [
+       "of",
+       387,
+       1891,
+       33,
+       26
+      ],
+      [
+       "articulation",
+       429,
+       1891,
+       161,
+       26
+      ],
+      [
+       "RAE",
+       606,
+       1887,
+       147,
+       34
+      ]
+     ],
+     "text": "manner of articulation RAE",
+     "x0": 264,
+     "x1": 753,
+     "y0": 1887,
+     "y1": 1921,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 264,
+   "x1": 753,
+   "y0": 1887,
+   "y1": 1921,
+   "kind": "body",
+   "cells": [
+    [
+     264
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "manner of articulation RAE",
+   "size": 12.47,
+   "text": "manner of articulation RAE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "machine",
+       264,
+       1947,
+       121,
+       26
+      ],
+      [
+       "translation",
+       400,
+       1947,
+       147,
+       26
+      ],
+      [
+       "$125",
+       571,
+       1939,
+       63,
+       45
+      ],
+      [
+       "Hix",
+       650,
+       1939,
+       60,
+       45
+      ]
+     ],
+     "text": "machine translation $125 Hix",
+     "x0": 264,
+     "x1": 710,
+     "y0": 1939,
+     "y1": 1984,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 264,
+   "x1": 710,
+   "y0": 1939,
+   "y1": 1984,
+   "kind": "body",
+   "cells": [
+    [
+     264
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "machine translation $125 Hix",
+   "size": 10.68,
+   "text": "machine translation $125 Hix",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "oral",
+       1114,
+       1946,
+       52,
+       26
+      ],
+      [
+       "cavity",
+       1182,
+       1947,
+       82,
+       33
+      ],
+      [
+       "OA@",
+       1284,
+       1944,
+       67,
+       32
+      ]
+     ],
+     "text": "oral cavity OA@",
+     "x0": 1114,
+     "x1": 1351,
+     "y0": 1944,
+     "y1": 1980,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1114,
+   "x1": 1351,
+   "y0": 1944,
+   "y1": 1980,
+   "kind": "body",
+   "cells": [
+    [
+     1114
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "oral cavity OA@",
+   "size": 9.81,
+   "text": "oral cavity OA@",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Magnetic",
+       264,
+       2005,
+       134,
+       32
+      ],
+      [
+       "Resonance",
+       413,
+       2004,
+       158,
+       25
+      ],
+      [
+       "Imaging",
+       587,
+       2004,
+       117,
+       33
+      ],
+      [
+       "Bitte",
+       720,
+       1995,
+       108,
+       46
+      ],
+      [
+       "HER",
+       842,
+       1995,
+       61,
+       46
+      ]
+     ],
+     "text": "Magnetic Resonance Imaging Bitte HER",
+     "x0": 264,
+     "x1": 903,
+     "y0": 1995,
+     "y1": 2041,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 264,
+   "x1": 903,
+   "y0": 1995,
+   "y1": 2041,
+   "kind": "body",
+   "cells": [
+    [
+     264
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Magnetic Resonance Imaging Bitte HER",
+   "size": 11.08,
+   "text": "Magnetic Resonance Imaging Bitte HER",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "over-extension",
+       1114,
+       2004,
+       214,
+       24
+      ],
+      [
+       "7",
+       1350,
+       1999,
+       15,
+       34
+      ],
+      [
+       "ertsk",
+       1382,
+       1999,
+       108,
+       34
+      ]
+     ],
+     "text": "over-extension 7 ertsk",
+     "x0": 1114,
+     "x1": 1490,
+     "y0": 1999,
+     "y1": 2033,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1114,
+   "x1": 1490,
+   "y0": 1999,
+   "y1": 2033,
+   "kind": "body",
+   "cells": [
+    [
+     1114
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "over-extension 7 ertsk",
+   "size": 12.02,
+   "text": "over-extension 7 ertsk",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "major",
+       264,
+       2061,
+       84,
+       32
+      ],
+      [
+       "lexical",
+       361,
+       2059,
+       89,
+       26
+      ],
+      [
+       "category",
+       465,
+       2067,
+       121,
+       26
+      ],
+      [
+       "22",
+       628,
+       2052,
+       40,
+       48
+      ],
+      [
+       "7A)",
+       680,
+       2052,
+       32,
+       48
+      ],
+      [
+       "7C",
+       720,
+       2052,
+       24,
+       48
+      ],
+      [
+       "0",
+       764,
+       2056,
+       16,
+       33
+      ],
+      [
+       "BS",
+       796,
+       2052,
+       28,
+       48
+      ]
+     ],
+     "text": "major lexical category 22 7A) 7C 0 BS",
+     "x0": 264,
+     "x1": 824,
+     "y0": 2052,
+     "y1": 2100,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 264,
+   "x1": 824,
+   "y0": 2052,
+   "y1": 2100,
+   "kind": "body",
+   "cells": [
+    [
+     264
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "major lexical category 22 7A) 7C 0 BS",
+   "size": 10.17,
+   "text": "major lexical category 22 7A) 7C 0 BS",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "overgeneralization",
+       1114,
+       2059,
+       262,
+       33
+      ],
+      [
+       "#ihU",
+       1392,
+       2055,
+       147,
+       34
+      ]
+     ],
+     "text": "overgeneralization #ihU",
+     "x0": 1114,
+     "x1": 1539,
+     "y0": 2055,
+     "y1": 2092,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1114,
+   "x1": 1539,
+   "y0": 2055,
+   "y1": 2092,
+   "kind": "body",
+   "cells": [
+    [
+     1114
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "overgeneralization #ihU",
+   "size": 12.46,
+   "text": "overgeneralization #ihU",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "palatal",
+       1114,
+       2115,
+       88,
+       33
+      ],
+      [
+       "FSF",
+       1217,
+       2111,
+       71,
+       34
+      ]
+     ],
+     "text": "palatal FSF",
+     "x0": 1114,
+     "x1": 1288,
+     "y0": 2111,
+     "y1": 2148,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1114,
+   "x1": 1288,
+   "y0": 2111,
+   "y1": 2148,
+   "kind": "body",
+   "cells": [
+    [
+     1114
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "palatal FSF",
+   "size": 10.68,
+   "text": "palatal FSF",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "matrix",
+       264,
+       2117,
+       93,
+       24
+      ],
+      [
+       "clause",
+       371,
+       2116,
+       83,
+       25
+      ],
+      [
+       "A]",
+       472,
+       2112,
+       69,
+       34
+      ]
+     ],
+     "text": "matrix clause A]",
+     "x0": 264,
+     "x1": 541,
+     "y0": 2112,
+     "y1": 2146,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 264,
+   "x1": 541,
+   "y0": 2112,
+   "y1": 2146,
+   "kind": "body",
+   "cells": [
+    [
+     264
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "matrix clause A]",
+   "size": 11.81,
+   "text": "matrix clause A]",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "maxim",
+       264,
+       2172,
+       99,
+       24
+      ],
+      [
+       "of",
+       378,
+       2170,
+       34,
+       26
+      ],
+      [
+       "manner",
+       421,
+       2179,
+       109,
+       17
+      ],
+      [
+       "77",
+       548,
+       2162,
+       27,
+       45
+      ],
+      [
+       "RHE",
+       582,
+       2167,
+       108,
+       33
+      ],
+      [
+       "Il)",
+       657,
+       2162,
+       35,
+       45
+      ]
+     ],
+     "text": "maxim of manner 77 RHE Il)",
+     "x0": 264,
+     "x1": 692,
+     "y0": 2162,
+     "y1": 2207,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 264,
+   "x1": 692,
+   "y0": 2162,
+   "y1": 2207,
+   "kind": "body",
+   "cells": [
+    [
+     264
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "maxim of manner 77 RHE Il)",
+   "size": 10.3,
+   "text": "maxim of manner 77 RHE Il)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "paralinguistic",
+       1114,
+       2170,
+       187,
+       33
+      ],
+      [
+       "fERGIB",
+       1325,
+       2162,
+       99,
+       47
+      ],
+      [
+       "a)",
+       1439,
+       2166,
+       99,
+       34
+      ]
+     ],
+     "text": "paralinguistic fERGIB a)",
+     "x0": 1114,
+     "x1": 1538,
+     "y0": 2162,
+     "y1": 2209,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1114,
+   "x1": 1538,
+   "y0": 2162,
+   "y1": 2209,
+   "kind": "body",
+   "cells": [
+    [
+     1114
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "paralinguistic fERGIB a)",
+   "size": 11.98,
+   "text": "paralinguistic fERGIB a)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "maxim",
+       264,
+       2227,
+       100,
+       25
+      ],
+      [
+       "of",
+       379,
+       2226,
+       33,
+       25
+      ],
+      [
+       "quality",
+       421,
+       2226,
+       96,
+       34
+      ],
+      [
+       "iB",
+       543,
+       2222,
+       55,
+       34
+      ],
+      [
+       "HEM",
+       612,
+       2218,
+       65,
+       46
+      ]
+     ],
+     "text": "maxim of quality iB HEM",
+     "x0": 264,
+     "x1": 677,
+     "y0": 2218,
+     "y1": 2264,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 264,
+   "x1": 677,
+   "y0": 2218,
+   "y1": 2264,
+   "kind": "body",
+   "cells": [
+    [
+     264
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "maxim of quality iB HEM",
+   "size": 11.11,
+   "text": "maxim of quality iB HEM",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "parietal",
+       1114,
+       2225,
+       102,
+       34
+      ],
+      [
+       "lobe",
+       1232,
+       2225,
+       60,
+       26
+      ],
+      [
+       "Tift",
+       1307,
+       2222,
+       71,
+       33
+      ]
+     ],
+     "text": "parietal lobe Tift",
+     "x0": 1114,
+     "x1": 1378,
+     "y0": 2222,
+     "y1": 2259,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1114,
+   "x1": 1378,
+   "y0": 2222,
+   "y1": 2259,
+   "kind": "body",
+   "cells": [
+    [
+     1114
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "parietal lobe Tift",
+   "size": 11.16,
+   "text": "parietal lobe Tift",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "maxim",
+       264,
+       2282,
+       100,
+       25
+      ],
+      [
+       "of",
+       379,
+       2281,
+       33,
+       26
+      ],
+      [
+       "quantity",
+       421,
+       2282,
+       117,
+       33
+      ],
+      [
+       "SUH",
+       559,
+       2273,
+       54,
+       46
+      ],
+      [
+       "4M)",
+       635,
+       2277,
+       64,
+       34
+      ]
+     ],
+     "text": "maxim of quantity SUH 4M)",
+     "x0": 264,
+     "x1": 699,
+     "y0": 2273,
+     "y1": 2319,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 264,
+   "x1": 699,
+   "y0": 2273,
+   "y1": 2319,
+   "kind": "body",
+   "cells": [
+    [
+     264
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "maxim of quantity SUH 4M)",
+   "size": 10.64,
+   "text": "maxim of quantity SUH 4M)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "parole",
+       1114,
+       2280,
+       87,
+       34
+      ],
+      [
+       "i#i8",
+       1216,
+       2277,
+       72,
+       34
+      ]
+     ],
+     "text": "parole i#i8",
+     "x0": 1114,
+     "x1": 1288,
+     "y0": 2277,
+     "y1": 2314,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1114,
+   "x1": 1288,
+   "y0": 2277,
+   "y1": 2314,
+   "kind": "body",
+   "cells": [
+    [
+     1114
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "parole i#i8",
+   "size": 10.68,
+   "text": "parole i#i8",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "maxim",
+       265,
+       2338,
+       98,
+       25
+      ],
+      [
+       "of",
+       378,
+       2337,
+       34,
+       26
+      ],
+      [
+       "relation",
+       421,
+       2337,
+       107,
+       26
+      ],
+      [
+       "JER",
+       554,
+       2329,
+       52,
+       44
+      ],
+      [
+       "EM",
+       631,
+       2333,
+       59,
+       34
+      ]
+     ],
+     "text": "maxim of relation JER EM",
+     "x0": 265,
+     "x1": 690,
+     "y0": 2329,
+     "y1": 2373,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 265,
+   "x1": 690,
+   "y0": 2329,
+   "y1": 2373,
+   "kind": "body",
+   "cells": [
+    [
+     265
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "maxim of relation JER EM",
+   "size": 11.14,
+   "text": "maxim of relation JER EM",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "particularized",
+       1114,
+       2336,
+       192,
+       34
+      ],
+      [
+       "conversational",
+       1331,
+       2336,
+       205,
+       26
+      ],
+      [
+       "implicature",
+       1562,
+       2336,
+       161,
+       34
+      ],
+      [
+       "$F",
+       1749,
+       2333,
+       35,
+       34
+      ],
+      [
+       "¥k",
+       1796,
+       2333,
+       34,
+       33
+      ],
+      [
+       "4",
+       1843,
+       2333,
+       34,
+       34
+      ],
+      [
+       "iG",
+       1890,
+       2333,
+       35,
+       33
+      ]
+     ],
+     "text": "particularized conversational implicature $F ¥k 4 iG",
+     "x0": 1114,
+     "x1": 1925,
+     "y0": 2333,
+     "y1": 2370,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meaning",
+       265,
+       2394,
+       124,
+       32
+      ],
+      [
+       "&",
+       403,
+       2389,
+       34,
+       34
+      ]
+     ],
+     "text": "meaning &",
+     "x0": 265,
+     "x1": 437,
+     "y0": 2389,
+     "y1": 2426,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1114,
+   "x1": 1925,
+   "y0": 2333,
+   "y1": 2426,
+   "kind": "body",
+   "cells": [
+    [
+     1114
+    ],
+    [
+     265
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "particularized conversational implicature $F ¥k 4 iG meaning &",
+   "size": 10.68,
+   "text": "particularized conversational implicature $F ¥k 4 iG meaning &",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "a",
+       1154,
+       2389,
+       70,
+       33
+      ]
+     ],
+     "text": "a",
+     "x0": 1154,
+     "x1": 1224,
+     "y0": 2389,
+     "y1": 2422,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1154,
+   "x1": 1224,
+   "y0": 2389,
+   "y1": 2422,
+   "kind": "body",
+   "cells": [
+    [
+     1154
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "a",
+   "size": 10.68,
+   "text": "a",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "patient",
+       1115,
+       2449,
+       97,
+       32
+      ],
+      [
+       "3,",
+       1227,
+       2444,
+       86,
+       34
+      ],
+      [
+       "SBA",
+       1321,
+       2444,
+       109,
+       34
+      ]
+     ],
+     "text": "patient 3, SBA",
+     "x0": 1115,
+     "x1": 1430,
+     "y0": 2444,
+     "y1": 2481,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1115,
+   "x1": 1430,
+   "y0": 2444,
+   "y1": 2481,
+   "kind": "body",
+   "cells": [
+    [
+     1115
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "patient 3, SBA",
+   "size": 15.12,
+   "text": "patient 3, SBA",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "meaningfulness",
+       265,
+       2448,
+       217,
+       34
+      ],
+      [
+       "4%",
+       498,
+       2445,
+       70,
+       33
+      ]
+     ],
+     "text": "meaningfulness 4%",
+     "x0": 265,
+     "x1": 568,
+     "y0": 2445,
+     "y1": 2482,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 265,
+   "x1": 568,
+   "y0": 2445,
+   "y1": 2482,
+   "kind": "body",
+   "cells": [
+    [
+     265
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "meaningfulness 4%",
+   "size": 10.95,
+   "text": "meaningfulness 4%",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "performance",
+       1115,
+       2503,
+       180,
+       34
+      ],
+      [
+       "if",
+       1306,
+       2496,
+       35,
+       50
+      ],
+      [
+       "BiZFH;",
+       1360,
+       2496,
+       113,
+       50
+      ],
+      [
+       "BIBT",
+       1494,
+       2496,
+       88,
+       50
+      ],
+      [
+       "A",
+       1602,
+       2500,
+       25,
+       34
+      ]
+     ],
+     "text": "performance if BiZFH; BIBT A",
+     "x0": 1115,
+     "x1": 1627,
+     "y0": 2496,
+     "y1": 2546,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1115,
+   "x1": 1627,
+   "y0": 2496,
+   "y1": 2546,
+   "kind": "body",
+   "cells": [
+    [
+     1115
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "performance if BiZFH; BIBT A",
+   "size": 11.38,
+   "text": "performance if BiZFH; BIBT A",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "meaning",
+       265,
+       2505,
+       124,
+       33
+      ],
+      [
+       "relation",
+       403,
+       2504,
+       107,
+       25
+      ],
+      [
+       "B®",
+       527,
+       2501,
+       33,
+       33
+      ],
+      [
+       "LKR",
+       565,
+       2500,
+       107,
+       34
+      ]
+     ],
+     "text": "meaning relation B® LKR",
+     "x0": 265,
+     "x1": 672,
+     "y0": 2500,
+     "y1": 2538,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 265,
+   "x1": 672,
+   "y0": 2500,
+   "y1": 2538,
+   "kind": "body",
+   "cells": [
+    [
+     265
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "meaning relation B® LKR",
+   "size": 10.83,
+   "text": "meaning relation B® LKR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "mentalism",
+       266,
+       2560,
+       145,
+       25
+      ],
+      [
+       "s(>F#",
+       427,
+       2556,
+       316,
+       34
+      ],
+      [
+       "34",
+       563,
+       2552,
+       56,
+       47
+      ],
+      [
+       "RE",
+       645,
+       2552,
+       56,
+       47
+      ],
+      [
+       "ML",
+       716,
+       2552,
+       28,
+       47
+      ]
+     ],
+     "text": "mentalism s(>F# 34 RE ML",
+     "x0": 266,
+     "x1": 744,
+     "y0": 2552,
+     "y1": 2599,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 266,
+   "x1": 744,
+   "y0": 2552,
+   "y1": 2599,
+   "kind": "body",
+   "cells": [
+    [
+     266
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "mentalism s(>F# 34 RE ML",
+   "size": 12.03,
+   "text": "mentalism s(>F# 34 RE ML",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "performance",
+       1115,
+       2559,
+       180,
+       34
+      ],
+      [
+       "error",
+       1310,
+       2568,
+       71,
+       17
+      ],
+      [
+       "4",
+       1407,
+       2556,
+       16,
+       34
+      ],
+      [
+       "iS(7",
+       1433,
+       2556,
+       72,
+       34
+      ],
+      [
+       "AHR",
+       1519,
+       2556,
+       100,
+       35
+      ]
+     ],
+     "text": "performance error 4 iS(7 AHR",
+     "x0": 1115,
+     "x1": 1619,
+     "y0": 2556,
+     "y1": 2593,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1115,
+   "x1": 1619,
+   "y0": 2556,
+   "y1": 2593,
+   "kind": "body",
+   "cells": [
+    [
+     1115
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "performance error 4 iS(7 AHR",
+   "size": 11.66,
+   "text": "performance error 4 iS(7 AHR",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "mentalistic",
+       265,
+       2615,
+       152,
+       26
+      ],
+      [
+       "theory",
+       433,
+       2615,
+       92,
+       33
+      ],
+      [
+       "#4H##ie",
+       540,
+       2611,
+       110,
+       35
+      ]
+     ],
+     "text": "mentalistic theory #4H##ie",
+     "x0": 265,
+     "x1": 650,
+     "y0": 2611,
+     "y1": 2648,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 265,
+   "x1": 650,
+   "y0": 2611,
+   "y1": 2648,
+   "kind": "body",
+   "cells": [
+    [
+     265
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "mentalistic theory #4H##ie",
+   "size": 10.04,
+   "text": "mentalistic theory #4H##ie",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "performatives",
+       1115,
+       2614,
+       194,
+       35
+      ],
+      [
+       "7}",
+       1334,
+       2612,
+       24,
+       34
+      ],
+      [
+       "#isia",
+       1362,
+       2611,
+       110,
+       35
+      ]
+     ],
+     "text": "performatives 7} #isia",
+     "x0": 1115,
+     "x1": 1472,
+     "y0": 2611,
+     "y1": 2649,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1115,
+   "x1": 1472,
+   "y0": 2611,
+   "y1": 2649,
+   "kind": "body",
+   "cells": [
+    [
+     1115
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "performatives 7} #isia",
+   "size": 11.36,
+   "text": "performatives 7} #isia",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "perlocutionary",
+       1115,
+       2671,
+       210,
+       34
+      ],
+      [
+       "act",
+       1339,
+       2678,
+       40,
+       19
+      ],
+      [
+       "Batt",
+       1394,
+       2667,
+       147,
+       35
+      ],
+      [
+       "4",
+       1518,
+       2663,
+       24,
+       47
+      ]
+     ],
+     "text": "perlocutionary act Batt 4",
+     "x0": 1115,
+     "x1": 1542,
+     "y0": 2663,
+     "y1": 2710,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1115,
+   "x1": 1542,
+   "y0": 2663,
+   "y1": 2710,
+   "kind": "body",
+   "cells": [
+    [
+     1115
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "perlocutionary act Batt 4",
+   "size": 12.23,
+   "text": "perlocutionary act Batt 4",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "mental",
+       265,
+       2671,
+       97,
+       26
+      ],
+      [
+       "retardation",
+       377,
+       2671,
+       155,
+       26
+      ],
+      [
+       "#",
+       550,
+       2667,
+       19,
+       35
+      ],
+      [
+       "f&",
+       583,
+       2667,
+       37,
+       36
+      ]
+     ],
+     "text": "mental retardation # f&",
+     "x0": 265,
+     "x1": 620,
+     "y0": 2667,
+     "y1": 2703,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 265,
+   "x1": 620,
+   "y0": 2667,
+   "y1": 2703,
+   "kind": "body",
+   "cells": [
+    [
+     265
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "mental retardation # f&",
+   "size": 10.71,
+   "text": "mental retardation # f&",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "metacognitive",
+       266,
+       2729,
+       202,
+       33
+      ],
+      [
+       "strategies",
+       482,
+       2728,
+       127,
+       33
+      ],
+      [
+       "TEU",
+       638,
+       2720,
+       47,
+       47
+      ],
+      [
+       "HARE",
+       704,
+       2720,
+       107,
+       47
+      ]
+     ],
+     "text": "metacognitive strategies TEU HARE",
+     "x0": 266,
+     "x1": 811,
+     "y0": 2720,
+     "y1": 2767,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 266,
+   "x1": 811,
+   "y0": 2720,
+   "y1": 2767,
+   "kind": "body",
+   "cells": [
+    [
+     266
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "metacognitive strategies TEU HARE",
+   "size": 10.42,
+   "text": "metacognitive strategies TEU HARE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "pharyngeal",
+       1115,
+       2727,
+       155,
+       34
+      ],
+      [
+       "cavity",
+       1285,
+       2728,
+       83,
+       33
+      ],
+      [
+       "MFR",
+       1384,
+       2725,
+       71,
+       32
+      ]
+     ],
+     "text": "pharyngeal cavity MFR",
+     "x0": 1115,
+     "x1": 1455,
+     "y0": 2725,
+     "y1": 2761,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1115,
+   "x1": 1455,
+   "y0": 2725,
+   "y1": 2761,
+   "kind": "body",
+   "cells": [
+    [
+     1115
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "pharyngeal cavity MFR",
+   "size": 10.17,
+   "text": "pharyngeal cavity MFR",
+   "nlines": 1
+  }
+ ]
+}

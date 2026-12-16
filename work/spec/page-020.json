@@ -1,0 +1,3268 @@
+{
+ "page": 20,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1853,
+ "body_size": 12.96,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [
+  {
+   "text": "The relationship between language and culture",
+   "x0": 561,
+   "x1": 1784,
+   "y0": 1295,
+   "y1": 1348,
+   "bar": [
+    28,
+    1267,
+    1846,
+    1374
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "126 | A New Concise Course in Linguistics for Students of English",
+   "x0": 82,
+   "x1": 897,
+   "y0": 2900,
+   "y1": 2942
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "sense",
+       537,
+       287,
+       87,
+       19
+      ],
+      [
+       ",",
+       641,
+       302,
+       3,
+       11
+      ],
+      [
+       "culture",
+       668,
+       275,
+       121,
+       31
+      ],
+      [
+       "may",
+       806,
+       287,
+       73,
+       29
+      ],
+      [
+       "refer",
+       895,
+       275,
+       80,
+       31
+      ],
+      [
+       "to",
+       991,
+       283,
+       33,
+       23
+      ],
+      [
+       "local",
+       1040,
+       275,
+       80,
+       31
+      ],
+      [
+       "or",
+       1137,
+       287,
+       36,
+       19
+      ],
+      [
+       "specific",
+       1188,
+       275,
+       127,
+       41
+      ],
+      [
+       "practice,",
+       1331,
+       276,
+       153,
+       40
+      ],
+      [
+       "beliefs",
+       1505,
+       274,
+       109,
+       32
+      ],
+      [
+       "or",
+       1631,
+       286,
+       36,
+       19
+      ],
+      [
+       "customs,",
+       1683,
+       283,
+       156,
+       31
+      ]
+     ],
+     "text": "sense , culture may refer to local or specific practice, beliefs or customs,",
+     "x0": 537,
+     "x1": 1839,
+     "y0": 274,
+     "y1": 316,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       538,
+       336,
+       109,
+       30
+      ],
+      [
+       "can",
+       670,
+       347,
+       58,
+       19
+      ],
+      [
+       "be",
+       752,
+       336,
+       41,
+       31
+      ],
+      [
+       "manifested",
+       820,
+       336,
+       186,
+       31
+      ],
+      [
+       "in",
+       1032,
+       337,
+       32,
+       29
+      ],
+      [
+       "folk",
+       1091,
+       336,
+       67,
+       31
+      ],
+      [
+       "culture,",
+       1185,
+       336,
+       138,
+       37
+      ],
+      [
+       "enterprise",
+       1357,
+       337,
+       169,
+       39
+      ],
+      [
+       "culture",
+       1554,
+       335,
+       122,
+       32
+      ],
+      [
+       "or",
+       1703,
+       347,
+       37,
+       20
+      ],
+      [
+       "food",
+       1766,
+       335,
+       80,
+       32
+      ]
+     ],
+     "text": "which can be manifested in folk culture, enterprise culture or food",
+     "x0": 538,
+     "x1": 1846,
+     "y0": 335,
+     "y1": 376,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "culture,",
+       538,
+       396,
+       139,
+       37
+      ],
+      [
+       "etc.",
+       702,
+       404,
+       59,
+       22
+      ]
+     ],
+     "text": "culture, etc.",
+     "x0": 538,
+     "x1": 761,
+     "y0": 396,
+     "y1": 433,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 537,
+   "x1": 1846,
+   "y0": 274,
+   "y1": 433,
+   "kind": "body",
+   "cells": [
+    [
+     537
+    ],
+    [
+     538
+    ],
+    [
+     538
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "sense , culture may refer to local or specific practice, beliefs or customs, which can be manifested in folk culture, enterprise culture or food culture, etc.",
+   "size": 13.5,
+   "text": "sense , culture may refer to local or specific practice, beliefs or customs, which can be manifested in folk culture, enterprise culture or food culture, etc.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "If",
+       632,
+       456,
+       31,
+       30
+      ],
+      [
+       "viewed",
+       684,
+       456,
+       127,
+       31
+      ],
+      [
+       "from",
+       843,
+       456,
+       85,
+       31
+      ],
+      [
+       "the",
+       960,
+       456,
+       53,
+       31
+      ],
+      [
+       "content",
+       1047,
+       464,
+       132,
+       23
+      ],
+      [
+       "rather",
+       1211,
+       456,
+       102,
+       31
+      ],
+      [
+       "than",
+       1346,
+       456,
+       74,
+       31
+      ],
+      [
+       "its",
+       1453,
+       458,
+       35,
+       29
+      ],
+      [
+       "scope,",
+       1521,
+       467,
+       114,
+       30
+      ],
+      [
+       "there",
+       1674,
+       456,
+       88,
+       31
+      ],
+      [
+       "are",
+       1795,
+       467,
+       50,
+       20
+      ]
+     ],
+     "text": "If viewed from the content rather than its scope, there are",
+     "x0": 632,
+     "x1": 1845,
+     "y0": 456,
+     "y1": 497,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "generally",
+       538,
+       516,
+       158,
+       41
+      ],
+      [
+       "two",
+       716,
+       524,
+       66,
+       23
+      ],
+      [
+       "types",
+       807,
+       524,
+       87,
+       33
+      ],
+      [
+       "of",
+       919,
+       516,
+       40,
+       31
+      ],
+      [
+       "culture;",
+       976,
+       516,
+       138,
+       36
+      ],
+      [
+       "material",
+       1144,
+       516,
+       138,
+       31
+      ],
+      [
+       "and",
+       1307,
+       516,
+       61,
+       31
+      ],
+      [
+       "spiritual.",
+       1392,
+       516,
+       146,
+       41
+      ],
+      [
+       "While",
+       1574,
+       516,
+       109,
+       32
+      ],
+      [
+       "material",
+       1707,
+       516,
+       139,
+       32
+      ]
+     ],
+     "text": "generally two types of culture; material and spiritual. While material",
+     "x0": 538,
+     "x1": 1846,
+     "y0": 516,
+     "y1": 557,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "culture,",
+       539,
+       576,
+       139,
+       39
+      ],
+      [
+       "as",
+       720,
+       588,
+       29,
+       19
+      ],
+      [
+       "the",
+       786,
+       576,
+       52,
+       31
+      ],
+      [
+       "term",
+       876,
+       584,
+       81,
+       23
+      ],
+      [
+       "itself",
+       992,
+       576,
+       86,
+       32
+      ],
+      [
+       "suggests,",
+       1107,
+       584,
+       154,
+       34
+      ],
+      [
+       "is",
+       1302,
+       578,
+       23,
+       30
+      ],
+      [
+       "concrete,",
+       1362,
+       585,
+       167,
+       31
+      ],
+      [
+       "substantial",
+       1571,
+       576,
+       178,
+       32
+      ],
+      [
+       "and",
+       1784,
+       577,
+       63,
+       31
+      ]
+     ],
+     "text": "culture, as the term itself suggests, is concrete, substantial and",
+     "x0": 539,
+     "x1": 1847,
+     "y0": 576,
+     "y1": 618,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "observable,",
+       539,
+       636,
+       201,
+       39
+      ],
+      [
+       "most",
+       763,
+       645,
+       83,
+       23
+      ],
+      [
+       "of",
+       863,
+       637,
+       40,
+       31
+      ],
+      [
+       "spiritual",
+       912,
+       637,
+       136,
+       41
+      ],
+      [
+       "culture,",
+       1066,
+       637,
+       138,
+       38
+      ],
+      [
+       "the",
+       1227,
+       637,
+       53,
+       31
+      ],
+      [
+       "products",
+       1296,
+       637,
+       151,
+       41
+      ],
+      [
+       "of",
+       1464,
+       637,
+       40,
+       31
+      ],
+      [
+       "mind",
+       1514,
+       637,
+       92,
+       32
+      ],
+      [
+       "(",
+       1625,
+       635,
+       7,
+       41
+      ],
+      [
+       "ideologies",
+       1648,
+       635,
+       192,
+       44
+      ],
+      [
+       ",",
+       1830,
+       631,
+       14,
+       52
+      ]
+     ],
+     "text": "observable, most of spiritual culture, the products of mind ( ideologies ,",
+     "x0": 539,
+     "x1": 1844,
+     "y0": 631,
+     "y1": 683,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "beliefs,",
+       538,
+       697,
+       125,
+       39
+      ],
+      [
+       "values",
+       692,
+       697,
+       104,
+       31
+      ],
+      [
+       "and",
+       828,
+       698,
+       61,
+       30
+      ],
+      [
+       "concepts",
+       920,
+       706,
+       150,
+       33
+      ],
+      [
+       "of",
+       1102,
+       697,
+       40,
+       31
+      ],
+      [
+       "time",
+       1166,
+       699,
+       77,
+       29
+      ],
+      [
+       "and",
+       1274,
+       698,
+       62,
+       30
+      ],
+      [
+       "space,",
+       1366,
+       709,
+       107,
+       30
+      ],
+      [
+       "for",
+       1510,
+       697,
+       50,
+       31
+      ],
+      [
+       "example),",
+       1591,
+       696,
+       195,
+       43
+      ],
+      [
+       "is",
+       1822,
+       699,
+       24,
+       30
+      ]
+     ],
+     "text": "beliefs, values and concepts of time and space, for example), is",
+     "x0": 538,
+     "x1": 1846,
+     "y0": 696,
+     "y1": 739,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "abstract,",
+       539,
+       758,
+       146,
+       38
+      ],
+      [
+       "implicit,",
+       709,
+       758,
+       150,
+       41
+      ],
+      [
+       "and",
+       884,
+       758,
+       62,
+       31
+      ],
+      [
+       "hidden.",
+       966,
+       758,
+       131,
+       31
+      ],
+      [
+       "In",
+       1131,
+       760,
+       36,
+       29
+      ],
+      [
+       "contrast",
+       1188,
+       766,
+       135,
+       23
+      ],
+      [
+       "with",
+       1344,
+       758,
+       79,
+       31
+      ],
+      [
+       "nature",
+       1445,
+       766,
+       108,
+       23
+      ],
+      [
+       "in",
+       1575,
+       760,
+       33,
+       29
+      ],
+      [
+       "the",
+       1629,
+       758,
+       53,
+       31
+      ],
+      [
+       "sense",
+       1704,
+       769,
+       87,
+       20
+      ],
+      [
+       "of",
+       1813,
+       758,
+       40,
+       32
+      ]
+     ],
+     "text": "abstract, implicit, and hidden. In contrast with nature in the sense of",
+     "x0": 539,
+     "x1": 1853,
+     "y0": 758,
+     "y1": 799,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "what",
+       538,
+       818,
+       87,
+       31
+      ],
+      [
+       "is",
+       648,
+       820,
+       23,
+       29
+      ],
+      [
+       "born",
+       694,
+       818,
+       82,
+       31
+      ],
+      [
+       "and",
+       800,
+       819,
+       62,
+       30
+      ],
+      [
+       "grows,",
+       885,
+       830,
+       122,
+       29
+      ],
+      [
+       "culture",
+       1037,
+       819,
+       120,
+       31
+      ],
+      [
+       "refers",
+       1182,
+       818,
+       92,
+       32
+      ],
+      [
+       "to",
+       1298,
+       827,
+       33,
+       22
+      ],
+      [
+       "what",
+       1355,
+       819,
+       87,
+       30
+      ],
+      [
+       "has",
+       1464,
+       818,
+       53,
+       32
+      ],
+      [
+       "been",
+       1540,
+       819,
+       84,
+       31
+      ],
+      [
+       "grown",
+       1647,
+       830,
+       115,
+       30
+      ],
+      [
+       "and",
+       1785,
+       819,
+       63,
+       31
+      ]
+     ],
+     "text": "what is born and grows, culture refers to what has been grown and",
+     "x0": 538,
+     "x1": 1848,
+     "y0": 818,
+     "y1": 860,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "brought",
+       538,
+       879,
+       141,
+       41
+      ],
+      [
+       "up",
+       716,
+       890,
+       42,
+       30
+      ],
+      [
+       "with.",
+       799,
+       879,
+       90,
+       31
+      ],
+      [
+       "Culture,",
+       943,
+       879,
+       151,
+       39
+      ],
+      [
+       "especially",
+       1141,
+       879,
+       163,
+       41
+      ],
+      [
+       "material",
+       1344,
+       880,
+       139,
+       31
+      ],
+      [
+       "culture,",
+       1523,
+       880,
+       139,
+       38
+      ],
+      [
+       "can",
+       1709,
+       891,
+       58,
+       20
+      ],
+      [
+       "be",
+       1806,
+       880,
+       40,
+       31
+      ]
+     ],
+     "text": "brought up with. Culture, especially material culture, can be",
+     "x0": 538,
+     "x1": 1846,
+     "y0": 879,
+     "y1": 920,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reproduced",
+       539,
+       939,
+       201,
+       41
+      ],
+      [
+       "and",
+       758,
+       939,
+       62,
+       31
+      ],
+      [
+       "preserved",
+       835,
+       940,
+       168,
+       40
+      ],
+      [
+       "through",
+       1018,
+       939,
+       140,
+       41
+      ],
+      [
+       "the",
+       1174,
+       939,
+       53,
+       31
+      ],
+      [
+       "maintaining",
+       1244,
+       941,
+       207,
+       39
+      ],
+      [
+       "of",
+       1467,
+       940,
+       40,
+       30
+      ],
+      [
+       "beliefs,",
+       1515,
+       939,
+       125,
+       39
+      ],
+      [
+       "traditions,",
+       1662,
+       940,
+       178,
+       38
+      ]
+     ],
+     "text": "reproduced and preserved through the maintaining of beliefs, traditions,",
+     "x0": 539,
+     "x1": 1840,
+     "y0": 939,
+     "y1": 980,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "education",
+       540,
+       999,
+       171,
+       31
+      ],
+      [
+       "and",
+       735,
+       1000,
+       62,
+       30
+      ],
+      [
+       "other",
+       821,
+       999,
+       93,
+       31
+      ],
+      [
+       "institutional",
+       937,
+       1000,
+       207,
+       30
+      ],
+      [
+       "mechanisms;",
+       1167,
+       1000,
+       227,
+       38
+      ],
+      [
+       "meanwhile,",
+       1424,
+       1000,
+       210,
+       38
+      ],
+      [
+       "it",
+       1664,
+       1001,
+       23,
+       30
+      ],
+      [
+       "changes",
+       1712,
+       1000,
+       135,
+       41
+      ]
+     ],
+     "text": "education and other institutional mechanisms; meanwhile, it changes",
+     "x0": 540,
+     "x1": 1847,
+     "y0": 999,
+     "y1": 1041,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "slowly",
+       539,
+       1059,
+       112,
+       41
+      ],
+      [
+       "with",
+       668,
+       1059,
+       80,
+       31
+      ],
+      [
+       "the",
+       766,
+       1059,
+       54,
+       31
+      ],
+      [
+       "development",
+       839,
+       1059,
+       229,
+       41
+      ],
+      [
+       "of",
+       1086,
+       1059,
+       40,
+       32
+      ],
+      [
+       "the",
+       1137,
+       1059,
+       53,
+       32
+      ],
+      [
+       "society",
+       1209,
+       1061,
+       120,
+       39
+      ],
+      [
+       "as",
+       1346,
+       1071,
+       29,
+       20
+      ],
+      [
+       "well.",
+       1393,
+       1059,
+       83,
+       32
+      ]
+     ],
+     "text": "slowly with the development of the society as well.",
+     "x0": 539,
+     "x1": 1476,
+     "y0": 1059,
+     "y1": 1100,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 632,
+   "x1": 1853,
+   "y0": 456,
+   "y1": 1100,
+   "kind": "body",
+   "cells": [
+    [
+     632
+    ],
+    [
+     538
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     538
+    ],
+    [
+     539
+    ],
+    [
+     538
+    ],
+    [
+     538
+    ],
+    [
+     539
+    ],
+    [
+     540
+    ],
+    [
+     539
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "If viewed from the content rather than its scope, there are generally two types of culture; material and spiritual. While material culture, as the term itself suggests, is concrete, substantial and observable, most of spiritual culture, the products of mind ( ideologies , beliefs, values and concepts of time and space, for example), is abstract, implicit, and hidden. In contrast with nature in the sense of what is born and grows, culture refers to what has been grown and brought up with. Culture, especially material culture, can be reproduced and preserved through the maintaining of beliefs, traditions, education and other institutional mechanisms; meanwhile, it changes slowly with the development of the society as well.",
+   "size": 12.97,
+   "text": "If viewed from the content rather than its scope, there are generally two types of culture; material and spiritual. While material culture, as the term itself suggests, is concrete, substantial and observable, most of spiritual culture, the products of mind ( ideologies , beliefs, values and concepts of time and space, for example), is abstract, implicit, and hidden. In contrast with nature in the sense of what is born and grows, culture refers to what has been grown and brought up with. Culture, especially material culture, can be reproduced and preserved through the maintaining of beliefs, traditions, education and other institutional mechanisms; meanwhile, it changes slowly with the development of the society as well.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "When",
+       538,
+       1517,
+       111,
+       31
+      ],
+      [
+       "we",
+       668,
+       1528,
+       51,
+       20
+      ],
+      [
+       "come",
+       737,
+       1529,
+       94,
+       19
+      ],
+      [
+       "across",
+       849,
+       1529,
+       99,
+       19
+      ],
+      [
+       "a",
+       966,
+       1529,
+       15,
+       19
+      ],
+      [
+       "new",
+       999,
+       1529,
+       74,
+       19
+      ],
+      [
+       "word,",
+       1090,
+       1518,
+       109,
+       38
+      ],
+      [
+       "we",
+       1222,
+       1529,
+       50,
+       20
+      ],
+      [
+       "tend",
+       1290,
+       1518,
+       76,
+       31
+      ],
+      [
+       "to",
+       1384,
+       1526,
+       33,
+       23
+      ],
+      [
+       "look",
+       1434,
+       1518,
+       78,
+       31
+      ],
+      [
+       "for",
+       1528,
+       1518,
+       51,
+       31
+      ],
+      [
+       "its",
+       1595,
+       1520,
+       36,
+       29
+      ],
+      [
+       "meaning",
+       1648,
+       1520,
+       151,
+       39
+      ],
+      [
+       "in",
+       1815,
+       1520,
+       33,
+       29
+      ]
+     ],
+     "text": "When we come across a new word, we tend to look for its meaning in",
+     "x0": 538,
+     "x1": 1848,
+     "y0": 1517,
+     "y1": 1559,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       540,
+       1589,
+       16,
+       19
+      ],
+      [
+       "dictionary",
+       574,
+       1578,
+       176,
+       40
+      ],
+      [
+       "first.",
+       768,
+       1577,
+       74,
+       31
+      ],
+      [
+       "Yet",
+       874,
+       1579,
+       63,
+       29
+      ],
+      [
+       "in",
+       957,
+       1579,
+       33,
+       29
+      ],
+      [
+       "addition",
+       1010,
+       1578,
+       144,
+       31
+      ],
+      [
+       "to",
+       1174,
+       1587,
+       34,
+       22
+      ],
+      [
+       "its",
+       1228,
+       1579,
+       36,
+       30
+      ],
+      [
+       "dictionary",
+       1286,
+       1578,
+       176,
+       41
+      ],
+      [
+       "meanings,",
+       1482,
+       1580,
+       180,
+       39
+      ],
+      [
+       "the",
+       1689,
+       1579,
+       53,
+       31
+      ],
+      [
+       "same",
+       1763,
+       1590,
+       84,
+       20
+      ]
+     ],
+     "text": "a dictionary first. Yet in addition to its dictionary meanings, the same",
+     "x0": 540,
+     "x1": 1847,
+     "y0": 1577,
+     "y1": 1619,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "word",
+       540,
+       1638,
+       93,
+       30
+      ],
+      [
+       "may",
+       651,
+       1649,
+       72,
+       29
+      ],
+      [
+       "stir",
+       741,
+       1639,
+       53,
+       30
+      ],
+      [
+       "up",
+       812,
+       1649,
+       42,
+       29
+      ],
+      [
+       "different",
+       876,
+       1638,
+       147,
+       31
+      ],
+      [
+       "associations",
+       1043,
+       1640,
+       197,
+       29
+      ],
+      [
+       "in",
+       1261,
+       1639,
+       33,
+       30
+      ],
+      [
+       "people",
+       1313,
+       1638,
+       116,
+       41
+      ],
+      [
+       "with",
+       1450,
+       1638,
+       79,
+       31
+      ],
+      [
+       "different",
+       1550,
+       1638,
+       147,
+       32
+      ],
+      [
+       "cultural",
+       1717,
+       1639,
+       131,
+       31
+      ]
+     ],
+     "text": "word may stir up different associations in people with different cultural",
+     "x0": 540,
+     "x1": 1848,
+     "y0": 1638,
+     "y1": 1679,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "backgrounds.",
+       539,
+       1698,
+       234,
+       40
+      ],
+      [
+       "Take",
+       803,
+       1698,
+       88,
+       31
+      ],
+      [
+       "the",
+       908,
+       1698,
+       52,
+       31
+      ],
+      [
+       "word",
+       976,
+       1698,
+       93,
+       31
+      ],
+      [
+       "dog",
+       1086,
+       1699,
+       52,
+       40
+      ],
+      [
+       "for",
+       1151,
+       1698,
+       50,
+       31
+      ],
+      [
+       "example.",
+       1216,
+       1699,
+       155,
+       41
+      ],
+      [
+       "In",
+       1400,
+       1700,
+       36,
+       29
+      ],
+      [
+       "the",
+       1451,
+       1699,
+       53,
+       30
+      ],
+      [
+       "United",
+       1520,
+       1699,
+       124,
+       31
+      ],
+      [
+       "States,",
+       1659,
+       1700,
+       113,
+       38
+      ],
+      [
+       "the",
+       1794,
+       1699,
+       53,
+       32
+      ]
+     ],
+     "text": "backgrounds. Take the word dog for example. In the United States, the",
+     "x0": 539,
+     "x1": 1847,
+     "y0": 1698,
+     "y1": 1740,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "word",
+       540,
+       1758,
+       93,
+       31
+      ],
+      [
+       "dog",
+       666,
+       1758,
+       53,
+       41
+      ],
+      [
+       "in",
+       754,
+       1760,
+       33,
+       29
+      ],
+      [
+       "most",
+       824,
+       1767,
+       84,
+       23
+      ],
+      [
+       "instances",
+       944,
+       1760,
+       153,
+       30
+      ],
+      [
+       "conjures",
+       1135,
+       1760,
+       145,
+       40
+      ],
+      [
+       "up",
+       1318,
+       1770,
+       42,
+       30
+      ],
+      [
+       "an",
+       1398,
+       1771,
+       40,
+       19
+      ],
+      [
+       "image",
+       1475,
+       1760,
+       103,
+       40
+      ],
+      [
+       "of",
+       1617,
+       1760,
+       39,
+       31
+      ],
+      [
+       "a",
+       1687,
+       1771,
+       16,
+       20
+      ],
+      [
+       "furry,",
+       1739,
+       1760,
+       103,
+       41
+      ]
+     ],
+     "text": "word dog in most instances conjures up an image of a furry,",
+     "x0": 540,
+     "x1": 1842,
+     "y0": 1758,
+     "y1": 1801,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "domesticated",
+       540,
+       1819,
+       230,
+       31
+      ],
+      [
+       "family",
+       787,
+       1819,
+       107,
+       41
+      ],
+      [
+       "pet.",
+       912,
+       1828,
+       64,
+       33
+      ],
+      [
+       "However,",
+       1008,
+       1821,
+       183,
+       38
+      ],
+      [
+       "in",
+       1216,
+       1821,
+       34,
+       30
+      ],
+      [
+       "some",
+       1269,
+       1831,
+       90,
+       20
+      ],
+      [
+       "other",
+       1380,
+       1820,
+       93,
+       31
+      ],
+      [
+       "areas",
+       1492,
+       1832,
+       81,
+       20
+      ],
+      [
+       "of",
+       1594,
+       1821,
+       41,
+       31
+      ],
+      [
+       "the",
+       1648,
+       1821,
+       53,
+       31
+      ],
+      [
+       "world,",
+       1721,
+       1821,
+       121,
+       39
+      ]
+     ],
+     "text": "domesticated family pet. However, in some other areas of the world,",
+     "x0": 540,
+     "x1": 1842,
+     "y0": 1819,
+     "y1": 1861,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "dogs",
+       541,
+       1879,
+       66,
+       41
+      ],
+      [
+       "are",
+       624,
+       1891,
+       50,
+       19
+      ],
+      [
+       "considered",
+       697,
+       1880,
+       188,
+       31
+      ],
+      [
+       "to",
+       907,
+       1888,
+       33,
+       23
+      ],
+      [
+       "be",
+       962,
+       1880,
+       41,
+       31
+      ],
+      [
+       "a",
+       1025,
+       1891,
+       16,
+       20
+      ],
+      [
+       "culinary",
+       1064,
+       1880,
+       139,
+       41
+      ],
+      [
+       "amenity",
+       1225,
+       1882,
+       140,
+       39
+      ],
+      [
+       "and",
+       1387,
+       1880,
+       62,
+       32
+      ],
+      [
+       "regarded",
+       1471,
+       1881,
+       152,
+       41
+      ],
+      [
+       "as",
+       1645,
+       1893,
+       29,
+       19
+      ],
+      [
+       "a",
+       1697,
+       1893,
+       16,
+       19
+      ],
+      [
+       "special",
+       1736,
+       1881,
+       112,
+       41
+      ]
+     ],
+     "text": "dogs are considered to be a culinary amenity and regarded as a special",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 1879,
+     "y1": 1922,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "treatment.",
+       541,
+       1948,
+       178,
+       23
+      ],
+      [
+       "Therefore,",
+       750,
+       1940,
+       193,
+       39
+      ],
+      [
+       "the",
+       969,
+       1941,
+       54,
+       30
+      ],
+      [
+       "word",
+       1044,
+       1941,
+       93,
+       31
+      ],
+      [
+       "dog",
+       1159,
+       1940,
+       52,
+       42
+      ],
+      [
+       "elicits",
+       1231,
+       1941,
+       96,
+       31
+      ],
+      [
+       "a",
+       1348,
+       1952,
+       15,
+       20
+      ],
+      [
+       "quite",
+       1386,
+       1942,
+       86,
+       40
+      ],
+      [
+       "different",
+       1495,
+       1941,
+       147,
+       32
+      ],
+      [
+       "association",
+       1663,
+       1943,
+       185,
+       30
+      ]
+     ],
+     "text": "treatment. Therefore, the word dog elicits a quite different association",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 1940,
+     "y1": 1982,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "because",
+       540,
+       2000,
+       133,
+       32
+      ],
+      [
+       "of",
+       702,
+       2000,
+       40,
+       32
+      ],
+      [
+       "different",
+       762,
+       2001,
+       146,
+       31
+      ],
+      [
+       "cultural",
+       936,
+       2001,
+       130,
+       31
+      ],
+      [
+       "experiences.",
+       1093,
+       2003,
+       213,
+       40
+      ],
+      [
+       "This",
+       1345,
+       2002,
+       76,
+       31
+      ],
+      [
+       "example",
+       1449,
+       2002,
+       144,
+       42
+      ],
+      [
+       "demonstrates",
+       1621,
+       2002,
+       227,
+       32
+      ]
+     ],
+     "text": "because of different cultural experiences. This example demonstrates",
+     "x0": 540,
+     "x1": 1848,
+     "y0": 2000,
+     "y1": 2044,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       541,
+       2061,
+       65,
+       31
+      ],
+      [
+       "language",
+       623,
+       2061,
+       153,
+       41
+      ],
+      [
+       "use",
+       795,
+       2073,
+       53,
+       20
+      ],
+      [
+       "and",
+       867,
+       2062,
+       62,
+       31
+      ],
+      [
+       "its",
+       946,
+       2063,
+       37,
+       30
+      ],
+      [
+       "meaning",
+       1001,
+       2064,
+       151,
+       39
+      ],
+      [
+       "are",
+       1169,
+       2074,
+       50,
+       19
+      ],
+      [
+       "heavily",
+       1238,
+       2062,
+       122,
+       41
+      ],
+      [
+       "tinted",
+       1379,
+       2063,
+       101,
+       31
+      ],
+      [
+       "with",
+       1497,
+       2063,
+       80,
+       31
+      ],
+      [
+       "its",
+       1595,
+       2064,
+       36,
+       31
+      ],
+      [
+       "culture.",
+       1650,
+       2064,
+       132,
+       31
+      ]
+     ],
+     "text": "that language use and its meaning are heavily tinted with its culture.",
+     "x0": 541,
+     "x1": 1782,
+     "y0": 2061,
+     "y1": 2103,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 538,
+   "x1": 1848,
+   "y0": 1517,
+   "y1": 2103,
+   "kind": "body",
+   "cells": [
+    [
+     538
+    ],
+    [
+     540
+    ],
+    [
+     540
+    ],
+    [
+     539
+    ],
+    [
+     540
+    ],
+    [
+     540
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     540
+    ],
+    [
+     541
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "When we come across a new word, we tend to look for its meaning in a dictionary first. Yet in addition to its dictionary meanings, the same word may stir up different associations in people with different cultural backgrounds. Take the word dog for example. In the United States, the word dog in most instances conjures up an image of a furry, domesticated family pet. However, in some other areas of the world, dogs are considered to be a culinary amenity and regarded as a special treatment. Therefore, the word dog elicits a quite different association because of different cultural experiences. This example demonstrates that language use and its meaning are heavily tinted with its culture.",
+   "size": 12.95,
+   "text": "When we come across a new word, we tend to look for its meaning in a dictionary first. Yet in addition to its dictionary meanings, the same word may stir up different associations in people with different cultural backgrounds. Take the word dog for example. In the United States, the word dog in most instances conjures up an image of a furry, domesticated family pet. However, in some other areas of the world, dogs are considered to be a culinary amenity and regarded as a special treatment. Therefore, the word dog elicits a quite different association because of different cultural experiences. This example demonstrates that language use and its meaning are heavily tinted with its culture.",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "From",
+       634,
+       2124,
+       96,
+       28
+      ],
+      [
+       "the",
+       747,
+       2122,
+       53,
+       31
+      ],
+      [
+       "above,",
+       819,
+       2122,
+       119,
+       38
+      ],
+      [
+       "it",
+       962,
+       2124,
+       24,
+       29
+      ],
+      [
+       "can",
+       1004,
+       2134,
+       57,
+       19
+      ],
+      [
+       "be",
+       1079,
+       2123,
+       40,
+       30
+      ],
+      [
+       "safely",
+       1137,
+       2123,
+       94,
+       40
+      ],
+      [
+       "inferred",
+       1248,
+       2120,
+       139,
+       34
+      ],
+      [
+       "that",
+       1405,
+       2123,
+       65,
+       31
+      ],
+      [
+       "a",
+       1489,
+       2135,
+       15,
+       19
+      ],
+      [
+       "language",
+       1522,
+       2123,
+       153,
+       42
+      ],
+      [
+       "not",
+       1695,
+       2132,
+       58,
+       23
+      ],
+      [
+       "only",
+       1772,
+       2124,
+       76,
+       41
+      ]
+     ],
+     "text": "From the above, it can be safely inferred that a language not only",
+     "x0": 634,
+     "x1": 1848,
+     "y0": 2120,
+     "y1": 2165,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "expresses",
+       541,
+       2193,
+       157,
+       30
+      ],
+      [
+       "facts,",
+       735,
+       2182,
+       90,
+       39
+      ],
+      [
+       "ideas,",
+       872,
+       2183,
+       99,
+       38
+      ],
+      [
+       "or",
+       1018,
+       2195,
+       36,
+       19
+      ],
+      [
+       "events",
+       1094,
+       2192,
+       108,
+       22
+      ],
+      [
+       "which",
+       1243,
+       2184,
+       109,
+       30
+      ],
+      [
+       "represent",
+       1392,
+       2192,
+       159,
+       33
+      ],
+      [
+       "similar",
+       1591,
+       2184,
+       114,
+       32
+      ],
+      [
+       "world",
+       1744,
+       2185,
+       104,
+       31
+      ]
+     ],
+     "text": "expresses facts, ideas, or events which represent similar world",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 2182,
+     "y1": 2225,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "knowledge",
+       540,
+       2243,
+       194,
+       41
+      ],
+      [
+       "by",
+       752,
+       2243,
+       43,
+       41
+      ],
+      [
+       "its",
+       810,
+       2245,
+       37,
+       29
+      ],
+      [
+       "people,",
+       862,
+       2244,
+       134,
+       40
+      ],
+      [
+       "but",
+       1018,
+       2244,
+       57,
+       31
+      ],
+      [
+       "also",
+       1091,
+       2244,
+       62,
+       31
+      ],
+      [
+       "reflects",
+       1170,
+       2244,
+       120,
+       31
+      ],
+      [
+       "the",
+       1307,
+       2244,
+       53,
+       31
+      ],
+      [
+       "people’s",
+       1376,
+       2245,
+       142,
+       41
+      ],
+      [
+       "attitudes,",
+       1534,
+       2245,
+       162,
+       39
+      ],
+      [
+       "beliefs,",
+       1717,
+       2245,
+       125,
+       40
+      ]
+     ],
+     "text": "knowledge by its people, but also reflects the people’s attitudes, beliefs,",
+     "x0": 540,
+     "x1": 1842,
+     "y0": 2243,
+     "y1": 2286,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "points",
+       540,
+       2304,
+       106,
+       40
+      ],
+      [
+       "of",
+       665,
+       2303,
+       41,
+       32
+      ],
+      [
+       "views",
+       717,
+       2305,
+       97,
+       30
+      ],
+      [
+       "and",
+       832,
+       2304,
+       61,
+       31
+      ],
+      [
+       "ways",
+       910,
+       2315,
+       84,
+       30
+      ],
+      [
+       "of",
+       1012,
+       2304,
+       40,
+       31
+      ],
+      [
+       "life.",
+       1062,
+       2304,
+       63,
+       31
+      ],
+      [
+       "In",
+       1156,
+       2306,
+       35,
+       29
+      ],
+      [
+       "a",
+       1216,
+       2316,
+       8,
+       20
+      ],
+      [
+       "word,",
+       1240,
+       2304,
+       110,
+       40
+      ],
+      [
+       "language",
+       1373,
+       2305,
+       152,
+       41
+      ],
+      [
+       "expresses",
+       1544,
+       2316,
+       156,
+       31
+      ],
+      [
+       "cultural",
+       1718,
+       2305,
+       130,
+       32
+      ]
+     ],
+     "text": "points of views and ways of life. In a word, language expresses cultural",
+     "x0": 540,
+     "x1": 1848,
+     "y0": 2303,
+     "y1": 2347,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reality.",
+       541,
+       2364,
+       117,
+       41
+      ],
+      [
+       "When",
+       693,
+       2364,
+       109,
+       32
+      ],
+      [
+       "a",
+       826,
+       2376,
+       15,
+       20
+      ],
+      [
+       "child",
+       864,
+       2365,
+       85,
+       31
+      ],
+      [
+       "acquires",
+       972,
+       2366,
+       139,
+       40
+      ],
+      [
+       "his",
+       1134,
+       2365,
+       46,
+       31
+      ],
+      [
+       "mother",
+       1204,
+       2366,
+       128,
+       31
+      ],
+      [
+       "tongue,",
+       1354,
+       2374,
+       138,
+       33
+      ],
+      [
+       "he",
+       1520,
+       2366,
+       41,
+       31
+      ],
+      [
+       "also",
+       1584,
+       2367,
+       62,
+       31
+      ],
+      [
+       "acquires",
+       1670,
+       2368,
+       139,
+       40
+      ],
+      [
+       "a",
+       1832,
+       2379,
+       16,
+       19
+      ]
+     ],
+     "text": "reality. When a child acquires his mother tongue, he also acquires a",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 2364,
+     "y1": 2408,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language-specific",
+       540,
+       2424,
+       298,
+       40
+      ],
+      [
+       "culture",
+       857,
+       2425,
+       122,
+       31
+      ],
+      [
+       "and",
+       1000,
+       2426,
+       61,
+       29
+      ],
+      [
+       "becomes",
+       1081,
+       2425,
+       151,
+       31
+      ],
+      [
+       "socialized",
+       1253,
+       2426,
+       166,
+       30
+      ],
+      [
+       "in",
+       1439,
+       2428,
+       33,
+       28
+      ],
+      [
+       "certain",
+       1494,
+       2428,
+       117,
+       29
+      ],
+      [
+       "ways.",
+       1632,
+       2438,
+       95,
+       29
+      ],
+      [
+       "If",
+       1761,
+       2427,
+       32,
+       30
+      ],
+      [
+       "he",
+       1808,
+       2427,
+       40,
+       31
+      ]
+     ],
+     "text": "language-specific culture and becomes socialized in certain ways. If he",
+     "x0": 540,
+     "x1": 1848,
+     "y0": 2424,
+     "y1": 2467,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "moves",
+       540,
+       2495,
+       112,
+       19
+      ],
+      [
+       "to",
+       674,
+       2492,
+       33,
+       23
+      ],
+      [
+       "another",
+       732,
+       2484,
+       133,
+       31
+      ],
+      [
+       "community",
+       889,
+       2486,
+       203,
+       39
+      ],
+      [
+       "or",
+       1116,
+       2496,
+       37,
+       19
+      ],
+      [
+       "another",
+       1176,
+       2485,
+       134,
+       31
+      ],
+      [
+       "country,",
+       1334,
+       2494,
+       152,
+       32
+      ],
+      [
+       "his",
+       1517,
+       2486,
+       46,
+       31
+      ],
+      [
+       "behaviour",
+       1586,
+       2486,
+       177,
+       31
+      ],
+      [
+       "and",
+       1787,
+       2487,
+       61,
+       31
+      ]
+     ],
+     "text": "moves to another community or another country, his behaviour and",
+     "x0": 540,
+     "x1": 1848,
+     "y0": 2484,
+     "y1": 2526,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech",
+       541,
+       2544,
+       115,
+       40
+      ],
+      [
+       "may",
+       675,
+       2555,
+       73,
+       29
+      ],
+      [
+       "easily",
+       767,
+       2544,
+       91,
+       40
+      ],
+      [
+       "betray",
+       875,
+       2544,
+       109,
+       41
+      ],
+      [
+       "him",
+       1001,
+       2545,
+       69,
+       30
+      ],
+      [
+       "as",
+       1088,
+       2556,
+       28,
+       20
+      ],
+      [
+       "a",
+       1135,
+       2557,
+       15,
+       19
+      ],
+      [
+       "newcomer",
+       1168,
+       2557,
+       188,
+       19
+      ],
+      [
+       "to",
+       1373,
+       2554,
+       34,
+       22
+      ],
+      [
+       "the",
+       1427,
+       2545,
+       53,
+       31
+      ],
+      [
+       "community,",
+       1500,
+       2548,
+       220,
+       39
+      ],
+      [
+       "and",
+       1745,
+       2547,
+       62,
+       31
+      ],
+      [
+       "it",
+       1824,
+       2548,
+       24,
+       30
+      ]
+     ],
+     "text": "speech may easily betray him as a newcomer to the community, and it",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 2544,
+     "y1": 2587,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "may",
+       540,
+       2615,
+       73,
+       29
+      ],
+      [
+       "take",
+       643,
+       2604,
+       70,
+       31
+      ],
+      [
+       "time",
+       748,
+       2605,
+       76,
+       30
+      ],
+      [
+       "for",
+       859,
+       2605,
+       50,
+       30
+      ],
+      [
+       "him",
+       942,
+       2605,
+       69,
+       31
+      ],
+      [
+       "to",
+       1045,
+       2613,
+       33,
+       23
+      ],
+      [
+       "be",
+       1112,
+       2605,
+       40,
+       32
+      ],
+      [
+       "accepted",
+       1187,
+       2606,
+       151,
+       41
+      ],
+      [
+       "or",
+       1372,
+       2617,
+       37,
+       20
+      ],
+      [
+       "adjusted",
+       1442,
+       2607,
+       142,
+       40
+      ],
+      [
+       "to",
+       1617,
+       2615,
+       34,
+       23
+      ],
+      [
+       "the",
+       1686,
+       2607,
+       53,
+       31
+      ],
+      [
+       "new",
+       1774,
+       2619,
+       74,
+       20
+      ]
+     ],
+     "text": "may take time for him to be accepted or adjusted to the new",
+     "x0": 540,
+     "x1": 1848,
+     "y0": 2604,
+     "y1": 2647,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "environment.",
+       542,
+       2665,
+       237,
+       30
+      ],
+      [
+       "This",
+       817,
+       2665,
+       77,
+       30
+      ],
+      [
+       "implies",
+       924,
+       2665,
+       122,
+       41
+      ],
+      [
+       "that",
+       1077,
+       2665,
+       65,
+       31
+      ],
+      [
+       "the",
+       1171,
+       2666,
+       54,
+       30
+      ],
+      [
+       "language",
+       1254,
+       2666,
+       153,
+       41
+      ],
+      [
+       "he",
+       1438,
+       2667,
+       39,
+       30
+      ],
+      [
+       "uses",
+       1508,
+       2678,
+       68,
+       20
+      ],
+      [
+       "embodies",
+       1607,
+       2667,
+       164,
+       31
+      ],
+      [
+       "his",
+       1802,
+       2668,
+       46,
+       31
+      ]
+     ],
+     "text": "environment. This implies that the language he uses embodies his",
+     "x0": 542,
+     "x1": 1848,
+     "y0": 2665,
+     "y1": 2707,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cultural",
+       542,
+       2723,
+       130,
+       32
+      ],
+      [
+       "identity",
+       694,
+       2724,
+       135,
+       41
+      ],
+      [
+       "and",
+       850,
+       2725,
+       62,
+       30
+      ],
+      [
+       "background.",
+       933,
+       2725,
+       219,
+       41
+      ],
+      [
+       "To",
+       1187,
+       2727,
+       51,
+       29
+      ],
+      [
+       "dig",
+       1262,
+       2726,
+       53,
+       41
+      ],
+      [
+       "it",
+       1336,
+       2727,
+       23,
+       30
+      ],
+      [
+       "further,",
+       1381,
+       2726,
+       137,
+       39
+      ],
+      [
+       "a",
+       1546,
+       2738,
+       16,
+       19
+      ],
+      [
+       "language,",
+       1583,
+       2727,
+       170,
+       41
+      ],
+      [
+       "as",
+       1781,
+       2739,
+       29,
+       19
+      ],
+      [
+       "a",
+       1833,
+       2739,
+       15,
+       19
+      ]
+     ],
+     "text": "cultural identity and background. To dig it further, a language, as a",
+     "x0": 542,
+     "x1": 1848,
+     "y0": 2723,
+     "y1": 2768,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 634,
+   "x1": 1848,
+   "y0": 2120,
+   "y1": 2768,
+   "kind": "body",
+   "cells": [
+    [
+     634
+    ],
+    [
+     541
+    ],
+    [
+     540
+    ],
+    [
+     540
+    ],
+    [
+     541
+    ],
+    [
+     540
+    ],
+    [
+     540
+    ],
+    [
+     541
+    ],
+    [
+     540
+    ],
+    [
+     542
+    ],
+    [
+     542
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "From the above, it can be safely inferred that a language not only expresses facts, ideas, or events which represent similar world knowledge by its people, but also reflects the people’s attitudes, beliefs, points of views and ways of life. In a word, language expresses cultural reality. When a child acquires his mother tongue, he also acquires a language-specific culture and becomes socialized in certain ways. If he moves to another community or another country, his behaviour and speech may easily betray him as a newcomer to the community, and it may take time for him to be accepted or adjusted to the new environment. This implies that the language he uses embodies his cultural identity and background. To dig it further, a language, as a",
+   "size": 12.96,
+   "text": "From the above, it can be safely inferred that a language not only expresses facts, ideas, or events which represent similar world knowledge by its people, but also reflects the people’s attitudes, beliefs, points of views and ways of life. In a word, language expresses cultural reality. When a child acquires his mother tongue, he also acquires a language-specific culture and becomes socialized in certain ways. If he moves to another community or another country, his behaviour and speech may easily betray him as a newcomer to the community, and it may take time for him to be accepted or adjusted to the new environment. This implies that the language he uses embodies his cultural identity and background. To dig it further, a language, as a",
+   "nlines": 11
+  }
+ ]
+}

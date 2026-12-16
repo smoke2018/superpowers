@@ -1,0 +1,53 @@
+186
+
+12.3.3.3
+
+such as fillable, and eatable and then the full trimorphemic word, such as
+re-fill-able and un-eat-able. Priming effects were measured in terms of the
+lexical decision response times for the full word. It was found that the
+real morphological constituents like eatable produced a significantly larger
+priming effect than those that were not. The result shows that our
+representation of complex words is organized in terms of hierarchical
+morphological structure.
+
+Syntax
+
+When processing sentences, do people employ the rules that govern the
+formation of sentences as introduced in Chapter 4? If they do, then it
+should be the number of transformations in a sentence that decides the
+sentence processing time. That is the more transformations in a
+sentence, the longer time people take to process the sentence.
+However, psycholinguistic research showed that the number of
+transformations in a sentence did not predict processing time.
+Therefore, it was concluded that the system rules employed by linguists
+to describe sentence structure are somewhat different from those used in
+sentence production and comprehension. Thus, it was necessary to
+postulate a special module for sentence processing. Such a module is
+called the syntactic parser. This parser is understood to be the system
+that makes use of grammatical knowledge but also contains special
+procedures and principles that guide the order in which elements of a
+sentence are processed and the manner in which syntactic structure is
+built up. Here the term module has a special meaning. It refers to a
+unit of processing that is relatively autonomous from other processing
+units. Psycholinguistic studies have investigated whether syntactic
+parsing operates in an automatic and obligatory manner that is relatively
+independent of the activity of other processing systems. Two sources of
+evidence have been very important in the exploration of the principles
+of modularity of sentence processing. They are garden path sentences
+and sentence ambiguity.
+
+Garden path sentences. A garden path sentence is an awkward
+sentence that misleads the syntactic parser and takes it down the garden
+path to the wrong analysis. One of the most famous examples of garden
+path sentence is as below:
+
+(12-6) The horse raced past the barn fell.
+
+When we read the sentence, we assume that The horse is the subject and
+raced past the barn is the main VP, but stumble when reaching the word
+
+fell since there is no room for it in the sentence. At this point, we are
+
+forced to backtrack and look for other possible interpretations. It may
+
+A New Concise Course in Linguistics for Students of English

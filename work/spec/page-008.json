@@ -1,0 +1,3634 @@
+{
+ "page": 8,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1928,
+ "body_size": 13.0,
+ "leading": 59.0,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 8 Language and Society",
+   "x0": 1410,
+   "x1": 1904,
+   "y0": 2901,
+   "y1": 2934
+  },
+  {
+   "text": "Ill",
+   "x0": 1958,
+   "x1": 2019,
+   "y0": 2904,
+   "y1": 2931
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "“snow”",
+       613,
+       274,
+       138,
+       34
+      ],
+      [
+       ",",
+       766,
+       303,
+       8,
+       13
+      ],
+      [
+       "there",
+       799,
+       277,
+       87,
+       31
+      ],
+      [
+       "are",
+       904,
+       289,
+       50,
+       19
+      ],
+      [
+       "several",
+       975,
+       277,
+       116,
+       31
+      ],
+      [
+       "in",
+       1112,
+       278,
+       32,
+       29
+      ],
+      [
+       "Eskimo.",
+       1165,
+       277,
+       142,
+       31
+      ],
+      [
+       "This",
+       1340,
+       276,
+       77,
+       32
+      ],
+      [
+       "is",
+       1438,
+       278,
+       23,
+       29
+      ],
+      [
+       "a",
+       1482,
+       288,
+       16,
+       19
+      ],
+      [
+       "reflection",
+       1519,
+       276,
+       165,
+       32
+      ],
+      [
+       "of",
+       1706,
+       276,
+       40,
+       31
+      ],
+      [
+       "the",
+       1761,
+       276,
+       53,
+       32
+      ],
+      [
+       "need",
+       1836,
+       277,
+       82,
+       30
+      ]
+     ],
+     "text": "“snow” , there are several in Eskimo. This is a reflection of the need",
+     "x0": 613,
+     "x1": 1918,
+     "y0": 274,
+     "y1": 316,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "for",
+       611,
+       337,
+       50,
+       32
+      ],
+      [
+       "the",
+       678,
+       337,
+       53,
+       32
+      ],
+      [
+       "Eskimos",
+       749,
+       337,
+       145,
+       32
+      ],
+      [
+       "to",
+       913,
+       346,
+       33,
+       22
+      ],
+      [
+       "make",
+       966,
+       337,
+       93,
+       31
+      ],
+      [
+       "distinctions",
+       1080,
+       337,
+       196,
+       31
+      ],
+      [
+       "between",
+       1296,
+       337,
+       149,
+       31
+      ],
+      [
+       "various",
+       1464,
+       338,
+       125,
+       30
+      ],
+      [
+       "kinds",
+       1608,
+       337,
+       92,
+       31
+      ],
+      [
+       "of",
+       1720,
+       336,
+       40,
+       31
+      ],
+      [
+       "snow",
+       1774,
+       348,
+       91,
+       19
+      ],
+      [
+       "in",
+       1886,
+       338,
+       31,
+       29
+      ]
+     ],
+     "text": "for the Eskimos to make distinctions between various kinds of snow in",
+     "x0": 611,
+     "x1": 1917,
+     "y0": 336,
+     "y1": 369,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 613,
+   "x1": 1918,
+   "y0": 274,
+   "y1": 369,
+   "kind": "body",
+   "cells": [
+    [
+     613
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "“snow” , there are several in Eskimo. This is a reflection of the need for the Eskimos to make distinctions between various kinds of snow in",
+   "size": 13.0,
+   "text": "“snow” , there are several in Eskimo. This is a reflection of the need for the Eskimos to make distinctions between various kinds of snow in",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "their",
+       612,
+       397,
+       80,
+       31
+      ],
+      [
+       "snowy",
+       709,
+       408,
+       113,
+       29
+      ],
+      [
+       "living",
+       840,
+       397,
+       99,
+       41
+      ],
+      [
+       "environment.",
+       957,
+       398,
+       236,
+       30
+      ]
+     ],
+     "text": "their snowy living environment.",
+     "x0": 612,
+     "x1": 1193,
+     "y0": 397,
+     "y1": 438,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 612,
+   "x1": 1193,
+   "y0": 397,
+   "y1": 438,
+   "kind": "body",
+   "cells": [
+    [
+     612
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "their snowy living environment.",
+   "size": 12.86,
+   "text": "their snowy living environment.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "As",
+       702,
+       457,
+       43,
+       30
+      ],
+      [
+       "a",
+       761,
+       468,
+       15,
+       20
+      ],
+      [
+       "social",
+       792,
+       456,
+       94,
+       31
+      ],
+      [
+       "phenomenon,",
+       901,
+       456,
+       235,
+       41
+      ],
+      [
+       "language",
+       1174,
+       456,
+       152,
+       41
+      ],
+      [
+       "is",
+       1343,
+       457,
+       23,
+       30
+      ],
+      [
+       "closely",
+       1382,
+       456,
+       116,
+       40
+      ],
+      [
+       "related",
+       1513,
+       456,
+       117,
+       31
+      ],
+      [
+       "to",
+       1646,
+       464,
+       33,
+       23
+      ],
+      [
+       "the",
+       1696,
+       456,
+       53,
+       30
+      ],
+      [
+       "structure",
+       1765,
+       464,
+       153,
+       23
+      ]
+     ],
+     "text": "As a social phenomenon, language is closely related to the structure",
+     "x0": 702,
+     "x1": 1918,
+     "y0": 456,
+     "y1": 497,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       612,
+       516,
+       40,
+       31
+      ],
+      [
+       "the",
+       665,
+       516,
+       53,
+       30
+      ],
+      [
+       "society",
+       734,
+       517,
+       120,
+       39
+      ],
+      [
+       "in",
+       870,
+       517,
+       33,
+       29
+      ],
+      [
+       "which",
+       918,
+       515,
+       109,
+       31
+      ],
+      [
+       "it",
+       1043,
+       517,
+       24,
+       29
+      ],
+      [
+       "is",
+       1082,
+       517,
+       23,
+       29
+      ],
+      [
+       "used,",
+       1122,
+       516,
+       93,
+       36
+      ],
+      [
+       "and",
+       1237,
+       515,
+       62,
+       31
+      ],
+      [
+       "the",
+       1315,
+       515,
+       53,
+       31
+      ],
+      [
+       "evaluation",
+       1385,
+       515,
+       179,
+       31
+      ],
+      [
+       "of",
+       1580,
+       515,
+       41,
+       31
+      ],
+      [
+       "a",
+       1630,
+       527,
+       16,
+       19
+      ],
+      [
+       "linguistic",
+       1662,
+       515,
+       156,
+       41
+      ],
+      [
+       "form",
+       1835,
+       515,
+       85,
+       31
+      ]
+     ],
+     "text": "of the society in which it is used, and the evaluation of a linguistic form",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 515,
+     "y1": 556,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       611,
+       576,
+       24,
+       29
+      ],
+      [
+       "entirely",
+       658,
+       575,
+       131,
+       40
+      ],
+      [
+       "social.",
+       816,
+       575,
+       104,
+       30
+      ],
+      [
+       "To",
+       960,
+       576,
+       51,
+       29
+      ],
+      [
+       "a",
+       1039,
+       586,
+       17,
+       19
+      ],
+      [
+       "linguist,",
+       1082,
+       574,
+       143,
+       41
+      ],
+      [
+       "all",
+       1259,
+       574,
+       37,
+       31
+      ],
+      [
+       "language",
+       1323,
+       574,
+       152,
+       41
+      ],
+      [
+       "forms",
+       1503,
+       574,
+       98,
+       31
+      ],
+      [
+       "and",
+       1629,
+       575,
+       61,
+       30
+      ],
+      [
+       "accents",
+       1718,
+       583,
+       123,
+       22
+      ],
+      [
+       "are",
+       1869,
+       586,
+       50,
+       19
+      ]
+     ],
+     "text": "is entirely social. To a linguist, all language forms and accents are",
+     "x0": 611,
+     "x1": 1919,
+     "y0": 574,
+     "y1": 615,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "equally",
+       613,
+       634,
+       123,
+       40
+      ],
+      [
+       "good",
+       753,
+       634,
+       89,
+       40
+      ],
+      [
+       "as",
+       859,
+       645,
+       29,
+       19
+      ],
+      [
+       "far",
+       908,
+       634,
+       44,
+       30
+      ],
+      [
+       "as",
+       972,
+       645,
+       29,
+       19
+      ],
+      [
+       "they",
+       1022,
+       634,
+       75,
+       40
+      ],
+      [
+       "can",
+       1118,
+       645,
+       58,
+       19
+      ],
+      [
+       "fulfil",
+       1196,
+       633,
+       79,
+       31
+      ],
+      [
+       "the",
+       1296,
+       633,
+       53,
+       31
+      ],
+      [
+       "communicative",
+       1370,
+       635,
+       271,
+       29
+      ],
+      [
+       "functions",
+       1662,
+       633,
+       161,
+       31
+      ],
+      [
+       "they",
+       1844,
+       634,
+       76,
+       40
+      ]
+     ],
+     "text": "equally good as far as they can fulfil the communicative functions they",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 633,
+     "y1": 674,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       612,
+       704,
+       50,
+       19
+      ],
+      [
+       "expected",
+       680,
+       693,
+       156,
+       40
+      ],
+      [
+       "to",
+       854,
+       701,
+       33,
+       22
+      ],
+      [
+       "fulfil.",
+       905,
+       692,
+       89,
+       31
+      ],
+      [
+       "Therefore,",
+       1025,
+       692,
+       193,
+       38
+      ],
+      [
+       "judgments",
+       1235,
+       693,
+       187,
+       40
+      ],
+      [
+       "concerning",
+       1441,
+       694,
+       197,
+       39
+      ],
+      [
+       "the",
+       1656,
+       692,
+       53,
+       31
+      ],
+      [
+       "correctness",
+       1728,
+       701,
+       191,
+       22
+      ]
+     ],
+     "text": "are expected to fulfil. Therefore, judgments concerning the correctness",
+     "x0": 612,
+     "x1": 1919,
+     "y0": 692,
+     "y1": 733,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       612,
+       751,
+       61,
+       31
+      ],
+      [
+       "purity",
+       691,
+       753,
+       105,
+       39
+      ],
+      [
+       "of",
+       815,
+       751,
+       40,
+       31
+      ],
+      [
+       "linguistic",
+       866,
+       752,
+       156,
+       40
+      ],
+      [
+       "varieties",
+       1042,
+       753,
+       141,
+       29
+      ],
+      [
+       "are",
+       1203,
+       763,
+       50,
+       19
+      ],
+      [
+       "social",
+       1273,
+       751,
+       93,
+       31
+      ],
+      [
+       "rather",
+       1386,
+       751,
+       103,
+       31
+      ],
+      [
+       "than",
+       1508,
+       752,
+       75,
+       30
+      ],
+      [
+       "linguistic.",
+       1603,
+       752,
+       167,
+       40
+      ],
+      [
+       "A",
+       1802,
+       753,
+       29,
+       29
+      ],
+      [
+       "case",
+       1852,
+       763,
+       67,
+       20
+      ]
+     ],
+     "text": "and purity of linguistic varieties are social rather than linguistic. A case",
+     "x0": 612,
+     "x1": 1919,
+     "y0": 751,
+     "y1": 792,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       612,
+       812,
+       33,
+       29
+      ],
+      [
+       "point",
+       665,
+       812,
+       93,
+       39
+      ],
+      [
+       "is",
+       779,
+       812,
+       23,
+       29
+      ],
+      [
+       "the",
+       824,
+       811,
+       54,
+       30
+      ],
+      [
+       "use",
+       901,
+       822,
+       53,
+       19
+      ],
+      [
+       "of",
+       978,
+       810,
+       40,
+       31
+      ],
+      [
+       "the",
+       1034,
+       811,
+       52,
+       30
+      ],
+      [
+       "postvocalic",
+       1109,
+       811,
+       192,
+       41
+      ],
+      [
+       "[r].",
+       1329,
+       807,
+       80,
+       42
+      ],
+      [
+       "While",
+       1442,
+       811,
+       110,
+       31
+      ],
+      [
+       "in",
+       1574,
+       812,
+       34,
+       29
+      ],
+      [
+       "England",
+       1630,
+       811,
+       144,
+       40
+      ],
+      [
+       "accents",
+       1796,
+       820,
+       124,
+       22
+      ]
+     ],
+     "text": "in point is the use of the postvocalic [r]. While in England accents",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 807,
+     "y1": 852,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "without",
+       612,
+       870,
+       139,
+       31
+      ],
+      [
+       "postvocalic",
+       768,
+       870,
+       193,
+       41
+      ],
+      [
+       "[r]",
+       984,
+       866,
+       57,
+       42
+      ],
+      [
+       "are",
+       1068,
+       881,
+       50,
+       19
+      ],
+      [
+       "considered",
+       1137,
+       870,
+       187,
+       31
+      ],
+      [
+       "to",
+       1343,
+       878,
+       33,
+       22
+      ],
+      [
+       "be",
+       1394,
+       870,
+       41,
+       31
+      ],
+      [
+       "more",
+       1453,
+       881,
+       91,
+       20
+      ],
+      [
+       "correct",
+       1563,
+       878,
+       123,
+       23
+      ],
+      [
+       "than",
+       1705,
+       870,
+       73,
+       31
+      ],
+      [
+       "accents",
+       1796,
+       879,
+       124,
+       22
+      ]
+     ],
+     "text": "without postvocalic [r] are considered to be more correct than accents",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 866,
+     "y1": 911,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "with",
+       612,
+       929,
+       79,
+       31
+      ],
+      [
+       "it,",
+       710,
+       931,
+       39,
+       37
+      ],
+      [
+       "in",
+       774,
+       931,
+       32,
+       29
+      ],
+      [
+       "New",
+       826,
+       931,
+       87,
+       29
+      ],
+      [
+       "York",
+       932,
+       929,
+       92,
+       32
+      ],
+      [
+       "city,",
+       1044,
+       931,
+       80,
+       39
+      ],
+      [
+       "accents",
+       1149,
+       938,
+       123,
+       22
+      ],
+      [
+       "with",
+       1292,
+       929,
+       79,
+       31
+      ],
+      [
+       "postvocalic",
+       1392,
+       930,
+       192,
+       40
+      ],
+      [
+       "[r]",
+       1610,
+       926,
+       59,
+       43
+      ],
+      [
+       "enjoys",
+       1699,
+       931,
+       109,
+       40
+      ],
+      [
+       "more",
+       1829,
+       941,
+       90,
+       20
+      ]
+     ],
+     "text": "with it, in New York city, accents with postvocalic [r] enjoys more",
+     "x0": 612,
+     "x1": 1919,
+     "y0": 926,
+     "y1": 971,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "prestige",
+       612,
+       990,
+       134,
+       39
+      ],
+      [
+       "and",
+       764,
+       989,
+       62,
+       30
+      ],
+      [
+       "are",
+       844,
+       1000,
+       50,
+       19
+      ],
+      [
+       "considered",
+       913,
+       989,
+       187,
+       30
+      ],
+      [
+       "more",
+       1119,
+       1000,
+       90,
+       19
+      ],
+      [
+       "correct",
+       1229,
+       997,
+       122,
+       23
+      ],
+      [
+       "than",
+       1369,
+       989,
+       74,
+       30
+      ],
+      [
+       "without",
+       1462,
+       989,
+       139,
+       31
+      ],
+      [
+       "it.",
+       1619,
+       990,
+       33,
+       30
+      ]
+     ],
+     "text": "prestige and are considered more correct than without it.",
+     "x0": 612,
+     "x1": 1652,
+     "y0": 989,
+     "y1": 1029,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 702,
+   "x1": 1920,
+   "y0": 456,
+   "y1": 1029,
+   "kind": "body",
+   "cells": [
+    [
+     702
+    ],
+    [
+     612
+    ],
+    [
+     611
+    ],
+    [
+     613
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "As a social phenomenon, language is closely related to the structure of the society in which it is used, and the evaluation of a linguistic form is entirely social. To a linguist, all language forms and accents are equally good as far as they can fulfil the communicative functions they are expected to fulfil. Therefore, judgments concerning the correctness and purity of linguistic varieties are social rather than linguistic. A case in point is the use of the postvocalic [r]. While in England accents without postvocalic [r] are considered to be more correct than accents with it, in New York city, accents with postvocalic [r] enjoys more prestige and are considered more correct than without it.",
+   "size": 13.08,
+   "text": "As a social phenomenon, language is closely related to the structure of the society in which it is used, and the evaluation of a linguistic form is entirely social. To a linguist, all language forms and accents are equally good as far as they can fulfil the communicative functions they are expected to fulfil. Therefore, judgments concerning the correctness and purity of linguistic varieties are social rather than linguistic. A case in point is the use of the postvocalic [r]. While in England accents without postvocalic [r] are considered to be more correct than accents with it, in New York city, accents with postvocalic [r] enjoys more prestige and are considered more correct than without it.",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Speech",
+       608,
+       1165,
+       149,
+       44
+      ],
+      [
+       "community",
+       777,
+       1165,
+       231,
+       44
+      ],
+      [
+       "and",
+       1025,
+       1165,
+       78,
+       36
+      ],
+      [
+       "speech",
+       1121,
+       1166,
+       144,
+       45
+      ],
+      [
+       "variety",
+       1283,
+       1165,
+       138,
+       46
+      ]
+     ],
+     "text": "Speech community and speech variety",
+     "x0": 608,
+     "x1": 1421,
+     "y0": 1165,
+     "y1": 1211,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 608,
+   "x1": 1421,
+   "y0": 1165,
+   "y1": 1211,
+   "kind": "body",
+   "cells": [
+    [
+     608
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Speech community and speech variety",
+   "size": 15.01,
+   "text": "Speech community and speech variety",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       615,
+       1298,
+       35,
+       28
+      ],
+      [
+       "sociolinguistic",
+       671,
+       1296,
+       247,
+       40
+      ],
+      [
+       "studies,",
+       943,
+       1296,
+       133,
+       38
+      ],
+      [
+       "speakers",
+       1107,
+       1296,
+       141,
+       41
+      ],
+      [
+       "are",
+       1274,
+       1307,
+       50,
+       20
+      ],
+      [
+       "regarded",
+       1350,
+       1296,
+       151,
+       41
+      ],
+      [
+       "as",
+       1527,
+       1307,
+       29,
+       20
+      ],
+      [
+       "members",
+       1581,
+       1296,
+       161,
+       32
+      ],
+      [
+       "of",
+       1768,
+       1296,
+       40,
+       31
+      ],
+      [
+       "social",
+       1827,
+       1297,
+       94,
+       31
+      ]
+     ],
+     "text": "In sociolinguistic studies, speakers are regarded as members of social",
+     "x0": 615,
+     "x1": 1921,
+     "y0": 1296,
+     "y1": 1337,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "groups.",
+       614,
+       1366,
+       127,
+       29
+      ],
+      [
+       "The",
+       769,
+       1355,
+       71,
+       30
+      ],
+      [
+       "social",
+       855,
+       1354,
+       94,
+       32
+      ],
+      [
+       "group",
+       964,
+       1366,
+       103,
+       29
+      ],
+      [
+       "that",
+       1083,
+       1355,
+       65,
+       31
+      ],
+      [
+       "is",
+       1163,
+       1356,
+       23,
+       30
+      ],
+      [
+       "singled",
+       1201,
+       1355,
+       121,
+       40
+      ],
+      [
+       "out",
+       1337,
+       1363,
+       59,
+       23
+      ],
+      [
+       "for",
+       1409,
+       1355,
+       50,
+       31
+      ],
+      [
+       "any",
+       1474,
+       1366,
+       61,
+       30
+      ],
+      [
+       "special",
+       1549,
+       1355,
+       114,
+       41
+      ],
+      [
+       "study",
+       1677,
+       1355,
+       93,
+       41
+      ],
+      [
+       "is",
+       1784,
+       1357,
+       23,
+       29
+      ],
+      [
+       "called",
+       1823,
+       1356,
+       99,
+       31
+      ]
+     ],
+     "text": "groups. The social group that is singled out for any special study is called",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1354,
+     "y1": 1396,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       615,
+       1414,
+       52,
+       30
+      ],
+      [
+       "speech",
+       687,
+       1413,
+       131,
+       41
+      ],
+      [
+       "community.",
+       841,
+       1414,
+       242,
+       40
+      ],
+      [
+       "The",
+       1118,
+       1414,
+       71,
+       30
+      ],
+      [
+       "term",
+       1213,
+       1422,
+       81,
+       22
+      ],
+      [
+       "speech",
+       1316,
+       1414,
+       116,
+       40
+      ],
+      [
+       "community,",
+       1455,
+       1416,
+       221,
+       38
+      ],
+      [
+       "or",
+       1706,
+       1426,
+       37,
+       19
+      ],
+      [
+       "linguistic",
+       1764,
+       1414,
+       156,
+       41
+      ]
+     ],
+     "text": "the speech community. The term speech community, or linguistic",
+     "x0": 615,
+     "x1": 1920,
+     "y0": 1413,
+     "y1": 1455,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "community,",
+       614,
+       1474,
+       220,
+       39
+      ],
+      [
+       "is",
+       858,
+       1474,
+       23,
+       30
+      ],
+      [
+       "widely",
+       904,
+       1473,
+       117,
+       40
+      ],
+      [
+       "used",
+       1044,
+       1473,
+       76,
+       31
+      ],
+      [
+       "by",
+       1142,
+       1473,
+       43,
+       40
+      ],
+      [
+       "sociolinguists",
+       1207,
+       1473,
+       230,
+       41
+      ],
+      [
+       "to",
+       1460,
+       1482,
+       34,
+       22
+      ],
+      [
+       "refer",
+       1517,
+       1473,
+       81,
+       31
+      ],
+      [
+       "to",
+       1621,
+       1482,
+       34,
+       22
+      ],
+      [
+       "a",
+       1679,
+       1485,
+       15,
+       19
+      ],
+      [
+       "community",
+       1718,
+       1475,
+       203,
+       39
+      ]
+     ],
+     "text": "community, is widely used by sociolinguists to refer to a community",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 1473,
+     "y1": 1514,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "based",
+       613,
+       1532,
+       95,
+       31
+      ],
+      [
+       "on",
+       734,
+       1544,
+       44,
+       19
+      ],
+      [
+       "language.",
+       808,
+       1532,
+       162,
+       41
+      ],
+      [
+       "There",
+       1013,
+       1532,
+       106,
+       31
+      ],
+      [
+       "have",
+       1150,
+       1533,
+       79,
+       31
+      ],
+      [
+       "been",
+       1259,
+       1533,
+       85,
+       31
+      ],
+      [
+       "various",
+       1373,
+       1534,
+       124,
+       30
+      ],
+      [
+       "definitions",
+       1528,
+       1533,
+       183,
+       31
+      ],
+      [
+       "of",
+       1742,
+       1533,
+       40,
+       31
+      ],
+      [
+       "speech",
+       1805,
+       1533,
+       115,
+       41
+      ]
+     ],
+     "text": "based on language. There have been various definitions of speech",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 1532,
+     "y1": 1574,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "community.",
+       614,
+       1593,
+       214,
+       39
+      ],
+      [
+       "For",
+       859,
+       1594,
+       60,
+       29
+      ],
+      [
+       "some,",
+       936,
+       1603,
+       107,
+       27
+      ],
+      [
+       "a",
+       1067,
+       1603,
+       16,
+       20
+      ],
+      [
+       "speech",
+       1101,
+       1592,
+       116,
+       41
+      ],
+      [
+       "community",
+       1236,
+       1594,
+       203,
+       39
+      ],
+      [
+       "is",
+       1457,
+       1594,
+       23,
+       29
+      ],
+      [
+       "a",
+       1498,
+       1604,
+       16,
+       19
+      ],
+      [
+       "group",
+       1533,
+       1604,
+       102,
+       29
+      ],
+      [
+       "of",
+       1656,
+       1593,
+       40,
+       31
+      ],
+      [
+       "people",
+       1708,
+       1593,
+       116,
+       41
+      ],
+      [
+       "who",
+       1843,
+       1593,
+       78,
+       31
+      ]
+     ],
+     "text": "community. For some, a speech community is a group of people who",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 1592,
+     "y1": 1634,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "form",
+       614,
+       1651,
+       85,
+       31
+      ],
+      [
+       "a",
+       717,
+       1663,
+       16,
+       19
+      ],
+      [
+       "community",
+       751,
+       1652,
+       203,
+       39
+      ],
+      [
+       "and",
+       970,
+       1651,
+       62,
+       31
+      ],
+      [
+       "share",
+       1047,
+       1651,
+       87,
+       31
+      ],
+      [
+       "the",
+       1151,
+       1651,
+       53,
+       31
+      ],
+      [
+       "same",
+       1221,
+       1663,
+       84,
+       19
+      ],
+      [
+       "language",
+       1321,
+       1651,
+       152,
+       41
+      ],
+      [
+       "or",
+       1490,
+       1663,
+       37,
+       19
+      ],
+      [
+       "a",
+       1532,
+       1647,
+       18,
+       49
+      ],
+      [
+       "particular",
+       1574,
+       1652,
+       165,
+       40
+      ],
+      [
+       "variety",
+       1754,
+       1653,
+       118,
+       39
+      ],
+      [
+       "of",
+       1888,
+       1652,
+       40,
+       31
+      ]
+     ],
+     "text": "form a community and share the same language or a particular variety of",
+     "x0": 614,
+     "x1": 1928,
+     "y0": 1647,
+     "y1": 1696,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       614,
+       1722,
+       16,
+       20
+      ],
+      [
+       "language.",
+       648,
+       1711,
+       162,
+       40
+      ],
+      [
+       "However,",
+       841,
+       1712,
+       183,
+       37
+      ],
+      [
+       "some",
+       1047,
+       1722,
+       91,
+       20
+      ],
+      [
+       "others",
+       1157,
+       1711,
+       105,
+       31
+      ],
+      [
+       "would",
+       1280,
+       1711,
+       111,
+       31
+      ],
+      [
+       "define",
+       1409,
+       1711,
+       107,
+       31
+      ],
+      [
+       "speech",
+       1534,
+       1712,
+       116,
+       40
+      ],
+      [
+       "community",
+       1670,
+       1713,
+       203,
+       39
+      ],
+      [
+       "as",
+       1893,
+       1723,
+       28,
+       19
+      ]
+     ],
+     "text": "a language. However, some others would define speech community as",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 1711,
+     "y1": 1752,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       615,
+       1781,
+       15,
+       19
+      ],
+      [
+       "group",
+       649,
+       1781,
+       102,
+       29
+      ],
+      [
+       "of",
+       770,
+       1770,
+       41,
+       30
+      ],
+      [
+       "people",
+       821,
+       1770,
+       115,
+       40
+      ],
+      [
+       "who",
+       955,
+       1770,
+       78,
+       30
+      ],
+      [
+       "do",
+       1052,
+       1770,
+       43,
+       30
+      ],
+      [
+       "in",
+       1114,
+       1771,
+       32,
+       29
+      ],
+      [
+       "fact",
+       1164,
+       1770,
+       61,
+       30
+      ],
+      [
+       "have",
+       1243,
+       1770,
+       80,
+       31
+      ],
+      [
+       "the",
+       1342,
+       1770,
+       53,
+       30
+      ],
+      [
+       "opportunity",
+       1414,
+       1772,
+       210,
+       39
+      ],
+      [
+       "to",
+       1642,
+       1779,
+       33,
+       22
+      ],
+      [
+       "interact",
+       1694,
+       1772,
+       131,
+       29
+      ],
+      [
+       "with",
+       1842,
+       1771,
+       80,
+       30
+      ]
+     ],
+     "text": "a group of people who do in fact have the opportunity to interact with",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 1770,
+     "y1": 1811,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "each",
+       615,
+       1828,
+       77,
+       31
+      ],
+      [
+       "other",
+       713,
+       1828,
+       92,
+       31
+      ],
+      [
+       "and",
+       829,
+       1829,
+       62,
+       30
+      ],
+      [
+       "who",
+       915,
+       1828,
+       78,
+       31
+      ],
+      [
+       "share",
+       1019,
+       1829,
+       87,
+       30
+      ],
+      [
+       "not",
+       1131,
+       1837,
+       58,
+       22
+      ],
+      [
+       "just",
+       1208,
+       1830,
+       65,
+       39
+      ],
+      [
+       "a",
+       1298,
+       1840,
+       16,
+       20
+      ],
+      [
+       "single",
+       1339,
+       1829,
+       97,
+       40
+      ],
+      [
+       "language",
+       1461,
+       1829,
+       153,
+       40
+      ],
+      [
+       "with",
+       1639,
+       1829,
+       79,
+       31
+      ],
+      [
+       "its",
+       1744,
+       1831,
+       36,
+       29
+      ],
+      [
+       "related",
+       1806,
+       1830,
+       116,
+       30
+      ]
+     ],
+     "text": "each other and who share not just a single language with its related",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 1828,
+     "y1": 1869,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "varieties",
+       614,
+       1889,
+       141,
+       29
+      ],
+      [
+       "but",
+       773,
+       1888,
+       58,
+       30
+      ],
+      [
+       "also",
+       848,
+       1888,
+       63,
+       31
+      ],
+      [
+       "attitudes",
+       929,
+       1888,
+       145,
+       30
+      ],
+      [
+       "towards",
+       1093,
+       1888,
+       136,
+       30
+      ],
+      [
+       "linguistic",
+       1246,
+       1888,
+       157,
+       40
+      ],
+      [
+       "norms.",
+       1422,
+       1899,
+       118,
+       20
+      ]
+     ],
+     "text": "varieties but also attitudes towards linguistic norms.",
+     "x0": 614,
+     "x1": 1540,
+     "y0": 1888,
+     "y1": 1928,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 615,
+   "x1": 1928,
+   "y0": 1296,
+   "y1": 1928,
+   "kind": "body",
+   "cells": [
+    [
+     615
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     614
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "In sociolinguistic studies, speakers are regarded as members of social groups. The social group that is singled out for any special study is called the speech community. The term speech community, or linguistic community, is widely used by sociolinguists to refer to a community based on language. There have been various definitions of speech community. For some, a speech community is a group of people who form a community and share the same language or a particular variety of a language. However, some others would define speech community as a group of people who do in fact have the opportunity to interact with each other and who share not just a single language with its related varieties but also attitudes towards linguistic norms.",
+   "size": 12.64,
+   "text": "In sociolinguistic studies, speakers are regarded as members of social groups. The social group that is singled out for any special study is called the speech community. The term speech community, or linguistic community, is widely used by sociolinguists to refer to a community based on language. There have been various definitions of speech community. For some, a speech community is a group of people who form a community and share the same language or a particular variety of a language. However, some others would define speech community as a group of people who do in fact have the opportunity to interact with each other and who share not just a single language with its related varieties but also attitudes towards linguistic norms.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Within",
+       706,
+       1947,
+       125,
+       31
+      ],
+      [
+       "a",
+       849,
+       1958,
+       15,
+       20
+      ],
+      [
+       "speech",
+       880,
+       1947,
+       114,
+       41
+      ],
+      [
+       "community",
+       1011,
+       1948,
+       200,
+       40
+      ],
+      [
+       "there",
+       1226,
+       1947,
+       87,
+       31
+      ],
+      [
+       "exist",
+       1330,
+       1948,
+       76,
+       30
+      ],
+      [
+       "various",
+       1422,
+       1948,
+       122,
+       30
+      ],
+      [
+       "social",
+       1560,
+       1948,
+       92,
+       30
+      ],
+      [
+       "groups.",
+       1669,
+       1959,
+       125,
+       30
+      ],
+      [
+       "Social",
+       1822,
+       1948,
+       100,
+       31
+      ]
+     ],
+     "text": "Within a speech community there exist various social groups. Social",
+     "x0": 706,
+     "x1": 1922,
+     "y0": 1947,
+     "y1": 1989,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "groups",
+       615,
+       2017,
+       114,
+       30
+      ],
+      [
+       "are",
+       762,
+       2018,
+       50,
+       19
+      ],
+      [
+       "defined",
+       845,
+       2006,
+       127,
+       31
+      ],
+      [
+       "in",
+       1005,
+       2008,
+       33,
+       29
+      ],
+      [
+       "a",
+       1071,
+       2018,
+       16,
+       19
+      ],
+      [
+       "number",
+       1120,
+       2007,
+       135,
+       31
+      ],
+      [
+       "of",
+       1287,
+       2007,
+       40,
+       31
+      ],
+      [
+       "ways",
+       1353,
+       2018,
+       82,
+       29
+      ],
+      [
+       "besides",
+       1468,
+       2007,
+       118,
+       31
+      ],
+      [
+       "the",
+       1620,
+       2008,
+       52,
+       30
+      ],
+      [
+       "geographical",
+       1706,
+       2008,
+       216,
+       40
+      ]
+     ],
+     "text": "groups are defined in a number of ways besides the geographical",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 2006,
+     "y1": 2048,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "background",
+       615,
+       2065,
+       204,
+       41
+      ],
+      [
+       "of",
+       836,
+       2065,
+       40,
+       31
+      ],
+      [
+       "the",
+       885,
+       2066,
+       51,
+       30
+      ],
+      [
+       "speakers.",
+       952,
+       2066,
+       149,
+       40
+      ],
+      [
+       "A",
+       1127,
+       2067,
+       30,
+       29
+      ],
+      [
+       "social",
+       1171,
+       2066,
+       92,
+       31
+      ],
+      [
+       "group",
+       1278,
+       2076,
+       101,
+       31
+      ],
+      [
+       "may",
+       1394,
+       2077,
+       72,
+       30
+      ],
+      [
+       "distinguish",
+       1481,
+       2066,
+       183,
+       41
+      ],
+      [
+       "itself",
+       1679,
+       2066,
+       84,
+       31
+      ],
+      [
+       "from",
+       1771,
+       2066,
+       85,
+       31
+      ],
+      [
+       "the",
+       1870,
+       2067,
+       52,
+       31
+      ]
+     ],
+     "text": "background of the speakers. A social group may distinguish itself from the",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 2065,
+     "y1": 2107,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "rest",
+       616,
+       2134,
+       58,
+       22
+      ],
+      [
+       "of",
+       692,
+       2125,
+       39,
+       30
+      ],
+      [
+       "the",
+       744,
+       2125,
+       52,
+       31
+      ],
+      [
+       "community",
+       817,
+       2127,
+       199,
+       39
+      ],
+      [
+       "by",
+       1037,
+       2125,
+       42,
+       41
+      ],
+      [
+       "the",
+       1100,
+       2125,
+       52,
+       31
+      ],
+      [
+       "educational",
+       1174,
+       2125,
+       194,
+       31
+      ],
+      [
+       "background,",
+       1388,
+       2125,
+       223,
+       41
+      ],
+      [
+       "the",
+       1637,
+       2126,
+       52,
+       31
+      ],
+      [
+       "occupation,",
+       1711,
+       2128,
+       207,
+       39
+      ]
+     ],
+     "text": "rest of the community by the educational background, the occupation,",
+     "x0": 616,
+     "x1": 1918,
+     "y0": 2125,
+     "y1": 2167,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       616,
+       2185,
+       52,
+       31
+      ],
+      [
+       "gender,",
+       687,
+       2185,
+       133,
+       40
+      ],
+      [
+       "the",
+       843,
+       2185,
+       53,
+       31
+      ],
+      [
+       "age,",
+       914,
+       2196,
+       71,
+       29
+      ],
+      [
+       "or",
+       1009,
+       2196,
+       37,
+       20
+      ],
+      [
+       "the",
+       1063,
+       2185,
+       52,
+       31
+      ],
+      [
+       "ethnic",
+       1134,
+       2185,
+       105,
+       31
+      ],
+      [
+       "affiliation",
+       1258,
+       2185,
+       159,
+       31
+      ],
+      [
+       "of",
+       1436,
+       2185,
+       40,
+       31
+      ],
+      [
+       "its",
+       1487,
+       2187,
+       35,
+       29
+      ],
+      [
+       "members.",
+       1541,
+       2186,
+       165,
+       30
+      ]
+     ],
+     "text": "the gender, the age, or the ethnic affiliation of its members.",
+     "x0": 616,
+     "x1": 1706,
+     "y0": 2185,
+     "y1": 2225,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 706,
+   "x1": 1922,
+   "y0": 1947,
+   "y1": 2225,
+   "kind": "body",
+   "cells": [
+    [
+     706
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Within a speech community there exist various social groups. Social groups are defined in a number of ways besides the geographical background of the speakers. A social group may distinguish itself from the rest of the community by the educational background, the occupation, the gender, the age, or the ethnic affiliation of its members.",
+   "size": 13.07,
+   "text": "Within a speech community there exist various social groups. Social groups are defined in a number of ways besides the geographical background of the speakers. A social group may distinguish itself from the rest of the community by the educational background, the occupation, the gender, the age, or the ethnic affiliation of its members.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Speech",
+       709,
+       2244,
+       138,
+       41
+      ],
+      [
+       "variety,",
+       864,
+       2245,
+       152,
+       41
+      ],
+      [
+       "or",
+       1041,
+       2256,
+       36,
+       20
+      ],
+      [
+       "language",
+       1094,
+       2245,
+       152,
+       41
+      ],
+      [
+       "variety,",
+       1264,
+       2246,
+       135,
+       40
+      ],
+      [
+       "refers",
+       1424,
+       2245,
+       92,
+       31
+      ],
+      [
+       "to",
+       1535,
+       2254,
+       34,
+       22
+      ],
+      [
+       "any",
+       1588,
+       2257,
+       60,
+       29
+      ],
+      [
+       "distinguishable",
+       1667,
+       2246,
+       255,
+       41
+      ]
+     ],
+     "text": "Speech variety, or language variety, refers to any distinguishable",
+     "x0": 709,
+     "x1": 1922,
+     "y0": 2244,
+     "y1": 2287,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "form",
+       616,
+       2304,
+       84,
+       32
+      ],
+      [
+       "of",
+       720,
+       2304,
+       40,
+       31
+      ],
+      [
+       "speech",
+       777,
+       2304,
+       116,
+       41
+      ],
+      [
+       "used",
+       917,
+       2304,
+       76,
+       32
+      ],
+      [
+       "by",
+       1017,
+       2304,
+       43,
+       41
+      ],
+      [
+       "a",
+       1084,
+       2317,
+       16,
+       19
+      ],
+      [
+       "speaker",
+       1124,
+       2305,
+       129,
+       41
+      ],
+      [
+       "or",
+       1277,
+       2317,
+       37,
+       19
+      ],
+      [
+       "a",
+       1337,
+       2317,
+       16,
+       19
+      ],
+      [
+       "group",
+       1377,
+       2316,
+       102,
+       30
+      ],
+      [
+       "of",
+       1505,
+       2305,
+       41,
+       32
+      ],
+      [
+       "speakers.",
+       1562,
+       2305,
+       153,
+       42
+      ],
+      [
+       "Linguistic",
+       1752,
+       2308,
+       170,
+       39
+      ]
+     ],
+     "text": "form of speech used by a speaker or a group of speakers. Linguistic",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 2304,
+     "y1": 2347,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "features",
+       616,
+       2364,
+       131,
+       31
+      ],
+      [
+       "of",
+       782,
+       2364,
+       40,
+       31
+      ],
+      [
+       "a",
+       854,
+       2376,
+       15,
+       19
+      ],
+      [
+       "speech",
+       908,
+       2365,
+       116,
+       40
+      ],
+      [
+       "variety",
+       1062,
+       2366,
+       119,
+       39
+      ],
+      [
+       "can",
+       1220,
+       2376,
+       58,
+       20
+      ],
+      [
+       "be",
+       1316,
+       2365,
+       40,
+       31
+      ],
+      [
+       "found",
+       1395,
+       2365,
+       103,
+       31
+      ],
+      [
+       "at",
+       1537,
+       2374,
+       29,
+       22
+      ],
+      [
+       "the",
+       1605,
+       2365,
+       54,
+       31
+      ],
+      [
+       "lexical,",
+       1698,
+       2366,
+       126,
+       38
+      ],
+      [
+       "the",
+       1870,
+       2366,
+       53,
+       31
+      ]
+     ],
+     "text": "features of a speech variety can be found at the lexical, the",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 2364,
+     "y1": 2405,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "phonological,",
+       616,
+       2424,
+       244,
+       40
+      ],
+      [
+       "the",
+       900,
+       2424,
+       52,
+       30
+      ],
+      [
+       "morphological,",
+       990,
+       2424,
+       271,
+       40
+      ],
+      [
+       "or",
+       1304,
+       2436,
+       37,
+       19
+      ],
+      [
+       "the",
+       1377,
+       2425,
+       53,
+       30
+      ],
+      [
+       "syntactical",
+       1467,
+       2425,
+       178,
+       40
+      ],
+      [
+       "level",
+       1681,
+       2425,
+       81,
+       31
+      ],
+      [
+       "of",
+       1799,
+       2425,
+       41,
+       31
+      ],
+      [
+       "the",
+       1870,
+       2426,
+       53,
+       30
+      ]
+     ],
+     "text": "phonological, the morphological, or the syntactical level of the",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 2424,
+     "y1": 2465,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language.",
+       616,
+       2483,
+       163,
+       40
+      ],
+      [
+       "Variety",
+       810,
+       2484,
+       127,
+       39
+      ],
+      [
+       "is",
+       955,
+       2484,
+       23,
+       30
+      ],
+      [
+       "considered",
+       998,
+       2484,
+       188,
+       30
+      ],
+      [
+       "a",
+       1205,
+       2495,
+       15,
+       19
+      ],
+      [
+       "more",
+       1240,
+       2495,
+       90,
+       19
+      ],
+      [
+       "neutral",
+       1350,
+       2484,
+       119,
+       31
+      ],
+      [
+       "term",
+       1490,
+       2492,
+       81,
+       23
+      ],
+      [
+       "than",
+       1590,
+       2484,
+       74,
+       31
+      ],
+      [
+       "terms",
+       1685,
+       2492,
+       94,
+       23
+      ],
+      [
+       "such",
+       1798,
+       2485,
+       77,
+       30
+      ],
+      [
+       "as",
+       1895,
+       2496,
+       28,
+       19
+      ]
+     ],
+     "text": "language. Variety is considered a more neutral term than terms such as",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 2483,
+     "y1": 2523,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "standard",
+       616,
+       2542,
+       144,
+       30
+      ],
+      [
+       "or",
+       777,
+       2553,
+       37,
+       19
+      ],
+      [
+       "non-standard",
+       830,
+       2542,
+       229,
+       30
+      ],
+      [
+       "language",
+       1075,
+       2542,
+       153,
+       41
+      ],
+      [
+       "and",
+       1246,
+       2542,
+       62,
+       31
+      ],
+      [
+       "dialects.",
+       1325,
+       2542,
+       135,
+       31
+      ],
+      [
+       "In",
+       1491,
+       2544,
+       35,
+       29
+      ],
+      [
+       "sociolinguistic",
+       1544,
+       2543,
+       247,
+       40
+      ],
+      [
+       "studies",
+       1809,
+       2544,
+       114,
+       30
+      ]
+     ],
+     "text": "standard or non-standard language and dialects. In sociolinguistic studies",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 2542,
+     "y1": 2583,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "three",
+       617,
+       2601,
+       87,
+       30
+      ],
+      [
+       "types",
+       731,
+       2610,
+       87,
+       31
+      ],
+      [
+       "of",
+       848,
+       2601,
+       40,
+       30
+      ],
+      [
+       "speech",
+       911,
+       2601,
+       115,
+       40
+      ],
+      [
+       "variety",
+       1056,
+       2603,
+       118,
+       38
+      ],
+      [
+       "are",
+       1204,
+       2613,
+       49,
+       19
+      ],
+      [
+       "of",
+       1283,
+       2601,
+       41,
+       31
+      ],
+      [
+       "special",
+       1346,
+       2602,
+       113,
+       40
+      ],
+      [
+       "interest,",
+       1488,
+       2603,
+       144,
+       36
+      ],
+      [
+       "i.e.",
+       1668,
+       2604,
+       53,
+       29
+      ],
+      [
+       "regional",
+       1763,
+       2603,
+       161,
+       40
+      ]
+     ],
+     "text": "three types of speech variety are of special interest, i.e. regional",
+     "x0": 617,
+     "x1": 1924,
+     "y0": 2601,
+     "y1": 2643,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "dialects,",
+       617,
+       2660,
+       163,
+       37
+      ],
+      [
+       "sociolects,",
+       813,
+       2660,
+       206,
+       37
+      ],
+      [
+       "and",
+       1055,
+       2661,
+       62,
+       30
+      ],
+      [
+       "registers,",
+       1147,
+       2661,
+       180,
+       40
+      ],
+      [
+       "which",
+       1363,
+       2661,
+       109,
+       30
+      ],
+      [
+       "will",
+       1502,
+       2661,
+       64,
+       30
+      ],
+      [
+       "be",
+       1597,
+       2661,
+       40,
+       30
+      ],
+      [
+       "dealt",
+       1669,
+       2662,
+       81,
+       30
+      ],
+      [
+       "with",
+       1781,
+       2662,
+       80,
+       30
+      ],
+      [
+       "in",
+       1891,
+       2663,
+       32,
+       29
+      ]
+     ],
+     "text": "dialects, sociolects, and registers, which will be dealt with in",
+     "x0": 617,
+     "x1": 1923,
+     "y0": 2660,
+     "y1": 2701,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "‘greater",
+       601,
+       2720,
+       136,
+       40
+      ],
+      [
+       "detail",
+       755,
+       2719,
+       92,
+       31
+      ],
+      [
+       "in",
+       865,
+       2720,
+       33,
+       30
+      ],
+      [
+       "the",
+       916,
+       2719,
+       53,
+       31
+      ],
+      [
+       "sections",
+       988,
+       2721,
+       135,
+       30
+      ],
+      [
+       "to",
+       1141,
+       2728,
+       34,
+       22
+      ],
+      [
+       "follow.",
+       1193,
+       2720,
+       122,
+       31
+      ]
+     ],
+     "text": "‘greater detail in the sections to follow.",
+     "x0": 601,
+     "x1": 1315,
+     "y0": 2719,
+     "y1": 2760,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 709,
+   "x1": 1924,
+   "y0": 2244,
+   "y1": 2760,
+   "kind": "body",
+   "cells": [
+    [
+     709
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     617
+    ],
+    [
+     617
+    ],
+    [
+     601
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Speech variety, or language variety, refers to any distinguishable form of speech used by a speaker or a group of speakers. Linguistic features of a speech variety can be found at the lexical, the phonological, the morphological, or the syntactical level of the language. Variety is considered a more neutral term than terms such as standard or non-standard language and dialects. In sociolinguistic studies three types of speech variety are of special interest, i.e. regional dialects, sociolects, and registers, which will be dealt with in ‘greater detail in the sections to follow.",
+   "size": 12.92,
+   "text": "Speech variety, or language variety, refers to any distinguishable form of speech used by a speaker or a group of speakers. Linguistic features of a speech variety can be found at the lexical, the phonological, the morphological, or the syntactical level of the language. Variety is considered a more neutral term than terms such as standard or non-standard language and dialects. In sociolinguistic studies three types of speech variety are of special interest, i.e. regional dialects, sociolects, and registers, which will be dealt with in ‘greater detail in the sections to follow.",
+   "nlines": 9
+  }
+ ]
+}

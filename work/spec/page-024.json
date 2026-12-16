@@ -1,0 +1,3525 @@
+{
+ "page": 24,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1859,
+ "body_size": 13.13,
+ "leading": 60,
+ "gap_med": 18.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 216,
+   "x1": 908,
+   "y0": 2898,
+   "y1": 2930
+  },
+  {
+   "text": "130",
+   "x0": 90,
+   "x1": 155,
+   "y0": 2903,
+   "y1": 2930
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "literary",
+       538,
+       275,
+       124,
+       41
+      ],
+      [
+       "works",
+       684,
+       274,
+       107,
+       31
+      ],
+      [
+       "use",
+       818,
+       285,
+       54,
+       20
+      ],
+      [
+       "words",
+       900,
+       273,
+       106,
+       31
+      ],
+      [
+       "filled",
+       1034,
+       273,
+       86,
+       31
+      ],
+      [
+       "with",
+       1146,
+       273,
+       80,
+       31
+      ],
+      [
+       "both",
+       1253,
+       272,
+       81,
+       32
+      ],
+      [
+       "connotative",
+       1362,
+       273,
+       206,
+       30
+      ],
+      [
+       "meanings",
+       1596,
+       272,
+       163,
+       40
+      ],
+      [
+       "and",
+       1787,
+       271,
+       61,
+       31
+      ]
+     ],
+     "text": "literary works use words filled with both connotative meanings and",
+     "x0": 538,
+     "x1": 1848,
+     "y0": 271,
+     "y1": 316,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "iconic",
+       539,
+       337,
+       106,
+       30
+      ],
+      [
+       "meanings.",
+       664,
+       336,
+       174,
+       40
+      ]
+     ],
+     "text": "iconic meanings.",
+     "x0": 539,
+     "x1": 838,
+     "y0": 336,
+     "y1": 376,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 538,
+   "x1": 1848,
+   "y0": 271,
+   "y1": 376,
+   "kind": "body",
+   "cells": [
+    [
+     538
+    ],
+    [
+     539
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "literary works use words filled with both connotative meanings and iconic meanings.",
+   "size": 12.53,
+   "text": "literary works use words filled with both connotative meanings and iconic meanings.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "All",
+       632,
+       395,
+       51,
+       31
+      ],
+      [
+       "these",
+       701,
+       395,
+       87,
+       31
+      ],
+      [
+       "types",
+       808,
+       403,
+       88,
+       33
+      ],
+      [
+       "of",
+       917,
+       394,
+       40,
+       31
+      ],
+      [
+       "meanings",
+       972,
+       395,
+       163,
+       40
+      ],
+      [
+       "are",
+       1157,
+       405,
+       49,
+       20
+      ],
+      [
+       "bound",
+       1227,
+       394,
+       114,
+       30
+      ],
+      [
+       "with",
+       1362,
+       393,
+       80,
+       31
+      ],
+      [
+       "cultural",
+       1464,
+       393,
+       130,
+       31
+      ],
+      [
+       "encodings",
+       1616,
+       392,
+       175,
+       41
+      ],
+      [
+       "or",
+       1813,
+       403,
+       37,
+       20
+      ]
+     ],
+     "text": "All these types of meanings are bound with cultural encodings or",
+     "x0": 632,
+     "x1": 1850,
+     "y0": 392,
+     "y1": 436,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "associations,",
+       540,
+       457,
+       216,
+       36
+      ],
+      [
+       "for",
+       780,
+       455,
+       50,
+       31
+      ],
+      [
+       "the",
+       848,
+       455,
+       53,
+       31
+      ],
+      [
+       "meanings",
+       922,
+       456,
+       163,
+       39
+      ],
+      [
+       "of",
+       1106,
+       454,
+       40,
+       31
+      ],
+      [
+       "words",
+       1158,
+       454,
+       106,
+       31
+      ],
+      [
+       "cannot",
+       1286,
+       462,
+       118,
+       23
+      ],
+      [
+       "be",
+       1422,
+       454,
+       42,
+       31
+      ],
+      [
+       "separated",
+       1484,
+       453,
+       159,
+       41
+      ],
+      [
+       "from",
+       1664,
+       453,
+       85,
+       31
+      ],
+      [
+       "their",
+       1769,
+       452,
+       81,
+       32
+      ]
+     ],
+     "text": "associations, for the meanings of words cannot be separated from their",
+     "x0": 540,
+     "x1": 1850,
+     "y0": 452,
+     "y1": 495,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "associations",
+       541,
+       517,
+       198,
+       30
+      ],
+      [
+       "which",
+       758,
+       515,
+       110,
+       31
+      ],
+      [
+       "are",
+       891,
+       527,
+       50,
+       20
+      ],
+      [
+       "stereotypically",
+       965,
+       515,
+       250,
+       41
+      ],
+      [
+       "construed.",
+       1238,
+       514,
+       181,
+       31
+      ],
+      [
+       "Each",
+       1453,
+       514,
+       86,
+       31
+      ],
+      [
+       "language",
+       1561,
+       514,
+       153,
+       40
+      ],
+      [
+       "has",
+       1737,
+       513,
+       53,
+       31
+      ],
+      [
+       "its",
+       1813,
+       515,
+       36,
+       29
+      ]
+     ],
+     "text": "associations which are stereotypically construed. Each language has its",
+     "x0": 541,
+     "x1": 1849,
+     "y0": 513,
+     "y1": 556,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "own",
+       541,
+       588,
+       79,
+       20
+      ],
+      [
+       "metaphors",
+       639,
+       576,
+       181,
+       41
+      ],
+      [
+       "that",
+       843,
+       576,
+       66,
+       31
+      ],
+      [
+       "provide",
+       931,
+       576,
+       134,
+       40
+      ],
+      [
+       "semantic",
+       1088,
+       576,
+       151,
+       30
+      ],
+      [
+       "cohesion",
+       1263,
+       575,
+       155,
+       31
+      ],
+      [
+       "within",
+       1440,
+       574,
+       115,
+       31
+      ],
+      [
+       "its",
+       1578,
+       576,
+       36,
+       29
+      ],
+      [
+       "boundaries.",
+       1636,
+       574,
+       202,
+       31
+      ]
+     ],
+     "text": "own metaphors that provide semantic cohesion within its boundaries.",
+     "x0": 541,
+     "x1": 1838,
+     "y0": 574,
+     "y1": 617,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Motivated",
+       541,
+       637,
+       183,
+       31
+      ],
+      [
+       "by",
+       739,
+       637,
+       43,
+       40
+      ],
+      [
+       "the",
+       798,
+       637,
+       53,
+       30
+      ],
+      [
+       "need",
+       869,
+       636,
+       83,
+       31
+      ],
+      [
+       "and",
+       968,
+       636,
+       62,
+       31
+      ],
+      [
+       "desire",
+       1047,
+       636,
+       99,
+       31
+      ],
+      [
+       "to",
+       1163,
+       644,
+       34,
+       22
+      ],
+      [
+       "influence",
+       1213,
+       635,
+       161,
+       31
+      ],
+      [
+       "others,",
+       1391,
+       635,
+       122,
+       37
+      ],
+      [
+       "act",
+       1536,
+       643,
+       48,
+       23
+      ],
+      [
+       "upon",
+       1601,
+       646,
+       90,
+       29
+      ],
+      [
+       "them",
+       1708,
+       634,
+       90,
+       31
+      ],
+      [
+       "or",
+       1814,
+       646,
+       37,
+       19
+      ]
+     ],
+     "text": "Motivated by the need and desire to influence others, act upon them or",
+     "x0": 541,
+     "x1": 1851,
+     "y0": 634,
+     "y1": 677,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "even",
+       542,
+       708,
+       82,
+       20
+      ],
+      [
+       "only",
+       643,
+       696,
+       76,
+       41
+      ],
+      [
+       "to",
+       737,
+       704,
+       34,
+       23
+      ],
+      [
+       "make",
+       790,
+       696,
+       93,
+       31
+      ],
+      [
+       "sense",
+       904,
+       707,
+       87,
+       20
+      ],
+      [
+       "of",
+       1013,
+       696,
+       40,
+       30
+      ],
+      [
+       "the",
+       1066,
+       696,
+       54,
+       30
+      ],
+      [
+       "world",
+       1139,
+       695,
+       105,
+       31
+      ],
+      [
+       "around",
+       1264,
+       695,
+       123,
+       31
+      ],
+      [
+       "them,",
+       1407,
+       694,
+       106,
+       39
+      ],
+      [
+       "people",
+       1539,
+       694,
+       116,
+       41
+      ],
+      [
+       "choose",
+       1676,
+       694,
+       119,
+       31
+      ],
+      [
+       "to",
+       1816,
+       702,
+       34,
+       23
+      ]
+     ],
+     "text": "even only to make sense of the world around them, people choose to",
+     "x0": 542,
+     "x1": 1850,
+     "y0": 694,
+     "y1": 737,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "use",
+       542,
+       769,
+       54,
+       19
+      ],
+      [
+       "words",
+       618,
+       757,
+       107,
+       31
+      ],
+      [
+       "which",
+       750,
+       757,
+       110,
+       30
+      ],
+      [
+       "may",
+       886,
+       768,
+       73,
+       29
+      ],
+      [
+       "invite",
+       984,
+       758,
+       98,
+       29
+      ],
+      [
+       "subtle",
+       1108,
+       756,
+       101,
+       31
+      ],
+      [
+       "denotative",
+       1236,
+       756,
+       182,
+       31
+      ],
+      [
+       "meaning,",
+       1445,
+       757,
+       167,
+       39
+      ],
+      [
+       "connotative",
+       1644,
+       756,
+       206,
+       30
+      ]
+     ],
+     "text": "use words which may invite subtle denotative meaning, connotative",
+     "x0": 542,
+     "x1": 1850,
+     "y0": 756,
+     "y1": 797,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meaning",
+       542,
+       819,
+       151,
+       39
+      ],
+      [
+       "or",
+       714,
+       828,
+       36,
+       20
+      ],
+      [
+       "iconic",
+       775,
+       818,
+       105,
+       30
+      ],
+      [
+       "meaning,",
+       907,
+       818,
+       167,
+       39
+      ],
+      [
+       "or",
+       1106,
+       827,
+       37,
+       20
+      ],
+      [
+       "all",
+       1168,
+       816,
+       36,
+       31
+      ],
+      [
+       "of",
+       1230,
+       816,
+       41,
+       31
+      ],
+      [
+       "them,",
+       1289,
+       816,
+       106,
+       38
+      ],
+      [
+       "during",
+       1427,
+       816,
+       116,
+       40
+      ],
+      [
+       "the",
+       1567,
+       815,
+       54,
+       31
+      ],
+      [
+       "process",
+       1646,
+       826,
+       125,
+       30
+      ],
+      [
+       "the",
+       1797,
+       815,
+       54,
+       31
+      ]
+     ],
+     "text": "meaning or iconic meaning, or all of them, during the process the",
+     "x0": 542,
+     "x1": 1851,
+     "y0": 815,
+     "y1": 858,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "cultural",
+       543,
+       877,
+       131,
+       32
+      ],
+      [
+       "meanings",
+       692,
+       879,
+       163,
+       39
+      ],
+      [
+       "of",
+       874,
+       877,
+       40,
+       31
+      ],
+      [
+       "the",
+       926,
+       877,
+       53,
+       31
+      ],
+      [
+       "words",
+       997,
+       877,
+       106,
+       31
+      ],
+      [
+       "are",
+       1122,
+       888,
+       50,
+       20
+      ],
+      [
+       "created",
+       1191,
+       876,
+       125,
+       32
+      ],
+      [
+       "and",
+       1333,
+       876,
+       62,
+       31
+      ],
+      [
+       "gradually",
+       1413,
+       876,
+       159,
+       41
+      ],
+      [
+       "stereotyped.",
+       1589,
+       876,
+       211,
+       41
+      ]
+     ],
+     "text": "cultural meanings of the words are created and gradually stereotyped.",
+     "x0": 543,
+     "x1": 1800,
+     "y0": 876,
+     "y1": 918,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 632,
+   "x1": 1851,
+   "y0": 392,
+   "y1": 918,
+   "kind": "body",
+   "cells": [
+    [
+     632
+    ],
+    [
+     540
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     542
+    ],
+    [
+     542
+    ],
+    [
+     542
+    ],
+    [
+     543
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "All these types of meanings are bound with cultural encodings or associations, for the meanings of words cannot be separated from their associations which are stereotypically construed. Each language has its own metaphors that provide semantic cohesion within its boundaries. Motivated by the need and desire to influence others, act upon them or even only to make sense of the world around them, people choose to use words which may invite subtle denotative meaning, connotative meaning or iconic meaning, or all of them, during the process the cultural meanings of the words are created and gradually stereotyped.",
+   "size": 12.83,
+   "text": "All these types of meanings are bound with cultural encodings or associations, for the meanings of words cannot be separated from their associations which are stereotypically construed. Each language has its own metaphors that provide semantic cohesion within its boundaries. Motivated by the need and desire to influence others, act upon them or even only to make sense of the world around them, people choose to use words which may invite subtle denotative meaning, connotative meaning or iconic meaning, or all of them, during the process the cultural meanings of the words are created and gradually stereotyped.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       635,
+       939,
+       71,
+       30
+      ],
+      [
+       "following",
+       726,
+       938,
+       169,
+       41
+      ],
+      [
+       "are",
+       916,
+       949,
+       50,
+       20
+      ],
+      [
+       "some",
+       989,
+       949,
+       90,
+       20
+      ],
+      [
+       "illustrations",
+       1102,
+       938,
+       197,
+       31
+      ],
+      [
+       "of",
+       1323,
+       937,
+       40,
+       31
+      ],
+      [
+       "the",
+       1378,
+       937,
+       54,
+       31
+      ],
+      [
+       "cultural",
+       1456,
+       937,
+       130,
+       31
+      ],
+      [
+       "differences",
+       1610,
+       937,
+       186,
+       31
+      ],
+      [
+       "in",
+       1819,
+       938,
+       33,
+       30
+      ]
+     ],
+     "text": "The following are some illustrations of the cultural differences in",
+     "x0": 635,
+     "x1": 1852,
+     "y0": 937,
+     "y1": 979,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       542,
+       1000,
+       153,
+       40
+      ],
+      [
+       "use,",
+       714,
+       1010,
+       71,
+       28
+      ],
+      [
+       "which",
+       812,
+       999,
+       110,
+       31
+      ],
+      [
+       "we",
+       944,
+       1010,
+       51,
+       20
+      ],
+      [
+       "may",
+       1017,
+       1010,
+       73,
+       29
+      ],
+      [
+       "come",
+       1113,
+       1010,
+       95,
+       20
+      ],
+      [
+       "across",
+       1230,
+       1010,
+       100,
+       20
+      ],
+      [
+       "in",
+       1352,
+       1000,
+       34,
+       29
+      ],
+      [
+       "our",
+       1409,
+       1010,
+       60,
+       19
+      ],
+      [
+       "daily",
+       1492,
+       998,
+       81,
+       41
+      ],
+      [
+       "life.",
+       1594,
+       997,
+       63,
+       32
+      ],
+      [
+       "We",
+       1691,
+       999,
+       64,
+       30
+      ],
+      [
+       "shall",
+       1778,
+       997,
+       75,
+       32
+      ]
+     ],
+     "text": "language use, which we may come across in our daily life. We shall",
+     "x0": 542,
+     "x1": 1853,
+     "y0": 997,
+     "y1": 1040,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "examine",
+       544,
+       1061,
+       146,
+       30
+      ],
+      [
+       "them",
+       709,
+       1060,
+       91,
+       31
+      ],
+      [
+       "one",
+       817,
+       1071,
+       63,
+       20
+      ],
+      [
+       "by",
+       898,
+       1060,
+       44,
+       40
+      ],
+      [
+       "one.",
+       960,
+       1071,
+       74,
+       19
+      ]
+     ],
+     "text": "examine them one by one.",
+     "x0": 544,
+     "x1": 1034,
+     "y0": 1060,
+     "y1": 1100,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 635,
+   "x1": 1853,
+   "y0": 937,
+   "y1": 1100,
+   "kind": "body",
+   "cells": [
+    [
+     635
+    ],
+    [
+     542
+    ],
+    [
+     544
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The following are some illustrations of the cultural differences in language use, which we may come across in our daily life. We shall examine them one by one.",
+   "size": 13.22,
+   "text": "The following are some illustrations of the cultural differences in language use, which we may come across in our daily life. We shall examine them one by one.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Greetings",
+       535,
+       1245,
+       198,
+       47
+      ],
+      [
+       "and",
+       752,
+       1245,
+       79,
+       37
+      ],
+      [
+       "terms",
+       848,
+       1248,
+       121,
+       33
+      ],
+      [
+       "of",
+       988,
+       1244,
+       40,
+       37
+      ],
+      [
+       "address",
+       1042,
+       1244,
+       161,
+       37
+      ]
+     ],
+     "text": "Greetings and terms of address",
+     "x0": 535,
+     "x1": 1203,
+     "y0": 1244,
+     "y1": 1292,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 535,
+   "x1": 1203,
+   "y0": 1244,
+   "y1": 1292,
+   "kind": "body",
+   "cells": [
+    [
+     535
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Greetings and terms of address",
+   "size": 15.32,
+   "text": "Greetings and terms of address",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "It",
+       545,
+       1390,
+       26,
+       29
+      ],
+      [
+       "is",
+       596,
+       1390,
+       23,
+       29
+      ],
+      [
+       "estimated",
+       651,
+       1388,
+       163,
+       31
+      ],
+      [
+       "that",
+       845,
+       1388,
+       65,
+       31
+      ],
+      [
+       "in",
+       940,
+       1389,
+       33,
+       30
+      ],
+      [
+       "English",
+       1003,
+       1388,
+       128,
+       41
+      ],
+      [
+       "there",
+       1162,
+       1388,
+       88,
+       31
+      ],
+      [
+       "are",
+       1281,
+       1399,
+       50,
+       20
+      ],
+      [
+       "at",
+       1362,
+       1396,
+       29,
+       23
+      ],
+      [
+       "least",
+       1420,
+       1388,
+       74,
+       31
+      ],
+      [
+       "a",
+       1524,
+       1399,
+       16,
+       20
+      ],
+      [
+       "dozen",
+       1571,
+       1388,
+       105,
+       30
+      ],
+      [
+       "different",
+       1707,
+       1387,
+       147,
+       31
+      ]
+     ],
+     "text": "It is estimated that in English there are at least a dozen different",
+     "x0": 545,
+     "x1": 1854,
+     "y0": 1387,
+     "y1": 1429,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "greetings,",
+       545,
+       1450,
+       175,
+       40
+      ],
+      [
+       "from",
+       741,
+       1449,
+       86,
+       31
+      ],
+      [
+       "the",
+       843,
+       1448,
+       53,
+       31
+      ],
+      [
+       "simple",
+       912,
+       1448,
+       111,
+       41
+      ],
+      [
+       "and",
+       1040,
+       1448,
+       62,
+       31
+      ],
+      [
+       "short",
+       1117,
+       1448,
+       87,
+       31
+      ],
+      [
+       "“",
+       1222,
+       1446,
+       16,
+       11
+      ],
+      [
+       "Hi”",
+       1248,
+       1445,
+       64,
+       34
+      ],
+      [
+       "and",
+       1334,
+       1448,
+       62,
+       31
+      ],
+      [
+       "“",
+       1414,
+       1446,
+       16,
+       11
+      ],
+      [
+       "Hello”",
+       1439,
+       1445,
+       107,
+       34
+      ],
+      [
+       "to",
+       1568,
+       1456,
+       34,
+       23
+      ],
+      [
+       "more",
+       1619,
+       1459,
+       91,
+       20
+      ],
+      [
+       "specific",
+       1726,
+       1448,
+       127,
+       41
+      ]
+     ],
+     "text": "greetings, from the simple and short “ Hi” and “ Hello” to more specific",
+     "x0": 545,
+     "x1": 1853,
+     "y0": 1445,
+     "y1": 1490,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       545,
+       1509,
+       62,
+       31
+      ],
+      [
+       "longer",
+       622,
+       1509,
+       113,
+       41
+      ],
+      [
+       "ones",
+       751,
+       1520,
+       77,
+       20
+      ],
+      [
+       "like",
+       844,
+       1509,
+       62,
+       31
+      ],
+      [
+       "“",
+       925,
+       1507,
+       16,
+       11
+      ],
+      [
+       "How",
+       950,
+       1511,
+       80,
+       29
+      ],
+      [
+       "are",
+       1044,
+       1520,
+       45,
+       20
+      ],
+      [
+       "you",
+       1104,
+       1520,
+       56,
+       29
+      ],
+      [
+       "getting",
+       1172,
+       1511,
+       108,
+       38
+      ],
+      [
+       "on?”",
+       1296,
+       1506,
+       80,
+       33
+      ],
+      [
+       "or",
+       1399,
+       1520,
+       37,
+       20
+      ],
+      [
+       "“",
+       1453,
+       1506,
+       16,
+       12
+      ],
+      [
+       "How",
+       1479,
+       1510,
+       79,
+       29
+      ],
+      [
+       "is",
+       1574,
+       1511,
+       21,
+       28
+      ],
+      [
+       "everything",
+       1611,
+       1508,
+       161,
+       41
+      ],
+      [
+       "with",
+       1787,
+       1508,
+       67,
+       31
+      ]
+     ],
+     "text": "and longer ones like “ How are you getting on?” or “ How is everything with",
+     "x0": 545,
+     "x1": 1854,
+     "y0": 1506,
+     "y1": 1550,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "you?”.",
+       545,
+       1567,
+       117,
+       43
+      ],
+      [
+       "People",
+       694,
+       1569,
+       118,
+       41
+      ],
+      [
+       "choose",
+       836,
+       1569,
+       119,
+       31
+      ],
+      [
+       "the",
+       979,
+       1569,
+       53,
+       31
+      ],
+      [
+       "proper",
+       1055,
+       1580,
+       118,
+       30
+      ],
+      [
+       "form",
+       1194,
+       1569,
+       86,
+       31
+      ],
+      [
+       "to",
+       1302,
+       1577,
+       34,
+       23
+      ],
+      [
+       "greet",
+       1360,
+       1577,
+       87,
+       33
+      ],
+      [
+       "different",
+       1470,
+       1569,
+       147,
+       31
+      ],
+      [
+       "people",
+       1639,
+       1569,
+       117,
+       41
+      ],
+      [
+       "they",
+       1780,
+       1569,
+       76,
+       41
+      ]
+     ],
+     "text": "you?”. People choose the proper form to greet different people they",
+     "x0": 545,
+     "x1": 1856,
+     "y0": 1567,
+     "y1": 1610,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meet",
+       545,
+       1638,
+       87,
+       23
+      ],
+      [
+       "on",
+       665,
+       1641,
+       44,
+       20
+      ],
+      [
+       "different",
+       745,
+       1629,
+       147,
+       32
+      ],
+      [
+       "occasions.",
+       929,
+       1631,
+       172,
+       30
+      ],
+      [
+       "For",
+       1151,
+       1632,
+       60,
+       28
+      ],
+      [
+       "example,",
+       1248,
+       1629,
+       161,
+       41
+      ],
+      [
+       "people",
+       1452,
+       1629,
+       116,
+       41
+      ],
+      [
+       "greet",
+       1605,
+       1637,
+       87,
+       33
+      ],
+      [
+       "a",
+       1728,
+       1641,
+       16,
+       19
+      ],
+      [
+       "new",
+       1781,
+       1640,
+       74,
+       20
+      ]
+     ],
+     "text": "meet on different occasions. For example, people greet a new",
+     "x0": 545,
+     "x1": 1855,
+     "y0": 1629,
+     "y1": 1670,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "acquaintance",
+       545,
+       1692,
+       226,
+       39
+      ],
+      [
+       "with",
+       789,
+       1690,
+       81,
+       31
+      ],
+      [
+       "“How",
+       889,
+       1688,
+       106,
+       33
+      ],
+      [
+       "do",
+       1011,
+       1690,
+       35,
+       31
+      ],
+      [
+       "you",
+       1064,
+       1702,
+       54,
+       29
+      ],
+      [
+       "do?”",
+       1138,
+       1688,
+       78,
+       33
+      ],
+      [
+       "and",
+       1240,
+       1690,
+       61,
+       31
+      ],
+      [
+       "expect",
+       1319,
+       1698,
+       114,
+       33
+      ],
+      [
+       "the",
+       1450,
+       1690,
+       54,
+       31
+      ],
+      [
+       "same",
+       1521,
+       1701,
+       84,
+       20
+      ],
+      [
+       "expression",
+       1623,
+       1691,
+       182,
+       40
+      ],
+      [
+       "in",
+       1822,
+       1691,
+       34,
+       29
+      ]
+     ],
+     "text": "acquaintance with “How do you do?” and expect the same expression in",
+     "x0": 545,
+     "x1": 1856,
+     "y0": 1688,
+     "y1": 1731,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reply,",
+       546,
+       1751,
+       104,
+       40
+      ],
+      [
+       "but",
+       672,
+       1751,
+       58,
+       31
+      ],
+      [
+       "they",
+       746,
+       1750,
+       76,
+       41
+      ],
+      [
+       "greet",
+       838,
+       1759,
+       87,
+       32
+      ],
+      [
+       "an",
+       941,
+       1762,
+       39,
+       19
+      ],
+      [
+       "old",
+       998,
+       1750,
+       54,
+       31
+      ],
+      [
+       "friend",
+       1068,
+       1750,
+       103,
+       31
+      ],
+      [
+       "differently.",
+       1187,
+       1750,
+       189,
+       41
+      ],
+      [
+       "When",
+       1404,
+       1750,
+       111,
+       31
+      ],
+      [
+       "friends",
+       1531,
+       1750,
+       116,
+       31
+      ],
+      [
+       "meet,",
+       1664,
+       1758,
+       103,
+       31
+      ],
+      [
+       "you",
+       1788,
+       1762,
+       66,
+       29
+      ]
+     ],
+     "text": "reply, but they greet an old friend differently. When friends meet, you",
+     "x0": 546,
+     "x1": 1854,
+     "y0": 1750,
+     "y1": 1791,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "may",
+       546,
+       1823,
+       72,
+       28
+      ],
+      [
+       "find",
+       636,
+       1811,
+       69,
+       30
+      ],
+      [
+       "more",
+       722,
+       1822,
+       91,
+       19
+      ],
+      [
+       "than",
+       832,
+       1811,
+       75,
+       30
+      ],
+      [
+       "once",
+       925,
+       1822,
+       83,
+       19
+      ],
+      [
+       "they",
+       1026,
+       1811,
+       76,
+       40
+      ],
+      [
+       "are",
+       1119,
+       1822,
+       50,
+       19
+      ],
+      [
+       "uttering",
+       1188,
+       1812,
+       139,
+       39
+      ],
+      [
+       "“",
+       1345,
+       1808,
+       16,
+       11
+      ],
+      [
+       "How",
+       1371,
+       1812,
+       80,
+       29
+      ],
+      [
+       "are",
+       1467,
+       1822,
+       45,
+       19
+      ],
+      [
+       "you?”",
+       1528,
+       1808,
+       100,
+       43
+      ],
+      [
+       "at",
+       1652,
+       1819,
+       30,
+       22
+      ],
+      [
+       "the",
+       1699,
+       1810,
+       54,
+       31
+      ],
+      [
+       "same",
+       1771,
+       1821,
+       84,
+       20
+      ]
+     ],
+     "text": "may find more than once they are uttering “ How are you?” at the same",
+     "x0": 546,
+     "x1": 1855,
+     "y0": 1808,
+     "y1": 1851,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "time",
+       546,
+       1873,
+       78,
+       29
+      ],
+      [
+       "to",
+       657,
+       1880,
+       34,
+       22
+      ],
+      [
+       "each",
+       726,
+       1871,
+       78,
+       31
+      ],
+      [
+       "other,",
+       838,
+       1871,
+       109,
+       39
+      ],
+      [
+       "and",
+       987,
+       1871,
+       62,
+       31
+      ],
+      [
+       "they",
+       1083,
+       1871,
+       76,
+       41
+      ],
+      [
+       "both",
+       1192,
+       1871,
+       80,
+       31
+      ],
+      [
+       "answer",
+       1307,
+       1882,
+       121,
+       20
+      ],
+      [
+       "“",
+       1463,
+       1868,
+       16,
+       12
+      ],
+      [
+       "Fine,",
+       1498,
+       1872,
+       87,
+       37
+      ],
+      [
+       "thank",
+       1626,
+       1870,
+       90,
+       32
+      ],
+      [
+       "you.”",
+       1749,
+       1868,
+       101,
+       44
+      ]
+     ],
+     "text": "time to each other, and they both answer “ Fine, thank you.”",
+     "x0": 546,
+     "x1": 1850,
+     "y0": 1868,
+     "y1": 1912,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Differently,",
+       545,
+       1931,
+       209,
+       41
+      ],
+      [
+       "a",
+       796,
+       1943,
+       16,
+       20
+      ],
+      [
+       "Chinese",
+       849,
+       1931,
+       141,
+       32
+      ],
+      [
+       "speaker",
+       1026,
+       1931,
+       129,
+       41
+      ],
+      [
+       "may",
+       1191,
+       1943,
+       73,
+       29
+      ],
+      [
+       "greet",
+       1299,
+       1939,
+       88,
+       33
+      ],
+      [
+       "his",
+       1422,
+       1931,
+       46,
+       31
+      ],
+      [
+       "friends",
+       1504,
+       1931,
+       116,
+       31
+      ],
+      [
+       "or",
+       1657,
+       1943,
+       37,
+       19
+      ],
+      [
+       "a",
+       1729,
+       1943,
+       17,
+       19
+      ],
+      [
+       "new",
+       1781,
+       1942,
+       75,
+       20
+      ]
+     ],
+     "text": "Differently, a Chinese speaker may greet his friends or a new",
+     "x0": 545,
+     "x1": 1856,
+     "y0": 1931,
+     "y1": 1972,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "acquaintance",
+       546,
+       1993,
+       226,
+       40
+      ],
+      [
+       "with",
+       790,
+       1992,
+       80,
+       31
+      ],
+      [
+       "“",
+       890,
+       1990,
+       16,
+       11
+      ],
+      [
+       "Ninhao”",
+       919,
+       1989,
+       143,
+       34
+      ],
+      [
+       "or",
+       1092,
+       2004,
+       37,
+       19
+      ],
+      [
+       "“",
+       1152,
+       1989,
+       16,
+       12
+      ],
+      [
+       "Nihao”",
+       1181,
+       1989,
+       123,
+       34
+      ],
+      [
+       ",",
+       1320,
+       2018,
+       7,
+       13
+      ],
+      [
+       "whether",
+       1355,
+       1992,
+       147,
+       31
+      ],
+      [
+       "they",
+       1524,
+       1992,
+       76,
+       40
+      ],
+      [
+       "meet",
+       1622,
+       2000,
+       86,
+       23
+      ],
+      [
+       "for",
+       1730,
+       1992,
+       50,
+       31
+      ],
+      [
+       "the",
+       1803,
+       1992,
+       53,
+       31
+      ]
+     ],
+     "text": "acquaintance with “ Ninhao” or “ Nihao” , whether they meet for the",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 1989,
+     "y1": 2033,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "first",
+       547,
+       2053,
+       64,
+       31
+      ],
+      [
+       "time",
+       629,
+       2055,
+       77,
+       29
+      ],
+      [
+       "or",
+       725,
+       2065,
+       37,
+       19
+      ],
+      [
+       "anytime",
+       779,
+       2054,
+       140,
+       40
+      ],
+      [
+       "in",
+       937,
+       2054,
+       33,
+       30
+      ],
+      [
+       "the",
+       990,
+       2053,
+       52,
+       31
+      ],
+      [
+       "day.",
+       1061,
+       2053,
+       70,
+       41
+      ]
+     ],
+     "text": "first time or anytime in the day.",
+     "x0": 547,
+     "x1": 1131,
+     "y0": 2053,
+     "y1": 2094,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 545,
+   "x1": 1856,
+   "y0": 1387,
+   "y1": 2094,
+   "kind": "body",
+   "cells": [
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     545
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "It is estimated that in English there are at least a dozen different greetings, from the simple and short “ Hi” and “ Hello” to more specific and longer ones like “ How are you getting on?” or “ How is everything with you?”. People choose the proper form to greet different people they meet on different occasions. For example, people greet a new acquaintance with “How do you do?” and expect the same expression in reply, but they greet an old friend differently. When friends meet, you may find more than once they are uttering “ How are you?” at the same time to each other, and they both answer “ Fine, thank you.” Differently, a Chinese speaker may greet his friends or a new acquaintance with “ Ninhao” or “ Nihao” , whether they meet for the first time or anytime in the day.",
+   "size": 13.13,
+   "text": "It is estimated that in English there are at least a dozen different greetings, from the simple and short “ Hi” and “ Hello” to more specific and longer ones like “ How are you getting on?” or “ How is everything with you?”. People choose the proper form to greet different people they meet on different occasions. For example, people greet a new acquaintance with “How do you do?” and expect the same expression in reply, but they greet an old friend differently. When friends meet, you may find more than once they are uttering “ How are you?” at the same time to each other, and they both answer “ Fine, thank you.” Differently, a Chinese speaker may greet his friends or a new acquaintance with “ Ninhao” or “ Nihao” , whether they meet for the first time or anytime in the day.",
+   "nlines": 12
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Another",
+       638,
+       2114,
+       148,
+       31
+      ],
+      [
+       "noticeable",
+       804,
+       2113,
+       178,
+       32
+      ],
+      [
+       "difference",
+       1001,
+       2114,
+       172,
+       31
+      ],
+      [
+       "between",
+       1192,
+       2114,
+       150,
+       31
+      ],
+      [
+       "the",
+       1362,
+       2113,
+       53,
+       32
+      ],
+      [
+       "two",
+       1435,
+       2122,
+       68,
+       23
+      ],
+      [
+       "greeting",
+       1523,
+       2115,
+       144,
+       40
+      ],
+      [
+       "systems",
+       1685,
+       2122,
+       128,
+       33
+      ],
+      [
+       "is",
+       1834,
+       2115,
+       22,
+       30
+      ]
+     ],
+     "text": "Another noticeable difference between the two greeting systems is",
+     "x0": 638,
+     "x1": 1856,
+     "y0": 2113,
+     "y1": 2155,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       547,
+       2175,
+       65,
+       32
+      ],
+      [
+       "most",
+       631,
+       2184,
+       84,
+       22
+      ],
+      [
+       "Chinese",
+       737,
+       2175,
+       141,
+       32
+      ],
+      [
+       "people",
+       899,
+       2175,
+       117,
+       41
+      ],
+      [
+       "tend",
+       1039,
+       2175,
+       77,
+       32
+      ],
+      [
+       "to",
+       1137,
+       2183,
+       34,
+       23
+      ],
+      [
+       "greet",
+       1194,
+       2184,
+       86,
+       32
+      ],
+      [
+       "acquaintances",
+       1302,
+       2176,
+       239,
+       40
+      ],
+      [
+       "with",
+       1562,
+       2175,
+       80,
+       31
+      ],
+      [
+       "“",
+       1666,
+       2173,
+       16,
+       11
+      ],
+      [
+       "Have",
+       1694,
+       2177,
+       86,
+       29
+      ],
+      [
+       "you",
+       1800,
+       2187,
+       57,
+       29
+      ]
+     ],
+     "text": "that most Chinese people tend to greet acquaintances with “ Have you",
+     "x0": 547,
+     "x1": 1857,
+     "y0": 2173,
+     "y1": 2216,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "eaten?”",
+       548,
+       2234,
+       123,
+       33
+      ],
+      [
+       "or",
+       698,
+       2248,
+       37,
+       19
+      ],
+      [
+       "“",
+       761,
+       2234,
+       16,
+       11
+      ],
+      [
+       "Where",
+       796,
+       2236,
+       100,
+       31
+      ],
+      [
+       "are",
+       922,
+       2248,
+       45,
+       19
+      ],
+      [
+       "you",
+       992,
+       2247,
+       55,
+       29
+      ],
+      [
+       "heading",
+       1074,
+       2236,
+       122,
+       41
+      ],
+      [
+       "for?”",
+       1210,
+       2233,
+       92,
+       44
+      ],
+      [
+       "Obviously,",
+       1334,
+       2236,
+       199,
+       40
+      ],
+      [
+       "if",
+       1565,
+       2236,
+       29,
+       31
+      ],
+      [
+       "we",
+       1612,
+       2248,
+       52,
+       19
+      ],
+      [
+       "greet",
+       1691,
+       2244,
+       87,
+       33
+      ],
+      [
+       "the",
+       1804,
+       2236,
+       52,
+       31
+      ]
+     ],
+     "text": "eaten?” or “ Where are you heading for?” Obviously, if we greet the",
+     "x0": 548,
+     "x1": 1856,
+     "y0": 2233,
+     "y1": 2277,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "native",
+       548,
+       2298,
+       104,
+       30
+      ],
+      [
+       "speakers",
+       687,
+       2296,
+       142,
+       42
+      ],
+      [
+       "of",
+       869,
+       2296,
+       40,
+       32
+      ],
+      [
+       "English",
+       940,
+       2296,
+       130,
+       42
+      ],
+      [
+       "in",
+       1108,
+       2298,
+       34,
+       29
+      ],
+      [
+       "this",
+       1181,
+       2296,
+       58,
+       32
+      ],
+      [
+       "way,",
+       1278,
+       2308,
+       88,
+       30
+      ],
+      [
+       "it",
+       1411,
+       2298,
+       24,
+       30
+      ],
+      [
+       "will",
+       1473,
+       2296,
+       65,
+       32
+      ],
+      [
+       "certainly",
+       1578,
+       2296,
+       149,
+       42
+      ],
+      [
+       "cause",
+       1767,
+       2308,
+       90,
+       20
+      ]
+     ],
+     "text": "native speakers of English in this way, it will certainly cause",
+     "x0": 548,
+     "x1": 1857,
+     "y0": 2296,
+     "y1": 2338,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "misunderstanding.",
+       547,
+       2358,
+       319,
+       40
+      ]
+     ],
+     "text": "misunderstanding.",
+     "x0": 547,
+     "x1": 866,
+     "y0": 2358,
+     "y1": 2398,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 638,
+   "x1": 1857,
+   "y0": 2113,
+   "y1": 2398,
+   "kind": "body",
+   "cells": [
+    [
+     638
+    ],
+    [
+     547
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Another noticeable difference between the two greeting systems is that most Chinese people tend to greet acquaintances with “ Have you eaten?” or “ Where are you heading for?” Obviously, if we greet the native speakers of English in this way, it will certainly cause misunderstanding.",
+   "size": 12.31,
+   "text": "Another noticeable difference between the two greeting systems is that most Chinese people tend to greet acquaintances with “ Have you eaten?” or “ Where are you heading for?” Obviously, if we greet the native speakers of English in this way, it will certainly cause misunderstanding.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Sometimes",
+       640,
+       2419,
+       192,
+       29
+      ],
+      [
+       "different",
+       850,
+       2418,
+       148,
+       30
+      ],
+      [
+       "terms",
+       1016,
+       2426,
+       94,
+       22
+      ],
+      [
+       "of",
+       1130,
+       2418,
+       40,
+       30
+      ],
+      [
+       "address",
+       1182,
+       2418,
+       122,
+       30
+      ],
+      [
+       "can",
+       1324,
+       2429,
+       59,
+       19
+      ],
+      [
+       "be",
+       1401,
+       2418,
+       41,
+       30
+      ],
+      [
+       "equally",
+       1462,
+       2418,
+       123,
+       40
+      ],
+      [
+       "misleading",
+       1604,
+       2418,
+       186,
+       41
+      ],
+      [
+       "for",
+       1809,
+       2418,
+       50,
+       30
+      ]
+     ],
+     "text": "Sometimes different terms of address can be equally misleading for",
+     "x0": 640,
+     "x1": 1859,
+     "y0": 2418,
+     "y1": 2459,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Chinese",
+       549,
+       2478,
+       140,
+       31
+      ],
+      [
+       "learners",
+       709,
+       2478,
+       132,
+       31
+      ],
+      [
+       "of",
+       866,
+       2477,
+       41,
+       32
+      ],
+      [
+       "English",
+       923,
+       2478,
+       129,
+       41
+      ],
+      [
+       "or",
+       1076,
+       2489,
+       37,
+       20
+      ],
+      [
+       "English",
+       1136,
+       2478,
+       128,
+       41
+      ],
+      [
+       "learners",
+       1288,
+       2478,
+       133,
+       31
+      ],
+      [
+       "of",
+       1446,
+       2478,
+       41,
+       31
+      ],
+      [
+       "Chinese.",
+       1505,
+       2478,
+       151,
+       31
+      ],
+      [
+       "While",
+       1691,
+       2478,
+       109,
+       32
+      ],
+      [
+       "in",
+       1825,
+       2480,
+       33,
+       29
+      ]
+     ],
+     "text": "Chinese learners of English or English learners of Chinese. While in",
+     "x0": 549,
+     "x1": 1858,
+     "y0": 2477,
+     "y1": 2519,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "China",
+       549,
+       2538,
+       106,
+       31
+      ],
+      [
+       "“",
+       678,
+       2536,
+       16,
+       11
+      ],
+      [
+       "Tongzhi”",
+       712,
+       2536,
+       158,
+       43
+      ],
+      [
+       "was",
+       903,
+       2549,
+       63,
+       20
+      ],
+      [
+       "once",
+       994,
+       2550,
+       83,
+       19
+      ],
+      [
+       "used",
+       1104,
+       2539,
+       78,
+       30
+      ],
+      [
+       "for",
+       1208,
+       2538,
+       50,
+       31
+      ],
+      [
+       "all",
+       1285,
+       2538,
+       37,
+       31
+      ],
+      [
+       "people",
+       1349,
+       2539,
+       116,
+       40
+      ],
+      [
+       "irrespective",
+       1493,
+       2540,
+       199,
+       40
+      ],
+      [
+       "of",
+       1721,
+       2539,
+       41,
+       31
+      ],
+      [
+       "sex,",
+       1782,
+       2550,
+       70,
+       27
+      ]
+     ],
+     "text": "China “ Tongzhi” was once used for all people irrespective of sex,",
+     "x0": 549,
+     "x1": 1852,
+     "y0": 2536,
+     "y1": 2580,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "position",
+       547,
+       2600,
+       141,
+       39
+      ],
+      [
+       "or",
+       715,
+       2610,
+       37,
+       19
+      ],
+      [
+       "marital",
+       782,
+       2599,
+       119,
+       31
+      ],
+      [
+       "status,",
+       931,
+       2607,
+       109,
+       30
+      ],
+      [
+       "in",
+       1077,
+       2600,
+       33,
+       29
+      ],
+      [
+       "English-speaking",
+       1140,
+       2599,
+       298,
+       41
+      ],
+      [
+       "communities",
+       1468,
+       2600,
+       226,
+       30
+      ],
+      [
+       "“",
+       1728,
+       2597,
+       15,
+       11
+      ],
+      [
+       "Mr.”",
+       1760,
+       2597,
+       92,
+       33
+      ]
+     ],
+     "text": "position or marital status, in English-speaking communities “ Mr.”",
+     "x0": 547,
+     "x1": 1852,
+     "y0": 2597,
+     "y1": 2640,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“Mrs.”",
+       550,
+       2656,
+       132,
+       34
+      ],
+      [
+       "“",
+       709,
+       2657,
+       16,
+       11
+      ],
+      [
+       "Miss.”",
+       734,
+       2656,
+       118,
+       34
+      ],
+      [
+       "“Ms.”",
+       876,
+       2656,
+       120,
+       34
+      ],
+      [
+       "would",
+       1018,
+       2659,
+       112,
+       31
+      ],
+      [
+       "be",
+       1144,
+       2659,
+       41,
+       31
+      ],
+      [
+       "appropriate",
+       1201,
+       2661,
+       198,
+       39
+      ],
+      [
+       "in",
+       1415,
+       2661,
+       34,
+       29
+      ],
+      [
+       "similar",
+       1464,
+       2660,
+       114,
+       30
+      ],
+      [
+       "situations.",
+       1593,
+       2661,
+       172,
+       30
+      ],
+      [
+       "It",
+       1795,
+       2662,
+       25,
+       29
+      ],
+      [
+       "is",
+       1835,
+       2662,
+       24,
+       29
+      ]
+     ],
+     "text": "“Mrs.” “ Miss.” “Ms.” would be appropriate in similar situations. It is",
+     "x0": 550,
+     "x1": 1859,
+     "y0": 2656,
+     "y1": 2700,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "also",
+       548,
+       2720,
+       63,
+       30
+      ],
+      [
+       "interesting",
+       631,
+       2721,
+       184,
+       39
+      ],
+      [
+       "to",
+       839,
+       2728,
+       33,
+       22
+      ],
+      [
+       "note",
+       897,
+       2728,
+       77,
+       22
+      ],
+      [
+       "that",
+       1000,
+       2720,
+       64,
+       30
+      ],
+      [
+       "in",
+       1088,
+       2721,
+       34,
+       29
+      ],
+      [
+       "recent",
+       1146,
+       2728,
+       108,
+       22
+      ],
+      [
+       "years",
+       1277,
+       2731,
+       86,
+       29
+      ],
+      [
+       "“Mr.”",
+       1390,
+       2718,
+       121,
+       32
+      ],
+      [
+       "and",
+       1542,
+       2721,
+       62,
+       30
+      ],
+      [
+       "“",
+       1630,
+       2719,
+       16,
+       10
+      ],
+      [
+       "Miss.”",
+       1659,
+       2719,
+       118,
+       32
+      ],
+      [
+       "are",
+       1809,
+       2732,
+       49,
+       19
+      ]
+     ],
+     "text": "also interesting to note that in recent years “Mr.” and “ Miss.” are",
+     "x0": 548,
+     "x1": 1858,
+     "y0": 2718,
+     "y1": 2760,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 640,
+   "x1": 1859,
+   "y0": 2418,
+   "y1": 2760,
+   "kind": "body",
+   "cells": [
+    [
+     640
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     547
+    ],
+    [
+     550
+    ],
+    [
+     548
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Sometimes different terms of address can be equally misleading for Chinese learners of English or English learners of Chinese. While in China “ Tongzhi” was once used for all people irrespective of sex, position or marital status, in English-speaking communities “ Mr.” “Mrs.” “ Miss.” “Ms.” would be appropriate in similar situations. It is also interesting to note that in recent years “Mr.” and “ Miss.” are",
+   "size": 13.13,
+   "text": "Sometimes different terms of address can be equally misleading for Chinese learners of English or English learners of Chinese. While in China “ Tongzhi” was once used for all people irrespective of sex, position or marital status, in English-speaking communities “ Mr.” “Mrs.” “ Miss.” “Ms.” would be appropriate in similar situations. It is also interesting to note that in recent years “Mr.” and “ Miss.” are",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "’",
+       1762,
+       2719,
+       6,
+       9
+      ]
+     ],
+     "text": "’",
+     "x0": 1762,
+     "x1": 1768,
+     "y0": 2719,
+     "y1": 2728,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1762,
+   "x1": 1768,
+   "y0": 2719,
+   "y1": 2728,
+   "kind": "body",
+   "cells": [
+    [
+     1762
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "’",
+   "size": 13.13,
+   "text": "’",
+   "nlines": 1
+  }
+ ]
+}

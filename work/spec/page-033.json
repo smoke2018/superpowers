@@ -1,0 +1,2481 @@
+{
+ "page": 33,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 630,
+ "right_margin": 1940,
+ "body_size": 13.35,
+ "leading": 60,
+ "gap_med": 19.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 10 Language Acquisition | 141",
+   "x0": 1420,
+   "x1": 2034,
+   "y0": 2892,
+   "y1": 2935
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Generally",
+       629,
+       558,
+       168,
+       39
+      ],
+      [
+       "speaking,",
+       816,
+       558,
+       166,
+       40
+      ],
+      [
+       "there",
+       1006,
+       558,
+       87,
+       30
+      ],
+      [
+       "are",
+       1111,
+       569,
+       50,
+       19
+      ],
+      [
+       "mainly",
+       1179,
+       557,
+       117,
+       40
+      ],
+      [
+       "three",
+       1315,
+       558,
+       87,
+       30
+      ],
+      [
+       "different",
+       1421,
+       557,
+       147,
+       31
+      ],
+      [
+       "theories",
+       1586,
+       558,
+       136,
+       30
+      ],
+      [
+       "concerning",
+       1740,
+       559,
+       198,
+       38
+      ]
+     ],
+     "text": "Generally speaking, there are mainly three different theories concerning",
+     "x0": 629,
+     "x1": 1938,
+     "y0": 557,
+     "y1": 598,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "how",
+       629,
+       617,
+       78,
+       30
+      ],
+      [
+       "language",
+       724,
+       617,
+       152,
+       40
+      ],
+      [
+       "is",
+       898,
+       618,
+       22,
+       28
+      ],
+      [
+       "learned,",
+       942,
+       616,
+       143,
+       37
+      ],
+      [
+       "namely",
+       1113,
+       616,
+       125,
+       40
+      ],
+      [
+       "the",
+       1260,
+       616,
+       60,
+       31
+      ],
+      [
+       "behaviorist,",
+       1342,
+       616,
+       234,
+       37
+      ],
+      [
+       "the",
+       1604,
+       616,
+       59,
+       31
+      ],
+      [
+       "innatist,",
+       1686,
+       617,
+       163,
+       35
+      ],
+      [
+       "the",
+       1877,
+       616,
+       59,
+       31
+      ]
+     ],
+     "text": "how language is learned, namely the behaviorist, the innatist, the",
+     "x0": 629,
+     "x1": 1936,
+     "y0": 616,
+     "y1": 657,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "interactionist",
+       628,
+       676,
+       261,
+       30
+      ],
+      [
+       "views.",
+       907,
+       677,
+       108,
+       29
+      ]
+     ],
+     "text": "interactionist views.",
+     "x0": 628,
+     "x1": 1015,
+     "y0": 676,
+     "y1": 706,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 629,
+   "x1": 1938,
+   "y0": 557,
+   "y1": 706,
+   "kind": "body",
+   "cells": [
+    [
+     629
+    ],
+    [
+     629
+    ],
+    [
+     628
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Generally speaking, there are mainly three different theories concerning how language is learned, namely the behaviorist, the innatist, the interactionist views.",
+   "size": 13.65,
+   "text": "Generally speaking, there are mainly three different theories concerning how language is learned, namely the behaviorist, the innatist, the interactionist views.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "10.2.1",
+       440,
+       858,
+       142,
+       32
+      ],
+      [
+       "A",
+       627,
+       857,
+       31,
+       33
+      ],
+      [
+       "behaviorist",
+       674,
+       853,
+       222,
+       37
+      ],
+      [
+       "view",
+       915,
+       854,
+       93,
+       36
+      ],
+      [
+       "of",
+       1023,
+       853,
+       41,
+       38
+      ],
+      [
+       "language",
+       1078,
+       854,
+       190,
+       46
+      ],
+      [
+       "acquisition",
+       1288,
+       854,
+       217,
+       46
+      ]
+     ],
+     "text": "10.2.1 A behaviorist view of language acquisition",
+     "x0": 440,
+     "x1": 1505,
+     "y0": 853,
+     "y1": 900,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 440,
+   "x1": 1505,
+   "y0": 853,
+   "y1": 900,
+   "kind": "heading",
+   "cells": [
+    [
+     440
+    ]
+   ],
+   "style": "heading",
+   "num": "10.2.1",
+   "title": "A behaviorist view of language acquisition",
+   "size": 14.56,
+   "text": "10.2.1 A behaviorist view of language acquisition",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Traditional",
+       629,
+       987,
+       198,
+       31
+      ],
+      [
+       "behaviorists",
+       843,
+       987,
+       208,
+       31
+      ],
+      [
+       "view",
+       1067,
+       989,
+       85,
+       29
+      ],
+      [
+       "language",
+       1169,
+       987,
+       154,
+       41
+      ],
+      [
+       "as",
+       1340,
+       999,
+       29,
+       19
+      ],
+      [
+       "a",
+       1386,
+       999,
+       14,
+       19
+      ],
+      [
+       "kind",
+       1418,
+       988,
+       79,
+       30
+      ],
+      [
+       "of",
+       1513,
+       987,
+       41,
+       31
+      ],
+      [
+       "behavior",
+       1562,
+       987,
+       156,
+       31
+      ],
+      [
+       "and",
+       1734,
+       988,
+       63,
+       31
+      ],
+      [
+       "believe",
+       1812,
+       988,
+       125,
+       31
+      ]
+     ],
+     "text": "Traditional behaviorists view language as a kind of behavior and believe",
+     "x0": 629,
+     "x1": 1937,
+     "y0": 987,
+     "y1": 1028,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       630,
+       1047,
+       66,
+       31
+      ],
+      [
+       "language",
+       725,
+       1047,
+       154,
+       41
+      ],
+      [
+       "learning",
+       912,
+       1047,
+       144,
+       41
+      ],
+      [
+       "is",
+       1089,
+       1048,
+       23,
+       30
+      ],
+      [
+       "simply",
+       1145,
+       1048,
+       115,
+       40
+      ],
+      [
+       "a",
+       1294,
+       1059,
+       15,
+       19
+      ],
+      [
+       "matter",
+       1344,
+       1056,
+       114,
+       23
+      ],
+      [
+       "of",
+       1492,
+       1047,
+       40,
+       31
+      ],
+      [
+       "imitation",
+       1559,
+       1049,
+       160,
+       30
+      ],
+      [
+       "and_",
+       1753,
+       1049,
+       63,
+       30
+      ],
+      [
+       "habit",
+       1851,
+       1048,
+       87,
+       31
+      ]
+     ],
+     "text": "that language learning is simply a matter of imitation and_ habit",
+     "x0": 630,
+     "x1": 1938,
+     "y0": 1047,
+     "y1": 1088,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "formation.",
+       629,
+       1107,
+       186,
+       31
+      ],
+      [
+       "A",
+       852,
+       1108,
+       29,
+       30
+      ],
+      [
+       "child",
+       910,
+       1107,
+       86,
+       31
+      ],
+      [
+       "imitates",
+       1024,
+       1109,
+       135,
+       29
+      ],
+      [
+       "the",
+       1187,
+       1108,
+       54,
+       30
+      ],
+      [
+       "sounds",
+       1270,
+       1108,
+       118,
+       30
+      ],
+      [
+       "and",
+       1417,
+       1108,
+       61,
+       30
+      ],
+      [
+       "patterns",
+       1507,
+       1116,
+       139,
+       32
+      ],
+      [
+       "of",
+       1675,
+       1108,
+       40,
+       31
+      ],
+      [
+       "the",
+       1736,
+       1108,
+       54,
+       31
+      ],
+      [
+       "people",
+       1819,
+       1109,
+       117,
+       40
+      ]
+     ],
+     "text": "formation. A child imitates the sounds and patterns of the people",
+     "x0": 629,
+     "x1": 1936,
+     "y0": 1107,
+     "y1": 1149,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "around",
+       630,
+       1167,
+       124,
+       30
+      ],
+      [
+       "him;",
+       775,
+       1167,
+       85,
+       38
+      ],
+      [
+       "people",
+       890,
+       1167,
+       118,
+       40
+      ],
+      [
+       "recognize",
+       1032,
+       1168,
+       171,
+       39
+      ],
+      [
+       "the",
+       1227,
+       1167,
+       54,
+       31
+      ],
+      [
+       "child’s",
+       1306,
+       1167,
+       110,
+       31
+      ],
+      [
+       "attempts",
+       1440,
+       1176,
+       149,
+       32
+      ],
+      [
+       "and",
+       1613,
+       1168,
+       62,
+       30
+      ],
+      [
+       "reinforce",
+       1699,
+       1168,
+       159,
+       31
+      ],
+      [
+       "the",
+       1883,
+       1168,
+       54,
+       31
+      ]
+     ],
+     "text": "around him; people recognize the child’s attempts and reinforce the",
+     "x0": 630,
+     "x1": 1937,
+     "y0": 1167,
+     "y1": 1208,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "attempts",
+       630,
+       1235,
+       148,
+       32
+      ],
+      [
+       "by",
+       796,
+       1227,
+       43,
+       40
+      ],
+      [
+       "responding",
+       858,
+       1227,
+       198,
+       40
+      ],
+      [
+       "differently.",
+       1073,
+       1226,
+       191,
+       41
+      ],
+      [
+       "The",
+       1298,
+       1227,
+       72,
+       31
+      ],
+      [
+       "child",
+       1391,
+       1227,
+       86,
+       31
+      ],
+      [
+       "repeats",
+       1497,
+       1236,
+       121,
+       32
+      ],
+      [
+       "the",
+       1639,
+       1227,
+       54,
+       31
+      ],
+      [
+       "right",
+       1714,
+       1228,
+       84,
+       40
+      ],
+      [
+       "sounds",
+       1818,
+       1228,
+       119,
+       31
+      ]
+     ],
+     "text": "attempts by responding differently. The child repeats the right sounds",
+     "x0": 630,
+     "x1": 1937,
+     "y0": 1226,
+     "y1": 1268,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "or",
+       630,
+       1298,
+       37,
+       19
+      ],
+      [
+       "patterns",
+       690,
+       1294,
+       138,
+       33
+      ],
+      [
+       "to",
+       858,
+       1294,
+       33,
+       23
+      ],
+      [
+       "get",
+       921,
+       1294,
+       53,
+       33
+      ],
+      [
+       "the",
+       1003,
+       1286,
+       54,
+       31
+      ],
+      [
+       "reward",
+       1086,
+       1287,
+       124,
+       30
+      ],
+      [
+       "(reinforcement)",
+       1242,
+       1285,
+       309,
+       39
+      ],
+      [
+       "and",
+       1590,
+       1288,
+       62,
+       30
+      ],
+      [
+       "drops",
+       1681,
+       1288,
+       97,
+       40
+      ],
+      [
+       "off",
+       1808,
+       1287,
+       53,
+       31
+      ],
+      [
+       "the",
+       1884,
+       1288,
+       53,
+       31
+      ]
+     ],
+     "text": "or patterns to get the reward (reinforcement) and drops off the",
+     "x0": 630,
+     "x1": 1937,
+     "y0": 1285,
+     "y1": 1328,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "undesirable",
+       630,
+       1346,
+       199,
+       30
+      ],
+      [
+       "sounds",
+       847,
+       1346,
+       120,
+       30
+      ],
+      [
+       "or",
+       986,
+       1357,
+       37,
+       19
+      ],
+      [
+       "patterns",
+       1040,
+       1354,
+       139,
+       33
+      ],
+      [
+       "as",
+       1198,
+       1358,
+       29,
+       19
+      ],
+      [
+       "he",
+       1246,
+       1347,
+       41,
+       30
+      ],
+      [
+       "may",
+       1306,
+       1358,
+       74,
+       28
+      ],
+      [
+       "receive",
+       1399,
+       1348,
+       126,
+       29
+      ],
+      [
+       "negative",
+       1545,
+       1348,
+       147,
+       39
+      ],
+      [
+       "feedback",
+       1712,
+       1347,
+       157,
+       31
+      ],
+      [
+       "for",
+       1888,
+       1347,
+       51,
+       31
+      ]
+     ],
+     "text": "undesirable sounds or patterns as he may receive negative feedback for",
+     "x0": 630,
+     "x1": 1939,
+     "y0": 1346,
+     "y1": 1387,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "these.",
+       631,
+       1405,
+       99,
+       31
+      ],
+      [
+       "The",
+       760,
+       1405,
+       72,
+       31
+      ],
+      [
+       "child",
+       850,
+       1405,
+       86,
+       31
+      ],
+      [
+       "learns",
+       951,
+       1405,
+       99,
+       31
+      ],
+      [
+       "his",
+       1067,
+       1405,
+       46,
+       31
+      ],
+      [
+       "language",
+       1130,
+       1405,
+       154,
+       41
+      ],
+      [
+       "gradually",
+       1301,
+       1406,
+       161,
+       40
+      ],
+      [
+       "in",
+       1478,
+       1408,
+       34,
+       28
+      ],
+      [
+       "much",
+       1528,
+       1407,
+       100,
+       30
+      ],
+      [
+       "the",
+       1647,
+       1407,
+       52,
+       30
+      ],
+      [
+       "same",
+       1717,
+       1418,
+       86,
+       19
+      ],
+      [
+       "way",
+       1820,
+       1418,
+       71,
+       29
+      ],
+      [
+       "as",
+       1908,
+       1418,
+       29,
+       20
+      ]
+     ],
+     "text": "these. The child learns his language gradually in much the same way as",
+     "x0": 631,
+     "x1": 1937,
+     "y0": 1405,
+     "y1": 1447,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "habit-forming.",
+       631,
+       1464,
+       257,
+       41
+      ],
+      [
+       "So",
+       941,
+       1466,
+       42,
+       29
+      ],
+      [
+       "imitation",
+       1025,
+       1466,
+       159,
+       29
+      ],
+      [
+       "and",
+       1227,
+       1465,
+       62,
+       31
+      ],
+      [
+       "practice",
+       1331,
+       1466,
+       138,
+       40
+      ],
+      [
+       "are",
+       1511,
+       1477,
+       51,
+       19
+      ],
+      [
+       "preliminary,",
+       1604,
+       1466,
+       223,
+       40
+      ],
+      [
+       "and",
+       1876,
+       1467,
+       62,
+       30
+      ]
+     ],
+     "text": "habit-forming. So imitation and practice are preliminary, and",
+     "x0": 631,
+     "x1": 1938,
+     "y0": 1464,
+     "y1": 1506,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "discrimination",
+       630,
+       1524,
+       253,
+       31
+      ],
+      [
+       "and",
+       903,
+       1525,
+       62,
+       30
+      ],
+      [
+       "generalization",
+       988,
+       1524,
+       246,
+       41
+      ],
+      [
+       "are",
+       1257,
+       1536,
+       50,
+       19
+      ],
+      [
+       "crucial",
+       1331,
+       1525,
+       116,
+       31
+      ],
+      [
+       "to",
+       1469,
+       1534,
+       34,
+       22
+      ],
+      [
+       "language",
+       1526,
+       1526,
+       154,
+       40
+      ],
+      [
+       "development",
+       1704,
+       1526,
+       234,
+       40
+      ]
+     ],
+     "text": "discrimination and generalization are crucial to language development",
+     "x0": 630,
+     "x1": 1938,
+     "y0": 1524,
+     "y1": 1566,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       630,
+       1585,
+       33,
+       30
+      ],
+      [
+       "this",
+       682,
+       1584,
+       59,
+       31
+      ],
+      [
+       "theory.",
+       761,
+       1584,
+       125,
+       40
+      ]
+     ],
+     "text": "in this theory.",
+     "x0": 630,
+     "x1": 886,
+     "y0": 1584,
+     "y1": 1624,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 629,
+   "x1": 1939,
+   "y0": 987,
+   "y1": 1624,
+   "kind": "body",
+   "cells": [
+    [
+     629
+    ],
+    [
+     630
+    ],
+    [
+     629
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ],
+    [
+     631
+    ],
+    [
+     631
+    ],
+    [
+     630
+    ],
+    [
+     630
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Traditional behaviorists view language as a kind of behavior and believe that language learning is simply a matter of imitation and_ habit formation. A child imitates the sounds and patterns of the people around him; people recognize the child’s attempts and reinforce the attempts by responding differently. The child repeats the right sounds or patterns to get the reward (reinforcement) and drops off the undesirable sounds or patterns as he may receive negative feedback for these. The child learns his language gradually in much the same way as habit-forming. So imitation and practice are preliminary, and discrimination and generalization are crucial to language development in this theory.",
+   "size": 13.15,
+   "text": "Traditional behaviorists view language as a kind of behavior and believe that language learning is simply a matter of imitation and_ habit formation. A child imitates the sounds and patterns of the people around him; people recognize the child’s attempts and reinforce the attempts by responding differently. The child repeats the right sounds or patterns to get the reward (reinforcement) and drops off the undesirable sounds or patterns as he may receive negative feedback for these. The child learns his language gradually in much the same way as habit-forming. So imitation and practice are preliminary, and discrimination and generalization are crucial to language development in this theory.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Imitation;",
+       722,
+       1645,
+       203,
+       35
+      ],
+      [
+       "word",
+       974,
+       1645,
+       92,
+       30
+      ],
+      [
+       "for",
+       1101,
+       1644,
+       49,
+       31
+      ],
+      [
+       "word",
+       1184,
+       1645,
+       92,
+       30
+      ],
+      [
+       "repetition",
+       1312,
+       1646,
+       169,
+       40
+      ],
+      [
+       "of",
+       1518,
+       1645,
+       40,
+       31
+      ],
+      [
+       "all",
+       1585,
+       1646,
+       36,
+       30
+      ],
+      [
+       "or",
+       1658,
+       1657,
+       37,
+       19
+      ],
+      [
+       "part",
+       1728,
+       1655,
+       68,
+       31
+      ],
+      [
+       "of",
+       1831,
+       1646,
+       40,
+       30
+      ],
+      [
+       "an",
+       1899,
+       1657,
+       39,
+       20
+      ]
+     ],
+     "text": "Imitation; word for word repetition of all or part of an",
+     "x0": 722,
+     "x1": 1938,
+     "y0": 1644,
+     "y1": 1686,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "utterance.",
+       631,
+       1712,
+       171,
+       23
+      ]
+     ],
+     "text": "utterance.",
+     "x0": 631,
+     "x1": 802,
+     "y0": 1712,
+     "y1": 1735,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 722,
+   "x1": 1938,
+   "y0": 1644,
+   "y1": 1735,
+   "kind": "body",
+   "cells": [
+    [
+     722
+    ],
+    [
+     631
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Imitation; word for word repetition of all or part of an utterance.",
+   "size": 13.35,
+   "text": "Imitation; word for word repetition of all or part of an utterance.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(10-1)",
+       726,
+       1784,
+       146,
+       40
+      ],
+      [
+       "Mother:",
+       906,
+       1786,
+       158,
+       31
+      ],
+      [
+       "Would",
+       1100,
+       1786,
+       124,
+       31
+      ],
+      [
+       "you",
+       1257,
+       1798,
+       66,
+       28
+      ],
+      [
+       "like",
+       1360,
+       1787,
+       63,
+       30
+      ],
+      [
+       "some",
+       1461,
+       1798,
+       89,
+       19
+      ],
+      [
+       "bread",
+       1588,
+       1787,
+       96,
+       30
+      ],
+      [
+       "and_",
+       1722,
+       1787,
+       61,
+       31
+      ],
+      [
+       "peanut",
+       1821,
+       1797,
+       117,
+       31
+      ]
+     ],
+     "text": "(10-1) Mother: Would you like some bread and_ peanut",
+     "x0": 726,
+     "x1": 1938,
+     "y0": 1784,
+     "y1": 1828,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 726,
+   "x1": 1938,
+   "y0": 1784,
+   "y1": 1828,
+   "kind": "example",
+   "cells": [
+    [
+     726,
+     872
+    ]
+   ],
+   "style": "example",
+   "num": "10-1",
+   "title": "Mother: Would you like some bread and_ peanut",
+   "size": 13.35,
+   "text": "(10-1) Mother: Would you like some bread and_ peanut",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "butter?",
+       1100,
+       1845,
+       121,
+       31
+      ]
+     ],
+     "text": "butter?",
+     "x0": 1100,
+     "x1": 1221,
+     "y0": 1845,
+     "y1": 1876,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1100,
+   "x1": 1221,
+   "y0": 1845,
+   "y1": 1876,
+   "kind": "body",
+   "cells": [
+    [
+     1100
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "butter?",
+   "size": 13.35,
+   "text": "butter?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Katie:",
+       906,
+       1906,
+       116,
+       30
+      ],
+      [
+       "Some",
+       1059,
+       1906,
+       97,
+       30
+      ],
+      [
+       "bread",
+       1174,
+       1906,
+       96,
+       30
+      ],
+      [
+       "and",
+       1288,
+       1906,
+       61,
+       30
+      ],
+      [
+       "peanut",
+       1368,
+       1914,
+       117,
+       32
+      ],
+      [
+       "butter.",
+       1503,
+       1906,
+       115,
+       31
+      ]
+     ],
+     "text": "Katie: Some bread and peanut butter.",
+     "x0": 906,
+     "x1": 1618,
+     "y0": 1906,
+     "y1": 1946,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 906,
+   "x1": 1618,
+   "y0": 1906,
+   "y1": 1946,
+   "kind": "body",
+   "cells": [
+    [
+     906
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Katie: Some bread and peanut butter.",
+   "size": 13.59,
+   "text": "Katie: Some bread and peanut butter.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Practice;",
+       722,
+       1988,
+       177,
+       35
+      ],
+      [
+       "repetitive",
+       932,
+       1989,
+       163,
+       40
+      ],
+      [
+       "manipulation",
+       1115,
+       1988,
+       229,
+       41
+      ],
+      [
+       "of",
+       1364,
+       1988,
+       40,
+       31
+      ],
+      [
+       "one",
+       1416,
+       2000,
+       63,
+       19
+      ],
+      [
+       "structure/",
+       1497,
+       1990,
+       175,
+       30
+      ],
+      [
+       "pattern.",
+       1677,
+       1997,
+       132,
+       33
+      ]
+     ],
+     "text": "Practice; repetitive manipulation of one structure/ pattern.",
+     "x0": 722,
+     "x1": 1809,
+     "y0": 1988,
+     "y1": 2030,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 722,
+   "x1": 1809,
+   "y0": 1988,
+   "y1": 2030,
+   "kind": "body",
+   "cells": [
+    [
+     722
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Practice; repetitive manipulation of one structure/ pattern.",
+   "size": 13.35,
+   "text": "Practice; repetitive manipulation of one structure/ pattern.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(10-2)",
+       727,
+       2068,
+       145,
+       40
+      ],
+      [
+       "Michael:",
+       906,
+       2070,
+       169,
+       31
+      ],
+      [
+       "I",
+       1112,
+       2072,
+       9,
+       29
+      ],
+      [
+       "can",
+       1143,
+       2082,
+       57,
+       19
+      ],
+      [
+       "handle",
+       1222,
+       2071,
+       114,
+       31
+      ],
+      [
+       "it,",
+       1358,
+       2072,
+       39,
+       36
+      ],
+      [
+       "Hannah",
+       1426,
+       2071,
+       136,
+       31
+      ],
+      [
+       "can",
+       1585,
+       2083,
+       57,
+       19
+      ],
+      [
+       "handle",
+       1664,
+       2072,
+       115,
+       31
+      ],
+      [
+       "it.",
+       1800,
+       2073,
+       34,
+       30
+      ],
+      [
+       "WE",
+       1869,
+       2074,
+       69,
+       29
+      ]
+     ],
+     "text": "(10-2) Michael: I can handle it, Hannah can handle it. WE",
+     "x0": 727,
+     "x1": 1938,
+     "y0": 2068,
+     "y1": 2108,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 727,
+   "x1": 1938,
+   "y0": 2068,
+   "y1": 2108,
+   "kind": "example",
+   "cells": [
+    [
+     727,
+     872
+    ]
+   ],
+   "style": "example",
+   "num": "10-2",
+   "title": "Michael: I can handle it, Hannah can handle it. WE",
+   "size": 13.35,
+   "text": "(10-2) Michael: I can handle it, Hannah can handle it. WE",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "can",
+       1111,
+       2142,
+       58,
+       20
+      ],
+      [
+       "handle",
+       1187,
+       2131,
+       114,
+       31
+      ],
+      [
+       "it.",
+       1320,
+       2133,
+       32,
+       29
+      ]
+     ],
+     "text": "can handle it.",
+     "x0": 1111,
+     "x1": 1352,
+     "y0": 2131,
+     "y1": 2162,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1111,
+   "x1": 1352,
+   "y0": 2131,
+   "y1": 2162,
+   "kind": "body",
+   "cells": [
+    [
+     1111
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "can handle it.",
+   "size": 12.77,
+   "text": "can handle it.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       724,
+       2214,
+       70,
+       31
+      ],
+      [
+       "chief",
+       813,
+       2213,
+       91,
+       32
+      ],
+      [
+       "exponent",
+       919,
+       2222,
+       164,
+       33
+      ],
+      [
+       "of",
+       1106,
+       2214,
+       40,
+       31
+      ],
+      [
+       "the",
+       1162,
+       2214,
+       53,
+       31
+      ],
+      [
+       "behaviourist",
+       1238,
+       2214,
+       214,
+       31
+      ],
+      [
+       "view",
+       1473,
+       2216,
+       85,
+       29
+      ],
+      [
+       "is",
+       1581,
+       2216,
+       23,
+       30
+      ],
+      [
+       "B.",
+       1627,
+       2216,
+       37,
+       30
+      ],
+      [
+       "F.",
+       1701,
+       2217,
+       31,
+       29
+      ],
+      [
+       "Skinners.",
+       1768,
+       2215,
+       158,
+       32
+      ]
+     ],
+     "text": "The chief exponent of the behaviourist view is B. F. Skinners.",
+     "x0": 724,
+     "x1": 1926,
+     "y0": 2213,
+     "y1": 2255,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "This",
+       632,
+       2274,
+       76,
+       30
+      ],
+      [
+       "view",
+       731,
+       2275,
+       85,
+       29
+      ],
+      [
+       "was",
+       843,
+       2285,
+       62,
+       19
+      ],
+      [
+       "prevalent",
+       934,
+       2274,
+       161,
+       41
+      ],
+      [
+       "before",
+       1123,
+       2274,
+       110,
+       31
+      ],
+      [
+       "the",
+       1263,
+       2274,
+       52,
+       31
+      ],
+      [
+       "1960s,",
+       1346,
+       2276,
+       116,
+       37
+      ],
+      [
+       "after",
+       1497,
+       2275,
+       76,
+       31
+      ],
+      [
+       "that",
+       1601,
+       2275,
+       65,
+       31
+      ],
+      [
+       "it",
+       1695,
+       2277,
+       23,
+       29
+      ],
+      [
+       "was",
+       1746,
+       2287,
+       62,
+       19
+      ],
+      [
+       "under",
+       1838,
+       2276,
+       102,
+       30
+      ]
+     ],
+     "text": "This view was prevalent before the 1960s, after that it was under",
+     "x0": 632,
+     "x1": 1940,
+     "y0": 2274,
+     "y1": 2315,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "challenge",
+       632,
+       2333,
+       161,
+       41
+      ],
+      [
+       "and",
+       812,
+       2334,
+       62,
+       31
+      ],
+      [
+       "criticism",
+       892,
+       2335,
+       148,
+       30
+      ],
+      [
+       "for",
+       1058,
+       2334,
+       48,
+       31
+      ],
+      [
+       "its",
+       1124,
+       2336,
+       36,
+       29
+      ],
+      [
+       "deficiencies",
+       1179,
+       2334,
+       200,
+       31
+      ],
+      [
+       "discovered",
+       1398,
+       2335,
+       186,
+       30
+      ],
+      [
+       "later.",
+       1602,
+       2335,
+       84,
+       31
+      ]
+     ],
+     "text": "challenge and criticism for its deficiencies discovered later.",
+     "x0": 632,
+     "x1": 1686,
+     "y0": 2333,
+     "y1": 2374,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 724,
+   "x1": 1940,
+   "y0": 2213,
+   "y1": 2374,
+   "kind": "body",
+   "cells": [
+    [
+     724
+    ],
+    [
+     632
+    ],
+    [
+     632
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The chief exponent of the behaviourist view is B. F. Skinners. This view was prevalent before the 1960s, after that it was under challenge and criticism for its deficiencies discovered later.",
+   "size": 12.59,
+   "text": "The chief exponent of the behaviourist view is B. F. Skinners. This view was prevalent before the 1960s, after that it was under challenge and criticism for its deficiencies discovered later.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Look",
+       724,
+       2393,
+       91,
+       31
+      ],
+      [
+       "at",
+       833,
+       2402,
+       29,
+       22
+      ],
+      [
+       "the",
+       880,
+       2393,
+       54,
+       31
+      ],
+      [
+       "following",
+       952,
+       2393,
+       168,
+       42
+      ],
+      [
+       "example:",
+       1138,
+       2394,
+       161,
+       41
+      ]
+     ],
+     "text": "Look at the following example:",
+     "x0": 724,
+     "x1": 1299,
+     "y0": 2393,
+     "y1": 2435,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 724,
+   "x1": 1299,
+   "y0": 2393,
+   "y1": 2435,
+   "kind": "body",
+   "cells": [
+    [
+     724
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Look at the following example:",
+   "size": 12.95,
+   "text": "Look at the following example:",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(10-3)",
+       727,
+       2474,
+       146,
+       39
+      ],
+      [
+       "Peter",
+       907,
+       2477,
+       105,
+       30
+      ],
+      [
+       "(25",
+       1032,
+       2474,
+       62,
+       40
+      ],
+      [
+       "months)",
+       1116,
+       2474,
+       148,
+       39
+      ]
+     ],
+     "text": "(10-3) Peter (25 months)",
+     "x0": 727,
+     "x1": 1264,
+     "y0": 2474,
+     "y1": 2514,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 727,
+   "x1": 1264,
+   "y0": 2474,
+   "y1": 2514,
+   "kind": "example",
+   "cells": [
+    [
+     727,
+     873
+    ]
+   ],
+   "style": "example",
+   "num": "10-3",
+   "title": "Peter (25 months)",
+   "size": 15.38,
+   "text": "(10-3) Peter (25 months)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(Peter,",
+       911,
+       2534,
+       133,
+       39
+      ],
+      [
+       "Patsy,",
+       1077,
+       2537,
+       106,
+       39
+      ],
+      [
+       "and",
+       1216,
+       2536,
+       62,
+       31
+      ],
+      [
+       "Lois",
+       1306,
+       2538,
+       71,
+       29
+      ],
+      [
+       "are",
+       1405,
+       2548,
+       50,
+       19
+      ],
+      [
+       "playing",
+       1483,
+       2537,
+       127,
+       40
+      ],
+      [
+       "with",
+       1637,
+       2537,
+       79,
+       31
+      ],
+      [
+       "pencil",
+       1745,
+       2538,
+       104,
+       40
+      ],
+      [
+       "and",
+       1878,
+       2538,
+       62,
+       30
+      ]
+     ],
+     "text": "(Peter, Patsy, and Lois are playing with pencil and",
+     "x0": 911,
+     "x1": 1940,
+     "y0": 2534,
+     "y1": 2578,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "paper",
+       907,
+       2593,
+       115,
+       43
+      ],
+      [
+       ")",
+       1009,
+       2589,
+       18,
+       51
+      ]
+     ],
+     "text": "paper )",
+     "x0": 907,
+     "x1": 1027,
+     "y0": 2589,
+     "y1": 2640,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 911,
+   "x1": 1940,
+   "y0": 2534,
+   "y1": 2640,
+   "kind": "body",
+   "cells": [
+    [
+     911
+    ],
+    [
+     907
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "(Peter, Patsy, and Lois are playing with pencil and paper )",
+   "size": 13.35,
+   "text": "(Peter, Patsy, and Lois are playing with pencil and paper )",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Peter:",
+       907,
+       2656,
+       117,
+       30
+      ],
+      [
+       "(indicating",
+       1063,
+       2653,
+       197,
+       43
+      ],
+      [
+       "he",
+       1278,
+       2656,
+       39,
+       30
+      ],
+      [
+       "wants",
+       1336,
+       2664,
+       100,
+       22
+      ],
+      [
+       "Patsy",
+       1456,
+       2658,
+       88,
+       38
+      ],
+      [
+       "to",
+       1564,
+       2664,
+       34,
+       23
+      ],
+      [
+       "draw)",
+       1619,
+       2655,
+       107,
+       39
+      ],
+      [
+       "Lois.",
+       1755,
+       2658,
+       81,
+       29
+      ],
+      [
+       "Lois",
+       1869,
+       2658,
+       70,
+       30
+      ]
+     ],
+     "text": "Peter: (indicating he wants Patsy to draw) Lois. Lois",
+     "x0": 907,
+     "x1": 1939,
+     "y0": 2653,
+     "y1": 2696,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 907,
+   "x1": 1939,
+   "y0": 2653,
+   "y1": 2696,
+   "kind": "body",
+   "cells": [
+    [
+     907
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Peter: (indicating he wants Patsy to draw) Lois. Lois",
+   "size": 13.35,
+   "text": "Peter: (indicating he wants Patsy to draw) Lois. Lois",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "too.",
+       1061,
+       2723,
+       66,
+       22
+      ],
+      [
+       "Patsy.",
+       1159,
+       2717,
+       98,
+       38
+      ],
+      [
+       "Lois",
+       1288,
+       2717,
+       71,
+       29
+      ],
+      [
+       "too!",
+       1378,
+       2716,
+       73,
+       35
+      ]
+     ],
+     "text": "too. Patsy. Lois too!",
+     "x0": 1061,
+     "x1": 1451,
+     "y0": 2716,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 1061,
+   "x1": 1451,
+   "y0": 2716,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     1061
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "too. Patsy. Lois too!",
+   "size": 13.7,
+   "text": "too. Patsy. Lois too!",
+   "nlines": 1
+  }
+ ]
+}

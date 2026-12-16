@@ -1,0 +1,2825 @@
+{
+ "page": 1,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 600,
+ "right_margin": 1914,
+ "body_size": 13.24,
+ "leading": 60,
+ "gap_med": 17,
+ "banners": [
+  {
+   "text": "some recent trends",
+   "x0": 596,
+   "x1": 1111,
+   "y0": 2271,
+   "y1": 2346,
+   "bar": [
+    28,
+    2243,
+    1243,
+    2337
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 7 Language Change",
+   "x0": 1448,
+   "x1": 1888,
+   "y0": 2904,
+   "y1": 2938
+  },
+  {
+   "text": "103",
+   "x0": 1943,
+   "x1": 2007,
+   "y0": 2912,
+   "y1": 2941
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "once",
+       600,
+       298,
+       82,
+       19
+      ],
+      [
+       "had",
+       701,
+       286,
+       61,
+       31
+      ],
+      [
+       "the",
+       781,
+       286,
+       53,
+       32
+      ],
+      [
+       "restricted",
+       852,
+       286,
+       160,
+       32
+      ],
+      [
+       "meaning",
+       1032,
+       288,
+       152,
+       40
+      ],
+      [
+       "“forty",
+       1205,
+       285,
+       110,
+       43
+      ],
+      [
+       "days’",
+       1336,
+       287,
+       82,
+       41
+      ],
+      [
+       "isolation”",
+       1440,
+       284,
+       169,
+       35
+      ],
+      [
+       ",",
+       1625,
+       314,
+       8,
+       12
+      ],
+      [
+       "and",
+       1660,
+       287,
+       61,
+       31
+      ],
+      [
+       "bird",
+       1743,
+       287,
+       60,
+       32
+      ],
+      [
+       "once",
+       1822,
+       299,
+       83,
+       20
+      ]
+     ],
+     "text": "once had the restricted meaning “forty days’ isolation” , and bird once",
+     "x0": 600,
+     "x1": 1905,
+     "y0": 284,
+     "y1": 328,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meant",
+       600,
+       356,
+       107,
+       22
+      ],
+      [
+       "“young",
+       727,
+       346,
+       135,
+       42
+      ],
+      [
+       "bird”.",
+       879,
+       345,
+       107,
+       33
+      ],
+      [
+       "Another",
+       1016,
+       348,
+       148,
+       30
+      ],
+      [
+       "interesting",
+       1180,
+       349,
+       183,
+       39
+      ],
+      [
+       "example",
+       1380,
+       348,
+       145,
+       40
+      ],
+      [
+       "is",
+       1543,
+       349,
+       23,
+       29
+      ],
+      [
+       "that",
+       1584,
+       348,
+       65,
+       31
+      ],
+      [
+       "the",
+       1666,
+       348,
+       53,
+       30
+      ],
+      [
+       "invention",
+       1737,
+       349,
+       167,
+       30
+      ]
+     ],
+     "text": "meant “young bird”. Another interesting example is that the invention",
+     "x0": 600,
+     "x1": 1904,
+     "y0": 345,
+     "y1": 388,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       600,
+       407,
+       40,
+       30
+      ],
+      [
+       "steam-powered",
+       651,
+       407,
+       269,
+       41
+      ],
+      [
+       "boats",
+       937,
+       407,
+       88,
+       31
+      ],
+      [
+       "gave",
+       1044,
+       418,
+       77,
+       30
+      ],
+      [
+       "the",
+       1141,
+       407,
+       53,
+       31
+      ],
+      [
+       "verb",
+       1215,
+       407,
+       76,
+       31
+      ],
+      [
+       "“sail”",
+       1314,
+       405,
+       101,
+       33
+      ],
+      [
+       "an",
+       1442,
+       419,
+       38,
+       19
+      ],
+      [
+       "opportunity",
+       1502,
+       408,
+       210,
+       40
+      ],
+      [
+       "to",
+       1733,
+       416,
+       33,
+       22
+      ],
+      [
+       "extend",
+       1788,
+       408,
+       118,
+       30
+      ]
+     ],
+     "text": "of steam-powered boats gave the verb “sail” an opportunity to extend",
+     "x0": 600,
+     "x1": 1906,
+     "y0": 405,
+     "y1": 448,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "its",
+       600,
+       467,
+       35,
+       30
+      ],
+      [
+       "dominion",
+       654,
+       466,
+       171,
+       31
+      ],
+      [
+       "to",
+       843,
+       474,
+       33,
+       23
+      ],
+      [
+       "boats",
+       895,
+       466,
+       88,
+       31
+      ],
+      [
+       "without",
+       1001,
+       466,
+       139,
+       31
+      ],
+      [
+       "sails.",
+       1158,
+       466,
+       75,
+       31
+      ]
+     ],
+     "text": "its dominion to boats without sails.",
+     "x0": 600,
+     "x1": 1233,
+     "y0": 466,
+     "y1": 497,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 600,
+   "x1": 1906,
+   "y0": 284,
+   "y1": 497,
+   "kind": "body",
+   "cells": [
+    [
+     600
+    ],
+    [
+     600
+    ],
+    [
+     600
+    ],
+    [
+     600
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "once had the restricted meaning “forty days’ isolation” , and bird once meant “young bird”. Another interesting example is that the invention of steam-powered boats gave the verb “sail” an opportunity to extend its dominion to boats without sails.",
+   "size": 12.84,
+   "text": "once had the restricted meaning “forty days’ isolation” , and bird once meant “young bird”. Another interesting example is that the invention of steam-powered boats gave the verb “sail” an opportunity to extend its dominion to boats without sails.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "2)",
+       597,
+       586,
+       38,
+       38
+      ],
+      [
+       "Semantic",
+       668,
+       586,
+       183,
+       30
+      ],
+      [
+       "narrowing",
+       869,
+       586,
+       206,
+       40
+      ]
+     ],
+     "text": "2) Semantic narrowing",
+     "x0": 597,
+     "x1": 1075,
+     "y0": 586,
+     "y1": 626,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 597,
+   "x1": 1075,
+   "y0": 586,
+   "y1": 626,
+   "kind": "heading",
+   "cells": [
+    [
+     597
+    ]
+   ],
+   "style": "heading",
+   "num": "2)",
+   "title": "Semantic narrowing",
+   "size": 13.89,
+   "text": "2) Semantic narrowing",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "On",
+       692,
+       646,
+       58,
+       30
+      ],
+      [
+       "the",
+       769,
+       645,
+       52,
+       31
+      ],
+      [
+       "other",
+       841,
+       645,
+       92,
+       32
+      ],
+      [
+       "hand,",
+       949,
+       646,
+       101,
+       38
+      ],
+      [
+       "semantic",
+       1073,
+       647,
+       150,
+       30
+      ],
+      [
+       "change",
+       1241,
+       646,
+       121,
+       41
+      ],
+      [
+       "has",
+       1380,
+       646,
+       52,
+       31
+      ],
+      [
+       "narrowed",
+       1449,
+       646,
+       170,
+       31
+      ],
+      [
+       "the",
+       1635,
+       646,
+       53,
+       31
+      ],
+      [
+       "meaning",
+       1705,
+       648,
+       151,
+       39
+      ],
+      [
+       "of",
+       1873,
+       646,
+       40,
+       31
+      ]
+     ],
+     "text": "On the other hand, semantic change has narrowed the meaning of",
+     "x0": 692,
+     "x1": 1913,
+     "y0": 645,
+     "y1": 687,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "some",
+       599,
+       716,
+       90,
+       20
+      ],
+      [
+       "words",
+       707,
+       705,
+       106,
+       31
+      ],
+      [
+       "which",
+       836,
+       705,
+       109,
+       31
+      ],
+      [
+       "are",
+       970,
+       717,
+       50,
+       19
+      ],
+      [
+       "still",
+       1045,
+       705,
+       58,
+       31
+      ],
+      [
+       "used",
+       1129,
+       705,
+       77,
+       31
+      ],
+      [
+       "in",
+       1230,
+       707,
+       34,
+       29
+      ],
+      [
+       "Modern",
+       1288,
+       706,
+       143,
+       31
+      ],
+      [
+       "English.",
+       1456,
+       705,
+       139,
+       42
+      ],
+      [
+       "“Hound”",
+       1636,
+       704,
+       166,
+       33
+      ],
+      [
+       ",",
+       1818,
+       733,
+       7,
+       11
+      ],
+      [
+       "for",
+       1856,
+       706,
+       51,
+       31
+      ]
+     ],
+     "text": "some words which are still used in Modern English. “Hound” , for",
+     "x0": 599,
+     "x1": 1907,
+     "y0": 704,
+     "y1": 747,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "example,",
+       600,
+       765,
+       162,
+       40
+      ],
+      [
+       "which",
+       790,
+       765,
+       108,
+       31
+      ],
+      [
+       "used",
+       924,
+       765,
+       77,
+       31
+      ],
+      [
+       "to",
+       1027,
+       774,
+       34,
+       22
+      ],
+      [
+       "be",
+       1086,
+       765,
+       41,
+       31
+      ],
+      [
+       "the",
+       1153,
+       766,
+       53,
+       30
+      ],
+      [
+       "general",
+       1233,
+       766,
+       124,
+       40
+      ],
+      [
+       "term",
+       1384,
+       774,
+       81,
+       23
+      ],
+      [
+       "for",
+       1490,
+       766,
+       51,
+       31
+      ],
+      [
+       "“dog”,",
+       1568,
+       763,
+       144,
+       43
+      ],
+      [
+       "has",
+       1744,
+       766,
+       52,
+       31
+      ],
+      [
+       "been",
+       1822,
+       766,
+       83,
+       31
+      ]
+     ],
+     "text": "example, which used to be the general term for “dog”, has been",
+     "x0": 600,
+     "x1": 1905,
+     "y0": 763,
+     "y1": 806,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "narrowed",
+       600,
+       825,
+       167,
+       30
+      ],
+      [
+       "to",
+       787,
+       833,
+       33,
+       22
+      ],
+      [
+       "a",
+       844,
+       836,
+       16,
+       19
+      ],
+      [
+       "special",
+       883,
+       824,
+       112,
+       41
+      ],
+      [
+       "kind",
+       1019,
+       825,
+       77,
+       31
+      ],
+      [
+       "of",
+       1120,
+       825,
+       41,
+       30
+      ],
+      [
+       "dog.",
+       1178,
+       825,
+       75,
+       41
+      ],
+      [
+       "Interestingly,",
+       1290,
+       825,
+       234,
+       41
+      ],
+      [
+       "girl,",
+       1549,
+       826,
+       70,
+       40
+      ],
+      [
+       "once",
+       1649,
+       837,
+       83,
+       19
+      ],
+      [
+       "meaning",
+       1756,
+       827,
+       151,
+       40
+      ]
+     ],
+     "text": "narrowed to a special kind of dog. Interestingly, girl, once meaning",
+     "x0": 600,
+     "x1": 1907,
+     "y0": 824,
+     "y1": 867,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“young",
+       602,
+       883,
+       136,
+       42
+      ],
+      [
+       "person",
+       761,
+       895,
+       114,
+       30
+      ],
+      [
+       "of",
+       900,
+       884,
+       40,
+       31
+      ],
+      [
+       "either",
+       957,
+       884,
+       101,
+       31
+      ],
+      [
+       "sex”",
+       1080,
+       882,
+       77,
+       33
+      ],
+      [
+       ",",
+       1173,
+       911,
+       8,
+       12
+      ],
+      [
+       "now",
+       1211,
+       896,
+       77,
+       19
+      ],
+      [
+       "refers",
+       1312,
+       884,
+       93,
+       32
+      ],
+      [
+       "to",
+       1429,
+       893,
+       34,
+       23
+      ],
+      [
+       "“young",
+       1490,
+       883,
+       140,
+       43
+      ],
+      [
+       "people",
+       1653,
+       885,
+       116,
+       41
+      ],
+      [
+       "of",
+       1795,
+       885,
+       40,
+       31
+      ],
+      [
+       "the",
+       1852,
+       885,
+       53,
+       32
+      ]
+     ],
+     "text": "“young person of either sex” , now refers to “young people of the",
+     "x0": 602,
+     "x1": 1905,
+     "y0": 882,
+     "y1": 926,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "female",
+       600,
+       943,
+       112,
+       32
+      ],
+      [
+       "sex”.",
+       730,
+       941,
+       91,
+       34
+      ],
+      [
+       "Here",
+       853,
+       946,
+       86,
+       29
+      ],
+      [
+       "are",
+       958,
+       956,
+       49,
+       19
+      ],
+      [
+       "a",
+       1026,
+       956,
+       16,
+       19
+      ],
+      [
+       "few",
+       1060,
+       944,
+       63,
+       31
+      ],
+      [
+       "more",
+       1141,
+       956,
+       91,
+       19
+      ],
+      [
+       "examples:",
+       1251,
+       945,
+       175,
+       41
+      ]
+     ],
+     "text": "female sex”. Here are a few more examples:",
+     "x0": 600,
+     "x1": 1426,
+     "y0": 941,
+     "y1": 986,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 692,
+   "x1": 1913,
+   "y0": 645,
+   "y1": 986,
+   "kind": "body",
+   "cells": [
+    [
+     692
+    ],
+    [
+     599
+    ],
+    [
+     600
+    ],
+    [
+     600
+    ],
+    [
+     602
+    ],
+    [
+     600
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "On the other hand, semantic change has narrowed the meaning of some words which are still used in Modern English. “Hound” , for example, which used to be the general term for “dog”, has been narrowed to a special kind of dog. Interestingly, girl, once meaning “young person of either sex” , now refers to “young people of the female sex”. Here are a few more examples:",
+   "size": 13.24,
+   "text": "On the other hand, semantic change has narrowed the meaning of some words which are still used in Modern English. “Hound” , for example, which used to be the general term for “dog”, has been narrowed to a special kind of dog. Interestingly, girl, once meaning “young person of either sex” , now refers to “young people of the female sex”. Here are a few more examples:",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Word",
+       691,
+       1023,
+       113,
+       49
+      ],
+      [
+       "Narrowing",
+       968,
+       1028,
+       216,
+       40
+      ],
+      [
+       "of",
+       1201,
+       1027,
+       46,
+       31
+      ],
+      [
+       "Meaning",
+       1257,
+       1028,
+       173,
+       40
+      ]
+     ],
+     "text": "Word Narrowing of Meaning",
+     "x0": 691,
+     "x1": 1430,
+     "y0": 1023,
+     "y1": 1072,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 691,
+   "x1": 1430,
+   "y0": 1023,
+   "y1": 1072,
+   "kind": "body",
+   "cells": [
+    [
+     691,
+     968
+    ]
+   ],
+   "col2_x": 968,
+   "style": "table",
+   "num": null,
+   "title": "Word Narrowing of Meaning",
+   "size": 17.87,
+   "text": "Word Narrowing of Meaning",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "deer",
+       693,
+       1086,
+       63,
+       31
+      ],
+      [
+       "any",
+       968,
+       1098,
+       60,
+       30
+      ],
+      [
+       "animal",
+       1046,
+       1087,
+       114,
+       31
+      ],
+      [
+       "—",
+       1176,
+       1098,
+       45,
+       16
+      ],
+      [
+       "a",
+       1226,
+       1083,
+       18,
+       50
+      ],
+      [
+       "particular",
+       1272,
+       1087,
+       164,
+       41
+      ],
+      [
+       "kind",
+       1454,
+       1088,
+       78,
+       30
+      ],
+      [
+       "of",
+       1551,
+       1087,
+       40,
+       31
+      ],
+      [
+       "animal",
+       1602,
+       1088,
+       113,
+       31
+      ]
+     ],
+     "text": "deer any animal — a particular kind of animal",
+     "x0": 693,
+     "x1": 1715,
+     "y0": 1083,
+     "y1": 1133,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 693,
+   "x1": 1715,
+   "y0": 1083,
+   "y1": 1133,
+   "kind": "body",
+   "cells": [
+    [
+     693,
+     968
+    ]
+   ],
+   "col2_x": 968,
+   "style": "table",
+   "num": null,
+   "title": "deer any animal — a particular kind of animal",
+   "size": 15.7,
+   "text": "deer any animal — a particular kind of animal",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "meat",
+       693,
+       1142,
+       75,
+       48
+      ],
+      [
+       "food",
+       968,
+       1146,
+       79,
+       31
+      ],
+      [
+       "—",
+       1064,
+       1158,
+       44,
+       16
+      ],
+      [
+       "edible",
+       1127,
+       1147,
+       102,
+       30
+      ],
+      [
+       "part",
+       1248,
+       1155,
+       67,
+       32
+      ],
+      [
+       "of",
+       1333,
+       1147,
+       40,
+       31
+      ],
+      [
+       "an",
+       1384,
+       1159,
+       39,
+       19
+      ],
+      [
+       "animal",
+       1441,
+       1147,
+       115,
+       31
+      ]
+     ],
+     "text": "meat food — edible part of an animal",
+     "x0": 693,
+     "x1": 1556,
+     "y0": 1142,
+     "y1": 1190,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 693,
+   "x1": 1556,
+   "y0": 1142,
+   "y1": 1190,
+   "kind": "body",
+   "cells": [
+    [
+     693,
+     968
+    ]
+   ],
+   "col2_x": 968,
+   "style": "table",
+   "num": null,
+   "title": "meat food — edible part of an animal",
+   "size": 16.32,
+   "text": "meat food — edible part of an animal",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "corn",
+       692,
+       1217,
+       60,
+       19
+      ],
+      [
+       "grain",
+       968,
+       1208,
+       86,
+       39
+      ],
+      [
+       "—",
+       1070,
+       1218,
+       45,
+       15
+      ],
+      [
+       "a",
+       1120,
+       1203,
+       16,
+       48
+      ],
+      [
+       "particular",
+       1167,
+       1207,
+       164,
+       40
+      ],
+      [
+       "grain",
+       1348,
+       1208,
+       87,
+       39
+      ]
+     ],
+     "text": "corn grain — a particular grain",
+     "x0": 692,
+     "x1": 1435,
+     "y0": 1203,
+     "y1": 1251,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 692,
+   "x1": 1435,
+   "y0": 1203,
+   "y1": 1251,
+   "kind": "body",
+   "cells": [
+    [
+     692,
+     968
+    ]
+   ],
+   "col2_x": 968,
+   "style": "table",
+   "num": null,
+   "title": "corn grain — a particular grain",
+   "size": 17.0,
+   "text": "corn grain — a particular grain",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "3)",
+       598,
+       1327,
+       37,
+       37
+      ],
+      [
+       "Semantic",
+       669,
+       1326,
+       183,
+       30
+      ],
+      [
+       "shift",
+       871,
+       1325,
+       82,
+       31
+      ]
+     ],
+     "text": "3) Semantic shift",
+     "x0": 598,
+     "x1": 953,
+     "y0": 1325,
+     "y1": 1364,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 598,
+   "x1": 953,
+   "y0": 1325,
+   "y1": 1364,
+   "kind": "heading",
+   "cells": [
+    [
+     598
+    ]
+   ],
+   "style": "heading",
+   "num": "3)",
+   "title": "Semantic shift",
+   "size": 14.07,
+   "text": "3) Semantic shift",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       692,
+       1385,
+       71,
+       31
+      ],
+      [
+       "fact",
+       781,
+       1385,
+       61,
+       31
+      ],
+      [
+       "that",
+       859,
+       1386,
+       66,
+       30
+      ],
+      [
+       "a",
+       942,
+       1397,
+       16,
+       19
+      ],
+      [
+       "lexical",
+       976,
+       1385,
+       109,
+       32
+      ],
+      [
+       "item",
+       1104,
+       1387,
+       79,
+       30
+      ],
+      [
+       "may",
+       1202,
+       1397,
+       72,
+       30
+      ],
+      [
+       "undergo",
+       1294,
+       1386,
+       145,
+       41
+      ],
+      [
+       "a",
+       1448,
+       1381,
+       18,
+       51
+      ],
+      [
+       "shift",
+       1495,
+       1386,
+       73,
+       32
+      ],
+      [
+       "in",
+       1587,
+       1388,
+       33,
+       29
+      ],
+      [
+       "meaning",
+       1639,
+       1388,
+       152,
+       40
+      ],
+      [
+       "is",
+       1809,
+       1388,
+       23,
+       30
+      ],
+      [
+       "the",
+       1853,
+       1387,
+       53,
+       31
+      ]
+     ],
+     "text": "The fact that a lexical item may undergo a shift in meaning is the",
+     "x0": 692,
+     "x1": 1906,
+     "y0": 1381,
+     "y1": 1432,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "third",
+       601,
+       1445,
+       83,
+       31
+      ],
+      [
+       "kind",
+       702,
+       1446,
+       78,
+       30
+      ],
+      [
+       "of",
+       798,
+       1445,
+       40,
+       31
+      ],
+      [
+       "semantic",
+       848,
+       1447,
+       151,
+       30
+      ],
+      [
+       "change.",
+       1018,
+       1446,
+       132,
+       40
+      ],
+      [
+       "The",
+       1181,
+       1446,
+       71,
+       31
+      ],
+      [
+       "word",
+       1272,
+       1446,
+       93,
+       31
+      ],
+      [
+       "inn",
+       1385,
+       1448,
+       49,
+       29
+      ],
+      [
+       "refers",
+       1455,
+       1446,
+       93,
+       31
+      ],
+      [
+       "to",
+       1568,
+       1455,
+       33,
+       22
+      ],
+      [
+       "a",
+       1621,
+       1458,
+       16,
+       19
+      ],
+      [
+       "small",
+       1656,
+       1447,
+       86,
+       30
+      ],
+      [
+       "hotel",
+       1762,
+       1447,
+       88,
+       31
+      ],
+      [
+       "or",
+       1871,
+       1458,
+       37,
+       20
+      ]
+     ],
+     "text": "third kind of semantic change. The word inn refers to a small hotel or",
+     "x0": 601,
+     "x1": 1908,
+     "y0": 1445,
+     "y1": 1486,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "pub,",
+       600,
+       1505,
+       83,
+       40
+      ],
+      [
+       "usually",
+       707,
+       1505,
+       117,
+       40
+      ],
+      [
+       "an",
+       841,
+       1516,
+       39,
+       20
+      ],
+      [
+       "old",
+       896,
+       1505,
+       54,
+       31
+      ],
+      [
+       "one.",
+       967,
+       1517,
+       73,
+       19
+      ],
+      [
+       "But",
+       1068,
+       1507,
+       64,
+       29
+      ],
+      [
+       "now",
+       1148,
+       1517,
+       78,
+       19
+      ],
+      [
+       "a",
+       1242,
+       1517,
+       16,
+       19
+      ],
+      [
+       "well-known",
+       1272,
+       1506,
+       216,
+       31
+      ],
+      [
+       "nice",
+       1504,
+       1508,
+       72,
+       29
+      ],
+      [
+       "hotel",
+       1592,
+       1506,
+       88,
+       31
+      ],
+      [
+       "may",
+       1696,
+       1518,
+       73,
+       29
+      ],
+      [
+       "use",
+       1785,
+       1518,
+       53,
+       19
+      ],
+      [
+       "inn",
+       1857,
+       1509,
+       49,
+       28
+      ]
+     ],
+     "text": "pub, usually an old one. But now a well-known nice hotel may use inn",
+     "x0": 600,
+     "x1": 1906,
+     "y0": 1505,
+     "y1": 1547,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "as",
+       601,
+       1576,
+       28,
+       19
+      ],
+      [
+       "its",
+       648,
+       1565,
+       36,
+       30
+      ],
+      [
+       "name,",
+       703,
+       1576,
+       110,
+       26
+      ],
+      [
+       "such",
+       835,
+       1565,
+       77,
+       30
+      ],
+      [
+       "as",
+       929,
+       1576,
+       28,
+       19
+      ],
+      [
+       "Holiday",
+       974,
+       1565,
+       129,
+       40
+      ],
+      [
+       "Inn.",
+       1119,
+       1567,
+       64,
+       28
+      ],
+      [
+       "This",
+       1211,
+       1565,
+       77,
+       31
+      ],
+      [
+       "is",
+       1304,
+       1567,
+       23,
+       29
+      ],
+      [
+       "an",
+       1343,
+       1576,
+       39,
+       20
+      ],
+      [
+       "example",
+       1399,
+       1566,
+       144,
+       40
+      ],
+      [
+       "illustrating",
+       1560,
+       1565,
+       183,
+       41
+      ],
+      [
+       "how",
+       1758,
+       1566,
+       79,
+       30
+      ],
+      [
+       "the",
+       1853,
+       1566,
+       53,
+       31
+      ]
+     ],
+     "text": "as its name, such as Holiday Inn. This is an example illustrating how the",
+     "x0": 601,
+     "x1": 1906,
+     "y0": 1565,
+     "y1": 1606,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "meaning",
+       600,
+       1625,
+       151,
+       39
+      ],
+      [
+       "of",
+       768,
+       1624,
+       40,
+       30
+      ],
+      [
+       "a",
+       819,
+       1635,
+       16,
+       19
+      ],
+      [
+       "word",
+       852,
+       1624,
+       94,
+       30
+      ],
+      [
+       "may",
+       963,
+       1635,
+       73,
+       29
+      ],
+      [
+       "be",
+       1053,
+       1624,
+       40,
+       30
+      ],
+      [
+       "elevated.",
+       1112,
+       1624,
+       152,
+       31
+      ],
+      [
+       "The",
+       1294,
+       1624,
+       72,
+       31
+      ],
+      [
+       "overworked",
+       1385,
+       1624,
+       214,
+       31
+      ],
+      [
+       "Modern",
+       1616,
+       1625,
+       144,
+       30
+      ],
+      [
+       "English",
+       1778,
+       1625,
+       128,
+       40
+      ]
+     ],
+     "text": "meaning of a word may be elevated. The overworked Modern English",
+     "x0": 600,
+     "x1": 1906,
+     "y0": 1624,
+     "y1": 1665,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "word",
+       600,
+       1683,
+       94,
+       31
+      ],
+      [
+       "nice",
+       712,
+       1685,
+       58,
+       29
+      ],
+      [
+       "meant",
+       786,
+       1692,
+       108,
+       22
+      ],
+      [
+       "“ignorant”",
+       913,
+       1681,
+       192,
+       43
+      ],
+      [
+       "a",
+       1132,
+       1695,
+       16,
+       19
+      ],
+      [
+       "thousand",
+       1168,
+       1683,
+       158,
+       32
+      ],
+      [
+       "years",
+       1344,
+       1695,
+       86,
+       29
+      ],
+      [
+       "ago,",
+       1450,
+       1695,
+       78,
+       29
+      ],
+      [
+       "another",
+       1554,
+       1684,
+       134,
+       31
+      ],
+      [
+       "example",
+       1708,
+       1684,
+       144,
+       41
+      ],
+      [
+       "of",
+       1874,
+       1684,
+       40,
+       31
+      ]
+     ],
+     "text": "word nice meant “ignorant” a thousand years ago, another example of",
+     "x0": 600,
+     "x1": 1914,
+     "y0": 1681,
+     "y1": 1725,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "elevation",
+       601,
+       1743,
+       158,
+       31
+      ],
+      [
+       "in",
+       781,
+       1744,
+       33,
+       30
+      ],
+      [
+       "meaning.",
+       840,
+       1745,
+       159,
+       39
+      ],
+      [
+       "In",
+       1040,
+       1745,
+       35,
+       29
+      ],
+      [
+       "contrast,",
+       1103,
+       1752,
+       151,
+       29
+      ],
+      [
+       "the",
+       1288,
+       1744,
+       53,
+       31
+      ],
+      [
+       "meaning",
+       1368,
+       1745,
+       151,
+       39
+      ],
+      [
+       "of",
+       1545,
+       1744,
+       40,
+       31
+      ],
+      [
+       "a",
+       1605,
+       1755,
+       16,
+       20
+      ],
+      [
+       "word",
+       1648,
+       1744,
+       92,
+       31
+      ],
+      [
+       "may",
+       1768,
+       1756,
+       72,
+       29
+      ],
+      [
+       "be",
+       1867,
+       1744,
+       39,
+       31
+      ]
+     ],
+     "text": "elevation in meaning. In contrast, the meaning of a word may be",
+     "x0": 601,
+     "x1": 1906,
+     "y0": 1743,
+     "y1": 1785,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "degraded",
+       601,
+       1803,
+       159,
+       41
+      ],
+      [
+       "in",
+       777,
+       1804,
+       33,
+       30
+      ],
+      [
+       "the",
+       828,
+       1803,
+       53,
+       31
+      ],
+      [
+       "course",
+       900,
+       1815,
+       111,
+       19
+      ],
+      [
+       "of",
+       1030,
+       1803,
+       40,
+       31
+      ],
+      [
+       "time.",
+       1082,
+       1805,
+       87,
+       29
+      ],
+      [
+       "For",
+       1200,
+       1805,
+       60,
+       30
+      ],
+      [
+       "example,",
+       1277,
+       1804,
+       162,
+       41
+      ],
+      [
+       "[ust",
+       1465,
+       1804,
+       55,
+       31
+      ],
+      [
+       "used",
+       1536,
+       1804,
+       77,
+       31
+      ],
+      [
+       "to",
+       1631,
+       1813,
+       33,
+       22
+      ],
+      [
+       "mean",
+       1683,
+       1816,
+       93,
+       19
+      ],
+      [
+       "simply",
+       1794,
+       1804,
+       113,
+       41
+      ]
+     ],
+     "text": "degraded in the course of time. For example, [ust used to mean simply",
+     "x0": 601,
+     "x1": 1907,
+     "y0": 1803,
+     "y1": 1845,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“pleasure”",
+       603,
+       1861,
+       191,
+       43
+      ],
+      [
+       "with",
+       825,
+       1863,
+       79,
+       31
+      ],
+      [
+       "no",
+       931,
+       1875,
+       43,
+       19
+      ],
+      [
+       "negative",
+       1001,
+       1865,
+       144,
+       39
+      ],
+      [
+       "or",
+       1172,
+       1875,
+       36,
+       19
+      ],
+      [
+       "sexual",
+       1232,
+       1864,
+       105,
+       31
+      ],
+      [
+       "overtones",
+       1363,
+       1872,
+       170,
+       23
+      ],
+      [
+       "and",
+       1559,
+       1864,
+       62,
+       31
+      ],
+      [
+       "immoral",
+       1647,
+       1865,
+       129,
+       30
+      ],
+      [
+       "meant",
+       1800,
+       1873,
+       107,
+       22
+      ]
+     ],
+     "text": "“pleasure” with no negative or sexual overtones and immoral meant",
+     "x0": 603,
+     "x1": 1907,
+     "y0": 1861,
+     "y1": 1904,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“not",
+       603,
+       1921,
+       83,
+       33
+      ],
+      [
+       "customary”.",
+       705,
+       1920,
+       216,
+       44
+      ],
+      [
+       "Silly",
+       953,
+       1923,
+       72,
+       41
+      ],
+      [
+       "used",
+       1041,
+       1924,
+       77,
+       30
+      ],
+      [
+       "to",
+       1137,
+       1932,
+       33,
+       22
+      ],
+      [
+       "mean",
+       1189,
+       1935,
+       94,
+       20
+      ],
+      [
+       "“happy”",
+       1303,
+       1921,
+       151,
+       44
+      ],
+      [
+       "in",
+       1479,
+       1925,
+       33,
+       30
+      ],
+      [
+       "Old",
+       1531,
+       1924,
+       68,
+       31
+      ],
+      [
+       "English.",
+       1616,
+       1924,
+       139,
+       41
+      ],
+      [
+       "By",
+       1786,
+       1926,
+       48,
+       40
+      ],
+      [
+       "the",
+       1854,
+       1925,
+       53,
+       30
+      ]
+     ],
+     "text": "“not customary”. Silly used to mean “happy” in Old English. By the",
+     "x0": 603,
+     "x1": 1907,
+     "y0": 1920,
+     "y1": 1966,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Middle",
+       601,
+       1983,
+       125,
+       31
+      ],
+      [
+       "English",
+       753,
+       1983,
+       128,
+       41
+      ],
+      [
+       "period",
+       909,
+       1984,
+       113,
+       40
+      ],
+      [
+       "it",
+       1049,
+       1985,
+       23,
+       29
+      ],
+      [
+       "had",
+       1100,
+       1984,
+       62,
+       30
+      ],
+      [
+       "come",
+       1189,
+       1995,
+       95,
+       19
+      ],
+      [
+       "to",
+       1312,
+       1992,
+       34,
+       23
+      ],
+      [
+       "mean",
+       1375,
+       1995,
+       93,
+       20
+      ],
+      [
+       "“naive”",
+       1499,
+       1982,
+       147,
+       33
+      ],
+      [
+       "and",
+       1681,
+       1985,
+       62,
+       30
+      ],
+      [
+       "only",
+       1770,
+       1984,
+       77,
+       41
+      ],
+      [
+       "in",
+       1875,
+       1986,
+       32,
+       29
+      ]
+     ],
+     "text": "Middle English period it had come to mean “naive” and only in",
+     "x0": 601,
+     "x1": 1907,
+     "y0": 1982,
+     "y1": 2025,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Modern",
+       601,
+       2043,
+       143,
+       31
+      ],
+      [
+       "English",
+       762,
+       2043,
+       128,
+       41
+      ],
+      [
+       "does",
+       908,
+       2043,
+       76,
+       31
+      ],
+      [
+       "it",
+       1002,
+       2045,
+       23,
+       29
+      ],
+      [
+       "mean",
+       1043,
+       2055,
+       94,
+       19
+      ],
+      [
+       "“foolish”",
+       1157,
+       2041,
+       162,
+       34
+      ],
+      [
+       ".",
+       1330,
+       2070,
+       6,
+       5
+      ]
+     ],
+     "text": "Modern English does it mean “foolish” .",
+     "x0": 601,
+     "x1": 1336,
+     "y0": 2041,
+     "y1": 2084,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 692,
+   "x1": 1914,
+   "y0": 1381,
+   "y1": 2084,
+   "kind": "body",
+   "cells": [
+    [
+     692
+    ],
+    [
+     601
+    ],
+    [
+     600
+    ],
+    [
+     601
+    ],
+    [
+     600
+    ],
+    [
+     600
+    ],
+    [
+     601
+    ],
+    [
+     601
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     601
+    ],
+    [
+     601
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The fact that a lexical item may undergo a shift in meaning is the third kind of semantic change. The word inn refers to a small hotel or pub, usually an old one. But now a well-known nice hotel may use inn as its name, such as Holiday Inn. This is an example illustrating how the meaning of a word may be elevated. The overworked Modern English word nice meant “ignorant” a thousand years ago, another example of elevation in meaning. In contrast, the meaning of a word may be degraded in the course of time. For example, [ust used to mean simply “pleasure” with no negative or sexual overtones and immoral meant “not customary”. Silly used to mean “happy” in Old English. By the Middle English period it had come to mean “naive” and only in Modern English does it mean “foolish” .",
+   "size": 12.89,
+   "text": "The fact that a lexical item may undergo a shift in meaning is the third kind of semantic change. The word inn refers to a small hotel or pub, usually an old one. But now a well-known nice hotel may use inn as its name, such as Holiday Inn. This is an example illustrating how the meaning of a word may be elevated. The overworked Modern English word nice meant “ignorant” a thousand years ago, another example of elevation in meaning. In contrast, the meaning of a word may be degraded in the course of time. For example, [ust used to mean simply “pleasure” with no negative or sexual overtones and immoral meant “not customary”. Silly used to mean “happy” in Old English. By the Middle English period it had come to mean “naive” and only in Modern English does it mean “foolish” .",
+   "nlines": 12
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       602,
+       2493,
+       71,
+       31
+      ],
+      [
+       "English",
+       692,
+       2493,
+       129,
+       41
+      ],
+      [
+       "language",
+       842,
+       2493,
+       152,
+       42
+      ],
+      [
+       "has",
+       1018,
+       2494,
+       52,
+       31
+      ],
+      [
+       "not",
+       1094,
+       2502,
+       58,
+       23
+      ],
+      [
+       "remained",
+       1174,
+       2495,
+       163,
+       30
+      ],
+      [
+       "unchanged",
+       1360,
+       2495,
+       192,
+       40
+      ],
+      [
+       "during",
+       1575,
+       2495,
+       116,
+       41
+      ],
+      [
+       "the",
+       1713,
+       2495,
+       53,
+       31
+      ],
+      [
+       "last",
+       1790,
+       2495,
+       54,
+       31
+      ],
+      [
+       "50",
+       1865,
+       2496,
+       42,
+       30
+      ]
+     ],
+     "text": "The English language has not remained unchanged during the last 50",
+     "x0": 602,
+     "x1": 1907,
+     "y0": 2493,
+     "y1": 2536,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "years.",
+       602,
+       2565,
+       95,
+       29
+      ],
+      [
+       "This",
+       732,
+       2554,
+       76,
+       30
+      ],
+      [
+       "section",
+       834,
+       2555,
+       122,
+       30
+      ],
+      [
+       "will",
+       982,
+       2554,
+       65,
+       30
+      ],
+      [
+       "present",
+       1072,
+       2562,
+       125,
+       33
+      ],
+      [
+       "some",
+       1223,
+       2565,
+       90,
+       20
+      ],
+      [
+       "main",
+       1339,
+       2556,
+       85,
+       29
+      ],
+      [
+       "changes",
+       1452,
+       2555,
+       135,
+       41
+      ],
+      [
+       "that",
+       1615,
+       2555,
+       65,
+       31
+      ],
+      [
+       "have",
+       1706,
+       2555,
+       79,
+       31
+      ],
+      [
+       "come",
+       1814,
+       2567,
+       94,
+       19
+      ]
+     ],
+     "text": "years. This section will present some main changes that have come",
+     "x0": 602,
+     "x1": 1908,
+     "y0": 2554,
+     "y1": 2596,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "about",
+       603,
+       2613,
+       98,
+       31
+      ],
+      [
+       "in",
+       718,
+       2615,
+       32,
+       29
+      ],
+      [
+       "normal",
+       770,
+       2613,
+       121,
+       31
+      ],
+      [
+       "English",
+       909,
+       2614,
+       128,
+       40
+      ],
+      [
+       "usage.",
+       1056,
+       2625,
+       103,
+       29
+      ]
+     ],
+     "text": "about in normal English usage.",
+     "x0": 603,
+     "x1": 1159,
+     "y0": 2613,
+     "y1": 2654,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 602,
+   "x1": 1908,
+   "y0": 2493,
+   "y1": 2654,
+   "kind": "body",
+   "cells": [
+    [
+     602
+    ],
+    [
+     602
+    ],
+    [
+     603
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The English language has not remained unchanged during the last 50 years. This section will present some main changes that have come about in normal English usage.",
+   "size": 12.72,
+   "text": "The English language has not remained unchanged during the last 50 years. This section will present some main changes that have come about in normal English usage.",
+   "nlines": 3
+  }
+ ]
+}

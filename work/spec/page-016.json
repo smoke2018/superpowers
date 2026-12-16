@@ -1,0 +1,2413 @@
+{
+ "page": 16,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1931,
+ "body_size": 13.03,
+ "leading": 60,
+ "gap_med": 19,
+ "banners": [
+  {
+   "text": "Pidgin and Creole",
+   "x0": 635,
+   "x1": 1089,
+   "y0": 803,
+   "y1": 856,
+   "bar": [
+    28,
+    776,
+    1251,
+    870
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 8 Language and Society",
+   "x0": 1411,
+   "x1": 1906,
+   "y0": 2896,
+   "y1": 2929
+  },
+  {
+   "text": "121",
+   "x0": 1962,
+   "x1": 2023,
+   "y0": 2902,
+   "y1": 2928
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "in",
+       612,
+       278,
+       33,
+       29
+      ],
+      [
+       "schools.",
+       663,
+       277,
+       135,
+       31
+      ]
+     ],
+     "text": "in schools.",
+     "x0": 612,
+     "x1": 798,
+     "y0": 277,
+     "y1": 308,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 612,
+   "x1": 798,
+   "y0": 277,
+   "y1": 308,
+   "kind": "body",
+   "cells": [
+    [
+     612
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "in schools.",
+   "size": 13.03,
+   "text": "in schools.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Then",
+       704,
+       337,
+       95,
+       31
+      ],
+      [
+       "the",
+       833,
+       337,
+       53,
+       31
+      ],
+      [
+       "standard",
+       924,
+       336,
+       144,
+       32
+      ],
+      [
+       "dialect",
+       1104,
+       336,
+       112,
+       32
+      ],
+      [
+       "has",
+       1253,
+       336,
+       52,
+       32
+      ],
+      [
+       "some",
+       1343,
+       348,
+       90,
+       20
+      ],
+      [
+       "special",
+       1471,
+       336,
+       113,
+       41
+      ],
+      [
+       "functions.",
+       1621,
+       336,
+       171,
+       31
+      ],
+      [
+       "Also",
+       1841,
+       336,
+       76,
+       31
+      ]
+     ],
+     "text": "Then the standard dialect has some special functions. Also",
+     "x0": 704,
+     "x1": 1917,
+     "y0": 336,
+     "y1": 377,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "designated",
+       613,
+       397,
+       182,
+       40
+      ],
+      [
+       "as",
+       813,
+       408,
+       29,
+       20
+      ],
+      [
+       "the",
+       861,
+       396,
+       52,
+       31
+      ],
+      [
+       "official",
+       932,
+       396,
+       116,
+       31
+      ],
+      [
+       "or",
+       1066,
+       408,
+       37,
+       19
+      ],
+      [
+       "national",
+       1120,
+       396,
+       136,
+       31
+      ],
+      [
+       "language",
+       1273,
+       396,
+       153,
+       40
+      ],
+      [
+       "of",
+       1444,
+       395,
+       40,
+       32
+      ],
+      [
+       "a",
+       1494,
+       407,
+       17,
+       20
+      ],
+      [
+       "country,",
+       1528,
+       404,
+       153,
+       32
+      ],
+      [
+       "the",
+       1704,
+       396,
+       54,
+       30
+      ],
+      [
+       "standard",
+       1775,
+       396,
+       145,
+       30
+      ]
+     ],
+     "text": "designated as the official or national language of a country, the standard",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 395,
+     "y1": 437,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "dialect",
+       613,
+       456,
+       112,
+       32
+      ],
+      [
+       "is",
+       748,
+       458,
+       23,
+       29
+      ],
+      [
+       "used",
+       799,
+       456,
+       77,
+       31
+      ],
+      [
+       "for",
+       903,
+       456,
+       49,
+       31
+      ],
+      [
+       "such",
+       979,
+       456,
+       77,
+       31
+      ],
+      [
+       "official",
+       1084,
+       456,
+       116,
+       31
+      ],
+      [
+       "purposes",
+       1227,
+       467,
+       151,
+       30
+      ],
+      [
+       "as",
+       1406,
+       467,
+       29,
+       19
+      ],
+      [
+       "government",
+       1464,
+       464,
+       214,
+       32
+      ],
+      [
+       "documents,",
+       1705,
+       455,
+       208,
+       38
+      ]
+     ],
+     "text": "dialect is used for such official purposes as government documents,",
+     "x0": 613,
+     "x1": 1913,
+     "y0": 455,
+     "y1": 497,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "education,",
+       613,
+       517,
+       187,
+       38
+      ],
+      [
+       "news",
+       832,
+       528,
+       87,
+       19
+      ],
+      [
+       "reporting;",
+       949,
+       517,
+       179,
+       40
+      ],
+      [
+       "it",
+       1163,
+       517,
+       23,
+       30
+      ],
+      [
+       "is",
+       1216,
+       517,
+       22,
+       30
+      ],
+      [
+       "the",
+       1269,
+       516,
+       53,
+       31
+      ],
+      [
+       "language",
+       1352,
+       516,
+       152,
+       40
+      ],
+      [
+       "used",
+       1535,
+       515,
+       78,
+       31
+      ],
+      [
+       "on",
+       1642,
+       527,
+       45,
+       19
+      ],
+      [
+       "any",
+       1717,
+       527,
+       59,
+       28
+      ],
+      [
+       "formal",
+       1806,
+       515,
+       114,
+       31
+      ]
+     ],
+     "text": "education, news reporting; it is the language used on any formal",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 515,
+     "y1": 557,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "occasions.",
+       614,
+       578,
+       171,
+       29
+      ]
+     ],
+     "text": "occasions.",
+     "x0": 614,
+     "x1": 785,
+     "y0": 578,
+     "y1": 607,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 704,
+   "x1": 1920,
+   "y0": 336,
+   "y1": 607,
+   "kind": "body",
+   "cells": [
+    [
+     704
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Then the standard dialect has some special functions. Also designated as the official or national language of a country, the standard dialect is used for such official purposes as government documents, education, news reporting; it is the language used on any formal occasions.",
+   "size": 13.03,
+   "text": "Then the standard dialect has some special functions. Also designated as the official or national language of a country, the standard dialect is used for such official purposes as government documents, education, news reporting; it is the language used on any formal occasions.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "A",
+       614,
+       1025,
+       28,
+       30
+      ],
+      [
+       "pidgin",
+       662,
+       1024,
+       127,
+       41
+      ],
+      [
+       "is",
+       805,
+       1026,
+       23,
+       29
+      ],
+      [
+       "a",
+       844,
+       1036,
+       16,
+       19
+      ],
+      [
+       "special",
+       875,
+       1024,
+       112,
+       41
+      ],
+      [
+       "language",
+       1002,
+       1024,
+       152,
+       40
+      ],
+      [
+       "variety",
+       1169,
+       1025,
+       119,
+       39
+      ],
+      [
+       "that",
+       1304,
+       1024,
+       65,
+       31
+      ],
+      [
+       "mixes",
+       1384,
+       1026,
+       100,
+       29
+      ],
+      [
+       "or",
+       1501,
+       1035,
+       36,
+       20
+      ],
+      [
+       "blends",
+       1552,
+       1024,
+       110,
+       31
+      ],
+      [
+       "languages",
+       1678,
+       1024,
+       166,
+       40
+      ],
+      [
+       "and",
+       1860,
+       1024,
+       62,
+       31
+      ]
+     ],
+     "text": "A pidgin is a special language variety that mixes or blends languages and",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1024,
+     "y1": 1065,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "it",
+       615,
+       1086,
+       22,
+       29
+      ],
+      [
+       "is",
+       654,
+       1085,
+       23,
+       30
+      ],
+      [
+       "used",
+       694,
+       1084,
+       78,
+       30
+      ],
+      [
+       "by",
+       787,
+       1084,
+       42,
+       40
+      ],
+      [
+       "people",
+       845,
+       1084,
+       116,
+       41
+      ],
+      [
+       "who",
+       978,
+       1084,
+       78,
+       30
+      ],
+      [
+       "speak",
+       1073,
+       1084,
+       94,
+       41
+      ],
+      [
+       "different",
+       1183,
+       1083,
+       147,
+       31
+      ],
+      [
+       "languages",
+       1345,
+       1084,
+       166,
+       41
+      ],
+      [
+       "for",
+       1528,
+       1083,
+       49,
+       32
+      ],
+      [
+       "restricted",
+       1594,
+       1084,
+       160,
+       31
+      ],
+      [
+       "purposes",
+       1770,
+       1095,
+       151,
+       29
+      ]
+     ],
+     "text": "it is used by people who speak different languages for restricted purposes",
+     "x0": 615,
+     "x1": 1921,
+     "y0": 1083,
+     "y1": 1125,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "such",
+       615,
+       1144,
+       77,
+       31
+      ],
+      [
+       "as",
+       716,
+       1155,
+       28,
+       20
+      ],
+      [
+       "trading.",
+       773,
+       1144,
+       132,
+       40
+      ],
+      [
+       "The",
+       945,
+       1144,
+       71,
+       30
+      ],
+      [
+       "term",
+       1045,
+       1152,
+       81,
+       23
+      ],
+      [
+       "is",
+       1153,
+       1145,
+       23,
+       30
+      ],
+      [
+       "believed",
+       1204,
+       1144,
+       147,
+       31
+      ],
+      [
+       "to",
+       1379,
+       1152,
+       33,
+       23
+      ],
+      [
+       "have",
+       1441,
+       1144,
+       80,
+       31
+      ],
+      [
+       "originated",
+       1551,
+       1144,
+       176,
+       40
+      ],
+      [
+       "from",
+       1755,
+       1144,
+       85,
+       31
+      ],
+      [
+       "the",
+       1868,
+       1144,
+       53,
+       31
+      ]
+     ],
+     "text": "such as trading. The term is believed to have originated from the",
+     "x0": 615,
+     "x1": 1921,
+     "y0": 1144,
+     "y1": 1184,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "pronunciation",
+       615,
+       1205,
+       248,
+       39
+      ],
+      [
+       "of",
+       889,
+       1203,
+       40,
+       31
+      ],
+      [
+       "the",
+       955,
+       1203,
+       53,
+       31
+      ],
+      [
+       "English",
+       1040,
+       1203,
+       129,
+       41
+      ],
+      [
+       "word",
+       1201,
+       1204,
+       94,
+       30
+      ],
+      [
+       "“",
+       1329,
+       1201,
+       15,
+       11
+      ],
+      [
+       "business”",
+       1361,
+       1201,
+       168,
+       33
+      ],
+      [
+       "in",
+       1568,
+       1205,
+       33,
+       29
+      ],
+      [
+       "Chinese",
+       1635,
+       1204,
+       140,
+       30
+      ],
+      [
+       "Pidgin",
+       1809,
+       1204,
+       113,
+       40
+      ]
+     ],
+     "text": "pronunciation of the English word “ business” in Chinese Pidgin",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 1201,
+     "y1": 1244,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English.",
+       615,
+       1263,
+       138,
+       41
+      ]
+     ],
+     "text": "English.",
+     "x0": 615,
+     "x1": 753,
+     "y0": 1263,
+     "y1": 1304,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 614,
+   "x1": 1922,
+   "y0": 1024,
+   "y1": 1304,
+   "kind": "body",
+   "cells": [
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "A pidgin is a special language variety that mixes or blends languages and it is used by people who speak different languages for restricted purposes such as trading. The term is believed to have originated from the pronunciation of the English word “ business” in Chinese Pidgin English.",
+   "size": 13.03,
+   "text": "A pidgin is a special language variety that mixes or blends languages and it is used by people who speak different languages for restricted purposes such as trading. The term is believed to have originated from the pronunciation of the English word “ business” in Chinese Pidgin English.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Pidgins",
+       707,
+       1323,
+       127,
+       41
+      ],
+      [
+       "arose",
+       852,
+       1334,
+       87,
+       20
+      ],
+      [
+       "from",
+       956,
+       1323,
+       86,
+       31
+      ],
+      [
+       "a",
+       1060,
+       1335,
+       16,
+       19
+      ],
+      [
+       "blending",
+       1093,
+       1323,
+       153,
+       41
+      ],
+      [
+       "of",
+       1264,
+       1323,
+       40,
+       30
+      ],
+      [
+       "several",
+       1316,
+       1323,
+       116,
+       31
+      ],
+      [
+       "languages",
+       1450,
+       1323,
+       166,
+       41
+      ],
+      [
+       "such",
+       1635,
+       1323,
+       78,
+       31
+      ],
+      [
+       "as",
+       1733,
+       1335,
+       28,
+       19
+      ],
+      [
+       "Chinese",
+       1782,
+       1323,
+       140,
+       31
+      ]
+     ],
+     "text": "Pidgins arose from a blending of several languages such as Chinese",
+     "x0": 707,
+     "x1": 1922,
+     "y0": 1323,
+     "y1": 1364,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "dialects",
+       616,
+       1383,
+       124,
+       31
+      ],
+      [
+       "and",
+       763,
+       1383,
+       61,
+       31
+      ],
+      [
+       "English,",
+       845,
+       1382,
+       145,
+       42
+      ],
+      [
+       "African",
+       1017,
+       1383,
+       129,
+       31
+      ],
+      [
+       "dialects",
+       1168,
+       1383,
+       124,
+       31
+      ],
+      [
+       "and",
+       1314,
+       1383,
+       62,
+       31
+      ],
+      [
+       "French,",
+       1398,
+       1383,
+       138,
+       38
+      ],
+      [
+       "African",
+       1564,
+       1383,
+       128,
+       31
+      ],
+      [
+       "dialects",
+       1714,
+       1383,
+       125,
+       31
+      ],
+      [
+       "and",
+       1862,
+       1383,
+       61,
+       31
+      ]
+     ],
+     "text": "dialects and English, African dialects and French, African dialects and",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 1382,
+     "y1": 1424,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Portugese.",
+       616,
+       1444,
+       182,
+       39
+      ],
+      [
+       "Usually",
+       827,
+       1443,
+       131,
+       40
+      ],
+      [
+       "a",
+       975,
+       1455,
+       16,
+       19
+      ],
+      [
+       "European",
+       1006,
+       1445,
+       170,
+       38
+      ],
+      [
+       "language",
+       1192,
+       1442,
+       152,
+       41
+      ],
+      [
+       "serves",
+       1362,
+       1454,
+       101,
+       20
+      ],
+      [
+       "as",
+       1480,
+       1454,
+       29,
+       20
+      ],
+      [
+       "the",
+       1526,
+       1443,
+       53,
+       31
+      ],
+      [
+       "basis",
+       1597,
+       1443,
+       76,
+       31
+      ],
+      [
+       "of",
+       1691,
+       1443,
+       40,
+       31
+      ],
+      [
+       "the",
+       1742,
+       1443,
+       53,
+       31
+      ],
+      [
+       "pidgin",
+       1812,
+       1443,
+       111,
+       41
+      ]
+     ],
+     "text": "Portugese. Usually a European language serves as the basis of the pidgin",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 1442,
+     "y1": 1484,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       616,
+       1504,
+       32,
+       29
+      ],
+      [
+       "the",
+       665,
+       1503,
+       53,
+       30
+      ],
+      [
+       "sense",
+       735,
+       1514,
+       87,
+       19
+      ],
+      [
+       "that",
+       839,
+       1502,
+       65,
+       31
+      ],
+      [
+       "some",
+       920,
+       1514,
+       89,
+       19
+      ],
+      [
+       "of",
+       1027,
+       1503,
+       39,
+       30
+      ],
+      [
+       "its",
+       1075,
+       1504,
+       36,
+       29
+      ],
+      [
+       "grammar",
+       1128,
+       1514,
+       156,
+       29
+      ],
+      [
+       "and",
+       1299,
+       1503,
+       61,
+       30
+      ],
+      [
+       "vocabulary",
+       1376,
+       1502,
+       191,
+       41
+      ],
+      [
+       "is",
+       1582,
+       1504,
+       23,
+       29
+      ],
+      [
+       "derived",
+       1622,
+       1503,
+       130,
+       31
+      ],
+      [
+       "from",
+       1768,
+       1503,
+       85,
+       31
+      ],
+      [
+       "the",
+       1870,
+       1503,
+       52,
+       31
+      ]
+     ],
+     "text": "in the sense that some of its grammar and vocabulary is derived from the",
+     "x0": 616,
+     "x1": 1922,
+     "y0": 1502,
+     "y1": 1543,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "European",
+       615,
+       1564,
+       170,
+       39
+      ],
+      [
+       "language",
+       816,
+       1562,
+       153,
+       41
+      ],
+      [
+       "used",
+       1006,
+       1563,
+       77,
+       30
+      ],
+      [
+       "by",
+       1117,
+       1562,
+       43,
+       41
+      ],
+      [
+       "traders",
+       1197,
+       1562,
+       113,
+       31
+      ],
+      [
+       "and",
+       1347,
+       1563,
+       62,
+       31
+      ],
+      [
+       "missionaries",
+       1445,
+       1564,
+       207,
+       29
+      ],
+      [
+       "in",
+       1688,
+       1564,
+       34,
+       29
+      ],
+      [
+       "order",
+       1759,
+       1563,
+       94,
+       31
+      ],
+      [
+       "to",
+       1889,
+       1571,
+       33,
+       22
+      ]
+     ],
+     "text": "European language used by traders and missionaries in order to",
+     "x0": 615,
+     "x1": 1922,
+     "y0": 1562,
+     "y1": 1603,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "communicate",
+       617,
+       1624,
+       237,
+       28
+      ],
+      [
+       "with",
+       872,
+       1622,
+       80,
+       30
+      ],
+      [
+       "people",
+       969,
+       1622,
+       117,
+       41
+      ],
+      [
+       "whose",
+       1104,
+       1622,
+       110,
+       31
+      ],
+      [
+       "languages",
+       1232,
+       1623,
+       167,
+       39
+      ],
+      [
+       "they",
+       1417,
+       1622,
+       75,
+       40
+      ],
+      [
+       "did",
+       1511,
+       1623,
+       55,
+       30
+      ],
+      [
+       "not",
+       1584,
+       1631,
+       57,
+       22
+      ],
+      [
+       "know.",
+       1659,
+       1622,
+       111,
+       31
+      ]
+     ],
+     "text": "communicate with people whose languages they did not know.",
+     "x0": 617,
+     "x1": 1770,
+     "y0": 1622,
+     "y1": 1663,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 707,
+   "x1": 1923,
+   "y0": 1323,
+   "y1": 1663,
+   "kind": "body",
+   "cells": [
+    [
+     707
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     615
+    ],
+    [
+     617
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Pidgins arose from a blending of several languages such as Chinese dialects and English, African dialects and French, African dialects and Portugese. Usually a European language serves as the basis of the pidgin in the sense that some of its grammar and vocabulary is derived from the European language used by traders and missionaries in order to communicate with people whose languages they did not know.",
+   "size": 13.03,
+   "text": "Pidgins arose from a blending of several languages such as Chinese dialects and English, African dialects and French, African dialects and Portugese. Usually a European language serves as the basis of the pidgin in the sense that some of its grammar and vocabulary is derived from the European language used by traders and missionaries in order to communicate with people whose languages they did not know.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Pidgins",
+       708,
+       1681,
+       126,
+       41
+      ],
+      [
+       "typically",
+       856,
+       1681,
+       145,
+       41
+      ],
+      [
+       "have",
+       1026,
+       1681,
+       79,
+       31
+      ],
+      [
+       "a",
+       1131,
+       1693,
+       15,
+       19
+      ],
+      [
+       "limited",
+       1170,
+       1681,
+       124,
+       31
+      ],
+      [
+       "vocabulary",
+       1317,
+       1682,
+       190,
+       40
+      ],
+      [
+       "and",
+       1532,
+       1682,
+       62,
+       30
+      ],
+      [
+       "a",
+       1618,
+       1693,
+       16,
+       19
+      ],
+      [
+       "much",
+       1659,
+       1682,
+       100,
+       30
+      ],
+      [
+       "reduced",
+       1784,
+       1682,
+       139,
+       31
+      ]
+     ],
+     "text": "Pidgins typically have a limited vocabulary and a much reduced",
+     "x0": 708,
+     "x1": 1923,
+     "y0": 1681,
+     "y1": 1722,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "grammatical",
+       616,
+       1741,
+       213,
+       40
+      ],
+      [
+       "structure",
+       844,
+       1749,
+       153,
+       23
+      ],
+      [
+       "characterized",
+       1014,
+       1741,
+       228,
+       31
+      ],
+      [
+       "by",
+       1257,
+       1742,
+       43,
+       39
+      ],
+      [
+       "the",
+       1316,
+       1741,
+       53,
+       31
+      ],
+      [
+       "loss",
+       1384,
+       1741,
+       60,
+       31
+      ],
+      [
+       "of",
+       1460,
+       1741,
+       41,
+       31
+      ],
+      [
+       "inflections,",
+       1509,
+       1741,
+       196,
+       39
+      ],
+      [
+       "gender",
+       1727,
+       1742,
+       120,
+       40
+      ],
+      [
+       "and",
+       1862,
+       1742,
+       62,
+       30
+      ]
+     ],
+     "text": "grammatical structure characterized by the loss of inflections, gender and",
+     "x0": 616,
+     "x1": 1924,
+     "y0": 1741,
+     "y1": 1782,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "case.",
+       617,
+       1812,
+       77,
+       19
+      ],
+      [
+       "The",
+       725,
+       1800,
+       71,
+       31
+      ],
+      [
+       "“simplified”",
+       819,
+       1798,
+       220,
+       43
+      ],
+      [
+       "variety",
+       1066,
+       1802,
+       119,
+       39
+      ],
+      [
+       "performs",
+       1206,
+       1801,
+       155,
+       40
+      ],
+      [
+       "such",
+       1384,
+       1801,
+       77,
+       31
+      ],
+      [
+       "functions",
+       1483,
+       1801,
+       161,
+       31
+      ],
+      [
+       "as",
+       1667,
+       1813,
+       28,
+       19
+      ],
+      [
+       "trading",
+       1718,
+       1802,
+       123,
+       39
+      ],
+      [
+       "and",
+       1863,
+       1802,
+       61,
+       30
+      ]
+     ],
+     "text": "case. The “simplified” variety performs such functions as trading and",
+     "x0": 617,
+     "x1": 1924,
+     "y0": 1798,
+     "y1": 1841,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "employment.",
+       617,
+       1860,
+       232,
+       41
+      ]
+     ],
+     "text": "employment.",
+     "x0": 617,
+     "x1": 849,
+     "y0": 1860,
+     "y1": 1901,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 708,
+   "x1": 1924,
+   "y0": 1681,
+   "y1": 1901,
+   "kind": "body",
+   "cells": [
+    [
+     708
+    ],
+    [
+     616
+    ],
+    [
+     617
+    ],
+    [
+     617
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Pidgins typically have a limited vocabulary and a much reduced grammatical structure characterized by the loss of inflections, gender and case. The “simplified” variety performs such functions as trading and employment.",
+   "size": 13.03,
+   "text": "Pidgins typically have a limited vocabulary and a much reduced grammatical structure characterized by the loss of inflections, gender and case. The “simplified” variety performs such functions as trading and employment.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "When",
+       708,
+       1920,
+       115,
+       31
+      ],
+      [
+       "a",
+       844,
+       1931,
+       16,
+       20
+      ],
+      [
+       "pidgin",
+       883,
+       1920,
+       116,
+       40
+      ],
+      [
+       "has",
+       1024,
+       1920,
+       53,
+       31
+      ],
+      [
+       "become",
+       1101,
+       1920,
+       144,
+       31
+      ],
+      [
+       "the",
+       1270,
+       1920,
+       56,
+       31
+      ],
+      [
+       "primary",
+       1350,
+       1922,
+       144,
+       39
+      ],
+      [
+       "language",
+       1518,
+       1920,
+       159,
+       41
+      ],
+      [
+       "of",
+       1703,
+       1920,
+       41,
+       31
+      ],
+      [
+       "a",
+       1762,
+       1932,
+       14,
+       19
+      ],
+      [
+       "speech",
+       1802,
+       1920,
+       121,
+       41
+      ]
+     ],
+     "text": "When a pidgin has become the primary language of a speech",
+     "x0": 708,
+     "x1": 1923,
+     "y0": 1920,
+     "y1": 1961,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "community,",
+       617,
+       1981,
+       231,
+       39
+      ],
+      [
+       "and",
+       892,
+       1980,
+       64,
+       30
+      ],
+      [
+       "is",
+       995,
+       1981,
+       23,
+       29
+      ],
+      [
+       "acquired",
+       1058,
+       1980,
+       155,
+       41
+      ],
+      [
+       "by",
+       1252,
+       1980,
+       44,
+       40
+      ],
+      [
+       "the",
+       1336,
+       1980,
+       55,
+       31
+      ],
+      [
+       "children",
+       1432,
+       1980,
+       148,
+       31
+      ],
+      [
+       "of",
+       1620,
+       1980,
+       42,
+       31
+      ],
+      [
+       "that",
+       1694,
+       1980,
+       68,
+       31
+      ],
+      [
+       "speech",
+       1802,
+       1981,
+       120,
+       40
+      ]
+     ],
+     "text": "community, and is acquired by the children of that speech",
+     "x0": 617,
+     "x1": 1922,
+     "y0": 1980,
+     "y1": 2021,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "community",
+       618,
+       2041,
+       213,
+       39
+      ],
+      [
+       "as",
+       853,
+       2051,
+       30,
+       19
+      ],
+      [
+       "their",
+       910,
+       2040,
+       85,
+       30
+      ],
+      [
+       "native",
+       1021,
+       2041,
+       108,
+       30
+      ],
+      [
+       "language,",
+       1156,
+       2040,
+       177,
+       40
+      ],
+      [
+       "it",
+       1368,
+       2041,
+       24,
+       30
+      ],
+      [
+       "is",
+       1418,
+       2041,
+       24,
+       30
+      ],
+      [
+       "said",
+       1469,
+       2040,
+       66,
+       31
+      ],
+      [
+       "to",
+       1562,
+       2049,
+       35,
+       22
+      ],
+      [
+       "have",
+       1625,
+       2040,
+       83,
+       32
+      ],
+      [
+       "become",
+       1736,
+       2040,
+       144,
+       32
+      ],
+      [
+       "a",
+       1908,
+       2052,
+       16,
+       20
+      ]
+     ],
+     "text": "community as their native language, it is said to have become a",
+     "x0": 618,
+     "x1": 1924,
+     "y0": 2040,
+     "y1": 2080,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "creole.",
+       617,
+       2100,
+       135,
+       30
+      ],
+      [
+       "The",
+       786,
+       2099,
+       73,
+       31
+      ],
+      [
+       "structure",
+       879,
+       2108,
+       160,
+       23
+      ],
+      [
+       "of",
+       1060,
+       2100,
+       41,
+       31
+      ],
+      [
+       "the",
+       1113,
+       2100,
+       55,
+       31
+      ],
+      [
+       "original",
+       1187,
+       2100,
+       138,
+       41
+      ],
+      [
+       "pidgin",
+       1342,
+       2100,
+       116,
+       41
+      ],
+      [
+       "is",
+       1476,
+       2101,
+       23,
+       30
+      ],
+      [
+       "expanded",
+       1518,
+       2101,
+       176,
+       40
+      ],
+      [
+       "to",
+       1712,
+       2109,
+       34,
+       23
+      ],
+      [
+       "enable",
+       1767,
+       2101,
+       114,
+       30
+      ],
+      [
+       "it",
+       1901,
+       2102,
+       23,
+       30
+      ]
+     ],
+     "text": "creole. The structure of the original pidgin is expanded to enable it",
+     "x0": 617,
+     "x1": 1924,
+     "y0": 2099,
+     "y1": 2141,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       618,
+       2168,
+       34,
+       22
+      ],
+      [
+       "fulfill",
+       672,
+       2160,
+       92,
+       30
+      ],
+      [
+       "its",
+       786,
+       2161,
+       37,
+       29
+      ],
+      [
+       "new",
+       846,
+       2171,
+       77,
+       19
+      ],
+      [
+       "functions.",
+       947,
+       2160,
+       178,
+       31
+      ],
+      [
+       "The",
+       1162,
+       2160,
+       74,
+       31
+      ],
+      [
+       "vocabulary",
+       1259,
+       2160,
+       200,
+       41
+      ],
+      [
+       "is",
+       1482,
+       2162,
+       23,
+       29
+      ],
+      [
+       "vastly",
+       1528,
+       2161,
+       101,
+       40
+      ],
+      [
+       "enriched,",
+       1653,
+       2161,
+       176,
+       37
+      ],
+      [
+       "and",
+       1861,
+       2161,
+       63,
+       31
+      ]
+     ],
+     "text": "to fulfill its new functions. The vocabulary is vastly enriched, and",
+     "x0": 618,
+     "x1": 1924,
+     "y0": 2160,
+     "y1": 2201,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "new",
+       618,
+       2231,
+       77,
+       19
+      ],
+      [
+       "syntactic-semantic",
+       722,
+       2221,
+       333,
+       39
+      ],
+      [
+       "concepts",
+       1085,
+       2228,
+       158,
+       33
+      ],
+      [
+       "developed.",
+       1272,
+       2220,
+       200,
+       41
+      ],
+      [
+       "Notable",
+       1516,
+       2221,
+       147,
+       30
+      ],
+      [
+       "examples",
+       1694,
+       2221,
+       166,
+       41
+      ],
+      [
+       "of",
+       1890,
+       2221,
+       41,
+       31
+      ]
+     ],
+     "text": "new syntactic-semantic concepts developed. Notable examples of",
+     "x0": 618,
+     "x1": 1931,
+     "y0": 2220,
+     "y1": 2262,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "creole",
+       618,
+       2280,
+       109,
+       30
+      ],
+      [
+       "are",
+       747,
+       2291,
+       51,
+       20
+      ],
+      [
+       "the",
+       819,
+       2280,
+       55,
+       31
+      ],
+      [
+       "English-based",
+       892,
+       2280,
+       252,
+       41
+      ],
+      [
+       "creole",
+       1162,
+       2280,
+       109,
+       31
+      ],
+      [
+       "of",
+       1293,
+       2280,
+       38,
+       31
+      ],
+      [
+       "Jamaica,",
+       1336,
+       2282,
+       160,
+       39
+      ],
+      [
+       "and",
+       1522,
+       2281,
+       64,
+       31
+      ],
+      [
+       "the",
+       1605,
+       2281,
+       55,
+       31
+      ],
+      [
+       "French-based",
+       1680,
+       2281,
+       244,
+       31
+      ]
+     ],
+     "text": "creole are the English-based creole of Jamaica, and the French-based",
+     "x0": 618,
+     "x1": 1924,
+     "y0": 2280,
+     "y1": 2321,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "creole",
+       618,
+       2339,
+       109,
+       31
+      ],
+      [
+       "of",
+       747,
+       2339,
+       42,
+       31
+      ],
+      [
+       "Haiti.",
+       801,
+       2341,
+       101,
+       29
+      ]
+     ],
+     "text": "creole of Haiti.",
+     "x0": 618,
+     "x1": 902,
+     "y0": 2339,
+     "y1": 2370,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 708,
+   "x1": 1931,
+   "y0": 1920,
+   "y1": 2370,
+   "kind": "body",
+   "cells": [
+    [
+     708
+    ],
+    [
+     617
+    ],
+    [
+     618
+    ],
+    [
+     617
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "When a pidgin has become the primary language of a speech community, and is acquired by the children of that speech community as their native language, it is said to have become a creole. The structure of the original pidgin is expanded to enable it to fulfill its new functions. The vocabulary is vastly enriched, and new syntactic-semantic concepts developed. Notable examples of creole are the English-based creole of Jamaica, and the French-based creole of Haiti.",
+   "size": 13.39,
+   "text": "When a pidgin has become the primary language of a speech community, and is acquired by the children of that speech community as their native language, it is said to have become a creole. The structure of the original pidgin is expanded to enable it to fulfill its new functions. The vocabulary is vastly enriched, and new syntactic-semantic concepts developed. Notable examples of creole are the English-based creole of Jamaica, and the French-based creole of Haiti.",
+   "nlines": 8
+  }
+ ]
+}

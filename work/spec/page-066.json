@@ -1,0 +1,4013 @@
+{
+ "page": 66,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1920,
+ "body_size": 12.8,
+ "leading": 59,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 12 Language and the Brain",
+   "x0": 1349,
+   "x1": 1898,
+   "y0": 2890,
+   "y1": 2924
+  },
+  {
+   "text": "181",
+   "x0": 1954,
+   "x1": 2016,
+   "y0": 2897,
+   "y1": 2926
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "yes”",
+       632,
+       272,
+       74,
+       42
+      ],
+      [
+       "or",
+       731,
+       285,
+       37,
+       20
+      ],
+      [
+       "“no”",
+       788,
+       271,
+       91,
+       33
+      ],
+      [
+       "or",
+       905,
+       285,
+       37,
+       19
+      ],
+      [
+       "press",
+       960,
+       284,
+       83,
+       30
+      ],
+      [
+       "the",
+       1063,
+       273,
+       53,
+       31
+      ],
+      [
+       "button",
+       1136,
+       273,
+       116,
+       31
+      ],
+      [
+       "labelled",
+       1272,
+       273,
+       132,
+       31
+      ],
+      [
+       "“yes”",
+       1426,
+       270,
+       102,
+       43
+      ],
+      [
+       "or",
+       1554,
+       284,
+       37,
+       19
+      ],
+      [
+       "“no”",
+       1613,
+       270,
+       93,
+       33
+      ],
+      [
+       "if",
+       1733,
+       272,
+       29,
+       31
+      ],
+      [
+       "doing",
+       1775,
+       273,
+       100,
+       40
+      ],
+      [
+       "it",
+       1894,
+       275,
+       23,
+       28
+      ]
+     ],
+     "text": "yes” or “no” or press the button labelled “yes” or “no” if doing it",
+     "x0": 632,
+     "x1": 1917,
+     "y0": 270,
+     "y1": 314,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“",
+       608,
+       273,
+       15,
+       10
+      ]
+     ],
+     "text": "“",
+     "x0": 608,
+     "x1": 623,
+     "y0": 273,
+     "y1": 283,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 632,
+   "x1": 1917,
+   "y0": 270,
+   "y1": 314,
+   "kind": "body",
+   "cells": [
+    [
+     632
+    ],
+    [
+     608
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "yes” or “no” or press the button labelled “yes” or “no” if doing it “",
+   "size": 12.8,
+   "text": "yes” or “no” or press the button labelled “yes” or “no” if doing it “",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "with",
+       605,
+       334,
+       80,
+       31
+      ],
+      [
+       "a",
+       703,
+       346,
+       16,
+       19
+      ],
+      [
+       "computer.",
+       739,
+       343,
+       179,
+       31
+      ],
+      [
+       "The",
+       952,
+       333,
+       71,
+       31
+      ],
+      [
+       "analysis",
+       1045,
+       333,
+       127,
+       40
+      ],
+      [
+       "is",
+       1194,
+       334,
+       23,
+       29
+      ],
+      [
+       "based",
+       1238,
+       333,
+       95,
+       31
+      ],
+      [
+       "on",
+       1355,
+       344,
+       43,
+       19
+      ],
+      [
+       "the",
+       1421,
+       333,
+       53,
+       30
+      ],
+      [
+       "time",
+       1496,
+       334,
+       78,
+       29
+      ],
+      [
+       "a",
+       1596,
+       344,
+       15,
+       19
+      ],
+      [
+       "subject",
+       1633,
+       333,
+       121,
+       40
+      ],
+      [
+       "takes",
+       1776,
+       333,
+       84,
+       30
+      ],
+      [
+       "to",
+       1882,
+       342,
+       34,
+       21
+      ]
+     ],
+     "text": "with a computer. The analysis is based on the time a subject takes to",
+     "x0": 605,
+     "x1": 1916,
+     "y0": 333,
+     "y1": 374,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "respond",
+       606,
+       393,
+       138,
+       40
+      ],
+      [
+       "and",
+       775,
+       393,
+       62,
+       30
+      ],
+      [
+       "whether",
+       872,
+       393,
+       146,
+       30
+      ],
+      [
+       "or",
+       1053,
+       403,
+       37,
+       20
+      ],
+      [
+       "not",
+       1126,
+       400,
+       57,
+       23
+      ],
+      [
+       "the",
+       1218,
+       392,
+       54,
+       30
+      ],
+      [
+       "subject’s",
+       1308,
+       392,
+       145,
+       40
+      ],
+      [
+       "judgement",
+       1483,
+       392,
+       194,
+       40
+      ],
+      [
+       "is",
+       1712,
+       393,
+       23,
+       29
+      ],
+      [
+       "correct.",
+       1772,
+       400,
+       132,
+       22
+      ]
+     ],
+     "text": "respond and whether or not the subject’s judgement is correct.",
+     "x0": 606,
+     "x1": 1904,
+     "y0": 392,
+     "y1": 433,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Therefore,",
+       606,
+       452,
+       193,
+       37
+      ],
+      [
+       "the",
+       824,
+       452,
+       53,
+       30
+      ],
+      [
+       "lexical",
+       898,
+       451,
+       110,
+       31
+      ],
+      [
+       "decision",
+       1030,
+       451,
+       142,
+       31
+      ],
+      [
+       "task",
+       1195,
+       451,
+       64,
+       30
+      ],
+      [
+       "can",
+       1281,
+       462,
+       57,
+       19
+      ],
+      [
+       "be",
+       1360,
+       451,
+       40,
+       30
+      ],
+      [
+       "used",
+       1424,
+       451,
+       77,
+       30
+      ],
+      [
+       "to",
+       1523,
+       459,
+       33,
+       22
+      ],
+      [
+       "measure",
+       1580,
+       462,
+       142,
+       19
+      ],
+      [
+       "the",
+       1746,
+       450,
+       52,
+       31
+      ],
+      [
+       "speed",
+       1821,
+       451,
+       96,
+       40
+      ]
+     ],
+     "text": "Therefore, the lexical decision task can be used to measure the speed",
+     "x0": 606,
+     "x1": 1917,
+     "y0": 450,
+     "y1": 491,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       606,
+       512,
+       61,
+       30
+      ],
+      [
+       "accuracy",
+       686,
+       523,
+       150,
+       29
+      ],
+      [
+       "with",
+       854,
+       511,
+       80,
+       31
+      ],
+      [
+       "which",
+       952,
+       511,
+       108,
+       31
+      ],
+      [
+       "words",
+       1078,
+       511,
+       107,
+       30
+      ],
+      [
+       "in",
+       1203,
+       512,
+       33,
+       29
+      ],
+      [
+       "the",
+       1255,
+       510,
+       53,
+       31
+      ],
+      [
+       "mental",
+       1327,
+       510,
+       118,
+       31
+      ],
+      [
+       "lexicon",
+       1464,
+       510,
+       126,
+       31
+      ],
+      [
+       "are",
+       1610,
+       522,
+       50,
+       19
+      ],
+      [
+       "accessed.",
+       1679,
+       511,
+       152,
+       30
+      ]
+     ],
+     "text": "and accuracy with which words in the mental lexicon are accessed.",
+     "x0": 606,
+     "x1": 1831,
+     "y0": 510,
+     "y1": 552,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 605,
+   "x1": 1917,
+   "y0": 333,
+   "y1": 552,
+   "kind": "body",
+   "cells": [
+    [
+     605
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ],
+    [
+     606
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "with a computer. The analysis is based on the time a subject takes to respond and whether or not the subject’s judgement is correct. Therefore, the lexical decision task can be used to measure the speed and accuracy with which words in the mental lexicon are accessed.",
+   "size": 12.98,
+   "text": "with a computer. The analysis is based on the time a subject takes to respond and whether or not the subject’s judgement is correct. Therefore, the lexical decision task can be used to measure the speed and accuracy with which words in the mental lexicon are accessed.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Researchers",
+       698,
+       571,
+       210,
+       31
+      ],
+      [
+       "have",
+       928,
+       571,
+       79,
+       30
+      ],
+      [
+       "obtained",
+       1026,
+       570,
+       151,
+       31
+      ],
+      [
+       "the",
+       1196,
+       570,
+       53,
+       31
+      ],
+      [
+       "following",
+       1267,
+       570,
+       170,
+       41
+      ],
+      [
+       "findings.",
+       1456,
+       569,
+       146,
+       42
+      ],
+      [
+       "Firstly,",
+       1636,
+       570,
+       122,
+       41
+      ],
+      [
+       "subjects",
+       1783,
+       570,
+       134,
+       41
+      ]
+     ],
+     "text": "Researchers have obtained the following findings. Firstly, subjects",
+     "x0": 698,
+     "x1": 1917,
+     "y0": 569,
+     "y1": 611,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "take",
+       607,
+       630,
+       69,
+       31
+      ],
+      [
+       "less",
+       696,
+       631,
+       56,
+       30
+      ],
+      [
+       "time",
+       774,
+       632,
+       76,
+       29
+      ],
+      [
+       "(half",
+       876,
+       629,
+       94,
+       39
+      ],
+      [
+       "a",
+       985,
+       642,
+       15,
+       19
+      ],
+      [
+       "second)",
+       1021,
+       628,
+       142,
+       37
+      ],
+      [
+       "to",
+       1193,
+       639,
+       33,
+       22
+      ],
+      [
+       "make",
+       1249,
+       630,
+       92,
+       31
+      ],
+      [
+       "judgement",
+       1357,
+       630,
+       194,
+       40
+      ],
+      [
+       "on",
+       1573,
+       641,
+       43,
+       20
+      ],
+      [
+       "frequently",
+       1640,
+       629,
+       178,
+       42
+      ],
+      [
+       "used",
+       1841,
+       631,
+       76,
+       30
+      ]
+     ],
+     "text": "take less time (half a second) to make judgement on frequently used",
+     "x0": 607,
+     "x1": 1917,
+     "y0": 628,
+     "y1": 671,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "words",
+       608,
+       691,
+       104,
+       30
+      ],
+      [
+       "than",
+       731,
+       690,
+       75,
+       31
+      ],
+      [
+       "to",
+       825,
+       699,
+       33,
+       22
+      ],
+      [
+       "judge",
+       870,
+       691,
+       102,
+       40
+      ],
+      [
+       "(three-quarters",
+       995,
+       689,
+       268,
+       42
+      ],
+      [
+       "of",
+       1282,
+       690,
+       41,
+       31
+      ],
+      [
+       "a",
+       1334,
+       702,
+       16,
+       19
+      ],
+      [
+       "second)",
+       1368,
+       689,
+       141,
+       39
+      ],
+      [
+       "less",
+       1536,
+       690,
+       55,
+       31
+      ],
+      [
+       "common",
+       1611,
+       702,
+       158,
+       19
+      ],
+      [
+       "words.",
+       1788,
+       691,
+       116,
+       30
+      ]
+     ],
+     "text": "words than to judge (three-quarters of a second) less common words.",
+     "x0": 608,
+     "x1": 1904,
+     "y0": 689,
+     "y1": 731,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "This",
+       606,
+       750,
+       77,
+       30
+      ],
+      [
+       "finding",
+       702,
+       750,
+       124,
+       40
+      ],
+      [
+       "has",
+       844,
+       750,
+       52,
+       30
+      ],
+      [
+       "been",
+       915,
+       750,
+       85,
+       30
+      ],
+      [
+       "called",
+       1020,
+       749,
+       98,
+       31
+      ],
+      [
+       "the",
+       1138,
+       750,
+       54,
+       30
+      ],
+      [
+       "frequency",
+       1211,
+       749,
+       197,
+       41
+      ],
+      [
+       "effect.",
+       1429,
+       749,
+       118,
+       31
+      ],
+      [
+       "Secondly,",
+       1581,
+       750,
+       176,
+       40
+      ],
+      [
+       "subjects",
+       1784,
+       750,
+       133,
+       40
+      ]
+     ],
+     "text": "This finding has been called the frequency effect. Secondly, subjects",
+     "x0": 606,
+     "x1": 1917,
+     "y0": 749,
+     "y1": 790,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "take",
+       607,
+       809,
+       70,
+       31
+      ],
+      [
+       "longer",
+       704,
+       809,
+       112,
+       41
+      ],
+      [
+       "time",
+       844,
+       811,
+       76,
+       29
+      ],
+      [
+       "to",
+       951,
+       818,
+       33,
+       22
+      ],
+      [
+       "respond",
+       1014,
+       809,
+       138,
+       41
+      ],
+      [
+       "to",
+       1182,
+       818,
+       33,
+       22
+      ],
+      [
+       "the",
+       1246,
+       809,
+       52,
+       31
+      ],
+      [
+       "pronounceable",
+       1328,
+       809,
+       262,
+       41
+      ],
+      [
+       "non-words",
+       1621,
+       810,
+       191,
+       30
+      ],
+      [
+       "than",
+       1843,
+       810,
+       74,
+       30
+      ]
+     ],
+     "text": "take longer time to respond to the pronounceable non-words than",
+     "x0": 607,
+     "x1": 1917,
+     "y0": 809,
+     "y1": 850,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "unpronounceable",
+       608,
+       869,
+       305,
+       40
+      ],
+      [
+       "non-words.",
+       946,
+       869,
+       203,
+       30
+      ],
+      [
+       "It",
+       1198,
+       871,
+       26,
+       28
+      ],
+      [
+       "seems",
+       1259,
+       880,
+       100,
+       19
+      ],
+      [
+       "that",
+       1396,
+       869,
+       65,
+       30
+      ],
+      [
+       "the",
+       1497,
+       869,
+       53,
+       30
+      ],
+      [
+       "subjects",
+       1586,
+       869,
+       135,
+       40
+      ],
+      [
+       "take",
+       1758,
+       870,
+       69,
+       30
+      ],
+      [
+       "the",
+       1864,
+       870,
+       53,
+       30
+      ]
+     ],
+     "text": "unpronounceable non-words. It seems that the subjects take the",
+     "x0": 608,
+     "x1": 1917,
+     "y0": 869,
+     "y1": 909,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "constraints",
+       607,
+       930,
+       184,
+       29
+      ],
+      [
+       "on",
+       821,
+       940,
+       44,
+       19
+      ],
+      [
+       "permissible",
+       896,
+       928,
+       194,
+       41
+      ],
+      [
+       "combination",
+       1123,
+       929,
+       221,
+       30
+      ],
+      [
+       "of",
+       1378,
+       928,
+       40,
+       31
+      ],
+      [
+       "phonemes",
+       1443,
+       928,
+       180,
+       41
+      ],
+      [
+       "into",
+       1656,
+       930,
+       68,
+       29
+      ],
+      [
+       "account.",
+       1758,
+       938,
+       147,
+       22
+      ]
+     ],
+     "text": "constraints on permissible combination of phonemes into account.",
+     "x0": 607,
+     "x1": 1905,
+     "y0": 928,
+     "y1": 969,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Thirdly",
+       607,
+       988,
+       133,
+       40
+      ],
+      [
+       ",",
+       757,
+       1014,
+       2,
+       11
+      ],
+      [
+       "non-words",
+       781,
+       988,
+       191,
+       31
+      ],
+      [
+       "that",
+       989,
+       987,
+       64,
+       32
+      ],
+      [
+       "sound",
+       1069,
+       988,
+       104,
+       31
+      ],
+      [
+       "like",
+       1189,
+       988,
+       62,
+       30
+      ],
+      [
+       "real",
+       1267,
+       988,
+       61,
+       30
+      ],
+      [
+       "words",
+       1344,
+       988,
+       106,
+       30
+      ],
+      [
+       "take",
+       1466,
+       988,
+       70,
+       31
+      ],
+      [
+       "longer",
+       1552,
+       988,
+       113,
+       41
+      ],
+      [
+       "to",
+       1682,
+       997,
+       32,
+       22
+      ],
+      [
+       "reject",
+       1731,
+       990,
+       96,
+       39
+      ],
+      [
+       "than",
+       1843,
+       989,
+       75,
+       30
+      ]
+     ],
+     "text": "Thirdly , non-words that sound like real words take longer to reject than",
+     "x0": 607,
+     "x1": 1918,
+     "y0": 987,
+     "y1": 1029,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "stimuli",
+       607,
+       1048,
+       116,
+       31
+      ],
+      [
+       "that",
+       742,
+       1048,
+       65,
+       30
+      ],
+      [
+       "are",
+       825,
+       1059,
+       50,
+       19
+      ],
+      [
+       "non-words",
+       894,
+       1048,
+       192,
+       30
+      ],
+      [
+       "both",
+       1106,
+       1048,
+       78,
+       30
+      ],
+      [
+       "visually",
+       1205,
+       1048,
+       128,
+       40
+      ],
+      [
+       "and",
+       1352,
+       1048,
+       63,
+       30
+      ],
+      [
+       "phonologically.",
+       1433,
+       1048,
+       271,
+       41
+      ],
+      [
+       "Again",
+       1736,
+       1049,
+       102,
+       40
+      ],
+      [
+       "this",
+       1859,
+       1048,
+       58,
+       32
+      ]
+     ],
+     "text": "stimuli that are non-words both visually and phonologically. Again this",
+     "x0": 607,
+     "x1": 1917,
+     "y0": 1048,
+     "y1": 1089,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "tells",
+       608,
+       1108,
+       64,
+       30
+      ],
+      [
+       "us",
+       691,
+       1119,
+       33,
+       19
+      ],
+      [
+       "that",
+       741,
+       1107,
+       65,
+       31
+      ],
+      [
+       "aspects",
+       821,
+       1116,
+       117,
+       32
+      ],
+      [
+       "of",
+       955,
+       1107,
+       40,
+       31
+      ],
+      [
+       "phonology",
+       1003,
+       1107,
+       191,
+       41
+      ],
+      [
+       "are",
+       1210,
+       1119,
+       49,
+       19
+      ],
+      [
+       "automatically",
+       1276,
+       1108,
+       233,
+       40
+      ],
+      [
+       "activated",
+       1524,
+       1108,
+       155,
+       31
+      ],
+      [
+       "during",
+       1695,
+       1109,
+       115,
+       40
+      ],
+      [
+       "word",
+       1825,
+       1109,
+       92,
+       30
+      ]
+     ],
+     "text": "tells us that aspects of phonology are automatically activated during word",
+     "x0": 608,
+     "x1": 1917,
+     "y0": 1107,
+     "y1": 1149,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reading.",
+       608,
+       1167,
+       138,
+       40
+      ]
+     ],
+     "text": "reading.",
+     "x0": 608,
+     "x1": 746,
+     "y0": 1167,
+     "y1": 1207,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 698,
+   "x1": 1918,
+   "y0": 569,
+   "y1": 1207,
+   "kind": "body",
+   "cells": [
+    [
+     698
+    ],
+    [
+     607
+    ],
+    [
+     608
+    ],
+    [
+     606
+    ],
+    [
+     607
+    ],
+    [
+     608
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     607
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Researchers have obtained the following findings. Firstly, subjects take less time (half a second) to make judgement on frequently used words than to judge (three-quarters of a second) less common words. This finding has been called the frequency effect. Secondly, subjects take longer time to respond to the pronounceable non-words than unpronounceable non-words. It seems that the subjects take the constraints on permissible combination of phonemes into account. Thirdly , non-words that sound like real words take longer to reject than stimuli that are non-words both visually and phonologically. Again this tells us that aspects of phonology are automatically activated during word reading.",
+   "size": 12.8,
+   "text": "Researchers have obtained the following findings. Firstly, subjects take less time (half a second) to make judgement on frequently used words than to judge (three-quarters of a second) less common words. This finding has been called the frequency effect. Secondly, subjects take longer time to respond to the pronounceable non-words than unpronounceable non-words. It seems that the subjects take the constraints on permissible combination of phonemes into account. Thirdly , non-words that sound like real words take longer to reject than stimuli that are non-words both visually and phonologically. Again this tells us that aspects of phonology are automatically activated during word reading.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       699,
+       1226,
+       78,
+       30
+      ],
+      [
+       "priming",
+       814,
+       1227,
+       161,
+       39
+      ],
+      [
+       "experiment.",
+       1016,
+       1226,
+       238,
+       40
+      ],
+      [
+       "The",
+       1305,
+       1226,
+       71,
+       30
+      ],
+      [
+       "priming",
+       1417,
+       1228,
+       141,
+       39
+      ],
+      [
+       "experiment",
+       1598,
+       1228,
+       200,
+       39
+      ],
+      [
+       "is",
+       1838,
+       1229,
+       23,
+       28
+      ],
+      [
+       "a",
+       1902,
+       1239,
+       16,
+       19
+      ]
+     ],
+     "text": "The priming experiment. The priming experiment is a",
+     "x0": 699,
+     "x1": 1918,
+     "y0": 1226,
+     "y1": 1267,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "technique",
+       609,
+       1286,
+       171,
+       40
+      ],
+      [
+       "for",
+       800,
+       1286,
+       48,
+       30
+      ],
+      [
+       "exploring",
+       867,
+       1286,
+       167,
+       40
+      ],
+      [
+       "how",
+       1051,
+       1286,
+       79,
+       30
+      ],
+      [
+       "words",
+       1147,
+       1286,
+       106,
+       30
+      ],
+      [
+       "are",
+       1272,
+       1297,
+       50,
+       19
+      ],
+      [
+       "related",
+       1341,
+       1286,
+       116,
+       30
+      ],
+      [
+       "in",
+       1475,
+       1288,
+       33,
+       28
+      ],
+      [
+       "the",
+       1528,
+       1286,
+       52,
+       30
+      ],
+      [
+       "mind.",
+       1600,
+       1286,
+       100,
+       31
+      ],
+      [
+       "It",
+       1733,
+       1288,
+       25,
+       29
+      ],
+      [
+       "involves",
+       1776,
+       1287,
+       143,
+       30
+      ]
+     ],
+     "text": "technique for exploring how words are related in the mind. It involves",
+     "x0": 609,
+     "x1": 1919,
+     "y0": 1286,
+     "y1": 1326,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       608,
+       1345,
+       53,
+       31
+      ],
+      [
+       "same",
+       681,
+       1356,
+       84,
+       20
+      ],
+      [
+       "procedure",
+       791,
+       1345,
+       177,
+       40
+      ],
+      [
+       "as",
+       993,
+       1356,
+       29,
+       19
+      ],
+      [
+       "the",
+       1048,
+       1345,
+       53,
+       30
+      ],
+      [
+       "lexical",
+       1126,
+       1345,
+       109,
+       30
+      ],
+      [
+       "decision",
+       1261,
+       1345,
+       140,
+       30
+      ],
+      [
+       "task",
+       1428,
+       1345,
+       65,
+       31
+      ],
+      [
+       "except",
+       1518,
+       1354,
+       114,
+       32
+      ],
+      [
+       "that",
+       1657,
+       1346,
+       65,
+       30
+      ],
+      [
+       "the",
+       1748,
+       1346,
+       52,
+       30
+      ],
+      [
+       "word",
+       1825,
+       1346,
+       93,
+       30
+      ]
+     ],
+     "text": "the same procedure as the lexical decision task except that the word",
+     "x0": 608,
+     "x1": 1918,
+     "y0": 1345,
+     "y1": 1386,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "called",
+       608,
+       1404,
+       98,
+       31
+      ],
+      [
+       "the",
+       725,
+       1404,
+       53,
+       31
+      ],
+      [
+       "target",
+       797,
+       1410,
+       114,
+       35
+      ],
+      [
+       "here",
+       929,
+       1404,
+       75,
+       31
+      ],
+      [
+       "to",
+       1025,
+       1413,
+       34,
+       22
+      ],
+      [
+       "be",
+       1078,
+       1404,
+       41,
+       30
+      ],
+      [
+       "judged",
+       1133,
+       1404,
+       124,
+       41
+      ],
+      [
+       "is",
+       1278,
+       1405,
+       23,
+       30
+      ],
+      [
+       "preceded",
+       1321,
+       1404,
+       159,
+       41
+      ],
+      [
+       "by",
+       1500,
+       1404,
+       43,
+       41
+      ],
+      [
+       "another",
+       1563,
+       1404,
+       135,
+       32
+      ],
+      [
+       "stimulus,",
+       1717,
+       1405,
+       159,
+       37
+      ],
+      [
+       "a",
+       1903,
+       1416,
+       15,
+       20
+      ]
+     ],
+     "text": "called the target here to be judged is preceded by another stimulus, a",
+     "x0": 608,
+     "x1": 1918,
+     "y0": 1404,
+     "y1": 1445,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "semantically",
+       608,
+       1463,
+       211,
+       40
+      ],
+      [
+       "related",
+       844,
+       1464,
+       116,
+       30
+      ],
+      [
+       "word,",
+       989,
+       1464,
+       109,
+       36
+      ],
+      [
+       "called",
+       1133,
+       1463,
+       97,
+       31
+      ],
+      [
+       "prime.",
+       1259,
+       1464,
+       129,
+       39
+      ],
+      [
+       "What",
+       1429,
+       1464,
+       98,
+       30
+      ],
+      [
+       "is",
+       1556,
+       1465,
+       23,
+       29
+      ],
+      [
+       "measured",
+       1608,
+       1464,
+       165,
+       30
+      ],
+      [
+       "in",
+       1802,
+       1465,
+       32,
+       29
+      ],
+      [
+       "the",
+       1865,
+       1464,
+       52,
+       31
+      ]
+     ],
+     "text": "semantically related word, called prime. What is measured in the",
+     "x0": 608,
+     "x1": 1917,
+     "y0": 1463,
+     "y1": 1503,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "priming",
+       608,
+       1524,
+       140,
+       39
+      ],
+      [
+       "experiment",
+       769,
+       1524,
+       199,
+       39
+      ],
+      [
+       "is",
+       994,
+       1524,
+       23,
+       29
+      ],
+      [
+       "the",
+       1044,
+       1523,
+       52,
+       30
+      ],
+      [
+       "extent",
+       1124,
+       1531,
+       108,
+       21
+      ],
+      [
+       "to",
+       1259,
+       1531,
+       33,
+       21
+      ],
+      [
+       "which",
+       1318,
+       1522,
+       110,
+       31
+      ],
+      [
+       "the",
+       1454,
+       1523,
+       53,
+       30
+      ],
+      [
+       "prime",
+       1534,
+       1524,
+       102,
+       39
+      ],
+      [
+       "influences",
+       1664,
+       1523,
+       173,
+       30
+      ],
+      [
+       "the",
+       1865,
+       1524,
+       53,
+       30
+      ]
+     ],
+     "text": "priming experiment is the extent to which the prime influences the",
+     "x0": 608,
+     "x1": 1918,
+     "y0": 1522,
+     "y1": 1563,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "subject’s",
+       608,
+       1582,
+       145,
+       40
+      ],
+      [
+       "lexical",
+       776,
+       1581,
+       110,
+       31
+      ],
+      [
+       "decision",
+       909,
+       1582,
+       141,
+       30
+      ],
+      [
+       "performance",
+       1075,
+       1581,
+       221,
+       41
+      ],
+      [
+       "on",
+       1320,
+       1593,
+       44,
+       19
+      ],
+      [
+       "the",
+       1389,
+       1581,
+       52,
+       31
+      ],
+      [
+       "target",
+       1467,
+       1590,
+       97,
+       32
+      ],
+      [
+       "stimulus.",
+       1587,
+       1582,
+       154,
+       31
+      ],
+      [
+       "Priming",
+       1778,
+       1584,
+       141,
+       39
+      ]
+     ],
+     "text": "subject’s lexical decision performance on the target stimulus. Priming",
+     "x0": 608,
+     "x1": 1919,
+     "y0": 1581,
+     "y1": 1623,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "tasks",
+       609,
+       1641,
+       77,
+       31
+      ],
+      [
+       "usually",
+       710,
+       1641,
+       118,
+       40
+      ],
+      [
+       "consist",
+       857,
+       1642,
+       115,
+       29
+      ],
+      [
+       "of",
+       1001,
+       1641,
+       39,
+       30
+      ],
+      [
+       "two",
+       1063,
+       1650,
+       66,
+       21
+      ],
+      [
+       "stages.",
+       1158,
+       1650,
+       107,
+       31
+      ],
+      [
+       "In",
+       1308,
+       1642,
+       34,
+       29
+      ],
+      [
+       "the",
+       1372,
+       1641,
+       53,
+       30
+      ],
+      [
+       "first",
+       1454,
+       1641,
+       64,
+       30
+      ],
+      [
+       "stage,",
+       1546,
+       1650,
+       100,
+       31
+      ],
+      [
+       "the",
+       1682,
+       1641,
+       52,
+       31
+      ],
+      [
+       "prime",
+       1764,
+       1643,
+       102,
+       39
+      ],
+      [
+       "is",
+       1896,
+       1643,
+       22,
+       29
+      ]
+     ],
+     "text": "tasks usually consist of two stages. In the first stage, the prime is",
+     "x0": 609,
+     "x1": 1918,
+     "y0": 1641,
+     "y1": 1682,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "presented,",
+       609,
+       1701,
+       183,
+       40
+      ],
+      [
+       "to",
+       817,
+       1709,
+       33,
+       22
+      ],
+      [
+       "which",
+       869,
+       1700,
+       107,
+       31
+      ],
+      [
+       "no",
+       996,
+       1712,
+       43,
+       19
+      ],
+      [
+       "response",
+       1057,
+       1712,
+       147,
+       29
+      ],
+      [
+       "is",
+       1222,
+       1702,
+       23,
+       29
+      ],
+      [
+       "usually",
+       1263,
+       1700,
+       117,
+       41
+      ],
+      [
+       "required",
+       1398,
+       1701,
+       147,
+       40
+      ],
+      [
+       "or",
+       1563,
+       1712,
+       36,
+       19
+      ],
+      [
+       "recorded.",
+       1616,
+       1701,
+       165,
+       31
+      ],
+      [
+       "In",
+       1812,
+       1703,
+       34,
+       29
+      ],
+      [
+       "the",
+       1865,
+       1702,
+       53,
+       30
+      ]
+     ],
+     "text": "presented, to which no response is usually required or recorded. In the",
+     "x0": 609,
+     "x1": 1918,
+     "y0": 1700,
+     "y1": 1741,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "second",
+       608,
+       1760,
+       120,
+       31
+      ],
+      [
+       "stage,",
+       755,
+       1768,
+       100,
+       33
+      ],
+      [
+       "the",
+       894,
+       1760,
+       53,
+       31
+      ],
+      [
+       "target",
+       979,
+       1768,
+       97,
+       32
+      ],
+      [
+       "is",
+       1108,
+       1761,
+       23,
+       29
+      ],
+      [
+       "presented,",
+       1163,
+       1760,
+       184,
+       40
+      ],
+      [
+       "to",
+       1385,
+       1769,
+       33,
+       22
+      ],
+      [
+       "which",
+       1451,
+       1760,
+       108,
+       31
+      ],
+      [
+       "the",
+       1593,
+       1760,
+       52,
+       31
+      ],
+      [
+       "participant",
+       1678,
+       1762,
+       186,
+       39
+      ],
+      [
+       "is",
+       1896,
+       1762,
+       22,
+       29
+      ]
+     ],
+     "text": "second stage, the target is presented, to which the participant is",
+     "x0": 608,
+     "x1": 1918,
+     "y0": 1760,
+     "y1": 1801,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "required",
+       609,
+       1820,
+       146,
+       41
+      ],
+      [
+       "to",
+       775,
+       1828,
+       33,
+       23
+      ],
+      [
+       "give",
+       827,
+       1821,
+       70,
+       39
+      ],
+      [
+       "some",
+       916,
+       1831,
+       90,
+       20
+      ],
+      [
+       "response",
+       1026,
+       1831,
+       147,
+       29
+      ],
+      [
+       "(e.g.",
+       1197,
+       1818,
+       86,
+       42
+      ],
+      [
+       "by",
+       1315,
+       1820,
+       42,
+       40
+      ],
+      [
+       "naming",
+       1376,
+       1821,
+       133,
+       40
+      ],
+      [
+       "the",
+       1527,
+       1820,
+       53,
+       31
+      ],
+      [
+       "word",
+       1601,
+       1820,
+       93,
+       31
+      ],
+      [
+       "or",
+       1713,
+       1832,
+       37,
+       19
+      ],
+      [
+       "deciding",
+       1770,
+       1821,
+       150,
+       40
+      ]
+     ],
+     "text": "required to give some response (e.g. by naming the word or deciding",
+     "x0": 609,
+     "x1": 1920,
+     "y0": 1818,
+     "y1": 1861,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "whether",
+       608,
+       1880,
+       147,
+       30
+      ],
+      [
+       "the",
+       773,
+       1880,
+       53,
+       30
+      ],
+      [
+       "string",
+       844,
+       1881,
+       97,
+       39
+      ],
+      [
+       "is",
+       958,
+       1881,
+       23,
+       29
+      ],
+      [
+       "a",
+       1007,
+       1891,
+       7,
+       19
+      ],
+      [
+       "word)",
+       1032,
+       1878,
+       112,
+       38
+      ],
+      [
+       "and",
+       1170,
+       1880,
+       62,
+       30
+      ],
+      [
+       "the",
+       1250,
+       1880,
+       53,
+       30
+      ],
+      [
+       "time",
+       1322,
+       1881,
+       76,
+       30
+      ],
+      [
+       "taken",
+       1417,
+       1880,
+       95,
+       31
+      ],
+      [
+       "to",
+       1529,
+       1889,
+       34,
+       22
+      ],
+      [
+       "make",
+       1582,
+       1880,
+       92,
+       31
+      ],
+      [
+       "this",
+       1694,
+       1880,
+       58,
+       31
+      ],
+      [
+       "response",
+       1771,
+       1892,
+       147,
+       29
+      ]
+     ],
+     "text": "whether the string is a word) and the time taken to make this response",
+     "x0": 608,
+     "x1": 1918,
+     "y0": 1878,
+     "y1": 1921,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       609,
+       1940,
+       23,
+       29
+      ],
+      [
+       "recorded.",
+       651,
+       1939,
+       165,
+       31
+      ],
+      [
+       "The",
+       845,
+       1939,
+       70,
+       31
+      ],
+      [
+       "times",
+       933,
+       1940,
+       89,
+       30
+      ],
+      [
+       "to",
+       1039,
+       1948,
+       33,
+       22
+      ],
+      [
+       "respond",
+       1089,
+       1939,
+       138,
+       41
+      ],
+      [
+       "to",
+       1242,
+       1948,
+       34,
+       22
+      ],
+      [
+       "the",
+       1293,
+       1939,
+       53,
+       31
+      ],
+      [
+       "target",
+       1363,
+       1948,
+       98,
+       32
+      ],
+      [
+       "in",
+       1477,
+       1941,
+       32,
+       29
+      ],
+      [
+       "the",
+       1526,
+       1940,
+       52,
+       30
+      ],
+      [
+       "priming",
+       1595,
+       1941,
+       140,
+       40
+      ],
+      [
+       "condition",
+       1751,
+       1940,
+       167,
+       31
+      ]
+     ],
+     "text": "is recorded. The times to respond to the target in the priming condition",
+     "x0": 609,
+     "x1": 1918,
+     "y0": 1939,
+     "y1": 1981,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       609,
+       2010,
+       50,
+       20
+      ],
+      [
+       "then",
+       679,
+       1999,
+       74,
+       30
+      ],
+      [
+       "compared",
+       774,
+       1999,
+       172,
+       40
+      ],
+      [
+       "with",
+       964,
+       1999,
+       78,
+       30
+      ],
+      [
+       "a",
+       1062,
+       2010,
+       16,
+       19
+      ],
+      [
+       "condition",
+       1097,
+       1999,
+       167,
+       31
+      ],
+      [
+       "in",
+       1283,
+       2000,
+       32,
+       29
+      ],
+      [
+       "which",
+       1334,
+       1999,
+       110,
+       31
+      ],
+      [
+       "no",
+       1463,
+       2010,
+       44,
+       20
+      ],
+      [
+       "priming",
+       1526,
+       2000,
+       141,
+       40
+      ],
+      [
+       "stimulus",
+       1685,
+       2000,
+       143,
+       30
+      ],
+      [
+       "or",
+       1848,
+       2012,
+       36,
+       18
+      ],
+      [
+       "a",
+       1903,
+       2012,
+       15,
+       19
+      ]
+     ],
+     "text": "are then compared with a condition in which no priming stimulus or a",
+     "x0": 609,
+     "x1": 1918,
+     "y0": 1999,
+     "y1": 2040,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "different",
+       610,
+       2058,
+       147,
+       31
+      ],
+      [
+       "priming",
+       775,
+       2060,
+       139,
+       39
+      ],
+      [
+       "stimulus",
+       931,
+       2059,
+       142,
+       30
+      ],
+      [
+       "was",
+       1091,
+       2070,
+       63,
+       19
+      ],
+      [
+       "presented.",
+       1172,
+       2058,
+       178,
+       41
+      ]
+     ],
+     "text": "different priming stimulus was presented.",
+     "x0": 610,
+     "x1": 1350,
+     "y0": 2058,
+     "y1": 2099,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 699,
+   "x1": 1920,
+   "y0": 1226,
+   "y1": 2099,
+   "kind": "body",
+   "cells": [
+    [
+     699
+    ],
+    [
+     609
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     608
+    ],
+    [
+     609
+    ],
+    [
+     609
+    ],
+    [
+     608
+    ],
+    [
+     609
+    ],
+    [
+     608
+    ],
+    [
+     609
+    ],
+    [
+     609
+    ],
+    [
+     610
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The priming experiment. The priming experiment is a technique for exploring how words are related in the mind. It involves the same procedure as the lexical decision task except that the word called the target here to be judged is preceded by another stimulus, a semantically related word, called prime. What is measured in the priming experiment is the extent to which the prime influences the subject’s lexical decision performance on the target stimulus. Priming tasks usually consist of two stages. In the first stage, the prime is presented, to which no response is usually required or recorded. In the second stage, the target is presented, to which the participant is required to give some response (e.g. by naming the word or deciding whether the string is a word) and the time taken to make this response is recorded. The times to respond to the target in the priming condition are then compared with a condition in which no priming stimulus or a different priming stimulus was presented.",
+   "size": 12.63,
+   "text": "The priming experiment. The priming experiment is a technique for exploring how words are related in the mind. It involves the same procedure as the lexical decision task except that the word called the target here to be judged is preceded by another stimulus, a semantically related word, called prime. What is measured in the priming experiment is the extent to which the prime influences the subject’s lexical decision performance on the target stimulus. Priming tasks usually consist of two stages. In the first stage, the prime is presented, to which no response is usually required or recorded. In the second stage, the target is presented, to which the participant is required to give some response (e.g. by naming the word or deciding whether the string is a word) and the time taken to make this response is recorded. The times to respond to the target in the priming condition are then compared with a condition in which no priming stimulus or a different priming stimulus was presented.",
+   "nlines": 15
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Research",
+       702,
+       2118,
+       162,
+       31
+      ],
+      [
+       "has",
+       887,
+       2118,
+       51,
+       30
+      ],
+      [
+       "shown",
+       965,
+       2118,
+       114,
+       31
+      ],
+      [
+       "that",
+       1107,
+       2118,
+       64,
+       31
+      ],
+      [
+       "the",
+       1198,
+       2118,
+       53,
+       30
+      ],
+      [
+       "time",
+       1278,
+       2119,
+       77,
+       29
+      ],
+      [
+       "needed",
+       1382,
+       2119,
+       126,
+       30
+      ],
+      [
+       "to",
+       1535,
+       2127,
+       33,
+       22
+      ],
+      [
+       "classify",
+       1597,
+       2118,
+       117,
+       41
+      ],
+      [
+       "the",
+       1741,
+       2119,
+       53,
+       30
+      ],
+      [
+       "target",
+       1822,
+       2128,
+       98,
+       31
+      ]
+     ],
+     "text": "Research has shown that the time needed to classify the target",
+     "x0": 702,
+     "x1": 1920,
+     "y0": 2118,
+     "y1": 2159,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "varies",
+       610,
+       2179,
+       96,
+       29
+      ],
+      [
+       "with",
+       725,
+       2177,
+       79,
+       31
+      ],
+      [
+       "the",
+       823,
+       2177,
+       53,
+       31
+      ],
+      [
+       "prime.",
+       894,
+       2179,
+       112,
+       39
+      ],
+      [
+       "For",
+       1037,
+       2179,
+       59,
+       29
+      ],
+      [
+       "example,",
+       1113,
+       2177,
+       144,
+       41
+      ],
+      [
+       "if",
+       1298,
+       2177,
+       29,
+       31
+      ],
+      [
+       "participants",
+       1337,
+       2179,
+       199,
+       39
+      ],
+      [
+       "hear",
+       1552,
+       2178,
+       75,
+       31
+      ],
+      [
+       "a",
+       1644,
+       2190,
+       15,
+       19
+      ],
+      [
+       "prime",
+       1676,
+       2180,
+       102,
+       39
+      ],
+      [
+       "such",
+       1796,
+       2179,
+       76,
+       30
+      ],
+      [
+       "as",
+       1890,
+       2190,
+       29,
+       19
+      ]
+     ],
+     "text": "varies with the prime. For example, if participants hear a prime such as",
+     "x0": 610,
+     "x1": 1919,
+     "y0": 2177,
+     "y1": 2219,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "butter,",
+       611,
+       2237,
+       104,
+       38
+      ],
+      [
+       "their",
+       740,
+       2237,
+       81,
+       31
+      ],
+      [
+       "subsequent",
+       843,
+       2237,
+       192,
+       41
+      ],
+      [
+       "response",
+       1059,
+       2248,
+       147,
+       30
+      ],
+      [
+       "to",
+       1230,
+       2246,
+       33,
+       22
+      ],
+      [
+       "the",
+       1288,
+       2237,
+       53,
+       31
+      ],
+      [
+       "target",
+       1365,
+       2246,
+       97,
+       32
+      ],
+      [
+       "like",
+       1486,
+       2238,
+       62,
+       30
+      ],
+      [
+       "bread",
+       1573,
+       2238,
+       84,
+       30
+      ],
+      [
+       "will",
+       1678,
+       2238,
+       64,
+       30
+      ],
+      [
+       "be",
+       1766,
+       2238,
+       40,
+       31
+      ],
+      [
+       "faster",
+       1831,
+       2238,
+       89,
+       31
+      ]
+     ],
+     "text": "butter, their subsequent response to the target like bread will be faster",
+     "x0": 611,
+     "x1": 1920,
+     "y0": 2237,
+     "y1": 2278,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "than",
+       610,
+       2297,
+       74,
+       31
+      ],
+      [
+       "to",
+       704,
+       2306,
+       33,
+       22
+      ],
+      [
+       "a",
+       758,
+       2309,
+       14,
+       19
+      ],
+      [
+       "semantically",
+       795,
+       2297,
+       210,
+       41
+      ],
+      [
+       "unrelated",
+       1027,
+       2297,
+       162,
+       31
+      ],
+      [
+       "word",
+       1212,
+       2298,
+       92,
+       30
+      ],
+      [
+       "such",
+       1325,
+       2298,
+       76,
+       30
+      ],
+      [
+       "as",
+       1424,
+       2309,
+       29,
+       19
+      ],
+      [
+       "nurse.",
+       1476,
+       2309,
+       91,
+       20
+      ],
+      [
+       "This",
+       1602,
+       2298,
+       76,
+       31
+      ],
+      [
+       "is",
+       1701,
+       2300,
+       22,
+       29
+      ],
+      [
+       "called",
+       1746,
+       2299,
+       97,
+       30
+      ],
+      [
+       "the",
+       1866,
+       2299,
+       53,
+       31
+      ]
+     ],
+     "text": "than to a semantically unrelated word such as nurse. This is called the",
+     "x0": 610,
+     "x1": 1919,
+     "y0": 2297,
+     "y1": 2338,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "priming",
+       610,
+       2358,
+       160,
+       40
+      ],
+      [
+       "effect.",
+       806,
+       2357,
+       117,
+       31
+      ],
+      [
+       "Results",
+       974,
+       2357,
+       125,
+       31
+      ],
+      [
+       "of",
+       1136,
+       2357,
+       40,
+       31
+      ],
+      [
+       "this",
+       1205,
+       2358,
+       58,
+       30
+      ],
+      [
+       "sort",
+       1299,
+       2366,
+       64,
+       22
+      ],
+      [
+       "lead",
+       1398,
+       2358,
+       68,
+       30
+      ],
+      [
+       "us",
+       1504,
+       2369,
+       34,
+       19
+      ],
+      [
+       "to",
+       1575,
+       2366,
+       33,
+       22
+      ],
+      [
+       "the",
+       1645,
+       2358,
+       53,
+       31
+      ],
+      [
+       "view",
+       1734,
+       2360,
+       84,
+       29
+      ],
+      [
+       "that",
+       1855,
+       2359,
+       65,
+       30
+      ]
+     ],
+     "text": "priming effect. Results of this sort lead us to the view that",
+     "x0": 610,
+     "x1": 1920,
+     "y0": 2357,
+     "y1": 2398,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "semantically",
+       610,
+       2416,
+       212,
+       40
+      ],
+      [
+       "related",
+       840,
+       2417,
+       116,
+       30
+      ],
+      [
+       "words",
+       970,
+       2417,
+       106,
+       30
+      ],
+      [
+       "are",
+       1092,
+       2428,
+       50,
+       19
+      ],
+      [
+       "located",
+       1157,
+       2417,
+       125,
+       30
+      ],
+      [
+       "in",
+       1297,
+       2418,
+       32,
+       29
+      ],
+      [
+       "the",
+       1346,
+       2417,
+       53,
+       30
+      ],
+      [
+       "same",
+       1414,
+       2428,
+       84,
+       19
+      ],
+      [
+       "part",
+       1514,
+       2426,
+       67,
+       31
+      ],
+      [
+       "of",
+       1597,
+       2417,
+       40,
+       31
+      ],
+      [
+       "the",
+       1646,
+       2418,
+       53,
+       30
+      ],
+      [
+       "lexicon",
+       1715,
+       2418,
+       127,
+       30
+      ],
+      [
+       "and",
+       1858,
+       2419,
+       62,
+       30
+      ]
+     ],
+     "text": "semantically related words are located in the same part of the lexicon and",
+     "x0": 610,
+     "x1": 1920,
+     "y0": 2416,
+     "y1": 2457,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "once",
+       611,
+       2487,
+       82,
+       20
+      ],
+      [
+       "the",
+       712,
+       2476,
+       53,
+       30
+      ],
+      [
+       "“path”",
+       786,
+       2474,
+       122,
+       42
+      ],
+      [
+       "to",
+       936,
+       2484,
+       33,
+       22
+      ],
+      [
+       "a",
+       990,
+       2488,
+       15,
+       19
+      ],
+      [
+       "priming",
+       1026,
+       2477,
+       140,
+       40
+      ],
+      [
+       "word",
+       1185,
+       2476,
+       93,
+       31
+      ],
+      [
+       "is",
+       1297,
+       2478,
+       24,
+       29
+      ],
+      [
+       "taken,",
+       1343,
+       2476,
+       110,
+       38
+      ],
+      [
+       "it",
+       1480,
+       2478,
+       22,
+       29
+      ],
+      [
+       "is",
+       1523,
+       2478,
+       23,
+       29
+      ],
+      [
+       "easier",
+       1568,
+       2478,
+       95,
+       29
+      ],
+      [
+       "to",
+       1684,
+       2486,
+       33,
+       22
+      ],
+      [
+       "travel",
+       1739,
+       2478,
+       94,
+       30
+      ],
+      [
+       "that",
+       1856,
+       2478,
+       64,
+       30
+      ]
+     ],
+     "text": "once the “path” to a priming word is taken, it is easier to travel that",
+     "x0": 611,
+     "x1": 1920,
+     "y0": 2474,
+     "y1": 2517,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "way",
+       611,
+       2547,
+       69,
+       29
+      ],
+      [
+       "asecond",
+       702,
+       2536,
+       151,
+       30
+      ],
+      [
+       "time.",
+       868,
+       2537,
+       87,
+       29
+      ],
+      [
+       "Results",
+       984,
+       2536,
+       127,
+       30
+      ],
+      [
+       "may",
+       1126,
+       2547,
+       72,
+       29
+      ],
+      [
+       "also",
+       1214,
+       2536,
+       62,
+       30
+      ],
+      [
+       "lead",
+       1292,
+       2536,
+       69,
+       30
+      ],
+      [
+       "us",
+       1376,
+       2547,
+       35,
+       19
+      ],
+      [
+       "to",
+       1427,
+       2545,
+       33,
+       21
+      ],
+      [
+       "reason",
+       1476,
+       2547,
+       110,
+       20
+      ],
+      [
+       "that",
+       1603,
+       2536,
+       65,
+       31
+      ],
+      [
+       "when",
+       1683,
+       2536,
+       96,
+       31
+      ],
+      [
+       "a",
+       1797,
+       2548,
+       15,
+       19
+      ],
+      [
+       "word",
+       1827,
+       2537,
+       93,
+       30
+      ]
+     ],
+     "text": "way asecond time. Results may also lead us to reason that when a word",
+     "x0": 611,
+     "x1": 1920,
+     "y0": 2536,
+     "y1": 2576,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "such",
+       611,
+       2594,
+       75,
+       31
+      ],
+      [
+       "as",
+       706,
+       2606,
+       29,
+       19
+      ],
+      [
+       "butter",
+       758,
+       2595,
+       91,
+       30
+      ],
+      [
+       "is",
+       868,
+       2596,
+       23,
+       29
+      ],
+      [
+       "presented,",
+       914,
+       2595,
+       183,
+       40
+      ],
+      [
+       "its",
+       1125,
+       2596,
+       36,
+       29
+      ],
+      [
+       "image",
+       1185,
+       2596,
+       103,
+       39
+      ],
+      [
+       "is",
+       1310,
+       2596,
+       23,
+       29
+      ],
+      [
+       "activated",
+       1356,
+       2595,
+       156,
+       30
+      ],
+      [
+       "in",
+       1534,
+       2596,
+       31,
+       29
+      ],
+      [
+       "the",
+       1591,
+       2595,
+       52,
+       30
+      ],
+      [
+       "mind",
+       1667,
+       2596,
+       91,
+       30
+      ],
+      [
+       "and",
+       1781,
+       2596,
+       61,
+       30
+      ],
+      [
+       "the",
+       1866,
+       2596,
+       53,
+       30
+      ]
+     ],
+     "text": "such as butter is presented, its image is activated in the mind and the",
+     "x0": 611,
+     "x1": 1919,
+     "y0": 2594,
+     "y1": 2635,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "activation",
+       611,
+       2655,
+       168,
+       29
+      ],
+      [
+       "spreads",
+       808,
+       2654,
+       122,
+       40
+      ],
+      [
+       "to",
+       964,
+       2662,
+       33,
+       22
+      ],
+      [
+       "other",
+       1031,
+       2653,
+       92,
+       31
+      ],
+      [
+       "words",
+       1155,
+       2654,
+       106,
+       30
+      ],
+      [
+       "in",
+       1294,
+       2655,
+       32,
+       29
+      ],
+      [
+       "the",
+       1361,
+       2654,
+       53,
+       30
+      ],
+      [
+       "lexical",
+       1448,
+       2654,
+       109,
+       30
+      ],
+      [
+       "network",
+       1590,
+       2655,
+       148,
+       30
+      ],
+      [
+       "that",
+       1772,
+       2655,
+       65,
+       30
+      ],
+      [
+       "are",
+       1870,
+       2666,
+       49,
+       19
+      ]
+     ],
+     "text": "activation spreads to other words in the lexical network that are",
+     "x0": 611,
+     "x1": 1919,
+     "y0": 2653,
+     "y1": 2694,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "semantically",
+       611,
+       2713,
+       211,
+       40
+      ],
+      [
+       "related.",
+       839,
+       2713,
+       126,
+       30
+      ],
+      [
+       "Since",
+       993,
+       2714,
+       92,
+       30
+      ],
+      [
+       "the",
+       1102,
+       2713,
+       53,
+       30
+      ],
+      [
+       "mental",
+       1171,
+       2713,
+       117,
+       31
+      ],
+      [
+       "representation",
+       1304,
+       2715,
+       248,
+       39
+      ],
+      [
+       "for",
+       1568,
+       2714,
+       50,
+       30
+      ],
+      [
+       "bread",
+       1634,
+       2714,
+       82,
+       30
+      ],
+      [
+       "has",
+       1731,
+       2714,
+       51,
+       30
+      ],
+      [
+       "already",
+       1798,
+       2714,
+       122,
+       41
+      ]
+     ],
+     "text": "semantically related. Since the mental representation for bread has already",
+     "x0": 611,
+     "x1": 1920,
+     "y0": 2713,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 702,
+   "x1": 1920,
+   "y0": 2118,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     702
+    ],
+    [
+     610
+    ],
+    [
+     611
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Research has shown that the time needed to classify the target varies with the prime. For example, if participants hear a prime such as butter, their subsequent response to the target like bread will be faster than to a semantically unrelated word such as nurse. This is called the priming effect. Results of this sort lead us to the view that semantically related words are located in the same part of the lexicon and once the “path” to a priming word is taken, it is easier to travel that way asecond time. Results may also lead us to reason that when a word such as butter is presented, its image is activated in the mind and the activation spreads to other words in the lexical network that are semantically related. Since the mental representation for bread has already",
+   "size": 12.8,
+   "text": "Research has shown that the time needed to classify the target varies with the prime. For example, if participants hear a prime such as butter, their subsequent response to the target like bread will be faster than to a semantically unrelated word such as nurse. This is called the priming effect. Results of this sort lead us to the view that semantically related words are located in the same part of the lexicon and once the “path” to a priming word is taken, it is easier to travel that way asecond time. Results may also lead us to reason that when a word such as butter is presented, its image is activated in the mind and the activation spreads to other words in the lexical network that are semantically related. Since the mental representation for bread has already",
+   "nlines": 11
+  }
+ ]
+}

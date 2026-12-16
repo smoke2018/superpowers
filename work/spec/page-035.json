@@ -1,0 +1,3655 @@
+{
+ "page": 35,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1850,
+ "body_size": 12.68,
+ "leading": 61.0,
+ "gap_med": 19,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 210,
+   "x1": 899,
+   "y0": 2900,
+   "y1": 2933
+  },
+  {
+   "text": "144",
+   "x0": 83,
+   "x1": 148,
+   "y0": 2904,
+   "y1": 2931
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "10.2.3",
+       347,
+       282,
+       148,
+       32
+      ],
+      [
+       "An",
+       534,
+       280,
+       53,
+       32
+      ],
+      [
+       "interactionist",
+       607,
+       275,
+       263,
+       37
+      ],
+      [
+       "view",
+       888,
+       274,
+       95,
+       37
+      ],
+      [
+       "of",
+       998,
+       273,
+       40,
+       38
+      ],
+      [
+       "language",
+       1052,
+       274,
+       190,
+       46
+      ],
+      [
+       "acquisition",
+       1263,
+       272,
+       217,
+       47
+      ]
+     ],
+     "text": "10.2.3 An interactionist view of language acquisition",
+     "x0": 347,
+     "x1": 1480,
+     "y0": 272,
+     "y1": 320,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 347,
+   "x1": 1480,
+   "y0": 272,
+   "y1": 320,
+   "kind": "heading",
+   "cells": [
+    [
+     347
+    ]
+   ],
+   "style": "heading",
+   "num": "10.2.3",
+   "title": "An interactionist view of language acquisition",
+   "size": 14.48,
+   "text": "10.2.3 An interactionist view of language acquisition",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       533,
+       419,
+       71,
+       31
+      ],
+      [
+       "interactionist",
+       627,
+       420,
+       226,
+       30
+      ],
+      [
+       "view",
+       874,
+       420,
+       86,
+       29
+      ],
+      [
+       "holds",
+       981,
+       418,
+       91,
+       31
+      ],
+      [
+       "that",
+       1094,
+       418,
+       66,
+       31
+      ],
+      [
+       "language",
+       1180,
+       418,
+       153,
+       41
+      ],
+      [
+       "develops",
+       1356,
+       418,
+       150,
+       40
+      ],
+      [
+       "as",
+       1529,
+       429,
+       28,
+       19
+      ],
+      [
+       "a",
+       1580,
+       429,
+       15,
+       19
+      ],
+      [
+       "result",
+       1617,
+       417,
+       94,
+       31
+      ],
+      [
+       "of",
+       1733,
+       417,
+       40,
+       31
+      ],
+      [
+       "the",
+       1788,
+       417,
+       53,
+       31
+      ]
+     ],
+     "text": "The interactionist view holds that language develops as a result of the",
+     "x0": 533,
+     "x1": 1841,
+     "y0": 417,
+     "y1": 459,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "complex",
+       534,
+       480,
+       150,
+       41
+      ],
+      [
+       "interplay",
+       704,
+       480,
+       152,
+       40
+      ],
+      [
+       "between",
+       879,
+       480,
+       150,
+       30
+      ],
+      [
+       "the",
+       1052,
+       479,
+       54,
+       30
+      ],
+      [
+       "human",
+       1130,
+       479,
+       120,
+       30
+      ],
+      [
+       "characteristics",
+       1275,
+       478,
+       239,
+       31
+      ],
+      [
+       "of",
+       1538,
+       478,
+       40,
+       30
+      ],
+      [
+       "the",
+       1595,
+       478,
+       53,
+       30
+      ],
+      [
+       "child",
+       1673,
+       478,
+       85,
+       30
+      ],
+      [
+       "and",
+       1781,
+       478,
+       61,
+       30
+      ]
+     ],
+     "text": "complex interplay between the human characteristics of the child and",
+     "x0": 534,
+     "x1": 1842,
+     "y0": 478,
+     "y1": 521,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       534,
+       540,
+       53,
+       31
+      ],
+      [
+       "environment",
+       606,
+       541,
+       226,
+       30
+      ],
+      [
+       "in",
+       850,
+       541,
+       33,
+       29
+      ],
+      [
+       "which",
+       899,
+       539,
+       110,
+       31
+      ],
+      [
+       "he",
+       1026,
+       539,
+       41,
+       30
+      ],
+      [
+       "grows.",
+       1085,
+       550,
+       115,
+       29
+      ],
+      [
+       "Integrated",
+       1231,
+       538,
+       177,
+       41
+      ],
+      [
+       "with",
+       1424,
+       538,
+       80,
+       30
+      ],
+      [
+       "the",
+       1522,
+       537,
+       53,
+       31
+      ],
+      [
+       "innatist",
+       1593,
+       539,
+       125,
+       29
+      ],
+      [
+       "view,",
+       1735,
+       539,
+       102,
+       37
+      ]
+     ],
+     "text": "the environment in which he grows. Integrated with the innatist view,",
+     "x0": 534,
+     "x1": 1837,
+     "y0": 537,
+     "y1": 579,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       534,
+       601,
+       54,
+       31
+      ],
+      [
+       "interactionist",
+       606,
+       602,
+       226,
+       30
+      ],
+      [
+       "further",
+       851,
+       600,
+       120,
+       31
+      ],
+      [
+       "claims",
+       990,
+       600,
+       105,
+       31
+      ],
+      [
+       "that",
+       1116,
+       600,
+       64,
+       31
+      ],
+      [
+       "the",
+       1201,
+       600,
+       53,
+       31
+      ],
+      [
+       "modified",
+       1274,
+       599,
+       157,
+       32
+      ],
+      [
+       "language",
+       1450,
+       599,
+       152,
+       41
+      ],
+      [
+       "input",
+       1622,
+       600,
+       93,
+       40
+      ],
+      [
+       "which",
+       1734,
+       599,
+       109,
+       31
+      ]
+     ],
+     "text": "the interactionist further claims that the modified language input which",
+     "x0": 534,
+     "x1": 1843,
+     "y0": 599,
+     "y1": 640,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "is",
+       534,
+       664,
+       23,
+       30
+      ],
+      [
+       "suitable",
+       576,
+       662,
+       128,
+       31
+      ],
+      [
+       "for",
+       723,
+       662,
+       50,
+       31
+      ],
+      [
+       "the",
+       791,
+       662,
+       53,
+       31
+      ],
+      [
+       "child’s",
+       863,
+       661,
+       109,
+       32
+      ],
+      [
+       "capability",
+       992,
+       661,
+       164,
+       41
+      ],
+      [
+       "is",
+       1174,
+       662,
+       23,
+       30
+      ],
+      [
+       "crucial",
+       1216,
+       661,
+       114,
+       31
+      ],
+      [
+       "in",
+       1347,
+       662,
+       33,
+       30
+      ],
+      [
+       "his",
+       1398,
+       661,
+       46,
+       31
+      ],
+      [
+       "language",
+       1462,
+       661,
+       152,
+       41
+      ],
+      [
+       "acquisition.",
+       1632,
+       662,
+       198,
+       39
+      ]
+     ],
+     "text": "is suitable for the child’s capability is crucial in his language acquisition.",
+     "x0": 534,
+     "x1": 1830,
+     "y0": 661,
+     "y1": 702,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 533,
+   "x1": 1843,
+   "y0": 417,
+   "y1": 702,
+   "kind": "body",
+   "cells": [
+    [
+     533
+    ],
+    [
+     534
+    ],
+    [
+     534
+    ],
+    [
+     534
+    ],
+    [
+     534
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The interactionist view holds that language develops as a result of the complex interplay between the human characteristics of the child and the environment in which he grows. Integrated with the innatist view, the interactionist further claims that the modified language input which is suitable for the child’s capability is crucial in his language acquisition.",
+   "size": 12.68,
+   "text": "The interactionist view holds that language develops as a result of the complex interplay between the human characteristics of the child and the environment in which he grows. Integrated with the innatist view, the interactionist further claims that the modified language input which is suitable for the child’s capability is crucial in his language acquisition.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       628,
+       725,
+       35,
+       29
+      ],
+      [
+       "everyday",
+       681,
+       723,
+       148,
+       40
+      ],
+      [
+       "life",
+       850,
+       723,
+       50,
+       30
+      ],
+      [
+       "people",
+       922,
+       723,
+       111,
+       40
+      ],
+      [
+       "often",
+       1055,
+       722,
+       86,
+       31
+      ],
+      [
+       "come",
+       1163,
+       733,
+       90,
+       20
+      ],
+      [
+       "across",
+       1276,
+       733,
+       95,
+       20
+      ],
+      [
+       "situations",
+       1394,
+       723,
+       153,
+       29
+      ],
+      [
+       "in",
+       1570,
+       723,
+       32,
+       29
+      ],
+      [
+       "which",
+       1624,
+       721,
+       104,
+       31
+      ],
+      [
+       "adults",
+       1750,
+       721,
+       94,
+       31
+      ]
+     ],
+     "text": "In everyday life people often come across situations in which adults",
+     "x0": 628,
+     "x1": 1844,
+     "y0": 721,
+     "y1": 763,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speak",
+       535,
+       784,
+       89,
+       40
+      ],
+      [
+       "differently",
+       649,
+       783,
+       170,
+       41
+      ],
+      [
+       "when",
+       844,
+       783,
+       93,
+       30
+      ],
+      [
+       "talking",
+       964,
+       783,
+       113,
+       40
+      ],
+      [
+       "to",
+       1103,
+       792,
+       32,
+       21
+      ],
+      [
+       "little",
+       1160,
+       783,
+       75,
+       30
+      ],
+      [
+       "children.",
+       1262,
+       782,
+       144,
+       31
+      ],
+      [
+       "They",
+       1444,
+       782,
+       88,
+       40
+      ],
+      [
+       "use",
+       1558,
+       793,
+       52,
+       19
+      ],
+      [
+       "a",
+       1636,
+       793,
+       14,
+       19
+      ],
+      [
+       "“special”",
+       1680,
+       779,
+       160,
+       43
+      ]
+     ],
+     "text": "speak differently when talking to little children. They use a “special”",
+     "x0": 535,
+     "x1": 1840,
+     "y0": 779,
+     "y1": 824,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech",
+       535,
+       844,
+       110,
+       41
+      ],
+      [
+       "known.as",
+       663,
+       844,
+       162,
+       30
+      ],
+      [
+       "“motherese”",
+       845,
+       840,
+       241,
+       34
+      ],
+      [
+       "or",
+       1112,
+       854,
+       36,
+       19
+      ],
+      [
+       "“child",
+       1170,
+       840,
+       118,
+       33
+      ],
+      [
+       "directed",
+       1308,
+       842,
+       154,
+       31
+      ],
+      [
+       "speech”",
+       1482,
+       840,
+       147,
+       42
+      ],
+      [
+       "(CDS)",
+       1656,
+       843,
+       127,
+       38
+      ],
+      [
+       "or",
+       1810,
+       854,
+       35,
+       18
+      ]
+     ],
+     "text": "speech known.as “motherese” or “child directed speech” (CDS) or",
+     "x0": 535,
+     "x1": 1845,
+     "y0": 840,
+     "y1": 885,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“caretaker",
+       537,
+       903,
+       197,
+       32
+      ],
+      [
+       "talk”",
+       761,
+       902,
+       95,
+       33
+      ],
+      [
+       "to",
+       891,
+       912,
+       32,
+       23
+      ],
+      [
+       "make",
+       952,
+       904,
+       89,
+       31
+      ],
+      [
+       "themselves",
+       1070,
+       904,
+       177,
+       31
+      ],
+      [
+       "understood.",
+       1277,
+       903,
+       196,
+       32
+      ],
+      [
+       "The",
+       1513,
+       903,
+       68,
+       31
+      ],
+      [
+       "motherese",
+       1610,
+       903,
+       171,
+       31
+      ],
+      [
+       "or",
+       1810,
+       914,
+       35,
+       20
+      ]
+     ],
+     "text": "“caretaker talk” to make themselves understood. The motherese or",
+     "x0": 537,
+     "x1": 1845,
+     "y0": 902,
+     "y1": 935,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 628,
+   "x1": 1845,
+   "y0": 721,
+   "y1": 935,
+   "kind": "body",
+   "cells": [
+    [
+     628
+    ],
+    [
+     535
+    ],
+    [
+     535
+    ],
+    [
+     537
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In everyday life people often come across situations in which adults speak differently when talking to little children. They use a “special” speech known.as “motherese” or “child directed speech” (CDS) or “caretaker talk” to make themselves understood. The motherese or",
+   "size": 12.68,
+   "text": "In everyday life people often come across situations in which adults speak differently when talking to little children. They use a “special” speech known.as “motherese” or “child directed speech” (CDS) or “caretaker talk” to make themselves understood. The motherese or",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "caretaker",
+       536,
+       965,
+       150,
+       30
+      ],
+      [
+       "talk",
+       703,
+       964,
+       59,
+       31
+      ],
+      [
+       "shares",
+       779,
+       964,
+       96,
+       31
+      ],
+      [
+       "such",
+       892,
+       964,
+       75,
+       31
+      ],
+      [
+       "characteristics",
+       984,
+       964,
+       228,
+       31
+      ],
+      [
+       "as",
+       1230,
+       976,
+       28,
+       18
+      ],
+      [
+       "slow",
+       1276,
+       964,
+       76,
+       31
+      ],
+      [
+       "rate",
+       1370,
+       972,
+       60,
+       22
+      ],
+      [
+       "of",
+       1449,
+       964,
+       39,
+       30
+      ],
+      [
+       "speech,",
+       1499,
+       964,
+       126,
+       40
+      ],
+      [
+       "high",
+       1648,
+       964,
+       75,
+       40
+      ],
+      [
+       "pitch,",
+       1741,
+       964,
+       100,
+       40
+      ]
+     ],
+     "text": "caretaker talk shares such characteristics as slow rate of speech, high pitch,",
+     "x0": 536,
+     "x1": 1841,
+     "y0": 964,
+     "y1": 1004,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "rich",
+       536,
+       1025,
+       65,
+       31
+      ],
+      [
+       "intonation,",
+       615,
+       1027,
+       189,
+       36
+      ],
+      [
+       "shorter",
+       822,
+       1024,
+       116,
+       32
+      ],
+      [
+       "and",
+       952,
+       1024,
+       58,
+       31
+      ],
+      [
+       "simpler",
+       1025,
+       1024,
+       122,
+       41
+      ],
+      [
+       "sentence",
+       1160,
+       1033,
+       141,
+       22
+      ],
+      [
+       "structures,",
+       1316,
+       1032,
+       174,
+       30
+      ],
+      [
+       "frequent",
+       1510,
+       1024,
+       139,
+       41
+      ],
+      [
+       "repetition",
+       1664,
+       1026,
+       161,
+       39
+      ],
+      [
+       ",",
+       1834,
+       1051,
+       7,
+       12
+      ]
+     ],
+     "text": "rich intonation, shorter and simpler sentence structures, frequent repetition ,",
+     "x0": 536,
+     "x1": 1841,
+     "y0": 1024,
+     "y1": 1065,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "paraphrasing",
+       536,
+       1086,
+       210,
+       41
+      ],
+      [
+       "and",
+       761,
+       1086,
+       61,
+       30
+      ],
+      [
+       "limited",
+       840,
+       1085,
+       118,
+       31
+      ],
+      [
+       "vocabulary,",
+       978,
+       1085,
+       198,
+       40
+      ],
+      [
+       "etc.",
+       1202,
+       1093,
+       57,
+       23
+      ],
+      [
+       "In",
+       1292,
+       1087,
+       34,
+       28
+      ],
+      [
+       "addition,",
+       1348,
+       1085,
+       153,
+       38
+      ],
+      [
+       "the",
+       1527,
+       1085,
+       51,
+       31
+      ],
+      [
+       "topics",
+       1600,
+       1086,
+       96,
+       39
+      ],
+      [
+       "of",
+       1718,
+       1085,
+       39,
+       30
+      ],
+      [
+       "such",
+       1772,
+       1085,
+       74,
+       30
+      ]
+     ],
+     "text": "paraphrasing and limited vocabulary, etc. In addition, the topics of such",
+     "x0": 536,
+     "x1": 1846,
+     "y0": 1085,
+     "y1": 1127,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "talks",
+       537,
+       1146,
+       71,
+       31
+      ],
+      [
+       "are",
+       626,
+       1158,
+       48,
+       19
+      ],
+      [
+       "closely",
+       692,
+       1146,
+       111,
+       40
+      ],
+      [
+       "related",
+       820,
+       1146,
+       111,
+       30
+      ],
+      [
+       "to",
+       948,
+       1154,
+       32,
+       22
+      ],
+      [
+       "the",
+       998,
+       1146,
+       52,
+       30
+      ],
+      [
+       "“here",
+       1069,
+       1144,
+       95,
+       32
+      ],
+      [
+       "and",
+       1182,
+       1146,
+       60,
+       30
+      ],
+      [
+       "now”",
+       1259,
+       1143,
+       93,
+       33
+      ],
+      [
+       "environment.",
+       1376,
+       1146,
+       224,
+       30
+      ]
+     ],
+     "text": "talks are closely related to the “here and now” environment.",
+     "x0": 537,
+     "x1": 1600,
+     "y0": 1143,
+     "y1": 1186,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 536,
+   "x1": 1846,
+   "y0": 964,
+   "y1": 1186,
+   "kind": "body",
+   "cells": [
+    [
+     536
+    ],
+    [
+     536
+    ],
+    [
+     536
+    ],
+    [
+     537
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "caretaker talk shares such characteristics as slow rate of speech, high pitch, rich intonation, shorter and simpler sentence structures, frequent repetition , paraphrasing and limited vocabulary, etc. In addition, the topics of such talks are closely related to the “here and now” environment.",
+   "size": 12.58,
+   "text": "caretaker talk shares such characteristics as slow rate of speech, high pitch, rich intonation, shorter and simpler sentence structures, frequent repetition , paraphrasing and limited vocabulary, etc. In addition, the topics of such talks are closely related to the “here and now” environment.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       629,
+       1207,
+       71,
+       30
+      ],
+      [
+       "importance",
+       719,
+       1208,
+       198,
+       39
+      ],
+      [
+       "of",
+       938,
+       1206,
+       40,
+       31
+      ],
+      [
+       "such",
+       992,
+       1207,
+       77,
+       30
+      ],
+      [
+       "modified",
+       1091,
+       1206,
+       157,
+       31
+      ],
+      [
+       "speech",
+       1269,
+       1206,
+       115,
+       41
+      ],
+      [
+       "can",
+       1407,
+       1218,
+       57,
+       19
+      ],
+      [
+       "be",
+       1485,
+       1206,
+       40,
+       31
+      ],
+      [
+       "illustrated",
+       1547,
+       1206,
+       169,
+       31
+      ],
+      [
+       "in",
+       1737,
+       1208,
+       32,
+       29
+      ],
+      [
+       "the",
+       1792,
+       1206,
+       53,
+       31
+      ]
+     ],
+     "text": "The importance of such modified speech can be illustrated in the",
+     "x0": 629,
+     "x1": 1845,
+     "y0": 1206,
+     "y1": 1247,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "case",
+       538,
+       1279,
+       66,
+       19
+      ],
+      [
+       "of",
+       624,
+       1267,
+       40,
+       30
+      ],
+      [
+       "Jim.",
+       667,
+       1269,
+       75,
+       38
+      ],
+      [
+       "Jim,",
+       765,
+       1268,
+       81,
+       39
+      ],
+      [
+       "a",
+       869,
+       1279,
+       16,
+       18
+      ],
+      [
+       "hearing",
+       902,
+       1267,
+       130,
+       40
+      ],
+      [
+       "child",
+       1048,
+       1267,
+       84,
+       30
+      ],
+      [
+       "born",
+       1149,
+       1267,
+       83,
+       30
+      ],
+      [
+       "to",
+       1248,
+       1275,
+       34,
+       22
+      ],
+      [
+       "deaf",
+       1300,
+       1266,
+       76,
+       31
+      ],
+      [
+       "parents,",
+       1386,
+       1275,
+       139,
+       32
+      ],
+      [
+       "had",
+       1548,
+       1267,
+       61,
+       30
+      ],
+      [
+       "little",
+       1625,
+       1266,
+       77,
+       31
+      ],
+      [
+       "contact",
+       1720,
+       1275,
+       126,
+       22
+      ]
+     ],
+     "text": "case of Jim. Jim, a hearing child born to deaf parents, had little contact",
+     "x0": 538,
+     "x1": 1846,
+     "y0": 1266,
+     "y1": 1307,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "with",
+       536,
+       1328,
+       80,
+       30
+      ],
+      [
+       "hearing",
+       635,
+       1327,
+       130,
+       40
+      ],
+      [
+       "adults",
+       784,
+       1327,
+       98,
+       31
+      ],
+      [
+       "up",
+       905,
+       1338,
+       42,
+       29
+      ],
+      [
+       "to",
+       972,
+       1335,
+       33,
+       22
+      ],
+      [
+       "the",
+       1028,
+       1327,
+       53,
+       30
+      ],
+      [
+       "age",
+       1104,
+       1338,
+       56,
+       29
+      ],
+      [
+       "of",
+       1184,
+       1327,
+       40,
+       31
+      ],
+      [
+       "3",
+       1237,
+       1328,
+       19,
+       29
+      ],
+      [
+       "years",
+       1280,
+       1338,
+       85,
+       29
+      ],
+      [
+       "and",
+       1388,
+       1327,
+       60,
+       30
+      ],
+      [
+       "9",
+       1470,
+       1328,
+       18,
+       29
+      ],
+      [
+       "months.",
+       1514,
+       1327,
+       140,
+       31
+      ],
+      [
+       "His",
+       1689,
+       1328,
+       58,
+       29
+      ],
+      [
+       "only",
+       1770,
+       1327,
+       76,
+       40
+      ]
+     ],
+     "text": "with hearing adults up to the age of 3 years and 9 months. His only",
+     "x0": 536,
+     "x1": 1846,
+     "y0": 1327,
+     "y1": 1367,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "contact",
+       538,
+       1396,
+       126,
+       23
+      ],
+      [
+       "with",
+       681,
+       1388,
+       80,
+       30
+      ],
+      [
+       "oral",
+       780,
+       1387,
+       64,
+       31
+      ],
+      [
+       "language",
+       862,
+       1387,
+       153,
+       41
+      ],
+      [
+       "was",
+       1033,
+       1399,
+       63,
+       19
+      ],
+      [
+       "through",
+       1114,
+       1387,
+       142,
+       41
+      ],
+      [
+       "television",
+       1274,
+       1387,
+       166,
+       31
+      ],
+      [
+       "programs",
+       1459,
+       1398,
+       161,
+       30
+      ],
+      [
+       "he",
+       1640,
+       1387,
+       40,
+       30
+      ],
+      [
+       "watched",
+       1700,
+       1387,
+       146,
+       31
+      ]
+     ],
+     "text": "contact with oral language was through television programs he watched",
+     "x0": 538,
+     "x1": 1846,
+     "y0": 1387,
+     "y1": 1428,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "frequently.",
+       538,
+       1448,
+       188,
+       41
+      ],
+      [
+       "A",
+       757,
+       1449,
+       27,
+       30
+      ],
+      [
+       "language",
+       804,
+       1448,
+       151,
+       41
+      ],
+      [
+       "proficiency",
+       976,
+       1448,
+       196,
+       41
+      ],
+      [
+       "test",
+       1192,
+       1456,
+       58,
+       23
+      ],
+      [
+       "showed",
+       1269,
+       1448,
+       133,
+       31
+      ],
+      [
+       "that",
+       1424,
+       1448,
+       64,
+       31
+      ],
+      [
+       "he",
+       1508,
+       1448,
+       40,
+       31
+      ],
+      [
+       "was",
+       1568,
+       1459,
+       63,
+       20
+      ],
+      [
+       "very",
+       1651,
+       1460,
+       76,
+       29
+      ],
+      [
+       "much",
+       1747,
+       1448,
+       99,
+       31
+      ]
+     ],
+     "text": "frequently. A language proficiency test showed that he was very much",
+     "x0": 538,
+     "x1": 1846,
+     "y0": 1448,
+     "y1": 1489,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "below",
+       536,
+       1508,
+       109,
+       31
+      ],
+      [
+       "his",
+       664,
+       1508,
+       46,
+       31
+      ],
+      [
+       "age",
+       729,
+       1520,
+       55,
+       29
+      ],
+      [
+       "level",
+       802,
+       1508,
+       80,
+       31
+      ],
+      [
+       "in",
+       899,
+       1510,
+       32,
+       29
+      ],
+      [
+       "all",
+       948,
+       1508,
+       36,
+       31
+      ],
+      [
+       "aspects",
+       1002,
+       1517,
+       116,
+       32
+      ],
+      [
+       "of",
+       1136,
+       1508,
+       40,
+       31
+      ],
+      [
+       "language",
+       1184,
+       1509,
+       153,
+       40
+      ],
+      [
+       "when",
+       1354,
+       1509,
+       97,
+       30
+      ],
+      [
+       "he",
+       1469,
+       1509,
+       40,
+       30
+      ],
+      [
+       "was",
+       1526,
+       1520,
+       63,
+       19
+      ],
+      [
+       "first",
+       1606,
+       1509,
+       63,
+       30
+      ],
+      [
+       "found",
+       1686,
+       1509,
+       102,
+       31
+      ],
+      [
+       "by",
+       1804,
+       1509,
+       42,
+       40
+      ]
+     ],
+     "text": "below his age level in all aspects of language when he was first found by",
+     "x0": 536,
+     "x1": 1846,
+     "y0": 1508,
+     "y1": 1549,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "linguists.",
+       537,
+       1569,
+       150,
+       40
+      ],
+      [
+       "He",
+       722,
+       1571,
+       51,
+       29
+      ],
+      [
+       "used",
+       800,
+       1569,
+       76,
+       31
+      ],
+      [
+       "unusual",
+       901,
+       1569,
+       132,
+       31
+      ],
+      [
+       "and",
+       1058,
+       1569,
+       62,
+       31
+      ],
+      [
+       "ungrammatical",
+       1144,
+       1569,
+       259,
+       40
+      ],
+      [
+       "word",
+       1428,
+       1569,
+       93,
+       31
+      ],
+      [
+       "order",
+       1546,
+       1569,
+       94,
+       31
+      ],
+      [
+       "to",
+       1664,
+       1578,
+       34,
+       22
+      ],
+      [
+       "express",
+       1724,
+       1580,
+       122,
+       29
+      ]
+     ],
+     "text": "linguists. He used unusual and ungrammatical word order to express",
+     "x0": 537,
+     "x1": 1846,
+     "y0": 1569,
+     "y1": 1609,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ideas",
+       538,
+       1630,
+       82,
+       30
+      ],
+      [
+       "appropriate",
+       641,
+       1631,
+       198,
+       39
+      ],
+      [
+       "to",
+       864,
+       1638,
+       33,
+       22
+      ],
+      [
+       "his",
+       922,
+       1629,
+       46,
+       31
+      ],
+      [
+       "age.",
+       994,
+       1641,
+       66,
+       29
+      ],
+      [
+       "After",
+       1097,
+       1629,
+       90,
+       31
+      ],
+      [
+       "a",
+       1212,
+       1641,
+       14,
+       19
+      ],
+      [
+       "period",
+       1252,
+       1629,
+       112,
+       41
+      ],
+      [
+       "of",
+       1390,
+       1629,
+       40,
+       31
+      ],
+      [
+       "conversation",
+       1448,
+       1631,
+       221,
+       29
+      ],
+      [
+       "sessions,",
+       1695,
+       1631,
+       146,
+       36
+      ]
+     ],
+     "text": "ideas appropriate to his age. After a period of conversation sessions,",
+     "x0": 538,
+     "x1": 1841,
+     "y0": 1629,
+     "y1": 1670,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Jim’s",
+       532,
+       1690,
+       89,
+       40
+      ],
+      [
+       "language",
+       664,
+       1690,
+       152,
+       40
+      ],
+      [
+       "ability",
+       863,
+       1689,
+       105,
+       41
+      ],
+      [
+       "improved",
+       1014,
+       1690,
+       170,
+       40
+      ],
+      [
+       "dramatically.",
+       1230,
+       1689,
+       220,
+       41
+      ],
+      [
+       "This",
+       1509,
+       1689,
+       76,
+       31
+      ],
+      [
+       "reveals",
+       1632,
+       1690,
+       115,
+       30
+      ],
+      [
+       "the",
+       1793,
+       1689,
+       53,
+       31
+      ]
+     ],
+     "text": "Jim’s language ability improved dramatically. This reveals the",
+     "x0": 532,
+     "x1": 1846,
+     "y0": 1689,
+     "y1": 1730,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "importance",
+       539,
+       1752,
+       197,
+       40
+      ],
+      [
+       "of",
+       760,
+       1751,
+       40,
+       31
+      ],
+      [
+       "comprehensible",
+       819,
+       1751,
+       275,
+       41
+      ],
+      [
+       "language",
+       1120,
+       1750,
+       152,
+       42
+      ],
+      [
+       "samples",
+       1298,
+       1751,
+       131,
+       41
+      ],
+      [
+       "exposed",
+       1455,
+       1751,
+       141,
+       41
+      ],
+      [
+       "to",
+       1622,
+       1760,
+       33,
+       23
+      ],
+      [
+       "children.",
+       1682,
+       1751,
+       152,
+       32
+      ]
+     ],
+     "text": "importance of comprehensible language samples exposed to children.",
+     "x0": 539,
+     "x1": 1834,
+     "y0": 1750,
+     "y1": 1792,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Only",
+       539,
+       1812,
+       90,
+       41
+      ],
+      [
+       "when",
+       656,
+       1812,
+       98,
+       31
+      ],
+      [
+       "conversations",
+       787,
+       1814,
+       235,
+       29
+      ],
+      [
+       "provide",
+       1053,
+       1813,
+       134,
+       41
+      ],
+      [
+       "the",
+       1220,
+       1812,
+       53,
+       31
+      ],
+      [
+       "right",
+       1305,
+       1813,
+       83,
+       40
+      ],
+      [
+       "level",
+       1419,
+       1813,
+       81,
+       31
+      ],
+      [
+       "of",
+       1533,
+       1813,
+       40,
+       31
+      ],
+      [
+       "language",
+       1598,
+       1813,
+       152,
+       41
+      ],
+      [
+       "that",
+       1783,
+       1813,
+       65,
+       31
+      ]
+     ],
+     "text": "Only when conversations provide the right level of language that",
+     "x0": 539,
+     "x1": 1848,
+     "y0": 1812,
+     "y1": 1854,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "children",
+       539,
+       1873,
+       142,
+       31
+      ],
+      [
+       "are",
+       701,
+       1884,
+       48,
+       20
+      ],
+      [
+       "capable",
+       769,
+       1873,
+       126,
+       41
+      ],
+      [
+       "of",
+       916,
+       1873,
+       40,
+       31
+      ],
+      [
+       "processing",
+       968,
+       1875,
+       183,
+       39
+      ],
+      [
+       "can",
+       1170,
+       1885,
+       58,
+       19
+      ],
+      [
+       "they",
+       1248,
+       1873,
+       75,
+       41
+      ],
+      [
+       "facilitate",
+       1343,
+       1873,
+       143,
+       31
+      ],
+      [
+       "children’s",
+       1508,
+       1873,
+       167,
+       31
+      ],
+      [
+       "language",
+       1695,
+       1874,
+       152,
+       40
+      ]
+     ],
+     "text": "children are capable of processing can they facilitate children’s language",
+     "x0": 539,
+     "x1": 1847,
+     "y0": 1873,
+     "y1": 1914,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "acquisition,",
+       539,
+       1935,
+       205,
+       40
+      ],
+      [
+       "otherwise,",
+       781,
+       1934,
+       186,
+       38
+      ],
+      [
+       "it",
+       1007,
+       1935,
+       23,
+       30
+      ],
+      [
+       "is",
+       1064,
+       1936,
+       22,
+       29
+      ],
+      [
+       "insufficient",
+       1120,
+       1934,
+       193,
+       31
+      ],
+      [
+       "for",
+       1347,
+       1934,
+       49,
+       31
+      ],
+      [
+       "children",
+       1431,
+       1934,
+       141,
+       31
+      ],
+      [
+       "to",
+       1608,
+       1943,
+       33,
+       22
+      ],
+      [
+       "learn",
+       1675,
+       1934,
+       85,
+       31
+      ],
+      [
+       "the",
+       1794,
+       1935,
+       54,
+       30
+      ]
+     ],
+     "text": "acquisition, otherwise, it is insufficient for children to learn the",
+     "x0": 539,
+     "x1": 1848,
+     "y0": 1934,
+     "y1": 1975,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language’s",
+       538,
+       1995,
+       178,
+       41
+      ],
+      [
+       "structure",
+       735,
+       2003,
+       153,
+       23
+      ],
+      [
+       "as",
+       907,
+       2007,
+       28,
+       19
+      ],
+      [
+       "Jim’s",
+       947,
+       1996,
+       90,
+       39
+      ],
+      [
+       "example",
+       1056,
+       1995,
+       144,
+       41
+      ],
+      [
+       "has",
+       1219,
+       1995,
+       52,
+       31
+      ],
+      [
+       "revealed.",
+       1290,
+       1995,
+       154,
+       31
+      ]
+     ],
+     "text": "language’s structure as Jim’s example has revealed.",
+     "x0": 538,
+     "x1": 1444,
+     "y0": 1995,
+     "y1": 2036,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 629,
+   "x1": 1848,
+   "y0": 1206,
+   "y1": 2036,
+   "kind": "body",
+   "cells": [
+    [
+     629
+    ],
+    [
+     538
+    ],
+    [
+     536
+    ],
+    [
+     538
+    ],
+    [
+     538
+    ],
+    [
+     536
+    ],
+    [
+     537
+    ],
+    [
+     538
+    ],
+    [
+     532
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     538
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The importance of such modified speech can be illustrated in the case of Jim. Jim, a hearing child born to deaf parents, had little contact with hearing adults up to the age of 3 years and 9 months. His only contact with oral language was through television programs he watched frequently. A language proficiency test showed that he was very much below his age level in all aspects of language when he was first found by linguists. He used unusual and ungrammatical word order to express ideas appropriate to his age. After a period of conversation sessions, Jim’s language ability improved dramatically. This reveals the importance of comprehensible language samples exposed to children. Only when conversations provide the right level of language that children are capable of processing can they facilitate children’s language acquisition, otherwise, it is insufficient for children to learn the language’s structure as Jim’s example has revealed.",
+   "size": 12.44,
+   "text": "The importance of such modified speech can be illustrated in the case of Jim. Jim, a hearing child born to deaf parents, had little contact with hearing adults up to the age of 3 years and 9 months. His only contact with oral language was through television programs he watched frequently. A language proficiency test showed that he was very much below his age level in all aspects of language when he was first found by linguists. He used unusual and ungrammatical word order to express ideas appropriate to his age. After a period of conversation sessions, Jim’s language ability improved dramatically. This reveals the importance of comprehensible language samples exposed to children. Only when conversations provide the right level of language that children are capable of processing can they facilitate children’s language acquisition, otherwise, it is insufficient for children to learn the language’s structure as Jim’s example has revealed.",
+   "nlines": 14
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       633,
+       2057,
+       35,
+       29
+      ],
+      [
+       "addition",
+       692,
+       2056,
+       142,
+       30
+      ],
+      [
+       "to",
+       864,
+       2064,
+       33,
+       22
+      ],
+      [
+       "the",
+       929,
+       2056,
+       52,
+       30
+      ],
+      [
+       "“",
+       1014,
+       2055,
+       16,
+       9
+      ],
+      [
+       "motherese”",
+       1046,
+       2053,
+       207,
+       33
+      ],
+      [
+       "or",
+       1291,
+       2067,
+       36,
+       19
+      ],
+      [
+       "“",
+       1359,
+       2054,
+       15,
+       11
+      ],
+      [
+       "caretaker",
+       1391,
+       2056,
+       157,
+       31
+      ],
+      [
+       "talk”,",
+       1578,
+       2054,
+       112,
+       40
+      ],
+      [
+       "parents",
+       1725,
+       2065,
+       123,
+       32
+      ]
+     ],
+     "text": "In addition to the “ motherese” or “ caretaker talk”, parents",
+     "x0": 633,
+     "x1": 1848,
+     "y0": 2053,
+     "y1": 2097,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "provide",
+       539,
+       2117,
+       134,
+       40
+      ],
+      [
+       "children",
+       693,
+       2116,
+       141,
+       31
+      ],
+      [
+       "with",
+       855,
+       2116,
+       81,
+       31
+      ],
+      [
+       "direct",
+       957,
+       2117,
+       98,
+       30
+      ],
+      [
+       "linguistic",
+       1076,
+       2116,
+       156,
+       41
+      ],
+      [
+       "training",
+       1254,
+       2117,
+       136,
+       40
+      ],
+      [
+       "by",
+       1409,
+       2117,
+       42,
+       40
+      ],
+      [
+       "correcting",
+       1474,
+       2118,
+       179,
+       40
+      ],
+      [
+       "ill-formed",
+       1673,
+       2117,
+       175,
+       31
+      ]
+     ],
+     "text": "provide children with direct linguistic training by correcting ill-formed",
+     "x0": 539,
+     "x1": 1848,
+     "y0": 2116,
+     "y1": 2158,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "utterances,",
+       541,
+       2185,
+       191,
+       30
+      ],
+      [
+       "i.e.",
+       756,
+       2179,
+       52,
+       29
+      ],
+      [
+       "to",
+       841,
+       2186,
+       34,
+       22
+      ],
+      [
+       "offer",
+       897,
+       2177,
+       81,
+       31
+      ],
+      [
+       "feedback",
+       997,
+       2177,
+       177,
+       31
+      ],
+      [
+       "and",
+       1195,
+       2178,
+       61,
+       30
+      ],
+      [
+       "recasts.",
+       1276,
+       2184,
+       143,
+       25
+      ],
+      [
+       "Parents",
+       1451,
+       2180,
+       125,
+       29
+      ],
+      [
+       "in",
+       1597,
+       2180,
+       33,
+       29
+      ],
+      [
+       "general",
+       1652,
+       2179,
+       124,
+       40
+      ],
+      [
+       "are",
+       1798,
+       2190,
+       50,
+       20
+      ]
+     ],
+     "text": "utterances, i.e. to offer feedback and recasts. Parents in general are",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 2177,
+     "y1": 2219,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "more",
+       540,
+       2250,
+       91,
+       19
+      ],
+      [
+       "concerned",
+       650,
+       2238,
+       182,
+       31
+      ],
+      [
+       "with",
+       851,
+       2238,
+       78,
+       31
+      ],
+      [
+       "the",
+       949,
+       2238,
+       53,
+       31
+      ],
+      [
+       "truth",
+       1022,
+       2238,
+       85,
+       31
+      ],
+      [
+       "of",
+       1128,
+       2238,
+       40,
+       31
+      ],
+      [
+       "children’s",
+       1181,
+       2239,
+       167,
+       30
+      ],
+      [
+       "utterances",
+       1368,
+       2247,
+       174,
+       23
+      ],
+      [
+       "other",
+       1563,
+       2240,
+       93,
+       30
+      ],
+      [
+       "than",
+       1675,
+       2240,
+       75,
+       30
+      ],
+      [
+       "with",
+       1769,
+       2240,
+       79,
+       30
+      ]
+     ],
+     "text": "more concerned with the truth of children’s utterances other than with",
+     "x0": 540,
+     "x1": 1848,
+     "y0": 2238,
+     "y1": 2270,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 633,
+   "x1": 1848,
+   "y0": 2053,
+   "y1": 2270,
+   "kind": "body",
+   "cells": [
+    [
+     633
+    ],
+    [
+     539
+    ],
+    [
+     541
+    ],
+    [
+     540
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In addition to the “ motherese” or “ caretaker talk”, parents provide children with direct linguistic training by correcting ill-formed utterances, i.e. to offer feedback and recasts. Parents in general are more concerned with the truth of children’s utterances other than with",
+   "size": 12.68,
+   "text": "In addition to the “ motherese” or “ caretaker talk”, parents provide children with direct linguistic training by correcting ill-formed utterances, i.e. to offer feedback and recasts. Parents in general are more concerned with the truth of children’s utterances other than with",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "their",
+       541,
+       2299,
+       80,
+       30
+      ],
+      [
+       "grammaticality.",
+       650,
+       2299,
+       268,
+       40
+      ],
+      [
+       "However,",
+       960,
+       2301,
+       182,
+       36
+      ],
+      [
+       "some",
+       1177,
+       2311,
+       90,
+       19
+      ],
+      [
+       "parents",
+       1296,
+       2308,
+       122,
+       32
+      ],
+      [
+       "do",
+       1448,
+       2300,
+       43,
+       31
+      ],
+      [
+       "care",
+       1521,
+       2311,
+       68,
+       20
+      ],
+      [
+       "and",
+       1619,
+       2301,
+       61,
+       30
+      ],
+      [
+       "tend",
+       1710,
+       2301,
+       76,
+       30
+      ],
+      [
+       "to",
+       1815,
+       2309,
+       33,
+       22
+      ]
+     ],
+     "text": "their grammaticality. However, some parents do care and tend to",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 2299,
+     "y1": 2340,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "correct",
+       541,
+       2368,
+       122,
+       22
+      ],
+      [
+       "children’s",
+       685,
+       2360,
+       166,
+       30
+      ],
+      [
+       "grammatical",
+       877,
+       2360,
+       211,
+       40
+      ],
+      [
+       "errors,",
+       1114,
+       2371,
+       116,
+       27
+      ],
+      [
+       "which",
+       1260,
+       2360,
+       108,
+       31
+      ],
+      [
+       "may",
+       1394,
+       2372,
+       72,
+       29
+      ],
+      [
+       "often",
+       1491,
+       2361,
+       89,
+       30
+      ],
+      [
+       "produce",
+       1604,
+       2361,
+       144,
+       40
+      ],
+      [
+       "little",
+       1772,
+       2361,
+       76,
+       31
+      ]
+     ],
+     "text": "correct children’s grammatical errors, which may often produce little",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 2360,
+     "y1": 2401,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "effect.",
+       541,
+       2420,
+       104,
+       30
+      ],
+      [
+       "Parents",
+       676,
+       2422,
+       124,
+       28
+      ],
+      [
+       "often",
+       820,
+       2420,
+       89,
+       30
+      ],
+      [
+       "respond",
+       928,
+       2421,
+       137,
+       39
+      ],
+      [
+       "to",
+       1084,
+       2428,
+       33,
+       23
+      ],
+      [
+       "a",
+       1135,
+       2432,
+       15,
+       18
+      ],
+      [
+       "child’s",
+       1169,
+       2421,
+       109,
+       30
+      ],
+      [
+       "utterance",
+       1296,
+       2429,
+       160,
+       22
+      ],
+      [
+       "by",
+       1474,
+       2421,
+       42,
+       39
+      ],
+      [
+       "repeating",
+       1534,
+       2423,
+       162,
+       38
+      ],
+      [
+       "it",
+       1713,
+       2423,
+       23,
+       28
+      ],
+      [
+       "while",
+       1752,
+       2422,
+       96,
+       30
+      ]
+     ],
+     "text": "effect. Parents often respond to a child’s utterance by repeating it while",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 2420,
+     "y1": 2461,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "making",
+       540,
+       2480,
+       131,
+       39
+      ],
+      [
+       "adjustments",
+       689,
+       2480,
+       203,
+       39
+      ],
+      [
+       "to",
+       915,
+       2488,
+       33,
+       22
+      ],
+      [
+       "its",
+       972,
+       2481,
+       36,
+       29
+      ],
+      [
+       "forms",
+       1030,
+       2480,
+       98,
+       30
+      ],
+      [
+       "and/or",
+       1150,
+       2480,
+       125,
+       31
+      ],
+      [
+       "content.",
+       1297,
+       2488,
+       142,
+       23
+      ],
+      [
+       "Such",
+       1475,
+       2480,
+       85,
+       31
+      ],
+      [
+       "recasts",
+       1584,
+       2489,
+       109,
+       22
+      ],
+      [
+       "provide",
+       1715,
+       2481,
+       133,
+       40
+      ]
+     ],
+     "text": "making adjustments to its forms and/or content. Such recasts provide",
+     "x0": 540,
+     "x1": 1848,
+     "y0": 2480,
+     "y1": 2521,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       541,
+       2539,
+       53,
+       31
+      ],
+      [
+       "children",
+       618,
+       2540,
+       142,
+       30
+      ],
+      [
+       "with",
+       787,
+       2540,
+       79,
+       30
+      ],
+      [
+       "potentially",
+       893,
+       2540,
+       184,
+       40
+      ],
+      [
+       "useful",
+       1104,
+       2540,
+       101,
+       31
+      ],
+      [
+       "information",
+       1232,
+       2540,
+       207,
+       31
+      ],
+      [
+       "—",
+       1465,
+       2557,
+       45,
+       2
+      ],
+      [
+       "adding",
+       1536,
+       2541,
+       118,
+       41
+      ],
+      [
+       "a",
+       1680,
+       2553,
+       14,
+       19
+      ],
+      [
+       "missing",
+       1722,
+       2543,
+       128,
+       39
+      ]
+     ],
+     "text": "the children with potentially useful information — adding a missing",
+     "x0": 541,
+     "x1": 1850,
+     "y0": 2539,
+     "y1": 2582,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "verb,",
+       541,
+       2601,
+       94,
+       37
+      ],
+      [
+       "changing",
+       665,
+       2600,
+       159,
+       41
+      ],
+      [
+       "the",
+       852,
+       2601,
+       53,
+       31
+      ],
+      [
+       "form",
+       935,
+       2601,
+       83,
+       31
+      ],
+      [
+       "of",
+       1048,
+       2601,
+       40,
+       31
+      ],
+      [
+       "a",
+       1111,
+       2613,
+       15,
+       19
+      ],
+      [
+       "pronoun",
+       1155,
+       2612,
+       153,
+       30
+      ],
+      [
+       "and",
+       1337,
+       2602,
+       61,
+       30
+      ],
+      [
+       "so",
+       1427,
+       2613,
+       35,
+       19
+      ],
+      [
+       "on.",
+       1492,
+       2613,
+       55,
+       19
+      ],
+      [
+       "So",
+       1589,
+       2603,
+       42,
+       30
+      ],
+      [
+       "far",
+       1662,
+       2602,
+       44,
+       31
+      ],
+      [
+       "in",
+       1734,
+       2604,
+       32,
+       28
+      ],
+      [
+       "the",
+       1796,
+       2602,
+       53,
+       31
+      ]
+     ],
+     "text": "verb, changing the form of a pronoun and so on. So far in the",
+     "x0": 541,
+     "x1": 1849,
+     "y0": 2600,
+     "y1": 2642,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "researches",
+       541,
+       2661,
+       173,
+       30
+      ],
+      [
+       "of",
+       743,
+       2661,
+       40,
+       31
+      ],
+      [
+       "children’s",
+       807,
+       2661,
+       167,
+       31
+      ],
+      [
+       "language",
+       1005,
+       2661,
+       152,
+       41
+      ],
+      [
+       "acquisition,",
+       1188,
+       2663,
+       205,
+       39
+      ],
+      [
+       "there",
+       1430,
+       2662,
+       88,
+       31
+      ],
+      [
+       "is",
+       1550,
+       2664,
+       22,
+       29
+      ],
+      [
+       "no",
+       1605,
+       2674,
+       43,
+       19
+      ],
+      [
+       "consensus",
+       1680,
+       2674,
+       169,
+       19
+      ]
+     ],
+     "text": "researches of children’s language acquisition, there is no consensus",
+     "x0": 541,
+     "x1": 1849,
+     "y0": 2661,
+     "y1": 2702,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "regarding",
+       542,
+       2722,
+       165,
+       39
+      ],
+      [
+       "the",
+       725,
+       2721,
+       53,
+       31
+      ],
+      [
+       "role",
+       796,
+       2722,
+       66,
+       30
+      ],
+      [
+       "of",
+       882,
+       2722,
+       40,
+       30
+      ],
+      [
+       "feedback",
+       933,
+       2722,
+       155,
+       30
+      ],
+      [
+       "and",
+       1105,
+       2722,
+       61,
+       30
+      ],
+      [
+       "recasts",
+       1185,
+       2731,
+       109,
+       22
+      ],
+      [
+       "in",
+       1312,
+       2724,
+       33,
+       28
+      ],
+      [
+       "language",
+       1363,
+       2722,
+       153,
+       41
+      ],
+      [
+       "learning.",
+       1534,
+       2723,
+       151,
+       41
+      ]
+     ],
+     "text": "regarding the role of feedback and recasts in language learning.",
+     "x0": 542,
+     "x1": 1685,
+     "y0": 2721,
+     "y1": 2764,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 541,
+   "x1": 1850,
+   "y0": 2299,
+   "y1": 2764,
+   "kind": "body",
+   "cells": [
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     540
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     542
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "their grammaticality. However, some parents do care and tend to correct children’s grammatical errors, which may often produce little effect. Parents often respond to a child’s utterance by repeating it while making adjustments to its forms and/or content. Such recasts provide the children with potentially useful information — adding a missing verb, changing the form of a pronoun and so on. So far in the researches of children’s language acquisition, there is no consensus regarding the role of feedback and recasts in language learning.",
+   "size": 12.79,
+   "text": "their grammaticality. However, some parents do care and tend to correct children’s grammatical errors, which may often produce little effect. Parents often respond to a child’s utterance by repeating it while making adjustments to its forms and/or content. Such recasts provide the children with potentially useful information — adding a missing verb, changing the form of a pronoun and so on. So far in the researches of children’s language acquisition, there is no consensus regarding the role of feedback and recasts in language learning.",
+   "nlines": 8
+  }
+ ]
+}

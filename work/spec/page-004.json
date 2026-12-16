@@ -1,0 +1,3042 @@
+{
+ "page": 4,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1863,
+ "body_size": 12.87,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [
+  {
+   "text": "Tne GaUSHs 0} laaguabe halee",
+   "x0": 541,
+   "x1": 1368,
+   "y0": 347,
+   "y1": 426,
+   "bar": [
+    28,
+    319,
+    1507,
+    427
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "106 | A New Concise Course in Linguistics for Students of English",
+   "x0": 90,
+   "x1": 903,
+   "y0": 2906,
+   "y1": 2948
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Although",
+       546,
+       568,
+       167,
+       40
+      ],
+      [
+       "the",
+       732,
+       568,
+       52,
+       31
+      ],
+      [
+       "English",
+       802,
+       568,
+       129,
+       40
+      ],
+      [
+       "language",
+       946,
+       568,
+       153,
+       40
+      ],
+      [
+       "has",
+       1117,
+       568,
+       51,
+       31
+      ],
+      [
+       "undergone",
+       1186,
+       568,
+       188,
+       41
+      ],
+      [
+       "great",
+       1391,
+       576,
+       85,
+       33
+      ],
+      [
+       "changes",
+       1493,
+       568,
+       135,
+       41
+      ],
+      [
+       "as",
+       1645,
+       580,
+       28,
+       19
+      ],
+      [
+       "described",
+       1691,
+       568,
+       163,
+       31
+      ]
+     ],
+     "text": "Although the English language has undergone great changes as described",
+     "x0": 546,
+     "x1": 1854,
+     "y0": 568,
+     "y1": 609,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       546,
+       630,
+       33,
+       29
+      ],
+      [
+       "the",
+       598,
+       628,
+       53,
+       31
+      ],
+      [
+       "chapter,",
+       668,
+       628,
+       144,
+       41
+      ],
+      [
+       "it",
+       833,
+       630,
+       23,
+       29
+      ],
+      [
+       "may",
+       871,
+       640,
+       73,
+       29
+      ],
+      [
+       "sound",
+       959,
+       629,
+       105,
+       30
+      ],
+      [
+       "surprising",
+       1078,
+       629,
+       170,
+       40
+      ],
+      [
+       "that",
+       1262,
+       628,
+       65,
+       31
+      ],
+      [
+       "linguists",
+       1342,
+       628,
+       139,
+       41
+      ],
+      [
+       "have",
+       1496,
+       628,
+       80,
+       31
+      ],
+      [
+       "little",
+       1592,
+       628,
+       76,
+       31
+      ],
+      [
+       "idea",
+       1684,
+       629,
+       69,
+       30
+      ],
+      [
+       "what",
+       1768,
+       629,
+       86,
+       30
+      ]
+     ],
+     "text": "in the chapter, it may sound surprising that linguists have little idea what",
+     "x0": 546,
+     "x1": 1854,
+     "y0": 628,
+     "y1": 669,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "causes",
+       548,
+       699,
+       103,
+       20
+      ],
+      [
+       "a",
+       670,
+       699,
+       15,
+       19
+      ],
+      [
+       "language",
+       703,
+       688,
+       152,
+       40
+      ],
+      [
+       "to",
+       872,
+       696,
+       33,
+       22
+      ],
+      [
+       "change.",
+       923,
+       688,
+       132,
+       40
+      ],
+      [
+       "As",
+       1083,
+       689,
+       42,
+       30
+      ],
+      [
+       "we",
+       1141,
+       699,
+       51,
+       20
+      ],
+      [
+       "have",
+       1209,
+       688,
+       79,
+       31
+      ],
+      [
+       "observed,",
+       1306,
+       688,
+       172,
+       38
+      ],
+      [
+       "while",
+       1500,
+       688,
+       96,
+       30
+      ],
+      [
+       "some",
+       1612,
+       699,
+       90,
+       20
+      ],
+      [
+       "changes",
+       1719,
+       688,
+       135,
+       40
+      ]
+     ],
+     "text": "causes a language to change. As we have observed, while some changes",
+     "x0": 548,
+     "x1": 1854,
+     "y0": 688,
+     "y1": 728,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "are",
+       547,
+       759,
+       50,
+       19
+      ],
+      [
+       "more",
+       624,
+       759,
+       91,
+       19
+      ],
+      [
+       "obvious",
+       743,
+       748,
+       136,
+       30
+      ],
+      [
+       "and",
+       906,
+       748,
+       62,
+       30
+      ],
+      [
+       "quick",
+       995,
+       748,
+       96,
+       40
+      ],
+      [
+       "(e.g.",
+       1122,
+       745,
+       90,
+       43
+      ],
+      [
+       "in",
+       1252,
+       749,
+       32,
+       29
+      ],
+      [
+       "lexical",
+       1312,
+       748,
+       109,
+       30
+      ],
+      [
+       "system),",
+       1448,
+       746,
+       163,
+       42
+      ],
+      [
+       "some",
+       1644,
+       759,
+       90,
+       20
+      ],
+      [
+       "other",
+       1763,
+       748,
+       92,
+       31
+      ]
+     ],
+     "text": "are more obvious and quick (e.g. in lexical system), some other",
+     "x0": 547,
+     "x1": 1855,
+     "y0": 745,
+     "y1": 788,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "changes",
+       548,
+       808,
+       135,
+       40
+      ],
+      [
+       "are",
+       704,
+       819,
+       49,
+       20
+      ],
+      [
+       "more",
+       779,
+       819,
+       90,
+       20
+      ],
+      [
+       "gradual,",
+       895,
+       808,
+       143,
+       41
+      ],
+      [
+       "particularly",
+       1068,
+       808,
+       196,
+       41
+      ],
+      [
+       "those",
+       1288,
+       808,
+       90,
+       31
+      ],
+      [
+       "in",
+       1403,
+       809,
+       34,
+       30
+      ],
+      [
+       "the",
+       1462,
+       808,
+       53,
+       31
+      ],
+      [
+       "phonological",
+       1541,
+       808,
+       227,
+       41
+      ],
+      [
+       "and",
+       1793,
+       808,
+       62,
+       31
+      ]
+     ],
+     "text": "changes are more gradual, particularly those in the phonological and",
+     "x0": 548,
+     "x1": 1855,
+     "y0": 808,
+     "y1": 849,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "syntactic",
+       547,
+       870,
+       149,
+       39
+      ],
+      [
+       "system.",
+       715,
+       877,
+       124,
+       32
+      ]
+     ],
+     "text": "syntactic system.",
+     "x0": 547,
+     "x1": 839,
+     "y0": 870,
+     "y1": 909,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 546,
+   "x1": 1855,
+   "y0": 568,
+   "y1": 909,
+   "kind": "body",
+   "cells": [
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     548
+    ],
+    [
+     547
+    ],
+    [
+     548
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Although the English language has undergone great changes as described in the chapter, it may sound surprising that linguists have little idea what causes a language to change. As we have observed, while some changes are more obvious and quick (e.g. in lexical system), some other changes are more gradual, particularly those in the phonological and syntactic system.",
+   "size": 12.14,
+   "text": "Although the English language has undergone great changes as described in the chapter, it may sound surprising that linguists have little idea what causes a language to change. As we have observed, while some changes are more obvious and quick (e.g. in lexical system), some other changes are more gradual, particularly those in the phonological and syntactic system.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       639,
+       929,
+       71,
+       31
+      ],
+      [
+       "reasons",
+       728,
+       940,
+       123,
+       20
+      ],
+      [
+       "for",
+       867,
+       929,
+       50,
+       31
+      ],
+      [
+       "some",
+       933,
+       940,
+       89,
+       20
+      ],
+      [
+       "changes",
+       1040,
+       929,
+       135,
+       41
+      ],
+      [
+       "are",
+       1191,
+       941,
+       50,
+       19
+      ],
+      [
+       "relatively",
+       1259,
+       929,
+       158,
+       41
+      ],
+      [
+       "obvious.",
+       1434,
+       929,
+       147,
+       31
+      ],
+      [
+       "For",
+       1611,
+       931,
+       60,
+       29
+      ],
+      [
+       "example,",
+       1687,
+       930,
+       162,
+       41
+      ]
+     ],
+     "text": "The reasons for some changes are relatively obvious. For example,",
+     "x0": 639,
+     "x1": 1849,
+     "y0": 929,
+     "y1": 971,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       548,
+       990,
+       53,
+       31
+      ],
+      [
+       "rapid",
+       620,
+       990,
+       87,
+       41
+      ],
+      [
+       "development",
+       725,
+       990,
+       229,
+       41
+      ],
+      [
+       "of",
+       973,
+       990,
+       40,
+       31
+      ],
+      [
+       "science",
+       1022,
+       991,
+       124,
+       30
+      ],
+      [
+       "and",
+       1163,
+       990,
+       61,
+       31
+      ],
+      [
+       "technology",
+       1242,
+       990,
+       196,
+       41
+      ],
+      [
+       "has",
+       1455,
+       990,
+       52,
+       31
+      ],
+      [
+       "led",
+       1524,
+       990,
+       52,
+       32
+      ],
+      [
+       "to",
+       1593,
+       1000,
+       32,
+       22
+      ],
+      [
+       "the",
+       1644,
+       990,
+       52,
+       32
+      ],
+      [
+       "creation",
+       1715,
+       992,
+       139,
+       30
+      ]
+     ],
+     "text": "the rapid development of science and technology has led to the creation",
+     "x0": 548,
+     "x1": 1854,
+     "y0": 990,
+     "y1": 1031,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       548,
+       1050,
+       40,
+       31
+      ],
+      [
+       "many",
+       599,
+       1061,
+       96,
+       30
+      ],
+      [
+       "new",
+       713,
+       1062,
+       74,
+       19
+      ],
+      [
+       "words:",
+       806,
+       1050,
+       123,
+       36
+      ],
+      [
+       "bullet",
+       956,
+       1050,
+       86,
+       31
+      ],
+      [
+       "train,",
+       1061,
+       1053,
+       87,
+       35
+      ],
+      [
+       "fax,",
+       1164,
+       1050,
+       76,
+       41
+      ],
+      [
+       "laser",
+       1267,
+       1051,
+       70,
+       30
+      ],
+      [
+       "printer,",
+       1350,
+       1053,
+       121,
+       38
+      ],
+      [
+       "hi-tech,",
+       1498,
+       1051,
+       121,
+       37
+      ],
+      [
+       "CD-ROM,",
+       1649,
+       1052,
+       200,
+       37
+      ]
+     ],
+     "text": "of many new words: bullet train, fax, laser printer, hi-tech, CD-ROM,",
+     "x0": 548,
+     "x1": 1849,
+     "y0": 1050,
+     "y1": 1091,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "laptop",
+       549,
+       1111,
+       94,
+       40
+      ],
+      [
+       "computer,",
+       660,
+       1118,
+       155,
+       33
+      ],
+      [
+       "iphone",
+       840,
+       1111,
+       104,
+       40
+      ],
+      [
+       "and",
+       960,
+       1111,
+       63,
+       30
+      ],
+      [
+       "etc.",
+       1041,
+       1120,
+       59,
+       22
+      ],
+      [
+       "In",
+       1132,
+       1113,
+       36,
+       28
+      ],
+      [
+       "addition,",
+       1186,
+       1111,
+       160,
+       37
+      ],
+      [
+       "social",
+       1369,
+       1111,
+       95,
+       31
+      ],
+      [
+       "and",
+       1483,
+       1112,
+       61,
+       30
+      ],
+      [
+       "political",
+       1563,
+       1112,
+       137,
+       40
+      ],
+      [
+       "changes",
+       1720,
+       1112,
+       135,
+       40
+      ]
+     ],
+     "text": "laptop computer, iphone and etc. In addition, social and political changes",
+     "x0": 549,
+     "x1": 1855,
+     "y0": 1111,
+     "y1": 1152,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       548,
+       1171,
+       61,
+       31
+      ],
+      [
+       "political",
+       629,
+       1171,
+       137,
+       41
+      ],
+      [
+       "needs",
+       790,
+       1171,
+       96,
+       31
+      ],
+      [
+       "have",
+       910,
+       1171,
+       80,
+       31
+      ],
+      [
+       "supplied",
+       1014,
+       1171,
+       145,
+       41
+      ],
+      [
+       "the",
+       1183,
+       1171,
+       52,
+       31
+      ],
+      [
+       "English",
+       1260,
+       1171,
+       128,
+       41
+      ],
+      [
+       "vocabulary",
+       1412,
+       1172,
+       190,
+       40
+      ],
+      [
+       "with",
+       1626,
+       1172,
+       80,
+       31
+      ],
+      [
+       "a",
+       1731,
+       1184,
+       15,
+       19
+      ],
+      [
+       "great",
+       1771,
+       1180,
+       84,
+       33
+      ]
+     ],
+     "text": "and political needs have supplied the English vocabulary with a great",
+     "x0": 548,
+     "x1": 1855,
+     "y0": 1171,
+     "y1": 1213,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "number",
+       548,
+       1231,
+       138,
+       31
+      ],
+      [
+       "of",
+       703,
+       1231,
+       41,
+       30
+      ],
+      [
+       "new",
+       758,
+       1242,
+       74,
+       20
+      ],
+      [
+       "words",
+       852,
+       1231,
+       107,
+       31
+      ],
+      [
+       "and",
+       981,
+       1231,
+       61,
+       31
+      ],
+      [
+       "expressions;",
+       1064,
+       1233,
+       211,
+       39
+      ],
+      [
+       "shuttle",
+       1302,
+       1232,
+       104,
+       30
+      ],
+      [
+       "diplomacy,",
+       1428,
+       1232,
+       171,
+       40
+      ],
+      [
+       "mini-summit,",
+       1628,
+       1234,
+       221,
+       36
+      ]
+     ],
+     "text": "number of new words and expressions; shuttle diplomacy, mini-summit,",
+     "x0": 548,
+     "x1": 1849,
+     "y0": 1231,
+     "y1": 1272,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "jungle",
+       541,
+       1291,
+       102,
+       41
+      ],
+      [
+       "war,",
+       660,
+       1302,
+       72,
+       27
+      ],
+      [
+       "Euro,",
+       758,
+       1293,
+       92,
+       37
+      ],
+      [
+       "Scientific",
+       877,
+       1291,
+       137,
+       41
+      ],
+      [
+       "Outlook",
+       1033,
+       1292,
+       129,
+       31
+      ],
+      [
+       "on",
+       1180,
+       1303,
+       36,
+       19
+      ],
+      [
+       "Development,",
+       1236,
+       1292,
+       223,
+       41
+      ],
+      [
+       "to",
+       1484,
+       1300,
+       33,
+       23
+      ],
+      [
+       "name",
+       1537,
+       1303,
+       93,
+       20
+      ],
+      [
+       "just",
+       1642,
+       1294,
+       65,
+       39
+      ],
+      [
+       "a",
+       1726,
+       1304,
+       15,
+       19
+      ],
+      [
+       "few.",
+       1760,
+       1292,
+       73,
+       31
+      ]
+     ],
+     "text": "jungle war, Euro, Scientific Outlook on Development, to name just a few.",
+     "x0": 541,
+     "x1": 1833,
+     "y0": 1291,
+     "y1": 1333,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "As",
+       640,
+       1353,
+       42,
+       30
+      ],
+      [
+       "more",
+       710,
+       1363,
+       90,
+       20
+      ],
+      [
+       "and",
+       832,
+       1352,
+       62,
+       31
+      ],
+      [
+       "more",
+       925,
+       1363,
+       91,
+       20
+      ],
+      [
+       "women",
+       1047,
+       1364,
+       133,
+       19
+      ],
+      [
+       "have",
+       1212,
+       1352,
+       79,
+       31
+      ],
+      [
+       "taken",
+       1323,
+       1352,
+       94,
+       32
+      ],
+      [
+       "up",
+       1449,
+       1364,
+       42,
+       30
+      ],
+      [
+       "activities",
+       1524,
+       1354,
+       149,
+       30
+      ],
+      [
+       "formerly",
+       1705,
+       1353,
+       150,
+       41
+      ]
+     ],
+     "text": "As more and more women have taken up activities formerly",
+     "x0": 640,
+     "x1": 1855,
+     "y0": 1352,
+     "y1": 1394,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reserved",
+       548,
+       1413,
+       145,
+       31
+      ],
+      [
+       "for",
+       717,
+       1413,
+       50,
+       31
+      ],
+      [
+       "men,",
+       795,
+       1424,
+       93,
+       27
+      ],
+      [
+       "more",
+       922,
+       1424,
+       92,
+       20
+      ],
+      [
+       "neutral",
+       1044,
+       1413,
+       120,
+       31
+      ],
+      [
+       "job",
+       1187,
+       1413,
+       60,
+       41
+      ],
+      [
+       "titles",
+       1277,
+       1413,
+       79,
+       32
+      ],
+      [
+       "have",
+       1386,
+       1413,
+       79,
+       32
+      ],
+      [
+       "been",
+       1494,
+       1414,
+       84,
+       31
+      ],
+      [
+       "created.",
+       1608,
+       1414,
+       134,
+       31
+      ],
+      [
+       "The",
+       1784,
+       1414,
+       71,
+       31
+      ]
+     ],
+     "text": "reserved for men, more neutral job titles have been created. The",
+     "x0": 548,
+     "x1": 1855,
+     "y0": 1413,
+     "y1": 1454,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "following",
+       548,
+       1473,
+       168,
+       41
+      ],
+      [
+       "are",
+       739,
+       1485,
+       49,
+       19
+      ],
+      [
+       "some",
+       816,
+       1484,
+       90,
+       20
+      ],
+      [
+       "examples",
+       934,
+       1474,
+       159,
+       40
+      ],
+      [
+       "which",
+       1120,
+       1473,
+       109,
+       31
+      ],
+      [
+       "can",
+       1257,
+       1485,
+       58,
+       19
+      ],
+      [
+       "be",
+       1342,
+       1474,
+       40,
+       31
+      ],
+      [
+       "used",
+       1410,
+       1474,
+       78,
+       31
+      ],
+      [
+       "for",
+       1515,
+       1474,
+       49,
+       31
+      ],
+      [
+       "both",
+       1592,
+       1474,
+       80,
+       31
+      ],
+      [
+       "genders,",
+       1700,
+       1475,
+       149,
+       40
+      ]
+     ],
+     "text": "following are some examples which can be used for both genders,",
+     "x0": 548,
+     "x1": 1849,
+     "y0": 1473,
+     "y1": 1515,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "especially",
+       549,
+       1533,
+       163,
+       41
+      ],
+      [
+       "in",
+       730,
+       1535,
+       32,
+       29
+      ],
+      [
+       "the",
+       781,
+       1533,
+       53,
+       31
+      ],
+      [
+       "United",
+       853,
+       1534,
+       123,
+       31
+      ],
+      [
+       "States.",
+       995,
+       1535,
+       107,
+       30
+      ]
+     ],
+     "text": "especially in the United States.",
+     "x0": 549,
+     "x1": 1102,
+     "y0": 1533,
+     "y1": 1574,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 639,
+   "x1": 1855,
+   "y0": 929,
+   "y1": 1574,
+   "kind": "body",
+   "cells": [
+    [
+     639
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     549
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     541
+    ],
+    [
+     640
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The reasons for some changes are relatively obvious. For example, the rapid development of science and technology has led to the creation of many new words: bullet train, fax, laser printer, hi-tech, CD-ROM, laptop computer, iphone and etc. In addition, social and political changes and political needs have supplied the English vocabulary with a great number of new words and expressions; shuttle diplomacy, mini-summit, jungle war, Euro, Scientific Outlook on Development, to name just a few. As more and more women have taken up activities formerly reserved for men, more neutral job titles have been created. The following are some examples which can be used for both genders, especially in the United States.",
+   "size": 12.71,
+   "text": "The reasons for some changes are relatively obvious. For example, the rapid development of science and technology has led to the creation of many new words: bullet train, fax, laser printer, hi-tech, CD-ROM, laptop computer, iphone and etc. In addition, social and political changes and political needs have supplied the English vocabulary with a great number of new words and expressions; shuttle diplomacy, mini-summit, jungle war, Euro, Scientific Outlook on Development, to name just a few. As more and more women have taken up activities formerly reserved for men, more neutral job titles have been created. The following are some examples which can be used for both genders, especially in the United States.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "former",
+       640,
+       1617,
+       137,
+       31
+      ],
+      [
+       "job",
+       788,
+       1617,
+       68,
+       40
+      ],
+      [
+       "title",
+       875,
+       1617,
+       75,
+       31
+      ],
+      [
+       "new",
+       1285,
+       1629,
+       81,
+       19
+      ],
+      [
+       "job",
+       1377,
+       1618,
+       69,
+       40
+      ],
+      [
+       "title",
+       1464,
+       1618,
+       76,
+       31
+      ]
+     ],
+     "text": "former job title new job title",
+     "x0": 640,
+     "x1": 1540,
+     "y0": 1617,
+     "y1": 1658,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 640,
+   "x1": 1540,
+   "y0": 1617,
+   "y1": 1658,
+   "kind": "body",
+   "cells": [
+    [
+     640,
+     1285
+    ]
+   ],
+   "col2_x": 1285,
+   "style": "table",
+   "num": null,
+   "title": "former job title new job title",
+   "size": 22.61,
+   "text": "former job title new job title",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "chairman",
+       640,
+       1673,
+       142,
+       50
+      ],
+      [
+       "chairperson",
+       1285,
+       1679,
+       171,
+       40
+      ]
+     ],
+     "text": "chairman chairperson",
+     "x0": 640,
+     "x1": 1456,
+     "y0": 1673,
+     "y1": 1723,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 640,
+   "x1": 1456,
+   "y0": 1673,
+   "y1": 1723,
+   "kind": "body",
+   "cells": [
+    [
+     640,
+     1285
+    ]
+   ],
+   "col2_x": 1285,
+   "style": "table",
+   "num": null,
+   "title": "chairman chairperson",
+   "size": 26.84,
+   "text": "chairman chairperson",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "foreman",
+       631,
+       1737,
+       132,
+       41
+      ],
+      [
+       "supervisor",
+       1285,
+       1741,
+       156,
+       38
+      ]
+     ],
+     "text": "foreman supervisor",
+     "x0": 631,
+     "x1": 1441,
+     "y0": 1737,
+     "y1": 1779,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 631,
+   "x1": 1441,
+   "y0": 1737,
+   "y1": 1779,
+   "kind": "body",
+   "cells": [
+    [
+     631,
+     1285
+    ]
+   ],
+   "col2_x": 1285,
+   "style": "table",
+   "num": null,
+   "title": "foreman supervisor",
+   "size": 29.69,
+   "text": "foreman supervisor",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "policeman",
+       637,
+       1797,
+       156,
+       41
+      ],
+      [
+       "police",
+       1282,
+       1799,
+       89,
+       40
+      ],
+      [
+       "officer",
+       1388,
+       1799,
+       90,
+       40
+      ]
+     ],
+     "text": "policeman police officer",
+     "x0": 637,
+     "x1": 1478,
+     "y0": 1797,
+     "y1": 1839,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 637,
+   "x1": 1478,
+   "y0": 1797,
+   "y1": 1839,
+   "kind": "body",
+   "cells": [
+    [
+     637,
+     1282
+    ]
+   ],
+   "col2_x": 1282,
+   "style": "table",
+   "num": null,
+   "title": "policeman police officer",
+   "size": 24.44,
+   "text": "policeman police officer",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "fireman",
+       631,
+       1853,
+       126,
+       50
+      ],
+      [
+       "fire",
+       1276,
+       1858,
+       57,
+       42
+      ],
+      [
+       "fighter",
+       1341,
+       1859,
+       108,
+       41
+      ]
+     ],
+     "text": "fireman fire fighter",
+     "x0": 631,
+     "x1": 1449,
+     "y0": 1853,
+     "y1": 1903,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 631,
+   "x1": 1449,
+   "y0": 1853,
+   "y1": 1903,
+   "kind": "body",
+   "cells": [
+    [
+     631,
+     1276
+    ]
+   ],
+   "col2_x": 1276,
+   "style": "table",
+   "num": null,
+   "title": "fireman fire fighter",
+   "size": 30.32,
+   "text": "fireman fire fighter",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "jury",
+       633,
+       1914,
+       66,
+       49
+      ],
+      [
+       "foreman",
+       718,
+       1918,
+       126,
+       41
+      ],
+      [
+       "jury",
+       1278,
+       1921,
+       71,
+       39
+      ],
+      [
+       "foreperson",
+       1356,
+       1919,
+       163,
+       41
+      ]
+     ],
+     "text": "jury foreman jury foreperson",
+     "x0": 633,
+     "x1": 1519,
+     "y0": 1914,
+     "y1": 1963,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 633,
+   "x1": 1519,
+   "y0": 1914,
+   "y1": 1963,
+   "kind": "body",
+   "cells": [
+    [
+     633,
+     1278
+    ]
+   ],
+   "col2_x": 1278,
+   "style": "table",
+   "num": null,
+   "title": "jury foreman jury foreperson",
+   "size": 21.73,
+   "text": "jury foreman jury foreperson",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Other",
+       642,
+       2003,
+       106,
+       31
+      ],
+      [
+       "changes",
+       765,
+       2003,
+       135,
+       41
+      ],
+      [
+       "are",
+       922,
+       2015,
+       50,
+       19
+      ],
+      [
+       "more",
+       995,
+       2015,
+       91,
+       20
+      ],
+      [
+       "difficult",
+       1109,
+       2003,
+       134,
+       32
+      ],
+      [
+       "to",
+       1265,
+       2012,
+       34,
+       23
+      ],
+      [
+       "explain,",
+       1322,
+       2004,
+       142,
+       41
+      ],
+      [
+       "e.g.",
+       1493,
+       2016,
+       61,
+       29
+      ],
+      [
+       "no",
+       1589,
+       2016,
+       44,
+       20
+      ],
+      [
+       "one",
+       1656,
+       2016,
+       63,
+       20
+      ],
+      [
+       "knows",
+       1741,
+       2005,
+       115,
+       31
+      ]
+     ],
+     "text": "Other changes are more difficult to explain, e.g. no one knows",
+     "x0": 642,
+     "x1": 1856,
+     "y0": 2003,
+     "y1": 2045,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "exactly",
+       549,
+       2064,
+       121,
+       40
+      ],
+      [
+       "why",
+       688,
+       2064,
+       76,
+       40
+      ],
+      [
+       "vowel",
+       782,
+       2064,
+       106,
+       31
+      ],
+      [
+       "shift",
+       907,
+       2064,
+       72,
+       31
+      ],
+      [
+       "took",
+       997,
+       2065,
+       80,
+       31
+      ],
+      [
+       "place",
+       1094,
+       2065,
+       88,
+       41
+      ],
+      [
+       "in",
+       1200,
+       2066,
+       33,
+       30
+      ],
+      [
+       "English.",
+       1251,
+       2065,
+       139,
+       41
+      ]
+     ],
+     "text": "exactly why vowel shift took place in English.",
+     "x0": 549,
+     "x1": 1390,
+     "y0": 2064,
+     "y1": 2106,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 642,
+   "x1": 1856,
+   "y0": 2003,
+   "y1": 2106,
+   "kind": "body",
+   "cells": [
+    [
+     642
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Other changes are more difficult to explain, e.g. no one knows exactly why vowel shift took place in English.",
+   "size": 12.87,
+   "text": "Other changes are more difficult to explain, e.g. no one knows exactly why vowel shift took place in English.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       640,
+       2125,
+       72,
+       31
+      ],
+      [
+       "way",
+       735,
+       2137,
+       70,
+       29
+      ],
+      [
+       "children",
+       832,
+       2125,
+       142,
+       31
+      ],
+      [
+       "acquire",
+       1002,
+       2127,
+       126,
+       40
+      ],
+      [
+       "a",
+       1155,
+       2137,
+       15,
+       20
+      ],
+      [
+       "language",
+       1197,
+       2126,
+       152,
+       41
+      ],
+      [
+       "provides",
+       1377,
+       2127,
+       148,
+       41
+      ],
+      [
+       "a",
+       1552,
+       2138,
+       15,
+       20
+      ],
+      [
+       "basic",
+       1595,
+       2127,
+       81,
+       31
+      ],
+      [
+       "cause",
+       1705,
+       2138,
+       90,
+       20
+      ],
+      [
+       "of",
+       1823,
+       2127,
+       40,
+       31
+      ]
+     ],
+     "text": "The way children acquire a language provides a basic cause of",
+     "x0": 640,
+     "x1": 1863,
+     "y0": 2125,
+     "y1": 2168,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "change.",
+       549,
+       2186,
+       132,
+       41
+      ],
+      [
+       "As",
+       712,
+       2187,
+       41,
+       30
+      ],
+      [
+       "will",
+       769,
+       2186,
+       64,
+       31
+      ],
+      [
+       "be",
+       848,
+       2186,
+       40,
+       31
+      ],
+      [
+       "discussed",
+       904,
+       2187,
+       157,
+       31
+      ],
+      [
+       "in",
+       1076,
+       2188,
+       33,
+       30
+      ],
+      [
+       "Chapter",
+       1125,
+       2187,
+       142,
+       41
+      ],
+      [
+       "10,",
+       1283,
+       2188,
+       57,
+       38
+      ],
+      [
+       "children",
+       1362,
+       2187,
+       142,
+       32
+      ],
+      [
+       "develop",
+       1520,
+       2188,
+       136,
+       41
+      ],
+      [
+       "a",
+       1673,
+       2200,
+       15,
+       19
+      ],
+      [
+       "language",
+       1704,
+       2188,
+       152,
+       42
+      ]
+     ],
+     "text": "change. As will be discussed in Chapter 10, children develop a language",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 2186,
+     "y1": 2230,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "without",
+       548,
+       2246,
+       140,
+       32
+      ],
+      [
+       "instruction",
+       705,
+       2248,
+       188,
+       30
+      ],
+      [
+       "and",
+       914,
+       2247,
+       62,
+       31
+      ],
+      [
+       "the",
+       999,
+       2248,
+       53,
+       30
+      ],
+      [
+       "language",
+       1074,
+       2248,
+       152,
+       41
+      ],
+      [
+       "used",
+       1249,
+       2248,
+       77,
+       31
+      ],
+      [
+       "by",
+       1347,
+       2248,
+       43,
+       41
+      ],
+      [
+       "children",
+       1413,
+       2248,
+       142,
+       32
+      ],
+      [
+       "shows",
+       1577,
+       2248,
+       105,
+       32
+      ],
+      [
+       "stages",
+       1704,
+       2257,
+       97,
+       33
+      ],
+      [
+       "in",
+       1824,
+       2251,
+       32,
+       29
+      ]
+     ],
+     "text": "without instruction and the language used by children shows stages in",
+     "x0": 548,
+     "x1": 1856,
+     "y0": 2246,
+     "y1": 2290,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       549,
+       2308,
+       53,
+       30
+      ],
+      [
+       "development",
+       621,
+       2308,
+       230,
+       41
+      ],
+      [
+       "of",
+       868,
+       2308,
+       40,
+       31
+      ],
+      [
+       "their",
+       919,
+       2308,
+       81,
+       31
+      ],
+      [
+       "grammar.",
+       1018,
+       2320,
+       165,
+       29
+      ],
+      [
+       "The",
+       1213,
+       2309,
+       71,
+       31
+      ],
+      [
+       "early",
+       1303,
+       2309,
+       82,
+       41
+      ],
+      [
+       "simple",
+       1402,
+       2310,
+       111,
+       41
+      ],
+      [
+       "grammars",
+       1532,
+       2321,
+       169,
+       30
+      ],
+      [
+       "become",
+       1718,
+       2310,
+       138,
+       31
+      ]
+     ],
+     "text": "the development of their grammar. The early simple grammars become",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 2308,
+     "y1": 2351,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "more",
+       549,
+       2379,
+       91,
+       20
+      ],
+      [
+       "and",
+       658,
+       2368,
+       62,
+       31
+      ],
+      [
+       "more",
+       738,
+       2380,
+       90,
+       19
+      ],
+      [
+       "complex",
+       849,
+       2369,
+       151,
+       40
+      ],
+      [
+       "until",
+       1021,
+       2370,
+       79,
+       30
+      ],
+      [
+       "they",
+       1121,
+       2369,
+       74,
+       41
+      ],
+      [
+       "approximate",
+       1216,
+       2371,
+       217,
+       40
+      ],
+      [
+       "the",
+       1454,
+       2370,
+       53,
+       31
+      ],
+      [
+       "grammars",
+       1528,
+       2382,
+       169,
+       29
+      ],
+      [
+       "used",
+       1718,
+       2371,
+       77,
+       31
+      ],
+      [
+       "by",
+       1814,
+       2371,
+       42,
+       41
+      ]
+     ],
+     "text": "more and more complex until they approximate the grammars used by",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 2368,
+     "y1": 2412,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "adults.",
+       549,
+       2428,
+       108,
+       30
+      ],
+      [
+       "Children’s",
+       698,
+       2428,
+       180,
+       31
+      ],
+      [
+       "grammar",
+       909,
+       2440,
+       157,
+       29
+      ],
+      [
+       "is",
+       1096,
+       2431,
+       23,
+       29
+      ],
+      [
+       "never",
+       1150,
+       2441,
+       98,
+       19
+      ],
+      [
+       "exactly",
+       1279,
+       2430,
+       121,
+       41
+      ],
+      [
+       "like",
+       1430,
+       2431,
+       63,
+       30
+      ],
+      [
+       "that",
+       1525,
+       2431,
+       65,
+       30
+      ],
+      [
+       "of",
+       1622,
+       2431,
+       40,
+       30
+      ],
+      [
+       "the",
+       1687,
+       2431,
+       53,
+       31
+      ],
+      [
+       "adult",
+       1771,
+       2432,
+       85,
+       30
+      ]
+     ],
+     "text": "adults. Children’s grammar is never exactly like that of the adult",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 2428,
+     "y1": 2471,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "community.",
+       550,
+       2489,
+       212,
+       39
+      ],
+      [
+       "Children",
+       800,
+       2488,
+       155,
+       31
+      ],
+      [
+       "receive",
+       980,
+       2490,
+       123,
+       30
+      ],
+      [
+       "input",
+       1128,
+       2491,
+       91,
+       39
+      ],
+      [
+       "from",
+       1242,
+       2489,
+       85,
+       31
+      ],
+      [
+       "many",
+       1352,
+       2501,
+       96,
+       29
+      ],
+      [
+       "dialects",
+       1471,
+       2490,
+       125,
+       31
+      ],
+      [
+       "around",
+       1620,
+       2491,
+       123,
+       31
+      ],
+      [
+       "them",
+       1767,
+       2491,
+       90,
+       31
+      ]
+     ],
+     "text": "community. Children receive input from many dialects around them",
+     "x0": 550,
+     "x1": 1857,
+     "y0": 2488,
+     "y1": 2530,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       549,
+       2548,
+       62,
+       31
+      ],
+      [
+       "from",
+       628,
+       2548,
+       84,
+       31
+      ],
+      [
+       "many",
+       734,
+       2560,
+       96,
+       29
+      ],
+      [
+       "individual",
+       850,
+       2549,
+       174,
+       31
+      ],
+      [
+       "styles.",
+       1047,
+       2550,
+       99,
+       40
+      ],
+      [
+       "The",
+       1181,
+       2550,
+       71,
+       31
+      ],
+      [
+       "features",
+       1273,
+       2549,
+       133,
+       32
+      ],
+      [
+       "of",
+       1429,
+       2550,
+       40,
+       31
+      ],
+      [
+       "these",
+       1484,
+       2551,
+       86,
+       31
+      ],
+      [
+       "grammars",
+       1593,
+       2562,
+       168,
+       30
+      ],
+      [
+       "may",
+       1784,
+       2563,
+       72,
+       29
+      ]
+     ],
+     "text": "and from many individual styles. The features of these grammars may",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 2548,
+     "y1": 2592,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "then",
+       549,
+       2608,
+       77,
+       31
+      ],
+      [
+       "merge.",
+       644,
+       2620,
+       120,
+       29
+      ],
+      [
+       "Certain",
+       795,
+       2610,
+       128,
+       30
+      ],
+      [
+       "rules",
+       944,
+       2610,
+       79,
+       30
+      ],
+      [
+       "may",
+       1042,
+       2622,
+       72,
+       28
+      ],
+      [
+       "be",
+       1131,
+       2610,
+       40,
+       31
+      ],
+      [
+       "simplified",
+       1190,
+       2610,
+       170,
+       41
+      ],
+      [
+       "or",
+       1377,
+       2623,
+       37,
+       19
+      ],
+      [
+       "overgeneralized.",
+       1432,
+       2612,
+       287,
+       40
+      ]
+     ],
+     "text": "then merge. Certain rules may be simplified or overgeneralized.",
+     "x0": 549,
+     "x1": 1719,
+     "y0": 2608,
+     "y1": 2652,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 640,
+   "x1": 1863,
+   "y0": 2125,
+   "y1": 2652,
+   "kind": "body",
+   "cells": [
+    [
+     640
+    ],
+    [
+     549
+    ],
+    [
+     548
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ],
+    [
+     550
+    ],
+    [
+     549
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The way children acquire a language provides a basic cause of change. As will be discussed in Chapter 10, children develop a language without instruction and the language used by children shows stages in the development of their grammar. The early simple grammars become more and more complex until they approximate the grammars used by adults. Children’s grammar is never exactly like that of the adult community. Children receive input from many dialects around them and from many individual styles. The features of these grammars may then merge. Certain rules may be simplified or overgeneralized.",
+   "size": 13.01,
+   "text": "The way children acquire a language provides a basic cause of change. As will be discussed in Chapter 10, children develop a language without instruction and the language used by children shows stages in the development of their grammar. The early simple grammars become more and more complex until they approximate the grammars used by adults. Children’s grammar is never exactly like that of the adult community. Children receive input from many dialects around them and from many individual styles. The features of these grammars may then merge. Certain rules may be simplified or overgeneralized.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       640,
+       2669,
+       72,
+       31
+      ],
+      [
+       "older",
+       731,
+       2669,
+       89,
+       31
+      ],
+      [
+       "generation",
+       838,
+       2671,
+       186,
+       39
+      ],
+      [
+       "may",
+       1046,
+       2681,
+       72,
+       29
+      ],
+      [
+       "use",
+       1140,
+       2682,
+       53,
+       19
+      ],
+      [
+       "“variable”",
+       1218,
+       2668,
+       184,
+       34
+      ],
+      [
+       "rules.",
+       1430,
+       2671,
+       91,
+       31
+      ],
+      [
+       "For",
+       1557,
+       2673,
+       59,
+       29
+      ],
+      [
+       "example,",
+       1638,
+       2672,
+       162,
+       41
+      ],
+      [
+       "at",
+       1828,
+       2681,
+       28,
+       22
+      ]
+     ],
+     "text": "The older generation may use “variable” rules. For example, at",
+     "x0": 640,
+     "x1": 1856,
+     "y0": 2668,
+     "y1": 2713,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "certain",
+       549,
+       2730,
+       117,
+       29
+      ],
+      [
+       "times",
+       684,
+       2730,
+       91,
+       30
+      ],
+      [
+       "they",
+       794,
+       2729,
+       75,
+       41
+      ],
+      [
+       "may",
+       889,
+       2741,
+       72,
+       29
+      ],
+      [
+       "say",
+       982,
+       2742,
+       50,
+       29
+      ],
+      [
+       "“It’s",
+       1054,
+       2729,
+       78,
+       32
+      ],
+      [
+       "I”",
+       1152,
+       2728,
+       34,
+       33
+      ],
+      [
+       "and",
+       1213,
+       2731,
+       62,
+       30
+      ],
+      [
+       "at",
+       1294,
+       2739,
+       29,
+       23
+      ],
+      [
+       "other",
+       1344,
+       2731,
+       93,
+       31
+      ],
+      [
+       "times",
+       1457,
+       2733,
+       90,
+       29
+      ],
+      [
+       "“It’s",
+       1570,
+       2731,
+       78,
+       31
+      ],
+      [
+       "me”.",
+       1669,
+       2730,
+       83,
+       33
+      ],
+      [
+       "The",
+       1785,
+       2733,
+       71,
+       30
+      ]
+     ],
+     "text": "certain times they may say “It’s I” and at other times “It’s me”. The",
+     "x0": 549,
+     "x1": 1856,
+     "y0": 2728,
+     "y1": 2771,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 640,
+   "x1": 1856,
+   "y0": 2668,
+   "y1": 2771,
+   "kind": "body",
+   "cells": [
+    [
+     640
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The older generation may use “variable” rules. For example, at certain times they may say “It’s I” and at other times “It’s me”. The",
+   "size": 12.87,
+   "text": "The older generation may use “variable” rules. For example, at certain times they may say “It’s I” and at other times “It’s me”. The",
+   "nlines": 2
+  }
+ ]
+}

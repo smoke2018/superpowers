@@ -1,0 +1,872 @@
+{
+ "page": 54,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1848,
+ "body_size": 11.0,
+ "leading": 60.0,
+ "gap_med": 18.5,
+ "banners": [],
+ "footers": [
+  {
+   "text": "168 | A New Concise Course in Linguistics for Students of English",
+   "x0": 78,
+   "x1": 900,
+   "y0": 2873,
+   "y1": 2917
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "second",
+       532,
+       264,
+       120,
+       31
+      ],
+      [
+       "language",
+       672,
+       264,
+       152,
+       40
+      ],
+      [
+       "from",
+       846,
+       264,
+       83,
+       30
+      ],
+      [
+       "human’s",
+       950,
+       264,
+       146,
+       30
+      ],
+      [
+       "internal",
+       1117,
+       264,
+       131,
+       30
+      ],
+      [
+       "mechanism",
+       1270,
+       264,
+       196,
+       30
+      ],
+      [
+       "and",
+       1487,
+       264,
+       62,
+       31
+      ],
+      [
+       "external",
+       1569,
+       265,
+       138,
+       30
+      ],
+      [
+       "factors",
+       1729,
+       264,
+       111,
+       31
+      ]
+     ],
+     "text": "second language from human’s internal mechanism and external factors",
+     "x0": 532,
+     "x1": 1840,
+     "y0": 264,
+     "y1": 304,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       532,
+       324,
+       109,
+       30
+      ],
+      [
+       "may",
+       668,
+       335,
+       73,
+       29
+      ],
+      [
+       "impose",
+       768,
+       325,
+       123,
+       40
+      ],
+      [
+       "impacts",
+       918,
+       325,
+       132,
+       40
+      ],
+      [
+       "to",
+       1077,
+       332,
+       34,
+       22
+      ],
+      [
+       "different",
+       1139,
+       323,
+       147,
+       31
+      ],
+      [
+       "extents.",
+       1313,
+       331,
+       132,
+       23
+      ],
+      [
+       "Our",
+       1485,
+       324,
+       75,
+       31
+      ],
+      [
+       "knowledge",
+       1585,
+       323,
+       195,
+       42
+      ],
+      [
+       "of",
+       1807,
+       323,
+       41,
+       32
+      ]
+     ],
+     "text": "which may impose impacts to different extents. Our knowledge of",
+     "x0": 532,
+     "x1": 1848,
+     "y0": 323,
+     "y1": 365,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       531,
+       383,
+       153,
+       41
+      ],
+      [
+       "acquisition,",
+       703,
+       384,
+       205,
+       40
+      ],
+      [
+       "language",
+       932,
+       383,
+       154,
+       41
+      ],
+      [
+       "learning,",
+       1106,
+       383,
+       158,
+       41
+      ],
+      [
+       "the",
+       1290,
+       383,
+       54,
+       32
+      ],
+      [
+       "role",
+       1365,
+       383,
+       66,
+       31
+      ],
+      [
+       "of",
+       1452,
+       383,
+       41,
+       31
+      ],
+      [
+       "input,",
+       1506,
+       385,
+       109,
+       39
+      ],
+      [
+       "the",
+       1642,
+       384,
+       54,
+       31
+      ],
+      [
+       "various",
+       1716,
+       385,
+       125,
+       30
+      ]
+     ],
+     "text": "language acquisition, language learning, the role of input, the various",
+     "x0": 531,
+     "x1": 1841,
+     "y0": 383,
+     "y1": 424,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "forms",
+       532,
+       443,
+       99,
+       31
+      ],
+      [
+       "of",
+       649,
+       443,
+       41,
+       31
+      ],
+      [
+       "interaction",
+       702,
+       444,
+       190,
+       30
+      ],
+      [
+       "and",
+       912,
+       443,
+       63,
+       31
+      ],
+      [
+       "learner",
+       994,
+       443,
+       122,
+       31
+      ],
+      [
+       "differences",
+       1136,
+       442,
+       186,
+       32
+      ],
+      [
+       "will",
+       1343,
+       443,
+       65,
+       35
+      ],
+      [
+       "not",
+       1429,
+       451,
+       58,
+       23
+      ],
+      [
+       "only",
+       1508,
+       443,
+       77,
+       41
+      ],
+      [
+       "provide",
+       1605,
+       443,
+       135,
+       41
+      ],
+      [
+       "solid",
+       1761,
+       443,
+       81,
+       31
+      ]
+     ],
+     "text": "forms of interaction and learner differences will not only provide solid",
+     "x0": 532,
+     "x1": 1842,
+     "y0": 442,
+     "y1": 484,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "theoretical",
+       533,
+       502,
+       184,
+       32
+      ],
+      [
+       "base",
+       734,
+       503,
+       72,
+       31
+      ],
+      [
+       "for",
+       825,
+       502,
+       50,
+       31
+      ],
+      [
+       "the",
+       896,
+       503,
+       53,
+       31
+      ],
+      [
+       "language",
+       969,
+       503,
+       153,
+       40
+      ],
+      [
+       "teaching",
+       1144,
+       502,
+       147,
+       41
+      ],
+      [
+       "methodologies",
+       1311,
+       502,
+       258,
+       41
+      ],
+      [
+       "and",
+       1589,
+       503,
+       61,
+       31
+      ],
+      [
+       "classroom",
+       1672,
+       503,
+       169,
+       31
+      ]
+     ],
+     "text": "theoretical base for the language teaching methodologies and classroom",
+     "x0": 533,
+     "x1": 1841,
+     "y0": 502,
+     "y1": 543,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "organization,",
+       533,
+       564,
+       234,
+       39
+      ],
+      [
+       "but",
+       790,
+       562,
+       58,
+       31
+      ],
+      [
+       "also",
+       866,
+       562,
+       62,
+       31
+      ],
+      [
+       "bring",
+       948,
+       563,
+       94,
+       40
+      ],
+      [
+       "about",
+       1062,
+       563,
+       97,
+       30
+      ],
+      [
+       "new",
+       1180,
+       574,
+       73,
+       19
+      ],
+      [
+       "techniques",
+       1274,
+       563,
+       186,
+       40
+      ],
+      [
+       "and",
+       1480,
+       563,
+       62,
+       30
+      ],
+      [
+       "propositions",
+       1562,
+       564,
+       214,
+       39
+      ],
+      [
+       "on",
+       1797,
+       574,
+       43,
+       19
+      ]
+     ],
+     "text": "organization, but also bring about new techniques and propositions on",
+     "x0": 533,
+     "x1": 1840,
+     "y0": 562,
+     "y1": 603,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       533,
+       622,
+       152,
+       41
+      ],
+      [
+       "teaching",
+       713,
+       622,
+       147,
+       41
+      ],
+      [
+       "methodology,",
+       888,
+       622,
+       252,
+       41
+      ],
+      [
+       "curriculum",
+       1176,
+       622,
+       193,
+       31
+      ],
+      [
+       "design",
+       1399,
+       622,
+       109,
+       41
+      ],
+      [
+       "and",
+       1538,
+       623,
+       60,
+       30
+      ],
+      [
+       "innovation,",
+       1629,
+       624,
+       206,
+       34
+      ]
+     ],
+     "text": "language teaching methodology, curriculum design and innovation,",
+     "x0": 533,
+     "x1": 1835,
+     "y0": 622,
+     "y1": 663,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "materials",
+       533,
+       682,
+       152,
+       31
+      ],
+      [
+       "construction,",
+       704,
+       683,
+       236,
+       37
+      ],
+      [
+       "evaluation",
+       967,
+       682,
+       180,
+       31
+      ],
+      [
+       "system,",
+       1168,
+       690,
+       131,
+       33
+      ],
+      [
+       "teacher",
+       1327,
+       682,
+       126,
+       31
+      ],
+      [
+       "education,",
+       1474,
+       682,
+       188,
+       38
+      ],
+      [
+       "language",
+       1688,
+       682,
+       153,
+       42
+      ]
+     ],
+     "text": "materials construction, evaluation system, teacher education, language",
+     "x0": 533,
+     "x1": 1841,
+     "y0": 682,
+     "y1": 724,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "teaching",
+       534,
+       743,
+       147,
+       40
+      ],
+      [
+       "research",
+       698,
+       742,
+       142,
+       31
+      ],
+      [
+       "and",
+       857,
+       743,
+       62,
+       30
+      ],
+      [
+       "education",
+       940,
+       743,
+       171,
+       30
+      ],
+      [
+       "management",
+       1132,
+       752,
+       224,
+       31
+      ],
+      [
+       "as",
+       1376,
+       754,
+       29,
+       20
+      ],
+      [
+       "well",
+       1426,
+       743,
+       72,
+       31
+      ],
+      [
+       "so",
+       1519,
+       754,
+       34,
+       20
+      ],
+      [
+       "as",
+       1575,
+       754,
+       28,
+       20
+      ],
+      [
+       "to",
+       1625,
+       752,
+       33,
+       22
+      ],
+      [
+       "serve",
+       1679,
+       755,
+       87,
+       19
+      ],
+      [
+       "the",
+       1788,
+       743,
+       53,
+       31
+      ]
+     ],
+     "text": "teaching research and education management as well so as to serve the",
+     "x0": 534,
+     "x1": 1841,
+     "y0": 742,
+     "y1": 783,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ultimate",
+       533,
+       802,
+       142,
+       31
+      ],
+      [
+       "purpose",
+       693,
+       813,
+       137,
+       30
+      ],
+      [
+       "of",
+       850,
+       802,
+       40,
+       31
+      ],
+      [
+       "improving",
+       901,
+       803,
+       185,
+       40
+      ],
+      [
+       "second",
+       1104,
+       802,
+       120,
+       31
+      ],
+      [
+       "or",
+       1243,
+       814,
+       37,
+       19
+      ],
+      [
+       "foreign",
+       1299,
+       802,
+       123,
+       41
+      ],
+      [
+       "language",
+       1442,
+       803,
+       152,
+       40
+      ],
+      [
+       "teaching",
+       1615,
+       803,
+       147,
+       41
+      ],
+      [
+       "and",
+       1780,
+       803,
+       62,
+       31
+      ]
+     ],
+     "text": "ultimate purpose of improving second or foreign language teaching and",
+     "x0": 533,
+     "x1": 1842,
+     "y0": 802,
+     "y1": 844,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning",
+       533,
+       862,
+       142,
+       40
+      ],
+      [
+       "efficiency.",
+       692,
+       861,
+       178,
+       41
+      ]
+     ],
+     "text": "learning efficiency.",
+     "x0": 533,
+     "x1": 870,
+     "y0": 861,
+     "y1": 902,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 532,
+   "x1": 1848,
+   "y0": 264,
+   "y1": 902,
+   "kind": "body",
+   "cells": [
+    [
+     532
+    ],
+    [
+     532
+    ],
+    [
+     531
+    ],
+    [
+     532
+    ],
+    [
+     533
+    ],
+    [
+     533
+    ],
+    [
+     533
+    ],
+    [
+     533
+    ],
+    [
+     534
+    ],
+    [
+     533
+    ],
+    [
+     533
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "second language from human’s internal mechanism and external factors which may impose impacts to different extents. Our knowledge of language acquisition, language learning, the role of input, the various forms of interaction and learner differences will not only provide solid theoretical base for the language teaching methodologies and classroom organization, but also bring about new techniques and propositions on language teaching methodology, curriculum design and innovation, materials construction, evaluation system, teacher education, language teaching research and education management as well so as to serve the ultimate purpose of improving second or foreign language teaching and learning efficiency.",
+   "size": 12.31,
+   "text": "second language from human’s internal mechanism and external factors which may impose impacts to different extents. Our knowledge of language acquisition, language learning, the role of input, the various forms of interaction and learner differences will not only provide solid theoretical base for the language teaching methodologies and classroom organization, but also bring about new techniques and propositions on language teaching methodology, curriculum design and innovation, materials construction, evaluation system, teacher education, language teaching research and education management as well so as to serve the ultimate purpose of improving second or foreign language teaching and learning efficiency.",
+   "nlines": 11
+  }
+ ]
+}

@@ -1,0 +1,3030 @@
+{
+ "page": 38,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 555,
+ "right_margin": 1874,
+ "body_size": 12.79,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [
+  {
+   "text": "Stages in child language development",
+   "x0": 585,
+   "x1": 1563,
+   "y0": 2111,
+   "y1": 2166,
+   "bar": [
+    28,
+    2083,
+    1698,
+    2193
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "148 | A New Concise Course in Linguistics for Students of English",
+   "x0": 103,
+   "x1": 919,
+   "y0": 2882,
+   "y1": 2924
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "was",
+       555,
+       280,
+       62,
+       20
+      ],
+      [
+       "found",
+       634,
+       268,
+       104,
+       32
+      ],
+      [
+       "naked",
+       752,
+       268,
+       104,
+       31
+      ],
+      [
+       "in",
+       870,
+       269,
+       34,
+       29
+      ],
+      [
+       "the",
+       919,
+       268,
+       53,
+       31
+      ],
+      [
+       "woods",
+       987,
+       267,
+       115,
+       32
+      ],
+      [
+       "of",
+       1118,
+       267,
+       40,
+       31
+      ],
+      [
+       "Aveyron",
+       1165,
+       268,
+       153,
+       40
+      ],
+      [
+       "in",
+       1333,
+       268,
+       33,
+       30
+      ],
+      [
+       "France.",
+       1382,
+       268,
+       127,
+       30
+      ],
+      [
+       "Upon",
+       1536,
+       268,
+       104,
+       40
+      ],
+      [
+       "capture,",
+       1656,
+       274,
+       144,
+       33
+      ],
+      [
+       "he",
+       1822,
+       265,
+       40,
+       32
+      ]
+     ],
+     "text": "was found naked in the woods of Aveyron in France. Upon capture, he",
+     "x0": 555,
+     "x1": 1862,
+     "y0": 265,
+     "y1": 308,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "was",
+       555,
+       340,
+       63,
+       20
+      ],
+      [
+       "found",
+       635,
+       329,
+       104,
+       31
+      ],
+      [
+       "completely",
+       755,
+       328,
+       193,
+       41
+      ],
+      [
+       "wild.",
+       962,
+       328,
+       88,
+       31
+      ],
+      [
+       "A",
+       1078,
+       329,
+       29,
+       29
+      ],
+      [
+       "young",
+       1122,
+       339,
+       112,
+       29
+      ],
+      [
+       "doctor,",
+       1249,
+       327,
+       131,
+       39
+      ],
+      [
+       "Jean-Marc-Gaspard",
+       1396,
+       326,
+       348,
+       42
+      ],
+      [
+       "Itard,",
+       1760,
+       327,
+       97,
+       38
+      ]
+     ],
+     "text": "was found completely wild. A young doctor, Jean-Marc-Gaspard Itard,",
+     "x0": 555,
+     "x1": 1857,
+     "y0": 326,
+     "y1": 369,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "devoted",
+       556,
+       388,
+       141,
+       32
+      ],
+      [
+       "five",
+       714,
+       388,
+       63,
+       31
+      ],
+      [
+       "years",
+       792,
+       399,
+       86,
+       29
+      ],
+      [
+       "to",
+       895,
+       396,
+       34,
+       23
+      ],
+      [
+       "civilizing",
+       946,
+       388,
+       158,
+       40
+      ],
+      [
+       "Victor",
+       1118,
+       389,
+       113,
+       29
+      ],
+      [
+       "and",
+       1246,
+       387,
+       62,
+       31
+      ],
+      [
+       "teaching",
+       1324,
+       387,
+       148,
+       40
+      ],
+      [
+       "him",
+       1487,
+       387,
+       69,
+       30
+      ],
+      [
+       "French.",
+       1572,
+       387,
+       132,
+       31
+      ],
+      [
+       "In",
+       1734,
+       388,
+       34,
+       29
+      ],
+      [
+       "spite",
+       1785,
+       388,
+       78,
+       39
+      ]
+     ],
+     "text": "devoted five years to civilizing Victor and teaching him French. In spite",
+     "x0": 556,
+     "x1": 1863,
+     "y0": 387,
+     "y1": 428,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       557,
+       448,
+       40,
+       31
+      ],
+      [
+       "some",
+       608,
+       459,
+       90,
+       20
+      ],
+      [
+       "success",
+       716,
+       459,
+       119,
+       19
+      ],
+      [
+       "in",
+       854,
+       449,
+       32,
+       29
+      ],
+      [
+       "developing",
+       905,
+       448,
+       194,
+       39
+      ],
+      [
+       "Victor’s",
+       1115,
+       447,
+       137,
+       31
+      ],
+      [
+       "sociability,",
+       1270,
+       446,
+       190,
+       41
+      ],
+      [
+       "memory,",
+       1485,
+       458,
+       165,
+       29
+      ],
+      [
+       "judgment,",
+       1668,
+       446,
+       191,
+       41
+      ]
+     ],
+     "text": "of some success in developing Victor’s sociability, memory, judgment,",
+     "x0": 557,
+     "x1": 1859,
+     "y0": 446,
+     "y1": 487,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       557,
+       508,
+       61,
+       30
+      ],
+      [
+       "all",
+       636,
+       507,
+       37,
+       31
+      ],
+      [
+       "the",
+       695,
+       507,
+       53,
+       31
+      ],
+      [
+       "functions",
+       771,
+       507,
+       160,
+       30
+      ],
+      [
+       "of",
+       953,
+       507,
+       40,
+       30
+      ],
+      [
+       "his",
+       1009,
+       507,
+       46,
+       30
+      ],
+      [
+       "senses,",
+       1077,
+       518,
+       118,
+       26
+      ],
+      [
+       "Victor",
+       1223,
+       508,
+       112,
+       29
+      ],
+      [
+       "remained",
+       1356,
+       506,
+       164,
+       31
+      ],
+      [
+       "unreceptive",
+       1542,
+       507,
+       206,
+       39
+      ],
+      [
+       "to",
+       1771,
+       515,
+       33,
+       21
+      ],
+      [
+       "all",
+       1827,
+       505,
+       37,
+       31
+      ]
+     ],
+     "text": "and all the functions of his senses, Victor remained unreceptive to all",
+     "x0": 557,
+     "x1": 1864,
+     "y0": 505,
+     "y1": 546,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sounds",
+       557,
+       567,
+       117,
+       30
+      ],
+      [
+       "other",
+       693,
+       566,
+       92,
+       31
+      ],
+      [
+       "than",
+       800,
+       566,
+       75,
+       31
+      ],
+      [
+       "those",
+       891,
+       566,
+       90,
+       31
+      ],
+      [
+       "which",
+       997,
+       566,
+       109,
+       31
+      ],
+      [
+       "had",
+       1121,
+       566,
+       62,
+       30
+      ],
+      [
+       "meaning",
+       1199,
+       567,
+       150,
+       39
+      ],
+      [
+       "for",
+       1363,
+       565,
+       50,
+       31
+      ],
+      [
+       "him",
+       1429,
+       565,
+       69,
+       31
+      ],
+      [
+       "in",
+       1512,
+       567,
+       33,
+       29
+      ],
+      [
+       "the",
+       1562,
+       566,
+       53,
+       30
+      ],
+      [
+       "forest",
+       1632,
+       565,
+       95,
+       31
+      ],
+      [
+       "such",
+       1742,
+       565,
+       77,
+       31
+      ],
+      [
+       "as",
+       1835,
+       576,
+       29,
+       20
+      ]
+     ],
+     "text": "sounds other than those which had meaning for him in the forest such as",
+     "x0": 557,
+     "x1": 1864,
+     "y0": 565,
+     "y1": 606,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       557,
+       626,
+       54,
+       30
+      ],
+      [
+       "cracking",
+       630,
+       626,
+       148,
+       40
+      ],
+      [
+       "of",
+       801,
+       625,
+       40,
+       31
+      ],
+      [
+       "nuts,",
+       857,
+       634,
+       88,
+       29
+      ],
+      [
+       "animal",
+       975,
+       625,
+       113,
+       31
+      ],
+      [
+       "sounds,",
+       1112,
+       625,
+       134,
+       38
+      ],
+      [
+       "or",
+       1276,
+       637,
+       37,
+       19
+      ],
+      [
+       "the",
+       1336,
+       625,
+       52,
+       31
+      ],
+      [
+       "sound",
+       1413,
+       625,
+       104,
+       31
+      ],
+      [
+       "of",
+       1542,
+       625,
+       40,
+       30
+      ],
+      [
+       "rain.",
+       1599,
+       626,
+       75,
+       29
+      ],
+      [
+       "He",
+       1712,
+       626,
+       51,
+       29
+      ],
+      [
+       "only",
+       1789,
+       624,
+       75,
+       41
+      ]
+     ],
+     "text": "the cracking of nuts, animal sounds, or the sound of rain. He only",
+     "x0": 557,
+     "x1": 1864,
+     "y0": 624,
+     "y1": 666,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "succeeded",
+       557,
+       686,
+       178,
+       31
+      ],
+      [
+       "in",
+       752,
+       687,
+       32,
+       29
+      ],
+      [
+       "saying",
+       802,
+       687,
+       108,
+       39
+      ],
+      [
+       "two",
+       928,
+       693,
+       67,
+       23
+      ],
+      [
+       "words;",
+       1016,
+       685,
+       123,
+       35
+      ],
+      [
+       "“lait”",
+       1168,
+       682,
+       100,
+       33
+      ],
+      [
+       "and",
+       1295,
+       685,
+       62,
+       31
+      ],
+      [
+       "“O",
+       1379,
+       683,
+       61,
+       33
+      ],
+      [
+       "Dieu”.",
+       1463,
+       682,
+       126,
+       33
+      ],
+      [
+       "Finally,",
+       1624,
+       684,
+       132,
+       41
+      ],
+      [
+       "Itard",
+       1785,
+       685,
+       80,
+       30
+      ]
+     ],
+     "text": "succeeded in saying two words; “lait” and “O Dieu”. Finally, Itard",
+     "x0": 557,
+     "x1": 1865,
+     "y0": 682,
+     "y1": 726,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "gave",
+       558,
+       757,
+       77,
+       29
+      ],
+      [
+       "up.",
+       664,
+       756,
+       54,
+       30
+      ],
+      [
+       "Genie",
+       764,
+       746,
+       104,
+       31
+      ],
+      [
+       "was",
+       900,
+       756,
+       62,
+       20
+      ],
+      [
+       "a",
+       995,
+       757,
+       16,
+       19
+      ],
+      [
+       "thirteen-and-a-half-year",
+       1044,
+       744,
+       420,
+       41
+      ],
+      [
+       "old",
+       1496,
+       745,
+       53,
+       30
+      ],
+      [
+       "girl",
+       1582,
+       744,
+       56,
+       41
+      ],
+      [
+       "when",
+       1671,
+       744,
+       97,
+       31
+      ],
+      [
+       "first",
+       1801,
+       744,
+       64,
+       31
+      ]
+     ],
+     "text": "gave up. Genie was a thirteen-and-a-half-year old girl when first",
+     "x0": 558,
+     "x1": 1865,
+     "y0": 744,
+     "y1": 786,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "discovered",
+       558,
+       806,
+       186,
+       30
+      ],
+      [
+       "in",
+       760,
+       807,
+       32,
+       29
+      ],
+      [
+       "1970.",
+       810,
+       806,
+       96,
+       30
+      ],
+      [
+       "She",
+       935,
+       805,
+       62,
+       31
+      ],
+      [
+       "had",
+       1013,
+       805,
+       61,
+       31
+      ],
+      [
+       "been",
+       1090,
+       805,
+       83,
+       31
+      ],
+      [
+       "tied",
+       1191,
+       805,
+       63,
+       30
+      ],
+      [
+       "to",
+       1271,
+       813,
+       33,
+       23
+      ],
+      [
+       "a",
+       1321,
+       816,
+       15,
+       20
+      ],
+      [
+       "chair",
+       1353,
+       805,
+       85,
+       31
+      ],
+      [
+       "or",
+       1454,
+       816,
+       37,
+       20
+      ],
+      [
+       "a",
+       1507,
+       816,
+       15,
+       20
+      ],
+      [
+       "crib",
+       1539,
+       805,
+       65,
+       30
+      ],
+      [
+       "in",
+       1621,
+       806,
+       33,
+       29
+      ],
+      [
+       "a",
+       1670,
+       816,
+       15,
+       19
+      ],
+      [
+       "small",
+       1702,
+       805,
+       86,
+       30
+      ],
+      [
+       "and",
+       1804,
+       805,
+       61,
+       30
+      ]
+     ],
+     "text": "discovered in 1970. She had been tied to a chair or a crib in a small and",
+     "x0": 558,
+     "x1": 1865,
+     "y0": 805,
+     "y1": 836,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 555,
+   "x1": 1865,
+   "y0": 265,
+   "y1": 836,
+   "kind": "body",
+   "cells": [
+    [
+     555
+    ],
+    [
+     555
+    ],
+    [
+     556
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     557
+    ],
+    [
+     558
+    ],
+    [
+     558
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "was found naked in the woods of Aveyron in France. Upon capture, he was found completely wild. A young doctor, Jean-Marc-Gaspard Itard, devoted five years to civilizing Victor and teaching him French. In spite of some success in developing Victor’s sociability, memory, judgment, and all the functions of his senses, Victor remained unreceptive to all sounds other than those which had meaning for him in the forest such as the cracking of nuts, animal sounds, or the sound of rain. He only succeeded in saying two words; “lait” and “O Dieu”. Finally, Itard gave up. Genie was a thirteen-and-a-half-year old girl when first discovered in 1970. She had been tied to a chair or a crib in a small and",
+   "size": 12.79,
+   "text": "was found naked in the woods of Aveyron in France. Upon capture, he was found completely wild. A young doctor, Jean-Marc-Gaspard Itard, devoted five years to civilizing Victor and teaching him French. In spite of some success in developing Victor’s sociability, memory, judgment, and all the functions of his senses, Victor remained unreceptive to all sounds other than those which had meaning for him in the forest such as the cracking of nuts, animal sounds, or the sound of rain. He only succeeded in saying two words; “lait” and “O Dieu”. Finally, Itard gave up. Genie was a thirteen-and-a-half-year old girl when first discovered in 1970. She had been tied to a chair or a crib in a small and",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "darkened",
+       559,
+       865,
+       160,
+       31
+      ],
+      [
+       "room",
+       741,
+       876,
+       94,
+       20
+      ],
+      [
+       "since",
+       862,
+       866,
+       85,
+       30
+      ],
+      [
+       "the",
+       974,
+       865,
+       53,
+       31
+      ],
+      [
+       "age",
+       1055,
+       876,
+       55,
+       29
+      ],
+      [
+       "of",
+       1139,
+       864,
+       39,
+       31
+      ],
+      [
+       "20",
+       1196,
+       866,
+       42,
+       29
+      ],
+      [
+       "months.",
+       1267,
+       865,
+       140,
+       31
+      ],
+      [
+       "Due",
+       1446,
+       866,
+       75,
+       29
+      ],
+      [
+       "to",
+       1549,
+       873,
+       33,
+       23
+      ],
+      [
+       "this",
+       1611,
+       864,
+       59,
+       31
+      ],
+      [
+       "isolation,",
+       1697,
+       864,
+       162,
+       39
+      ]
+     ],
+     "text": "darkened room since the age of 20 months. Due to this isolation,",
+     "x0": 559,
+     "x1": 1859,
+     "y0": 864,
+     "y1": 905,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "deprivation",
+       559,
+       925,
+       198,
+       40
+      ],
+      [
+       "of",
+       777,
+       925,
+       40,
+       30
+      ],
+      [
+       "language",
+       828,
+       925,
+       153,
+       40
+      ],
+      [
+       "and",
+       1000,
+       925,
+       61,
+       30
+      ],
+      [
+       "abuse,",
+       1080,
+       925,
+       111,
+       37
+      ],
+      [
+       "she",
+       1216,
+       924,
+       54,
+       31
+      ],
+      [
+       "was",
+       1289,
+       936,
+       63,
+       19
+      ],
+      [
+       "unsocialized,",
+       1371,
+       924,
+       229,
+       38
+      ],
+      [
+       "primitive",
+       1625,
+       926,
+       159,
+       39
+      ],
+      [
+       "and",
+       1804,
+       925,
+       62,
+       30
+      ]
+     ],
+     "text": "deprivation of language and abuse, she was unsocialized, primitive and",
+     "x0": 559,
+     "x1": 1866,
+     "y0": 924,
+     "y1": 965,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "undeveloped",
+       559,
+       984,
+       225,
+       41
+      ],
+      [
+       "physically,",
+       808,
+       984,
+       185,
+       41
+      ],
+      [
+       "emotionally",
+       1026,
+       984,
+       208,
+       40
+      ],
+      [
+       "and",
+       1259,
+       984,
+       61,
+       31
+      ],
+      [
+       "intellectually",
+       1347,
+       984,
+       222,
+       40
+      ],
+      [
+       "and",
+       1596,
+       984,
+       62,
+       31
+      ],
+      [
+       "could",
+       1685,
+       984,
+       97,
+       31
+      ],
+      [
+       "not",
+       1808,
+       993,
+       58,
+       22
+      ]
+     ],
+     "text": "undeveloped physically, emotionally and intellectually and could not",
+     "x0": 559,
+     "x1": 1866,
+     "y0": 984,
+     "y1": 1025,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speak.",
+       558,
+       1044,
+       105,
+       41
+      ],
+      [
+       "With",
+       693,
+       1044,
+       91,
+       31
+      ],
+      [
+       "all",
+       804,
+       1044,
+       36,
+       31
+      ],
+      [
+       "the",
+       863,
+       1044,
+       52,
+       31
+      ],
+      [
+       "desired",
+       938,
+       1044,
+       122,
+       31
+      ],
+      [
+       "care",
+       1082,
+       1055,
+       68,
+       20
+      ],
+      [
+       "and",
+       1173,
+       1044,
+       61,
+       30
+      ],
+      [
+       "treatments",
+       1256,
+       1052,
+       181,
+       23
+      ],
+      [
+       "and",
+       1459,
+       1044,
+       62,
+       31
+      ],
+      [
+       "after",
+       1543,
+       1043,
+       76,
+       32
+      ],
+      [
+       "five",
+       1640,
+       1044,
+       63,
+       31
+      ],
+      [
+       "years",
+       1724,
+       1055,
+       86,
+       30
+      ],
+      [
+       "of",
+       1833,
+       1044,
+       40,
+       31
+      ]
+     ],
+     "text": "speak. With all the desired care and treatments and after five years of",
+     "x0": 558,
+     "x1": 1873,
+     "y0": 1043,
+     "y1": 1085,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "exposure",
+       559,
+       1116,
+       156,
+       29
+      ],
+      [
+       "to",
+       745,
+       1113,
+       34,
+       22
+      ],
+      [
+       "language,",
+       812,
+       1104,
+       170,
+       41
+      ],
+      [
+       "during",
+       1023,
+       1104,
+       115,
+       41
+      ],
+      [
+       "which",
+       1171,
+       1104,
+       108,
+       31
+      ],
+      [
+       "a",
+       1314,
+       1116,
+       14,
+       19
+      ],
+      [
+       "normal",
+       1363,
+       1104,
+       124,
+       32
+      ],
+      [
+       "child",
+       1522,
+       1104,
+       85,
+       31
+      ],
+      [
+       "would",
+       1641,
+       1104,
+       111,
+       32
+      ],
+      [
+       "have",
+       1786,
+       1104,
+       79,
+       32
+      ]
+     ],
+     "text": "exposure to language, during which a normal child would have",
+     "x0": 559,
+     "x1": 1865,
+     "y0": 1104,
+     "y1": 1145,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "developed",
+       560,
+       1164,
+       179,
+       41
+      ],
+      [
+       "an",
+       760,
+       1176,
+       38,
+       19
+      ],
+      [
+       "elaborated",
+       823,
+       1164,
+       179,
+       31
+      ],
+      [
+       "language",
+       1024,
+       1164,
+       153,
+       41
+      ],
+      [
+       "system,",
+       1201,
+       1173,
+       132,
+       32
+      ],
+      [
+       "Genie’s",
+       1364,
+       1165,
+       130,
+       30
+      ],
+      [
+       "language",
+       1518,
+       1165,
+       152,
+       40
+      ],
+      [
+       "contained",
+       1696,
+       1165,
+       170,
+       30
+      ]
+     ],
+     "text": "developed an elaborated language system, Genie’s language contained",
+     "x0": 560,
+     "x1": 1866,
+     "y0": 1164,
+     "y1": 1205,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "many",
+       560,
+       1236,
+       96,
+       28
+      ],
+      [
+       "of",
+       673,
+       1224,
+       41,
+       31
+      ],
+      [
+       "the",
+       725,
+       1224,
+       53,
+       31
+      ],
+      [
+       "features",
+       796,
+       1224,
+       132,
+       31
+      ],
+      [
+       "of",
+       947,
+       1223,
+       40,
+       32
+      ],
+      [
+       "abnormal",
+       999,
+       1224,
+       162,
+       31
+      ],
+      [
+       "language",
+       1179,
+       1224,
+       152,
+       40
+      ],
+      [
+       "development.",
+       1350,
+       1224,
+       240,
+       41
+      ]
+     ],
+     "text": "many of the features of abnormal language development.",
+     "x0": 560,
+     "x1": 1590,
+     "y0": 1223,
+     "y1": 1265,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 559,
+   "x1": 1873,
+   "y0": 864,
+   "y1": 1265,
+   "kind": "body",
+   "cells": [
+    [
+     559
+    ],
+    [
+     559
+    ],
+    [
+     559
+    ],
+    [
+     558
+    ],
+    [
+     559
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "darkened room since the age of 20 months. Due to this isolation, deprivation of language and abuse, she was unsocialized, primitive and undeveloped physically, emotionally and intellectually and could not speak. With all the desired care and treatments and after five years of exposure to language, during which a normal child would have developed an elaborated language system, Genie’s language contained many of the features of abnormal language development.",
+   "size": 12.82,
+   "text": "darkened room since the age of 20 months. Due to this isolation, deprivation of language and abuse, she was unsocialized, primitive and undeveloped physically, emotionally and intellectually and could not speak. With all the desired care and treatments and after five years of exposure to language, during which a normal child would have developed an elaborated language system, Genie’s language contained many of the features of abnormal language development.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Despite",
+       651,
+       1285,
+       132,
+       39
+      ],
+      [
+       "the",
+       817,
+       1283,
+       53,
+       32
+      ],
+      [
+       "above",
+       907,
+       1283,
+       102,
+       31
+      ],
+      [
+       "mentioned",
+       1046,
+       1284,
+       190,
+       30
+      ],
+      [
+       "differences,",
+       1272,
+       1284,
+       203,
+       38
+      ],
+      [
+       "people",
+       1518,
+       1284,
+       115,
+       41
+      ],
+      [
+       "have",
+       1672,
+       1285,
+       79,
+       30
+      ],
+      [
+       "now",
+       1789,
+       1296,
+       78,
+       19
+      ]
+     ],
+     "text": "Despite the above mentioned differences, people have now",
+     "x0": 651,
+     "x1": 1867,
+     "y0": 1283,
+     "y1": 1325,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reached",
+       560,
+       1344,
+       134,
+       30
+      ],
+      [
+       "the",
+       714,
+       1343,
+       53,
+       31
+      ],
+      [
+       "consensus",
+       793,
+       1355,
+       169,
+       19
+      ],
+      [
+       "that",
+       987,
+       1343,
+       65,
+       31
+      ],
+      [
+       "there",
+       1076,
+       1343,
+       88,
+       31
+      ],
+      [
+       "is",
+       1188,
+       1345,
+       23,
+       29
+      ],
+      [
+       "a",
+       1236,
+       1355,
+       15,
+       19
+      ],
+      [
+       "critical",
+       1276,
+       1344,
+       115,
+       30
+      ],
+      [
+       "period",
+       1415,
+       1344,
+       113,
+       41
+      ],
+      [
+       "for",
+       1552,
+       1344,
+       50,
+       31
+      ],
+      [
+       "first",
+       1626,
+       1344,
+       64,
+       31
+      ],
+      [
+       "language",
+       1714,
+       1344,
+       152,
+       41
+      ]
+     ],
+     "text": "reached the consensus that there is a critical period for first language",
+     "x0": 560,
+     "x1": 1866,
+     "y0": 1343,
+     "y1": 1385,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "acquisition.",
+       559,
+       1405,
+       198,
+       39
+      ],
+      [
+       "This",
+       805,
+       1403,
+       76,
+       31
+      ],
+      [
+       "is",
+       920,
+       1405,
+       22,
+       29
+      ],
+      [
+       "proved",
+       980,
+       1404,
+       123,
+       40
+      ],
+      [
+       "by",
+       1141,
+       1403,
+       41,
+       41
+      ],
+      [
+       "some",
+       1221,
+       1415,
+       89,
+       19
+      ],
+      [
+       "recent",
+       1350,
+       1412,
+       108,
+       23
+      ],
+      [
+       "natural",
+       1496,
+       1404,
+       118,
+       31
+      ],
+      [
+       "experiments",
+       1654,
+       1406,
+       212,
+       39
+      ]
+     ],
+     "text": "acquisition. This is proved by some recent natural experiments",
+     "x0": 559,
+     "x1": 1866,
+     "y0": 1403,
+     "y1": 1445,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "conducted",
+       560,
+       1463,
+       184,
+       31
+      ],
+      [
+       "by",
+       767,
+       1463,
+       42,
+       41
+      ],
+      [
+       "Elissa",
+       837,
+       1463,
+       91,
+       31
+      ],
+      [
+       "Newport",
+       956,
+       1465,
+       162,
+       39
+      ],
+      [
+       "and",
+       1145,
+       1464,
+       62,
+       30
+      ],
+      [
+       "her",
+       1235,
+       1463,
+       57,
+       31
+      ],
+      [
+       "colleagues",
+       1320,
+       1464,
+       176,
+       41
+      ],
+      [
+       "(1990)",
+       1529,
+       1462,
+       139,
+       41
+      ],
+      [
+       "on",
+       1706,
+       1476,
+       43,
+       19
+      ],
+      [
+       "three",
+       1779,
+       1465,
+       87,
+       31
+      ]
+     ],
+     "text": "conducted by Elissa Newport and her colleagues (1990) on three",
+     "x0": 560,
+     "x1": 1866,
+     "y0": 1462,
+     "y1": 1505,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "groups",
+       560,
+       1534,
+       116,
+       30
+      ],
+      [
+       "of",
+       695,
+       1523,
+       40,
+       31
+      ],
+      [
+       "deaf",
+       748,
+       1523,
+       76,
+       31
+      ],
+      [
+       "sign",
+       840,
+       1525,
+       67,
+       39
+      ],
+      [
+       "users:",
+       930,
+       1535,
+       99,
+       24
+      ],
+      [
+       "(1)",
+       1062,
+       1521,
+       67,
+       41
+      ],
+      [
+       "native",
+       1160,
+       1525,
+       104,
+       30
+      ],
+      [
+       "signers",
+       1286,
+       1525,
+       116,
+       39
+      ],
+      [
+       "who",
+       1424,
+       1524,
+       79,
+       31
+      ],
+      [
+       "were",
+       1526,
+       1536,
+       85,
+       19
+      ],
+      [
+       "born",
+       1634,
+       1525,
+       83,
+       31
+      ],
+      [
+       "to",
+       1740,
+       1533,
+       33,
+       23
+      ],
+      [
+       "deaf",
+       1797,
+       1525,
+       77,
+       31
+      ]
+     ],
+     "text": "groups of deaf sign users: (1) native signers who were born to deaf",
+     "x0": 560,
+     "x1": 1874,
+     "y0": 1521,
+     "y1": 1564,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "parents",
+       560,
+       1592,
+       122,
+       32
+      ],
+      [
+       "and",
+       701,
+       1583,
+       61,
+       31
+      ],
+      [
+       "exposed",
+       777,
+       1583,
+       141,
+       41
+      ],
+      [
+       "to",
+       933,
+       1591,
+       33,
+       23
+      ],
+      [
+       "sign",
+       982,
+       1585,
+       67,
+       39
+      ],
+      [
+       "language",
+       1064,
+       1583,
+       153,
+       41
+      ],
+      [
+       "from",
+       1232,
+       1584,
+       85,
+       31
+      ],
+      [
+       "birth,",
+       1331,
+       1584,
+       101,
+       38
+      ],
+      [
+       "(2)",
+       1458,
+       1582,
+       62,
+       39
+      ],
+      [
+       "early",
+       1544,
+       1584,
+       82,
+       40
+      ],
+      [
+       "learners",
+       1640,
+       1584,
+       133,
+       32
+      ],
+      [
+       "who",
+       1789,
+       1585,
+       77,
+       31
+      ]
+     ],
+     "text": "parents and exposed to sign language from birth, (2) early learners who",
+     "x0": 560,
+     "x1": 1866,
+     "y0": 1582,
+     "y1": 1624,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "were",
+       560,
+       1654,
+       85,
+       19
+      ],
+      [
+       "first",
+       665,
+       1642,
+       63,
+       31
+      ],
+      [
+       "exposed",
+       745,
+       1643,
+       140,
+       40
+      ],
+      [
+       "to",
+       901,
+       1652,
+       34,
+       22
+      ],
+      [
+       "American",
+       951,
+       1644,
+       170,
+       30
+      ],
+      [
+       "Sign",
+       1138,
+       1644,
+       75,
+       40
+      ],
+      [
+       "Language",
+       1230,
+       1645,
+       166,
+       39
+      ],
+      [
+       "(",
+       1416,
+       1642,
+       12,
+       39
+      ],
+      [
+       "ASL)",
+       1440,
+       1642,
+       95,
+       39
+      ],
+      [
+       "at",
+       1560,
+       1653,
+       28,
+       22
+      ],
+      [
+       "the",
+       1605,
+       1645,
+       53,
+       30
+      ],
+      [
+       "age",
+       1675,
+       1656,
+       56,
+       29
+      ],
+      [
+       "of",
+       1748,
+       1645,
+       40,
+       30
+      ],
+      [
+       "4",
+       1795,
+       1646,
+       19,
+       29
+      ],
+      [
+       "to",
+       1833,
+       1653,
+       33,
+       23
+      ]
+     ],
+     "text": "were first exposed to American Sign Language ( ASL) at the age of 4 to",
+     "x0": 560,
+     "x1": 1866,
+     "y0": 1642,
+     "y1": 1685,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "6",
+       558,
+       1704,
+       19,
+       28
+      ],
+      [
+       "at",
+       597,
+       1710,
+       29,
+       22
+      ],
+      [
+       "school,",
+       644,
+       1702,
+       128,
+       38
+      ],
+      [
+       "and",
+       796,
+       1703,
+       62,
+       30
+      ],
+      [
+       "(3)",
+       879,
+       1700,
+       65,
+       40
+      ],
+      [
+       "later",
+       972,
+       1702,
+       75,
+       31
+      ],
+      [
+       "learners",
+       1067,
+       1703,
+       132,
+       30
+      ],
+      [
+       "whose",
+       1219,
+       1703,
+       111,
+       31
+      ],
+      [
+       "first",
+       1351,
+       1703,
+       64,
+       31
+      ],
+      [
+       "exposure",
+       1436,
+       1714,
+       156,
+       30
+      ],
+      [
+       "to",
+       1614,
+       1713,
+       33,
+       21
+      ],
+      [
+       "ASL",
+       1668,
+       1705,
+       76,
+       30
+      ],
+      [
+       "began",
+       1765,
+       1704,
+       102,
+       41
+      ]
+     ],
+     "text": "6 at school, and (3) later learners whose first exposure to ASL began",
+     "x0": 558,
+     "x1": 1867,
+     "y0": 1700,
+     "y1": 1745,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "after",
+       560,
+       1761,
+       76,
+       31
+      ],
+      [
+       "the",
+       654,
+       1761,
+       53,
+       31
+      ],
+      [
+       "age",
+       725,
+       1773,
+       56,
+       29
+      ],
+      [
+       "of",
+       800,
+       1761,
+       40,
+       31
+      ],
+      [
+       "12.",
+       851,
+       1762,
+       51,
+       30
+      ],
+      [
+       "The",
+       933,
+       1762,
+       70,
+       30
+      ],
+      [
+       "results",
+       1022,
+       1762,
+       106,
+       30
+      ],
+      [
+       "show",
+       1146,
+       1762,
+       91,
+       31
+      ],
+      [
+       "that",
+       1256,
+       1762,
+       64,
+       31
+      ],
+      [
+       "the",
+       1338,
+       1762,
+       54,
+       31
+      ],
+      [
+       "native",
+       1410,
+       1764,
+       104,
+       29
+      ],
+      [
+       "signers",
+       1532,
+       1764,
+       116,
+       39
+      ],
+      [
+       "outperform",
+       1666,
+       1764,
+       202,
+       40
+      ]
+     ],
+     "text": "after the age of 12. The results show that the native signers outperform",
+     "x0": 560,
+     "x1": 1868,
+     "y0": 1761,
+     "y1": 1804,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "both",
+       559,
+       1821,
+       81,
+       31
+      ],
+      [
+       "the",
+       659,
+       1821,
+       53,
+       31
+      ],
+      [
+       "early",
+       731,
+       1821,
+       82,
+       41
+      ],
+      [
+       "signers",
+       829,
+       1823,
+       116,
+       39
+      ],
+      [
+       "and",
+       963,
+       1821,
+       61,
+       31
+      ],
+      [
+       "the",
+       1042,
+       1822,
+       53,
+       30
+      ],
+      [
+       "later",
+       1112,
+       1822,
+       75,
+       31
+      ],
+      [
+       "signers",
+       1204,
+       1823,
+       115,
+       39
+      ],
+      [
+       "and",
+       1336,
+       1822,
+       62,
+       31
+      ],
+      [
+       "were",
+       1416,
+       1834,
+       85,
+       19
+      ],
+      [
+       "highly",
+       1519,
+       1823,
+       109,
+       41
+      ],
+      [
+       "consistent",
+       1646,
+       1824,
+       171,
+       30
+      ],
+      [
+       "in",
+       1834,
+       1824,
+       33,
+       30
+      ]
+     ],
+     "text": "both the early signers and the later signers and were highly consistent in",
+     "x0": 559,
+     "x1": 1867,
+     "y0": 1821,
+     "y1": 1864,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "their",
+       561,
+       1881,
+       80,
+       31
+      ],
+      [
+       "use",
+       659,
+       1892,
+       54,
+       20
+      ],
+      [
+       "of",
+       732,
+       1880,
+       40,
+       32
+      ],
+      [
+       "the",
+       783,
+       1881,
+       53,
+       31
+      ],
+      [
+       "grammatical",
+       855,
+       1881,
+       211,
+       41
+      ],
+      [
+       "forms.",
+       1084,
+       1881,
+       109,
+       31
+      ]
+     ],
+     "text": "their use of the grammatical forms.",
+     "x0": 561,
+     "x1": 1193,
+     "y0": 1880,
+     "y1": 1922,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 651,
+   "x1": 1874,
+   "y0": 1283,
+   "y1": 1922,
+   "kind": "body",
+   "cells": [
+    [
+     651
+    ],
+    [
+     560
+    ],
+    [
+     559
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ],
+    [
+     560
+    ],
+    [
+     558
+    ],
+    [
+     560
+    ],
+    [
+     559
+    ],
+    [
+     561
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Despite the above mentioned differences, people have now reached the consensus that there is a critical period for first language acquisition. This is proved by some recent natural experiments conducted by Elissa Newport and her colleagues (1990) on three groups of deaf sign users: (1) native signers who were born to deaf parents and exposed to sign language from birth, (2) early learners who were first exposed to American Sign Language ( ASL) at the age of 4 to 6 at school, and (3) later learners whose first exposure to ASL began after the age of 12. The results show that the native signers outperform both the early signers and the later signers and were highly consistent in their use of the grammatical forms.",
+   "size": 12.77,
+   "text": "Despite the above mentioned differences, people have now reached the consensus that there is a critical period for first language acquisition. This is proved by some recent natural experiments conducted by Elissa Newport and her colleagues (1990) on three groups of deaf sign users: (1) native signers who were born to deaf parents and exposed to sign language from birth, (2) early learners who were first exposed to American Sign Language ( ASL) at the age of 4 to 6 at school, and (3) later learners whose first exposure to ASL began after the age of 12. The results show that the native signers outperform both the early signers and the later signers and were highly consistent in their use of the grammatical forms.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Since",
+       561,
+       2333,
+       92,
+       31
+      ],
+      [
+       "the",
+       679,
+       2332,
+       53,
+       31
+      ],
+      [
+       "1960s,",
+       758,
+       2334,
+       116,
+       37
+      ],
+      [
+       "many",
+       904,
+       2345,
+       96,
+       29
+      ],
+      [
+       "studies",
+       1024,
+       2334,
+       114,
+       31
+      ],
+      [
+       "have",
+       1163,
+       2334,
+       79,
+       31
+      ],
+      [
+       "been",
+       1267,
+       2334,
+       83,
+       31
+      ],
+      [
+       "conducted",
+       1375,
+       2335,
+       184,
+       31
+      ],
+      [
+       "to",
+       1584,
+       2344,
+       33,
+       22
+      ],
+      [
+       "examine",
+       1643,
+       2337,
+       145,
+       30
+      ],
+      [
+       "the",
+       1814,
+       2336,
+       53,
+       31
+      ]
+     ],
+     "text": "Since the 1960s, many studies have been conducted to examine the",
+     "x0": 561,
+     "x1": 1867,
+     "y0": 2332,
+     "y1": 2374,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "underlying",
+       561,
+       2392,
+       190,
+       41
+      ],
+      [
+       "progress",
+       774,
+       2404,
+       141,
+       29
+      ],
+      [
+       "of",
+       944,
+       2393,
+       40,
+       31
+      ],
+      [
+       "children’s",
+       1005,
+       2394,
+       167,
+       30
+      ],
+      [
+       "language",
+       1200,
+       2394,
+       152,
+       41
+      ],
+      [
+       "acquisition.",
+       1381,
+       2397,
+       198,
+       38
+      ],
+      [
+       "These",
+       1620,
+       2396,
+       104,
+       31
+      ],
+      [
+       "studies",
+       1753,
+       2397,
+       114,
+       31
+      ]
+     ],
+     "text": "underlying progress of children’s language acquisition. These studies",
+     "x0": 561,
+     "x1": 1867,
+     "y0": 2392,
+     "y1": 2435,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "have",
+       561,
+       2452,
+       79,
+       30
+      ],
+      [
+       "greatly",
+       658,
+       2452,
+       116,
+       40
+      ],
+      [
+       "enriched",
+       791,
+       2452,
+       151,
+       31
+      ],
+      [
+       "people’s",
+       957,
+       2453,
+       141,
+       40
+      ],
+      [
+       "knowledge",
+       1114,
+       2453,
+       194,
+       41
+      ],
+      [
+       "about",
+       1324,
+       2454,
+       99,
+       31
+      ],
+      [
+       "its",
+       1438,
+       2456,
+       36,
+       29
+      ],
+      [
+       "general",
+       1491,
+       2455,
+       125,
+       40
+      ],
+      [
+       "process.",
+       1632,
+       2466,
+       135,
+       30
+      ],
+      [
+       "The",
+       1796,
+       2456,
+       71,
+       31
+      ]
+     ],
+     "text": "have greatly enriched people’s knowledge about its general process. The",
+     "x0": 561,
+     "x1": 1867,
+     "y0": 2452,
+     "y1": 2496,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "following",
+       560,
+       2511,
+       169,
+       41
+      ],
+      [
+       "briefly",
+       757,
+       2512,
+       112,
+       40
+      ],
+      [
+       "outlines",
+       903,
+       2512,
+       134,
+       31
+      ],
+      [
+       "some",
+       1071,
+       2524,
+       89,
+       20
+      ],
+      [
+       "main",
+       1195,
+       2515,
+       85,
+       29
+      ],
+      [
+       "stages",
+       1314,
+       2522,
+       96,
+       32
+      ],
+      [
+       "of",
+       1445,
+       2514,
+       41,
+       31
+      ],
+      [
+       "children’s",
+       1513,
+       2515,
+       167,
+       31
+      ],
+      [
+       "language",
+       1715,
+       2516,
+       152,
+       41
+      ]
+     ],
+     "text": "following briefly outlines some main stages of children’s language",
+     "x0": 560,
+     "x1": 1867,
+     "y0": 2511,
+     "y1": 2557,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "development.",
+       561,
+       2571,
+       238,
+       41
+      ]
+     ],
+     "text": "development.",
+     "x0": 561,
+     "x1": 799,
+     "y0": 2571,
+     "y1": 2612,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 561,
+   "x1": 1867,
+   "y0": 2332,
+   "y1": 2612,
+   "kind": "body",
+   "cells": [
+    [
+     561
+    ],
+    [
+     561
+    ],
+    [
+     561
+    ],
+    [
+     560
+    ],
+    [
+     561
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Since the 1960s, many studies have been conducted to examine the underlying progress of children’s language acquisition. These studies have greatly enriched people’s knowledge about its general process. The following briefly outlines some main stages of children’s language development.",
+   "size": 12.79,
+   "text": "Since the 1960s, many studies have been conducted to examine the underlying progress of children’s language acquisition. These studies have greatly enriched people’s knowledge about its general process. The following briefly outlines some main stages of children’s language development.",
+   "nlines": 5
+  }
+ ]
+}

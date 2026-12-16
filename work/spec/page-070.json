@@ -1,0 +1,3627 @@
+{
+ "page": 70,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1865,
+ "body_size": 13.46,
+ "leading": 60.0,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 216,
+   "x1": 907,
+   "y0": 2892,
+   "y1": 2925
+  },
+  {
+   "text": "186",
+   "x0": 88,
+   "x1": 154,
+   "y0": 2895,
+   "y1": 2922
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "such",
+       543,
+       273,
+       77,
+       31
+      ],
+      [
+       "as",
+       626,
+       268,
+       30,
+       50
+      ],
+      [
+       "fillable,",
+       657,
+       273,
+       147,
+       41
+      ],
+      [
+       "and",
+       827,
+       273,
+       61,
+       31
+      ],
+      [
+       "eatable",
+       905,
+       273,
+       107,
+       31
+      ],
+      [
+       "and",
+       1026,
+       273,
+       62,
+       31
+      ],
+      [
+       "then",
+       1104,
+       273,
+       77,
+       31
+      ],
+      [
+       "the",
+       1198,
+       273,
+       53,
+       31
+      ],
+      [
+       "full",
+       1267,
+       273,
+       55,
+       31
+      ],
+      [
+       "trimorphemic",
+       1340,
+       273,
+       242,
+       40
+      ],
+      [
+       "word,",
+       1599,
+       272,
+       110,
+       38
+      ],
+      [
+       "such",
+       1731,
+       273,
+       77,
+       30
+      ],
+      [
+       "as",
+       1825,
+       284,
+       29,
+       19
+      ]
+     ],
+     "text": "such as fillable, and eatable and then the full trimorphemic word, such as",
+     "x0": 543,
+     "x1": 1854,
+     "y0": 268,
+     "y1": 318,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "re-fill-able",
+       545,
+       333,
+       162,
+       41
+      ],
+      [
+       "and",
+       722,
+       334,
+       62,
+       30
+      ],
+      [
+       "un-eat-able.",
+       802,
+       334,
+       190,
+       30
+      ],
+      [
+       "Priming",
+       1021,
+       334,
+       143,
+       40
+      ],
+      [
+       "effects",
+       1180,
+       333,
+       106,
+       31
+      ],
+      [
+       "were",
+       1304,
+       344,
+       85,
+       20
+      ],
+      [
+       "measured",
+       1406,
+       333,
+       165,
+       31
+      ],
+      [
+       "in",
+       1588,
+       334,
+       33,
+       29
+      ],
+      [
+       "terms",
+       1638,
+       342,
+       95,
+       22
+      ],
+      [
+       "of",
+       1750,
+       332,
+       41,
+       32
+      ],
+      [
+       "the",
+       1800,
+       333,
+       54,
+       31
+      ]
+     ],
+     "text": "re-fill-able and un-eat-able. Priming effects were measured in terms of the",
+     "x0": 545,
+     "x1": 1854,
+     "y0": 332,
+     "y1": 374,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "lexical",
+       543,
+       393,
+       109,
+       31
+      ],
+      [
+       "decision",
+       671,
+       393,
+       142,
+       31
+      ],
+      [
+       "response",
+       832,
+       404,
+       147,
+       29
+      ],
+      [
+       "times",
+       999,
+       394,
+       90,
+       30
+      ],
+      [
+       "for",
+       1110,
+       392,
+       49,
+       31
+      ],
+      [
+       "the",
+       1178,
+       393,
+       53,
+       31
+      ],
+      [
+       "full",
+       1252,
+       393,
+       55,
+       30
+      ],
+      [
+       "word.",
+       1326,
+       393,
+       103,
+       30
+      ],
+      [
+       "It",
+       1464,
+       394,
+       24,
+       29
+      ],
+      [
+       "was",
+       1508,
+       404,
+       63,
+       19
+      ],
+      [
+       "found",
+       1591,
+       392,
+       104,
+       31
+      ],
+      [
+       "that",
+       1715,
+       393,
+       65,
+       30
+      ],
+      [
+       "the",
+       1801,
+       392,
+       53,
+       31
+      ]
+     ],
+     "text": "lexical decision response times for the full word. It was found that the",
+     "x0": 543,
+     "x1": 1854,
+     "y0": 392,
+     "y1": 433,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "real",
+       544,
+       452,
+       61,
+       31
+      ],
+      [
+       "morphological",
+       622,
+       452,
+       254,
+       41
+      ],
+      [
+       "constituents",
+       894,
+       453,
+       207,
+       30
+      ],
+      [
+       "like",
+       1117,
+       452,
+       62,
+       30
+      ],
+      [
+       "eatable",
+       1196,
+       452,
+       107,
+       31
+      ],
+      [
+       "produced",
+       1317,
+       452,
+       167,
+       41
+      ],
+      [
+       "a",
+       1489,
+       448,
+       18,
+       50
+      ],
+      [
+       "significantly",
+       1532,
+       452,
+       209,
+       40
+      ],
+      [
+       "larger",
+       1757,
+       452,
+       98,
+       41
+      ]
+     ],
+     "text": "real morphological constituents like eatable produced a significantly larger",
+     "x0": 544,
+     "x1": 1855,
+     "y0": 448,
+     "y1": 498,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "priming",
+       543,
+       513,
+       140,
+       39
+      ],
+      [
+       "effect",
+       704,
+       511,
+       94,
+       31
+      ],
+      [
+       "than",
+       824,
+       512,
+       74,
+       30
+      ],
+      [
+       "those",
+       926,
+       511,
+       89,
+       31
+      ],
+      [
+       "that",
+       1042,
+       512,
+       65,
+       30
+      ],
+      [
+       "were",
+       1133,
+       523,
+       86,
+       19
+      ],
+      [
+       "not.",
+       1246,
+       520,
+       67,
+       22
+      ],
+      [
+       "The",
+       1352,
+       511,
+       72,
+       31
+      ],
+      [
+       "result",
+       1451,
+       511,
+       93,
+       31
+      ],
+      [
+       "shows",
+       1570,
+       511,
+       106,
+       31
+      ],
+      [
+       "that",
+       1704,
+       511,
+       64,
+       31
+      ],
+      [
+       "our",
+       1795,
+       523,
+       61,
+       19
+      ]
+     ],
+     "text": "priming effect than those that were not. The result shows that our",
+     "x0": 543,
+     "x1": 1856,
+     "y0": 511,
+     "y1": 552,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "representation",
+       544,
+       573,
+       247,
+       39
+      ],
+      [
+       "of",
+       812,
+       571,
+       41,
+       31
+      ],
+      [
+       "complex",
+       870,
+       572,
+       150,
+       40
+      ],
+      [
+       "words",
+       1044,
+       572,
+       106,
+       30
+      ],
+      [
+       "is",
+       1175,
+       573,
+       23,
+       29
+      ],
+      [
+       "organized",
+       1223,
+       572,
+       171,
+       40
+      ],
+      [
+       "in",
+       1418,
+       573,
+       32,
+       29
+      ],
+      [
+       "terms",
+       1475,
+       580,
+       94,
+       22
+      ],
+      [
+       "of",
+       1595,
+       571,
+       40,
+       31
+      ],
+      [
+       "hierarchical",
+       1653,
+       572,
+       201,
+       30
+      ]
+     ],
+     "text": "representation of complex words is organized in terms of hierarchical",
+     "x0": 544,
+     "x1": 1854,
+     "y0": 571,
+     "y1": 612,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "morphological",
+       544,
+       631,
+       254,
+       40
+      ],
+      [
+       "structure.",
+       817,
+       639,
+       164,
+       22
+      ]
+     ],
+     "text": "morphological structure.",
+     "x0": 544,
+     "x1": 981,
+     "y0": 631,
+     "y1": 671,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 543,
+   "x1": 1856,
+   "y0": 268,
+   "y1": 671,
+   "kind": "body",
+   "cells": [
+    [
+     543
+    ],
+    [
+     545
+    ],
+    [
+     543
+    ],
+    [
+     544
+    ],
+    [
+     543
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "such as fillable, and eatable and then the full trimorphemic word, such as re-fill-able and un-eat-able. Priming effects were measured in terms of the lexical decision response times for the full word. It was found that the real morphological constituents like eatable produced a significantly larger priming effect than those that were not. The result shows that our representation of complex words is organized in terms of hierarchical morphological structure.",
+   "size": 12.62,
+   "text": "such as fillable, and eatable and then the full trimorphemic word, such as re-fill-able and un-eat-able. Priming effects were measured in terms of the lexical decision response times for the full word. It was found that the real morphological constituents like eatable produced a significantly larger priming effect than those that were not. The result shows that our representation of complex words is organized in terms of hierarchical morphological structure.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.3.3.3",
+       356,
+       746,
+       167,
+       29
+      ]
+     ],
+     "text": "12.3.3.3",
+     "x0": 356,
+     "x1": 523,
+     "y0": 746,
+     "y1": 775,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Syntax",
+       556,
+       746,
+       126,
+       37
+      ]
+     ],
+     "text": "Syntax",
+     "x0": 556,
+     "x1": 682,
+     "y0": 746,
+     "y1": 783,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 356,
+   "x1": 682,
+   "y0": 746,
+   "y1": 783,
+   "kind": "heading",
+   "num_x0": 356,
+   "title_x0": 556,
+   "merged_num": true,
+   "cells": [
+    [
+     356
+    ],
+    [
+     556
+    ]
+   ],
+   "style": "heading",
+   "num": "12.3.3.3",
+   "title": "Syntax",
+   "size": 12.15,
+   "text": "12.3.3.3 Syntax",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "When",
+       544,
+       825,
+       109,
+       31
+      ],
+      [
+       "processing",
+       671,
+       827,
+       182,
+       38
+      ],
+      [
+       "sentences,",
+       868,
+       834,
+       180,
+       29
+      ],
+      [
+       "do",
+       1071,
+       826,
+       43,
+       30
+      ],
+      [
+       "people",
+       1131,
+       825,
+       116,
+       41
+      ],
+      [
+       "employ",
+       1265,
+       825,
+       130,
+       41
+      ],
+      [
+       "the",
+       1412,
+       825,
+       53,
+       31
+      ],
+      [
+       "rules",
+       1483,
+       826,
+       80,
+       30
+      ],
+      [
+       "that",
+       1580,
+       825,
+       66,
+       31
+      ],
+      [
+       "govern",
+       1662,
+       837,
+       122,
+       29
+      ],
+      [
+       "the",
+       1802,
+       826,
+       53,
+       30
+      ]
+     ],
+     "text": "When processing sentences, do people employ the rules that govern the",
+     "x0": 544,
+     "x1": 1855,
+     "y0": 825,
+     "y1": 866,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "formation",
+       544,
+       884,
+       173,
+       31
+      ],
+      [
+       "of",
+       736,
+       884,
+       40,
+       31
+      ],
+      [
+       "sentences",
+       787,
+       893,
+       163,
+       22
+      ],
+      [
+       "as",
+       969,
+       896,
+       28,
+       19
+      ],
+      [
+       "introduced",
+       1017,
+       885,
+       191,
+       31
+      ],
+      [
+       "in",
+       1229,
+       886,
+       32,
+       29
+      ],
+      [
+       "Chapter",
+       1283,
+       885,
+       141,
+       41
+      ],
+      [
+       "4?",
+       1441,
+       886,
+       38,
+       30
+      ],
+      [
+       "If",
+       1507,
+       885,
+       31,
+       30
+      ],
+      [
+       "they",
+       1552,
+       885,
+       76,
+       40
+      ],
+      [
+       "do,",
+       1648,
+       885,
+       61,
+       37
+      ],
+      [
+       "then",
+       1736,
+       885,
+       76,
+       31
+      ],
+      [
+       "it",
+       1833,
+       887,
+       23,
+       29
+      ]
+     ],
+     "text": "formation of sentences as introduced in Chapter 4? If they do, then it",
+     "x0": 544,
+     "x1": 1856,
+     "y0": 884,
+     "y1": 926,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "should",
+       544,
+       944,
+       115,
+       31
+      ],
+      [
+       "be",
+       677,
+       944,
+       39,
+       31
+      ],
+      [
+       "the",
+       736,
+       944,
+       52,
+       31
+      ],
+      [
+       "number",
+       808,
+       944,
+       139,
+       31
+      ],
+      [
+       "of",
+       966,
+       944,
+       41,
+       31
+      ],
+      [
+       "transformations",
+       1020,
+       944,
+       268,
+       31
+      ],
+      [
+       "in",
+       1309,
+       946,
+       33,
+       29
+      ],
+      [
+       "a",
+       1362,
+       956,
+       16,
+       19
+      ],
+      [
+       "sentence",
+       1398,
+       953,
+       149,
+       22
+      ],
+      [
+       "that",
+       1569,
+       945,
+       65,
+       30
+      ],
+      [
+       "decides",
+       1655,
+       945,
+       126,
+       31
+      ],
+      [
+       "the",
+       1803,
+       945,
+       52,
+       30
+      ]
+     ],
+     "text": "should be the number of transformations in a sentence that decides the",
+     "x0": 544,
+     "x1": 1855,
+     "y0": 944,
+     "y1": 976,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 544,
+   "x1": 1856,
+   "y0": 825,
+   "y1": 976,
+   "kind": "body",
+   "cells": [
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "When processing sentences, do people employ the rules that govern the formation of sentences as introduced in Chapter 4? If they do, then it should be the number of transformations in a sentence that decides the",
+   "size": 13.46,
+   "text": "When processing sentences, do people employ the rules that govern the formation of sentences as introduced in Chapter 4? If they do, then it should be the number of transformations in a sentence that decides the",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "sentence",
+       544,
+       1012,
+       149,
+       22
+      ],
+      [
+       "processing",
+       724,
+       1005,
+       182,
+       39
+      ],
+      [
+       "time.",
+       940,
+       1005,
+       88,
+       29
+      ],
+      [
+       "That",
+       1075,
+       1004,
+       83,
+       30
+      ],
+      [
+       "is",
+       1193,
+       1005,
+       23,
+       29
+      ],
+      [
+       "the",
+       1251,
+       1004,
+       53,
+       30
+      ],
+      [
+       "more",
+       1340,
+       1015,
+       91,
+       19
+      ],
+      [
+       "transformations",
+       1468,
+       1004,
+       269,
+       30
+      ],
+      [
+       "in",
+       1773,
+       1005,
+       31,
+       29
+      ],
+      [
+       "a",
+       1840,
+       1016,
+       16,
+       19
+      ]
+     ],
+     "text": "sentence processing time. That is the more transformations in a",
+     "x0": 544,
+     "x1": 1856,
+     "y0": 1004,
+     "y1": 1044,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sentence,",
+       544,
+       1071,
+       166,
+       30
+      ],
+      [
+       "the",
+       749,
+       1062,
+       53,
+       31
+      ],
+      [
+       "longer",
+       838,
+       1062,
+       113,
+       40
+      ],
+      [
+       "time",
+       987,
+       1064,
+       77,
+       29
+      ],
+      [
+       "people",
+       1101,
+       1063,
+       115,
+       40
+      ],
+      [
+       "take",
+       1253,
+       1063,
+       70,
+       30
+      ],
+      [
+       "to",
+       1361,
+       1072,
+       33,
+       21
+      ],
+      [
+       "process",
+       1431,
+       1074,
+       125,
+       29
+      ],
+      [
+       "the",
+       1593,
+       1063,
+       53,
+       31
+      ],
+      [
+       "sentence.",
+       1683,
+       1072,
+       161,
+       22
+      ]
+     ],
+     "text": "sentence, the longer time people take to process the sentence.",
+     "x0": 544,
+     "x1": 1844,
+     "y0": 1062,
+     "y1": 1103,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "However,",
+       545,
+       1124,
+       183,
+       36
+      ],
+      [
+       "psycholinguistic",
+       770,
+       1122,
+       279,
+       40
+      ],
+      [
+       "research",
+       1090,
+       1122,
+       141,
+       31
+      ],
+      [
+       "showed",
+       1271,
+       1122,
+       134,
+       31
+      ],
+      [
+       "that",
+       1445,
+       1122,
+       65,
+       31
+      ],
+      [
+       "the",
+       1551,
+       1122,
+       53,
+       31
+      ],
+      [
+       "number",
+       1645,
+       1123,
+       139,
+       30
+      ],
+      [
+       "of",
+       1823,
+       1123,
+       41,
+       30
+      ]
+     ],
+     "text": "However, psycholinguistic research showed that the number of",
+     "x0": 545,
+     "x1": 1864,
+     "y0": 1122,
+     "y1": 1162,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "transformations",
+       545,
+       1181,
+       268,
+       31
+      ],
+      [
+       "in",
+       852,
+       1183,
+       32,
+       28
+      ],
+      [
+       "a",
+       926,
+       1193,
+       15,
+       19
+      ],
+      [
+       "sentence",
+       982,
+       1190,
+       149,
+       22
+      ],
+      [
+       "did",
+       1174,
+       1181,
+       53,
+       31
+      ],
+      [
+       "not",
+       1270,
+       1190,
+       57,
+       22
+      ],
+      [
+       "predict",
+       1368,
+       1182,
+       123,
+       40
+      ],
+      [
+       "processing",
+       1532,
+       1184,
+       183,
+       38
+      ],
+      [
+       "time.",
+       1756,
+       1184,
+       88,
+       28
+      ]
+     ],
+     "text": "transformations in a sentence did not predict processing time.",
+     "x0": 545,
+     "x1": 1844,
+     "y0": 1181,
+     "y1": 1222,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Therefore,",
+       545,
+       1240,
+       193,
+       37
+      ],
+      [
+       "it",
+       763,
+       1242,
+       22,
+       29
+      ],
+      [
+       "was",
+       803,
+       1252,
+       62,
+       19
+      ],
+      [
+       "concluded",
+       883,
+       1240,
+       181,
+       31
+      ],
+      [
+       "that",
+       1082,
+       1240,
+       65,
+       31
+      ],
+      [
+       "the",
+       1165,
+       1240,
+       53,
+       31
+      ],
+      [
+       "system",
+       1236,
+       1249,
+       114,
+       31
+      ],
+      [
+       "rules",
+       1368,
+       1241,
+       80,
+       30
+      ],
+      [
+       "employed",
+       1467,
+       1241,
+       173,
+       40
+      ],
+      [
+       "by",
+       1656,
+       1241,
+       43,
+       40
+      ],
+      [
+       "linguists",
+       1716,
+       1241,
+       140,
+       40
+      ]
+     ],
+     "text": "Therefore, it was concluded that the system rules employed by linguists",
+     "x0": 545,
+     "x1": 1856,
+     "y0": 1240,
+     "y1": 1281,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       545,
+       1307,
+       34,
+       23
+      ],
+      [
+       "describe",
+       597,
+       1299,
+       141,
+       31
+      ],
+      [
+       "sentence",
+       756,
+       1308,
+       148,
+       22
+      ],
+      [
+       "structure",
+       922,
+       1308,
+       153,
+       22
+      ],
+      [
+       "are",
+       1093,
+       1311,
+       49,
+       19
+      ],
+      [
+       "somewhat",
+       1160,
+       1300,
+       178,
+       30
+      ],
+      [
+       "different",
+       1355,
+       1299,
+       148,
+       31
+      ],
+      [
+       "from",
+       1519,
+       1300,
+       85,
+       30
+      ],
+      [
+       "those",
+       1622,
+       1300,
+       90,
+       31
+      ],
+      [
+       "used",
+       1730,
+       1300,
+       77,
+       31
+      ],
+      [
+       "in",
+       1824,
+       1301,
+       32,
+       30
+      ]
+     ],
+     "text": "to describe sentence structure are somewhat different from those used in",
+     "x0": 545,
+     "x1": 1856,
+     "y0": 1299,
+     "y1": 1331,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 544,
+   "x1": 1864,
+   "y0": 1004,
+   "y1": 1331,
+   "kind": "body",
+   "cells": [
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "sentence processing time. That is the more transformations in a sentence, the longer time people take to process the sentence. However, psycholinguistic research showed that the number of transformations in a sentence did not predict processing time. Therefore, it was concluded that the system rules employed by linguists to describe sentence structure are somewhat different from those used in",
+   "size": 13.46,
+   "text": "sentence processing time. That is the more transformations in a sentence, the longer time people take to process the sentence. However, psycholinguistic research showed that the number of transformations in a sentence did not predict processing time. Therefore, it was concluded that the system rules employed by linguists to describe sentence structure are somewhat different from those used in",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "sentence",
+       545,
+       1367,
+       149,
+       23
+      ],
+      [
+       "production",
+       721,
+       1359,
+       196,
+       41
+      ],
+      [
+       "and",
+       944,
+       1359,
+       61,
+       31
+      ],
+      [
+       "comprehension.",
+       1033,
+       1359,
+       281,
+       41
+      ],
+      [
+       "Thus,",
+       1354,
+       1360,
+       106,
+       37
+      ],
+      [
+       "it",
+       1493,
+       1361,
+       23,
+       29
+      ],
+      [
+       "was",
+       1543,
+       1371,
+       63,
+       19
+      ],
+      [
+       "necessary",
+       1633,
+       1371,
+       162,
+       29
+      ],
+      [
+       "to",
+       1822,
+       1368,
+       34,
+       23
+      ]
+     ],
+     "text": "sentence production and comprehension. Thus, it was necessary to",
+     "x0": 545,
+     "x1": 1856,
+     "y0": 1359,
+     "y1": 1400,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "postulate",
+       544,
+       1418,
+       155,
+       41
+      ],
+      [
+       "a",
+       719,
+       1430,
+       15,
+       19
+      ],
+      [
+       "special",
+       758,
+       1419,
+       111,
+       40
+      ],
+      [
+       "module",
+       895,
+       1419,
+       132,
+       31
+      ],
+      [
+       "for",
+       1051,
+       1419,
+       50,
+       30
+      ],
+      [
+       "sentence",
+       1124,
+       1427,
+       149,
+       23
+      ],
+      [
+       "processing.",
+       1297,
+       1421,
+       193,
+       39
+      ],
+      [
+       "Such",
+       1527,
+       1419,
+       85,
+       31
+      ],
+      [
+       "a",
+       1637,
+       1431,
+       15,
+       19
+      ],
+      [
+       "module",
+       1676,
+       1420,
+       133,
+       30
+      ],
+      [
+       "is",
+       1834,
+       1421,
+       22,
+       29
+      ]
+     ],
+     "text": "postulate a special module for sentence processing. Such a module is",
+     "x0": 544,
+     "x1": 1856,
+     "y0": 1418,
+     "y1": 1460,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "called",
+       546,
+       1478,
+       97,
+       31
+      ],
+      [
+       "the",
+       662,
+       1478,
+       53,
+       31
+      ],
+      [
+       "syntactic",
+       734,
+       1479,
+       173,
+       40
+      ],
+      [
+       "parser.",
+       926,
+       1489,
+       130,
+       30
+      ],
+      [
+       "This",
+       1086,
+       1478,
+       77,
+       31
+      ],
+      [
+       "parser",
+       1181,
+       1490,
+       103,
+       30
+      ],
+      [
+       "is",
+       1301,
+       1480,
+       23,
+       30
+      ],
+      [
+       "understood",
+       1344,
+       1479,
+       197,
+       31
+      ],
+      [
+       "to",
+       1560,
+       1488,
+       33,
+       22
+      ],
+      [
+       "be",
+       1611,
+       1479,
+       41,
+       31
+      ],
+      [
+       "the",
+       1671,
+       1479,
+       53,
+       31
+      ],
+      [
+       "system",
+       1743,
+       1488,
+       115,
+       32
+      ]
+     ],
+     "text": "called the syntactic parser. This parser is understood to be the system",
+     "x0": 546,
+     "x1": 1858,
+     "y0": 1478,
+     "y1": 1520,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "that",
+       546,
+       1538,
+       65,
+       30
+      ],
+      [
+       "makes",
+       637,
+       1538,
+       106,
+       31
+      ],
+      [
+       "use",
+       774,
+       1550,
+       53,
+       19
+      ],
+      [
+       "of",
+       859,
+       1538,
+       40,
+       31
+      ],
+      [
+       "grammatical",
+       922,
+       1538,
+       213,
+       41
+      ],
+      [
+       "knowledge",
+       1165,
+       1538,
+       194,
+       41
+      ],
+      [
+       "but",
+       1389,
+       1538,
+       58,
+       31
+      ],
+      [
+       "also",
+       1477,
+       1539,
+       63,
+       30
+      ],
+      [
+       "contains",
+       1571,
+       1540,
+       142,
+       30
+      ],
+      [
+       "special",
+       1744,
+       1539,
+       114,
+       40
+      ]
+     ],
+     "text": "that makes use of grammatical knowledge but also contains special",
+     "x0": 546,
+     "x1": 1858,
+     "y0": 1538,
+     "y1": 1579,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "procedures",
+       545,
+       1598,
+       192,
+       40
+      ],
+      [
+       "and",
+       756,
+       1598,
+       61,
+       30
+      ],
+      [
+       "principles",
+       837,
+       1598,
+       168,
+       40
+      ],
+      [
+       "that",
+       1027,
+       1598,
+       65,
+       30
+      ],
+      [
+       "guide",
+       1114,
+       1598,
+       95,
+       40
+      ],
+      [
+       "the",
+       1233,
+       1598,
+       53,
+       30
+      ],
+      [
+       "order",
+       1309,
+       1598,
+       94,
+       31
+      ],
+      [
+       "in",
+       1424,
+       1600,
+       32,
+       28
+      ],
+      [
+       "which",
+       1479,
+       1598,
+       108,
+       31
+      ],
+      [
+       "elements",
+       1611,
+       1598,
+       153,
+       31
+      ],
+      [
+       "of",
+       1786,
+       1598,
+       41,
+       31
+      ],
+      [
+       "a",
+       1841,
+       1610,
+       15,
+       19
+      ]
+     ],
+     "text": "procedures and principles that guide the order in which elements of a",
+     "x0": 545,
+     "x1": 1856,
+     "y0": 1598,
+     "y1": 1638,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sentence",
+       545,
+       1666,
+       149,
+       21
+      ],
+      [
+       "are",
+       718,
+       1668,
+       49,
+       19
+      ],
+      [
+       "processed",
+       790,
+       1657,
+       167,
+       40
+      ],
+      [
+       "and",
+       980,
+       1657,
+       62,
+       30
+      ],
+      [
+       "the",
+       1065,
+       1657,
+       53,
+       31
+      ],
+      [
+       "manner",
+       1142,
+       1669,
+       133,
+       19
+      ],
+      [
+       "in",
+       1296,
+       1659,
+       34,
+       29
+      ],
+      [
+       "which",
+       1352,
+       1657,
+       109,
+       31
+      ],
+      [
+       "syntactic",
+       1484,
+       1659,
+       150,
+       39
+      ],
+      [
+       "structure",
+       1657,
+       1666,
+       154,
+       23
+      ],
+      [
+       "is",
+       1834,
+       1659,
+       23,
+       30
+      ]
+     ],
+     "text": "sentence are processed and the manner in which syntactic structure is",
+     "x0": 545,
+     "x1": 1857,
+     "y0": 1657,
+     "y1": 1698,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "built",
+       546,
+       1716,
+       79,
+       30
+      ],
+      [
+       "up.",
+       643,
+       1727,
+       54,
+       29
+      ],
+      [
+       "Here",
+       728,
+       1718,
+       87,
+       29
+      ],
+      [
+       "the",
+       837,
+       1716,
+       52,
+       31
+      ],
+      [
+       "term",
+       911,
+       1725,
+       81,
+       22
+      ],
+      [
+       "module",
+       1013,
+       1716,
+       151,
+       31
+      ],
+      [
+       "has",
+       1185,
+       1716,
+       52,
+       31
+      ],
+      [
+       "a",
+       1258,
+       1728,
+       16,
+       19
+      ],
+      [
+       "special",
+       1295,
+       1717,
+       113,
+       40
+      ],
+      [
+       "meaning.",
+       1429,
+       1718,
+       161,
+       39
+      ],
+      [
+       "It",
+       1624,
+       1719,
+       26,
+       29
+      ],
+      [
+       "refers",
+       1672,
+       1717,
+       92,
+       31
+      ],
+      [
+       "to",
+       1787,
+       1726,
+       33,
+       22
+      ],
+      [
+       "a",
+       1842,
+       1729,
+       15,
+       19
+      ]
+     ],
+     "text": "built up. Here the term module has a special meaning. It refers to a",
+     "x0": 546,
+     "x1": 1857,
+     "y0": 1716,
+     "y1": 1757,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "unit",
+       546,
+       1777,
+       69,
+       29
+      ],
+      [
+       "of",
+       635,
+       1775,
+       39,
+       31
+      ],
+      [
+       "processing",
+       690,
+       1777,
+       182,
+       39
+      ],
+      [
+       "that",
+       896,
+       1776,
+       64,
+       30
+      ],
+      [
+       "is",
+       984,
+       1777,
+       22,
+       29
+      ],
+      [
+       "relatively",
+       1030,
+       1776,
+       158,
+       40
+      ],
+      [
+       "autonomous",
+       1211,
+       1784,
+       218,
+       22
+      ],
+      [
+       "from",
+       1453,
+       1776,
+       83,
+       31
+      ],
+      [
+       "other",
+       1561,
+       1776,
+       93,
+       31
+      ],
+      [
+       "processing",
+       1676,
+       1778,
+       182,
+       39
+      ]
+     ],
+     "text": "unit of processing that is relatively autonomous from other processing",
+     "x0": 546,
+     "x1": 1858,
+     "y0": 1775,
+     "y1": 1817,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "units.",
+       546,
+       1834,
+       92,
+       31
+      ],
+      [
+       "Psycholinguistic",
+       687,
+       1835,
+       281,
+       40
+      ],
+      [
+       "studies",
+       1007,
+       1835,
+       115,
+       31
+      ],
+      [
+       "have",
+       1160,
+       1835,
+       80,
+       31
+      ],
+      [
+       "investigated",
+       1278,
+       1836,
+       207,
+       40
+      ],
+      [
+       "whether",
+       1522,
+       1835,
+       148,
+       31
+      ],
+      [
+       "syntactic",
+       1708,
+       1837,
+       149,
+       39
+      ]
+     ],
+     "text": "units. Psycholinguistic studies have investigated whether syntactic",
+     "x0": 546,
+     "x1": 1857,
+     "y0": 1834,
+     "y1": 1876,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "parsing",
+       546,
+       1896,
+       123,
+       39
+      ],
+      [
+       "operates",
+       687,
+       1903,
+       142,
+       32
+      ],
+      [
+       "in",
+       848,
+       1896,
+       32,
+       29
+      ],
+      [
+       "an",
+       899,
+       1906,
+       37,
+       19
+      ],
+      [
+       "automatic",
+       956,
+       1896,
+       172,
+       29
+      ],
+      [
+       "and",
+       1147,
+       1895,
+       61,
+       30
+      ],
+      [
+       "obligatory",
+       1227,
+       1895,
+       177,
+       41
+      ],
+      [
+       "manner",
+       1422,
+       1906,
+       134,
+       20
+      ],
+      [
+       "that",
+       1575,
+       1895,
+       64,
+       31
+      ],
+      [
+       "is",
+       1657,
+       1897,
+       23,
+       29
+      ],
+      [
+       "relatively",
+       1699,
+       1896,
+       159,
+       40
+      ]
+     ],
+     "text": "parsing operates in an automatic and obligatory manner that is relatively",
+     "x0": 546,
+     "x1": 1858,
+     "y0": 1895,
+     "y1": 1936,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "independent",
+       546,
+       1954,
+       219,
+       40
+      ],
+      [
+       "of",
+       784,
+       1954,
+       40,
+       30
+      ],
+      [
+       "the",
+       835,
+       1954,
+       53,
+       31
+      ],
+      [
+       "activity",
+       907,
+       1955,
+       128,
+       39
+      ],
+      [
+       "of",
+       1052,
+       1954,
+       40,
+       30
+      ],
+      [
+       "other",
+       1103,
+       1954,
+       92,
+       31
+      ],
+      [
+       "processing",
+       1212,
+       1956,
+       182,
+       39
+      ],
+      [
+       "systems.",
+       1409,
+       1963,
+       139,
+       32
+      ],
+      [
+       "Two",
+       1578,
+       1956,
+       85,
+       29
+      ],
+      [
+       "sources",
+       1681,
+       1966,
+       126,
+       20
+      ],
+      [
+       "of",
+       1825,
+       1955,
+       40,
+       31
+      ]
+     ],
+     "text": "independent of the activity of other processing systems. Two sources of",
+     "x0": 546,
+     "x1": 1865,
+     "y0": 1954,
+     "y1": 1995,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "evidence",
+       547,
+       2013,
+       153,
+       31
+      ],
+      [
+       "have",
+       720,
+       2013,
+       79,
+       31
+      ],
+      [
+       "been",
+       817,
+       2013,
+       84,
+       31
+      ],
+      [
+       "very",
+       921,
+       2025,
+       76,
+       29
+      ],
+      [
+       "important",
+       1018,
+       2015,
+       173,
+       39
+      ],
+      [
+       "in",
+       1211,
+       2015,
+       32,
+       29
+      ],
+      [
+       "the",
+       1265,
+       2014,
+       53,
+       30
+      ],
+      [
+       "exploration",
+       1340,
+       2014,
+       200,
+       40
+      ],
+      [
+       "of",
+       1562,
+       2014,
+       40,
+       31
+      ],
+      [
+       "the",
+       1616,
+       2014,
+       53,
+       31
+      ],
+      [
+       "principles",
+       1690,
+       2015,
+       168,
+       40
+      ]
+     ],
+     "text": "evidence have been very important in the exploration of the principles",
+     "x0": 547,
+     "x1": 1858,
+     "y0": 2013,
+     "y1": 2055,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       547,
+       2073,
+       40,
+       30
+      ],
+      [
+       "modularity",
+       598,
+       2073,
+       191,
+       40
+      ],
+      [
+       "of",
+       806,
+       2073,
+       40,
+       30
+      ],
+      [
+       "sentence",
+       855,
+       2081,
+       149,
+       23
+      ],
+      [
+       "processing.",
+       1021,
+       2074,
+       191,
+       39
+      ],
+      [
+       "They",
+       1241,
+       2073,
+       93,
+       41
+      ],
+      [
+       "are",
+       1351,
+       2085,
+       49,
+       19
+      ],
+      [
+       "garden",
+       1418,
+       2073,
+       135,
+       40
+      ],
+      [
+       "path",
+       1568,
+       2073,
+       88,
+       41
+      ],
+      [
+       "sentences",
+       1672,
+       2080,
+       186,
+       24
+      ]
+     ],
+     "text": "of modularity of sentence processing. They are garden path sentences",
+     "x0": 547,
+     "x1": 1858,
+     "y0": 2073,
+     "y1": 2114,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       547,
+       2132,
+       61,
+       31
+      ],
+      [
+       "sentence",
+       627,
+       2138,
+       167,
+       25
+      ],
+      [
+       "ambiguity.",
+       813,
+       2132,
+       213,
+       41
+      ]
+     ],
+     "text": "and sentence ambiguity.",
+     "x0": 547,
+     "x1": 1026,
+     "y0": 2132,
+     "y1": 2173,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 545,
+   "x1": 1865,
+   "y0": 1359,
+   "y1": 2173,
+   "kind": "body",
+   "cells": [
+    [
+     545
+    ],
+    [
+     544
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "sentence production and comprehension. Thus, it was necessary to postulate a special module for sentence processing. Such a module is called the syntactic parser. This parser is understood to be the system that makes use of grammatical knowledge but also contains special procedures and principles that guide the order in which elements of a sentence are processed and the manner in which syntactic structure is built up. Here the term module has a special meaning. It refers to a unit of processing that is relatively autonomous from other processing units. Psycholinguistic studies have investigated whether syntactic parsing operates in an automatic and obligatory manner that is relatively independent of the activity of other processing systems. Two sources of evidence have been very important in the exploration of the principles of modularity of sentence processing. They are garden path sentences and sentence ambiguity.",
+   "size": 14.04,
+   "text": "sentence production and comprehension. Thus, it was necessary to postulate a special module for sentence processing. Such a module is called the syntactic parser. This parser is understood to be the system that makes use of grammatical knowledge but also contains special procedures and principles that guide the order in which elements of a sentence are processed and the manner in which syntactic structure is built up. Here the term module has a special meaning. It refers to a unit of processing that is relatively autonomous from other processing units. Psycholinguistic studies have investigated whether syntactic parsing operates in an automatic and obligatory manner that is relatively independent of the activity of other processing systems. Two sources of evidence have been very important in the exploration of the principles of modularity of sentence processing. They are garden path sentences and sentence ambiguity.",
+   "nlines": 14
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Garden",
+       640,
+       2192,
+       144,
+       30
+      ],
+      [
+       "path",
+       802,
+       2192,
+       86,
+       40
+      ],
+      [
+       "sentences.",
+       909,
+       2198,
+       196,
+       25
+      ],
+      [
+       "A",
+       1138,
+       2193,
+       28,
+       29
+      ],
+      [
+       "garden",
+       1188,
+       2192,
+       117,
+       41
+      ],
+      [
+       "path",
+       1326,
+       2192,
+       76,
+       41
+      ],
+      [
+       "sentence",
+       1422,
+       2201,
+       149,
+       23
+      ],
+      [
+       "is",
+       1593,
+       2194,
+       23,
+       29
+      ],
+      [
+       "an",
+       1638,
+       2204,
+       38,
+       20
+      ],
+      [
+       "awkward",
+       1698,
+       2193,
+       161,
+       31
+      ]
+     ],
+     "text": "Garden path sentences. A garden path sentence is an awkward",
+     "x0": 640,
+     "x1": 1859,
+     "y0": 2192,
+     "y1": 2233,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sentence",
+       546,
+       2260,
+       149,
+       22
+      ],
+      [
+       "that",
+       715,
+       2251,
+       65,
+       31
+      ],
+      [
+       "misleads",
+       798,
+       2252,
+       142,
+       30
+      ],
+      [
+       "the",
+       959,
+       2252,
+       53,
+       30
+      ],
+      [
+       "syntactic",
+       1031,
+       2253,
+       149,
+       39
+      ],
+      [
+       "parser",
+       1199,
+       2263,
+       102,
+       29
+      ],
+      [
+       "and",
+       1319,
+       2252,
+       62,
+       31
+      ],
+      [
+       "takes",
+       1400,
+       2252,
+       84,
+       31
+      ],
+      [
+       "it",
+       1504,
+       2254,
+       23,
+       29
+      ],
+      [
+       "down",
+       1547,
+       2253,
+       101,
+       30
+      ],
+      [
+       "the",
+       1668,
+       2253,
+       53,
+       30
+      ],
+      [
+       "garden",
+       1741,
+       2253,
+       117,
+       40
+      ]
+     ],
+     "text": "sentence that misleads the syntactic parser and takes it down the garden",
+     "x0": 546,
+     "x1": 1858,
+     "y0": 2251,
+     "y1": 2293,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "path",
+       547,
+       2311,
+       73,
+       40
+      ],
+      [
+       "to",
+       639,
+       2319,
+       32,
+       22
+      ],
+      [
+       "the",
+       690,
+       2311,
+       52,
+       30
+      ],
+      [
+       "wrong",
+       760,
+       2322,
+       115,
+       30
+      ],
+      [
+       "analysis.",
+       891,
+       2311,
+       137,
+       40
+      ],
+      [
+       "One",
+       1058,
+       2312,
+       77,
+       30
+      ],
+      [
+       "of",
+       1153,
+       2311,
+       40,
+       30
+      ],
+      [
+       "the",
+       1203,
+       2311,
+       53,
+       31
+      ],
+      [
+       "most",
+       1273,
+       2320,
+       85,
+       22
+      ],
+      [
+       "famous",
+       1374,
+       2311,
+       123,
+       31
+      ],
+      [
+       "examples",
+       1515,
+       2312,
+       159,
+       40
+      ],
+      [
+       "of",
+       1692,
+       2311,
+       40,
+       32
+      ],
+      [
+       "garden",
+       1742,
+       2312,
+       117,
+       40
+      ]
+     ],
+     "text": "path to the wrong analysis. One of the most famous examples of garden",
+     "x0": 547,
+     "x1": 1859,
+     "y0": 2311,
+     "y1": 2352,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "path",
+       547,
+       2370,
+       74,
+       41
+      ],
+      [
+       "sentence",
+       640,
+       2379,
+       148,
+       22
+      ],
+      [
+       "is",
+       808,
+       2372,
+       22,
+       29
+      ],
+      [
+       "as",
+       849,
+       2382,
+       28,
+       19
+      ],
+      [
+       "below:",
+       896,
+       2371,
+       124,
+       35
+      ]
+     ],
+     "text": "path sentence is as below:",
+     "x0": 547,
+     "x1": 1020,
+     "y0": 2370,
+     "y1": 2411,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 640,
+   "x1": 1859,
+   "y0": 2192,
+   "y1": 2411,
+   "kind": "body",
+   "cells": [
+    [
+     640
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Garden path sentences. A garden path sentence is an awkward sentence that misleads the syntactic parser and takes it down the garden path to the wrong analysis. One of the most famous examples of garden path sentence is as below:",
+   "size": 12.93,
+   "text": "Garden path sentences. A garden path sentence is an awkward sentence that misleads the syntactic parser and takes it down the garden path to the wrong analysis. One of the most famous examples of garden path sentence is as below:",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(12-6)",
+       643,
+       2450,
+       147,
+       39
+      ],
+      [
+       "The",
+       824,
+       2452,
+       71,
+       30
+      ],
+      [
+       "horse",
+       914,
+       2452,
+       92,
+       30
+      ],
+      [
+       "raced",
+       1025,
+       2452,
+       92,
+       30
+      ],
+      [
+       "past",
+       1136,
+       2461,
+       64,
+       31
+      ],
+      [
+       "the",
+       1219,
+       2452,
+       53,
+       31
+      ],
+      [
+       "barn",
+       1290,
+       2452,
+       78,
+       31
+      ],
+      [
+       "fell.",
+       1386,
+       2452,
+       62,
+       31
+      ]
+     ],
+     "text": "(12-6) The horse raced past the barn fell.",
+     "x0": 643,
+     "x1": 1448,
+     "y0": 2450,
+     "y1": 2492,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 643,
+   "x1": 1448,
+   "y0": 2450,
+   "y1": 2492,
+   "kind": "example",
+   "cells": [
+    [
+     643,
+     790
+    ]
+   ],
+   "style": "example",
+   "num": "12-6",
+   "title": "The horse raced past the barn fell.",
+   "size": 14.0,
+   "text": "(12-6) The horse raced past the barn fell.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "When",
+       547,
+       2533,
+       109,
+       30
+      ],
+      [
+       "we",
+       675,
+       2544,
+       51,
+       19
+      ],
+      [
+       "read",
+       743,
+       2533,
+       73,
+       30
+      ],
+      [
+       "the",
+       832,
+       2533,
+       53,
+       30
+      ],
+      [
+       "sentence,",
+       902,
+       2541,
+       166,
+       30
+      ],
+      [
+       "we",
+       1091,
+       2545,
+       50,
+       19
+      ],
+      [
+       "assume",
+       1158,
+       2545,
+       121,
+       19
+      ],
+      [
+       "that",
+       1296,
+       2534,
+       65,
+       30
+      ],
+      [
+       "The",
+       1381,
+       2534,
+       61,
+       31
+      ],
+      [
+       "horse",
+       1458,
+       2534,
+       78,
+       31
+      ],
+      [
+       "is",
+       1551,
+       2536,
+       23,
+       29
+      ],
+      [
+       "the",
+       1591,
+       2534,
+       53,
+       31
+      ],
+      [
+       "subject",
+       1661,
+       2535,
+       121,
+       40
+      ],
+      [
+       "and",
+       1798,
+       2535,
+       62,
+       31
+      ]
+     ],
+     "text": "When we read the sentence, we assume that The horse is the subject and",
+     "x0": 547,
+     "x1": 1860,
+     "y0": 2533,
+     "y1": 2575,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "raced",
+       549,
+       2592,
+       76,
+       31
+      ],
+      [
+       "past",
+       638,
+       2600,
+       66,
+       33
+      ],
+      [
+       "the",
+       722,
+       2592,
+       45,
+       31
+      ],
+      [
+       "barn",
+       785,
+       2592,
+       67,
+       31
+      ],
+      [
+       "is",
+       870,
+       2594,
+       23,
+       30
+      ],
+      [
+       "the",
+       911,
+       2592,
+       53,
+       32
+      ],
+      [
+       "main",
+       983,
+       2594,
+       86,
+       30
+      ],
+      [
+       "VP,",
+       1086,
+       2594,
+       72,
+       37
+      ],
+      [
+       "but",
+       1181,
+       2593,
+       58,
+       31
+      ],
+      [
+       "stumble",
+       1256,
+       2593,
+       136,
+       31
+      ],
+      [
+       "when",
+       1410,
+       2593,
+       99,
+       32
+      ],
+      [
+       "reaching",
+       1528,
+       2594,
+       150,
+       41
+      ],
+      [
+       "the",
+       1696,
+       2594,
+       52,
+       31
+      ],
+      [
+       "word",
+       1766,
+       2595,
+       94,
+       31
+      ]
+     ],
+     "text": "raced past the barn is the main VP, but stumble when reaching the word",
+     "x0": 549,
+     "x1": 1860,
+     "y0": 2592,
+     "y1": 2635,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "fell",
+       538,
+       2652,
+       55,
+       41
+      ],
+      [
+       "since",
+       610,
+       2654,
+       85,
+       29
+      ],
+      [
+       "there",
+       714,
+       2653,
+       88,
+       30
+      ],
+      [
+       "is",
+       821,
+       2654,
+       22,
+       29
+      ],
+      [
+       "no",
+       862,
+       2664,
+       44,
+       20
+      ],
+      [
+       "room",
+       925,
+       2664,
+       95,
+       20
+      ],
+      [
+       "for",
+       1039,
+       2653,
+       49,
+       31
+      ],
+      [
+       "it",
+       1106,
+       2655,
+       22,
+       29
+      ],
+      [
+       "in",
+       1147,
+       2655,
+       33,
+       29
+      ],
+      [
+       "the",
+       1200,
+       2653,
+       52,
+       31
+      ],
+      [
+       "sentence.",
+       1272,
+       2662,
+       160,
+       23
+      ],
+      [
+       "At",
+       1464,
+       2655,
+       42,
+       30
+      ],
+      [
+       "this",
+       1526,
+       2654,
+       58,
+       31
+      ],
+      [
+       "point,",
+       1603,
+       2656,
+       110,
+       39
+      ],
+      [
+       "we",
+       1738,
+       2666,
+       51,
+       20
+      ],
+      [
+       "are",
+       1809,
+       2667,
+       51,
+       19
+      ]
+     ],
+     "text": "fell since there is no room for it in the sentence. At this point, we are",
+     "x0": 538,
+     "x1": 1860,
+     "y0": 2652,
+     "y1": 2695,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "forced",
+       548,
+       2712,
+       109,
+       31
+      ],
+      [
+       "to",
+       676,
+       2720,
+       34,
+       23
+      ],
+      [
+       "backtrack",
+       730,
+       2712,
+       167,
+       31
+      ],
+      [
+       "and",
+       919,
+       2713,
+       61,
+       30
+      ],
+      [
+       "look",
+       1001,
+       2713,
+       79,
+       30
+      ],
+      [
+       "for",
+       1100,
+       2713,
+       50,
+       30
+      ],
+      [
+       "other",
+       1171,
+       2713,
+       93,
+       31
+      ],
+      [
+       "possible",
+       1284,
+       2713,
+       135,
+       41
+      ],
+      [
+       "interpretations.",
+       1440,
+       2715,
+       265,
+       39
+      ],
+      [
+       "It",
+       1740,
+       2716,
+       26,
+       29
+      ],
+      [
+       "may",
+       1787,
+       2726,
+       74,
+       29
+      ]
+     ],
+     "text": "forced to backtrack and look for other possible interpretations. It may",
+     "x0": 548,
+     "x1": 1861,
+     "y0": 2712,
+     "y1": 2755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 547,
+   "x1": 1861,
+   "y0": 2533,
+   "y1": 2755,
+   "kind": "body",
+   "cells": [
+    [
+     547
+    ],
+    [
+     549
+    ],
+    [
+     538
+    ],
+    [
+     548
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "When we read the sentence, we assume that The horse is the subject and raced past the barn is the main VP, but stumble when reaching the word fell since there is no room for it in the sentence. At this point, we are forced to backtrack and look for other possible interpretations. It may",
+   "size": 13.46,
+   "text": "When we read the sentence, we assume that The horse is the subject and raced past the barn is the main VP, but stumble when reaching the word fell since there is no room for it in the sentence. At this point, we are forced to backtrack and look for other possible interpretations. It may",
+   "nlines": 4
+  }
+ ]
+}

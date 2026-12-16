@@ -1,0 +1,3462 @@
+{
+ "page": 27,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 600,
+ "right_margin": 1916,
+ "body_size": 12.66,
+ "leading": 59.5,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 9 Language and Culture",
+   "x0": 1391,
+   "x1": 1889,
+   "y0": 2895,
+   "y1": 2929
+  },
+  {
+   "text": "133",
+   "x0": 1943,
+   "x1": 2007,
+   "y0": 2902,
+   "y1": 2930
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "What",
+       698,
+       280,
+       87,
+       30
+      ],
+      [
+       "are",
+       802,
+       291,
+       45,
+       19
+      ],
+      [
+       "your",
+       864,
+       290,
+       71,
+       29
+      ],
+      [
+       "wages?",
+       951,
+       280,
+       109,
+       39
+      ]
+     ],
+     "text": "What are your wages?",
+     "x0": 698,
+     "x1": 1060,
+     "y0": 280,
+     "y1": 319,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 698,
+   "x1": 1060,
+   "y0": 280,
+   "y1": 319,
+   "kind": "body",
+   "cells": [
+    [
+     698
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "What are your wages?",
+   "size": 11.54,
+   "text": "What are your wages?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "How",
+       692,
+       341,
+       79,
+       29
+      ],
+      [
+       "much",
+       788,
+       339,
+       81,
+       31
+      ],
+      [
+       "do",
+       889,
+       339,
+       34,
+       30
+      ],
+      [
+       "you",
+       942,
+       350,
+       55,
+       29
+      ],
+      [
+       "earn?",
+       1016,
+       340,
+       85,
+       29
+      ]
+     ],
+     "text": "How much do you earn?",
+     "x0": 692,
+     "x1": 1101,
+     "y0": 339,
+     "y1": 379,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 692,
+   "x1": 1101,
+   "y0": 339,
+   "y1": 379,
+   "kind": "body",
+   "cells": [
+    [
+     692
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "How much do you earn?",
+   "size": 11.82,
+   "text": "How much do you earn?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "You",
+       696,
+       400,
+       60,
+       28
+      ],
+      [
+       "make",
+       776,
+       398,
+       83,
+       30
+      ],
+      [
+       "a",
+       867,
+       393,
+       17,
+       49
+      ],
+      [
+       "lot",
+       912,
+       398,
+       38,
+       30
+      ],
+      [
+       "of",
+       967,
+       397,
+       34,
+       41
+      ],
+      [
+       "money,",
+       1011,
+       409,
+       119,
+       29
+      ],
+      [
+       "don’t",
+       1154,
+       398,
+       82,
+       30
+      ],
+      [
+       "you?",
+       1254,
+       399,
+       75,
+       39
+      ]
+     ],
+     "text": "You make a lot of money, don’t you?",
+     "x0": 696,
+     "x1": 1329,
+     "y0": 393,
+     "y1": 442,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 696,
+   "x1": 1329,
+   "y0": 393,
+   "y1": 442,
+   "kind": "body",
+   "cells": [
+    [
+     696
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "You make a lot of money, don’t you?",
+   "size": 11.99,
+   "text": "You make a lot of money, don’t you?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "What’s",
+       698,
+       457,
+       113,
+       31
+      ],
+      [
+       "your",
+       829,
+       468,
+       71,
+       29
+      ],
+      [
+       "name?",
+       916,
+       458,
+       103,
+       30
+      ],
+      [
+       "(Better",
+       1042,
+       458,
+       128,
+       38
+      ],
+      [
+       "say",
+       1186,
+       468,
+       52,
+       29
+      ],
+      [
+       "“May",
+       1262,
+       458,
+       91,
+       39
+      ],
+      [
+       "I",
+       1371,
+       458,
+       16,
+       29
+      ],
+      [
+       "know",
+       1402,
+       457,
+       86,
+       30
+      ],
+      [
+       "your",
+       1504,
+       468,
+       72,
+       29
+      ],
+      [
+       "name?”",
+       1592,
+       458,
+       103,
+       29
+      ],
+      [
+       ")",
+       1733,
+       455,
+       11,
+       38
+      ]
+     ],
+     "text": "What’s your name? (Better say “May I know your name?” )",
+     "x0": 698,
+     "x1": 1744,
+     "y0": 455,
+     "y1": 497,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 698,
+   "x1": 1744,
+   "y0": 455,
+   "y1": 497,
+   "kind": "body",
+   "cells": [
+    [
+     698
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "What’s your name? (Better say “May I know your name?” )",
+   "size": 12.38,
+   "text": "What’s your name? (Better say “May I know your name?” )",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "How",
+       693,
+       518,
+       79,
+       29
+      ],
+      [
+       "much",
+       789,
+       516,
+       80,
+       31
+      ],
+      [
+       "did",
+       889,
+       516,
+       49,
+       31
+      ],
+      [
+       "that",
+       956,
+       516,
+       60,
+       31
+      ],
+      [
+       "pair",
+       1029,
+       518,
+       65,
+       39
+      ],
+      [
+       "of",
+       1110,
+       515,
+       34,
+       42
+      ],
+      [
+       "shoes",
+       1152,
+       516,
+       80,
+       31
+      ],
+      [
+       "cost",
+       1250,
+       523,
+       54,
+       24
+      ],
+      [
+       "you?",
+       1320,
+       517,
+       77,
+       39
+      ]
+     ],
+     "text": "How much did that pair of shoes cost you?",
+     "x0": 693,
+     "x1": 1397,
+     "y0": 515,
+     "y1": 557,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 693,
+   "x1": 1397,
+   "y0": 515,
+   "y1": 557,
+   "kind": "body",
+   "cells": [
+    [
+     693
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "How much did that pair of shoes cost you?",
+   "size": 11.69,
+   "text": "How much did that pair of shoes cost you?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Moreover,",
+       692,
+       600,
+       194,
+       36
+      ],
+      [
+       "we",
+       913,
+       610,
+       51,
+       19
+      ],
+      [
+       "should",
+       988,
+       598,
+       116,
+       31
+      ],
+      [
+       "be",
+       1127,
+       598,
+       40,
+       31
+      ],
+      [
+       "careful",
+       1193,
+       598,
+       115,
+       31
+      ],
+      [
+       "to",
+       1333,
+       606,
+       33,
+       23
+      ],
+      [
+       "avoid",
+       1392,
+       598,
+       94,
+       31
+      ],
+      [
+       "expressions",
+       1512,
+       600,
+       194,
+       39
+      ],
+      [
+       "related",
+       1732,
+       598,
+       116,
+       31
+      ],
+      [
+       "to",
+       1874,
+       606,
+       32,
+       23
+      ]
+     ],
+     "text": "Moreover, we should be careful to avoid expressions related to",
+     "x0": 692,
+     "x1": 1906,
+     "y0": 598,
+     "y1": 639,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sexual",
+       600,
+       658,
+       104,
+       31
+      ],
+      [
+       "intercourse,",
+       723,
+       659,
+       211,
+       37
+      ],
+      [
+       "some",
+       958,
+       669,
+       89,
+       19
+      ],
+      [
+       "organs",
+       1066,
+       669,
+       112,
+       29
+      ],
+      [
+       "of",
+       1198,
+       658,
+       40,
+       30
+      ],
+      [
+       "human",
+       1250,
+       658,
+       121,
+       30
+      ],
+      [
+       "body,",
+       1390,
+       658,
+       105,
+       40
+      ],
+      [
+       "four-letter",
+       1520,
+       657,
+       181,
+       32
+      ],
+      [
+       "words",
+       1720,
+       658,
+       106,
+       31
+      ],
+      [
+       "and",
+       1846,
+       658,
+       62,
+       31
+      ]
+     ],
+     "text": "sexual intercourse, some organs of human body, four-letter words and",
+     "x0": 600,
+     "x1": 1908,
+     "y0": 657,
+     "y1": 698,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "racism,",
+       601,
+       719,
+       127,
+       36
+      ],
+      [
+       "etc.",
+       752,
+       726,
+       60,
+       23
+      ]
+     ],
+     "text": "racism, etc.",
+     "x0": 601,
+     "x1": 812,
+     "y0": 719,
+     "y1": 755,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 692,
+   "x1": 1908,
+   "y0": 598,
+   "y1": 755,
+   "kind": "body",
+   "cells": [
+    [
+     692
+    ],
+    [
+     600
+    ],
+    [
+     601
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Moreover, we should be careful to avoid expressions related to sexual intercourse, some organs of human body, four-letter words and racism, etc.",
+   "size": 12.66,
+   "text": "Moreover, we should be careful to avoid expressions related to sexual intercourse, some organs of human body, four-letter words and racism, etc.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "9.5.5",
+       407,
+       893,
+       129,
+       32
+      ]
+     ],
+     "text": "9.5.5",
+     "x0": 407,
+     "x1": 536,
+     "y0": 893,
+     "y1": 925,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Rounding",
+       592,
+       888,
+       190,
+       47
+      ],
+      [
+       "off",
+       802,
+       888,
+       51,
+       37
+      ],
+      [
+       "numbers",
+       867,
+       889,
+       182,
+       36
+      ]
+     ],
+     "text": "Rounding off numbers",
+     "x0": 592,
+     "x1": 1049,
+     "y0": 888,
+     "y1": 935,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 407,
+   "x1": 1049,
+   "y0": 893,
+   "y1": 935,
+   "kind": "heading",
+   "num_x0": 407,
+   "title_x0": 592,
+   "merged_num": true,
+   "cells": [
+    [
+     407
+    ],
+    [
+     592
+    ]
+   ],
+   "style": "heading",
+   "num": "9.5.5",
+   "title": "Rounding off numbers",
+   "size": 13.42,
+   "text": "9.5.5 Rounding off numbers",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       601,
+       1021,
+       71,
+       30
+      ],
+      [
+       "way",
+       691,
+       1033,
+       70,
+       28
+      ],
+      [
+       "a",
+       779,
+       1032,
+       16,
+       19
+      ],
+      [
+       "speech",
+       813,
+       1021,
+       115,
+       41
+      ],
+      [
+       "community",
+       947,
+       1022,
+       203,
+       39
+      ],
+      [
+       "rounds",
+       1168,
+       1021,
+       119,
+       31
+      ],
+      [
+       "off",
+       1306,
+       1021,
+       52,
+       31
+      ],
+      [
+       "its",
+       1369,
+       1022,
+       36,
+       30
+      ],
+      [
+       "numbers",
+       1424,
+       1021,
+       149,
+       31
+      ],
+      [
+       "is",
+       1592,
+       1023,
+       23,
+       29
+      ],
+      [
+       "not",
+       1634,
+       1030,
+       58,
+       22
+      ],
+      [
+       "haphazard",
+       1710,
+       1021,
+       192,
+       41
+      ],
+      [
+       ";",
+       1887,
+       1017,
+       17,
+       49
+      ]
+     ],
+     "text": "The way a speech community rounds off its numbers is not haphazard ;",
+     "x0": 601,
+     "x1": 1904,
+     "y0": 1017,
+     "y1": 1066,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "rather,",
+       601,
+       1081,
+       119,
+       37
+      ],
+      [
+       "it",
+       744,
+       1082,
+       23,
+       30
+      ],
+      [
+       "mirrors",
+       785,
+       1082,
+       126,
+       30
+      ],
+      [
+       "to",
+       933,
+       1089,
+       33,
+       23
+      ],
+      [
+       "a",
+       988,
+       1092,
+       15,
+       20
+      ],
+      [
+       "large",
+       1023,
+       1081,
+       82,
+       40
+      ],
+      [
+       "extent",
+       1127,
+       1089,
+       108,
+       23
+      ],
+      [
+       "the",
+       1256,
+       1081,
+       53,
+       31
+      ],
+      [
+       "interplay",
+       1330,
+       1081,
+       152,
+       41
+      ],
+      [
+       "between",
+       1502,
+       1081,
+       149,
+       31
+      ],
+      [
+       "language",
+       1672,
+       1082,
+       153,
+       40
+      ],
+      [
+       "and",
+       1847,
+       1082,
+       61,
+       31
+      ]
+     ],
+     "text": "rather, it mirrors to a large extent the interplay between language and",
+     "x0": 601,
+     "x1": 1908,
+     "y0": 1081,
+     "y1": 1122,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "culture.",
+       602,
+       1140,
+       131,
+       31
+      ],
+      [
+       "Members",
+       771,
+       1140,
+       164,
+       31
+      ],
+      [
+       "of",
+       964,
+       1140,
+       40,
+       31
+      ],
+      [
+       "a",
+       1025,
+       1152,
+       15,
+       19
+      ],
+      [
+       "speech",
+       1068,
+       1140,
+       115,
+       41
+      ],
+      [
+       "community",
+       1212,
+       1142,
+       203,
+       39
+      ],
+      [
+       "often",
+       1443,
+       1140,
+       88,
+       31
+      ],
+      [
+       "give",
+       1561,
+       1142,
+       71,
+       39
+      ],
+      [
+       "preference",
+       1661,
+       1141,
+       183,
+       40
+      ],
+      [
+       "to",
+       1874,
+       1149,
+       33,
+       23
+      ]
+     ],
+     "text": "culture. Members of a speech community often give preference to",
+     "x0": 602,
+     "x1": 1907,
+     "y0": 1140,
+     "y1": 1181,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "certain",
+       602,
+       1201,
+       116,
+       29
+      ],
+      [
+       "numbers",
+       736,
+       1200,
+       150,
+       30
+      ],
+      [
+       "that",
+       904,
+       1200,
+       64,
+       31
+      ],
+      [
+       "their",
+       985,
+       1200,
+       81,
+       31
+      ],
+      [
+       "community",
+       1082,
+       1201,
+       203,
+       39
+      ],
+      [
+       "regards",
+       1302,
+       1200,
+       122,
+       41
+      ],
+      [
+       "as",
+       1440,
+       1211,
+       29,
+       20
+      ],
+      [
+       "significant.",
+       1486,
+       1200,
+       186,
+       41
+      ],
+      [
+       "Americans,",
+       1701,
+       1202,
+       201,
+       36
+      ]
+     ],
+     "text": "certain numbers that their community regards as significant. Americans,",
+     "x0": 602,
+     "x1": 1902,
+     "y0": 1200,
+     "y1": 1241,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "for",
+       601,
+       1259,
+       49,
+       31
+      ],
+      [
+       "instance,",
+       668,
+       1261,
+       156,
+       35
+      ],
+      [
+       "prefer",
+       854,
+       1259,
+       102,
+       40
+      ],
+      [
+       "to",
+       980,
+       1268,
+       33,
+       22
+      ],
+      [
+       "round",
+       1038,
+       1260,
+       105,
+       30
+      ],
+      [
+       "off",
+       1167,
+       1259,
+       53,
+       31
+      ],
+      [
+       "numbers",
+       1236,
+       1260,
+       151,
+       30
+      ],
+      [
+       "to",
+       1412,
+       1268,
+       33,
+       22
+      ],
+      [
+       "4,",
+       1468,
+       1261,
+       38,
+       36
+      ],
+      [
+       "as",
+       1536,
+       1271,
+       29,
+       19
+      ],
+      [
+       "in",
+       1590,
+       1261,
+       32,
+       29
+      ],
+      [
+       "4",
+       1645,
+       1262,
+       19,
+       28
+      ],
+      [
+       "ounces",
+       1691,
+       1271,
+       120,
+       20
+      ],
+      [
+       "in",
+       1835,
+       1262,
+       32,
+       29
+      ],
+      [
+       "a",
+       1892,
+       1272,
+       15,
+       19
+      ]
+     ],
+     "text": "for instance, prefer to round off numbers to 4, as in 4 ounces in a",
+     "x0": 601,
+     "x1": 1907,
+     "y0": 1259,
+     "y1": 1299,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "quarter",
+       602,
+       1327,
+       124,
+       32
+      ],
+      [
+       "pound",
+       744,
+       1319,
+       112,
+       40
+      ],
+      [
+       "or",
+       875,
+       1330,
+       37,
+       19
+      ],
+      [
+       "4",
+       928,
+       1320,
+       18,
+       29
+      ],
+      [
+       "quarts",
+       967,
+       1327,
+       102,
+       32
+      ],
+      [
+       "in",
+       1088,
+       1320,
+       32,
+       29
+      ],
+      [
+       "a",
+       1138,
+       1330,
+       16,
+       19
+      ],
+      [
+       "gallon.",
+       1172,
+       1319,
+       115,
+       40
+      ],
+      [
+       "A",
+       1317,
+       1320,
+       29,
+       29
+      ],
+      [
+       "Frenchman,",
+       1364,
+       1319,
+       214,
+       38
+      ],
+      [
+       "however,",
+       1603,
+       1319,
+       170,
+       38
+      ],
+      [
+       "would",
+       1796,
+       1320,
+       112,
+       31
+      ]
+     ],
+     "text": "quarter pound or 4 quarts in a gallon. A Frenchman, however, would",
+     "x0": 602,
+     "x1": 1908,
+     "y0": 1319,
+     "y1": 1359,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "round",
+       602,
+       1378,
+       105,
+       30
+      ],
+      [
+       "off",
+       726,
+       1377,
+       52,
+       31
+      ],
+      [
+       "to",
+       790,
+       1386,
+       33,
+       22
+      ],
+      [
+       "5",
+       840,
+       1379,
+       17,
+       29
+      ],
+      [
+       "as",
+       879,
+       1389,
+       29,
+       19
+      ],
+      [
+       "he",
+       926,
+       1378,
+       41,
+       30
+      ],
+      [
+       "is",
+       986,
+       1379,
+       22,
+       30
+      ],
+      [
+       "familiar",
+       1027,
+       1378,
+       129,
+       31
+      ],
+      [
+       "with",
+       1174,
+       1378,
+       79,
+       31
+      ],
+      [
+       "the",
+       1272,
+       1378,
+       52,
+       31
+      ],
+      [
+       "decimal",
+       1344,
+       1378,
+       134,
+       31
+      ],
+      [
+       "system.",
+       1496,
+       1387,
+       124,
+       32
+      ]
+     ],
+     "text": "round off to 5 as he is familiar with the decimal system.",
+     "x0": 602,
+     "x1": 1620,
+     "y0": 1377,
+     "y1": 1419,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 601,
+   "x1": 1908,
+   "y0": 1017,
+   "y1": 1419,
+   "kind": "body",
+   "cells": [
+    [
+     601
+    ],
+    [
+     601
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ],
+    [
+     601
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "The way a speech community rounds off its numbers is not haphazard ; rather, it mirrors to a large extent the interplay between language and culture. Members of a speech community often give preference to certain numbers that their community regards as significant. Americans, for instance, prefer to round off numbers to 4, as in 4 ounces in a quarter pound or 4 quarts in a gallon. A Frenchman, however, would round off to 5 as he is familiar with the decimal system.",
+   "size": 12.95,
+   "text": "The way a speech community rounds off its numbers is not haphazard ; rather, it mirrors to a large extent the interplay between language and culture. Members of a speech community often give preference to certain numbers that their community regards as significant. Americans, for instance, prefer to round off numbers to 4, as in 4 ounces in a quarter pound or 4 quarts in a gallon. A Frenchman, however, would round off to 5 as he is familiar with the decimal system.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "The",
+       693,
+       1437,
+       72,
+       31
+      ],
+      [
+       "way",
+       791,
+       1448,
+       71,
+       29
+      ],
+      [
+       "that",
+       893,
+       1437,
+       64,
+       31
+      ],
+      [
+       "speakers",
+       987,
+       1437,
+       142,
+       40
+      ],
+      [
+       "round",
+       1160,
+       1437,
+       104,
+       31
+      ],
+      [
+       "off",
+       1296,
+       1437,
+       52,
+       31
+      ],
+      [
+       "numbers",
+       1371,
+       1437,
+       150,
+       31
+      ],
+      [
+       "is",
+       1552,
+       1439,
+       23,
+       29
+      ],
+      [
+       "often",
+       1607,
+       1438,
+       89,
+       30
+      ],
+      [
+       "related",
+       1728,
+       1438,
+       116,
+       31
+      ],
+      [
+       "to",
+       1874,
+       1447,
+       34,
+       22
+      ]
+     ],
+     "text": "The way that speakers round off numbers is often related to",
+     "x0": 693,
+     "x1": 1908,
+     "y0": 1437,
+     "y1": 1477,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "linguistic",
+       601,
+       1496,
+       156,
+       41
+      ],
+      [
+       "convenience,",
+       780,
+       1498,
+       237,
+       36
+      ],
+      [
+       "this",
+       1048,
+       1496,
+       58,
+       31
+      ],
+      [
+       "can",
+       1132,
+       1508,
+       55,
+       19
+      ],
+      [
+       "be",
+       1213,
+       1496,
+       40,
+       31
+      ],
+      [
+       "illustrated",
+       1278,
+       1497,
+       169,
+       31
+      ],
+      [
+       "by",
+       1472,
+       1497,
+       41,
+       40
+      ],
+      [
+       "comparing",
+       1539,
+       1499,
+       188,
+       39
+      ],
+      [
+       "how",
+       1752,
+       1498,
+       77,
+       31
+      ],
+      [
+       "the",
+       1855,
+       1498,
+       53,
+       31
+      ]
+     ],
+     "text": "linguistic convenience, this can be illustrated by comparing how the",
+     "x0": 601,
+     "x1": 1908,
+     "y0": 1496,
+     "y1": 1538,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Chinese",
+       602,
+       1555,
+       140,
+       31
+      ],
+      [
+       "and",
+       763,
+       1556,
+       61,
+       30
+      ],
+      [
+       "the",
+       849,
+       1555,
+       53,
+       31
+      ],
+      [
+       "Europeans",
+       926,
+       1557,
+       184,
+       39
+      ],
+      [
+       "state",
+       1134,
+       1564,
+       74,
+       22
+      ],
+      [
+       "their",
+       1235,
+       1556,
+       80,
+       30
+      ],
+      [
+       "age",
+       1340,
+       1567,
+       56,
+       29
+      ],
+      [
+       "differently.",
+       1421,
+       1556,
+       189,
+       40
+      ],
+      [
+       "As",
+       1648,
+       1558,
+       42,
+       29
+      ],
+      [
+       "a",
+       1716,
+       1568,
+       15,
+       19
+      ],
+      [
+       "result",
+       1757,
+       1557,
+       93,
+       30
+      ],
+      [
+       "of",
+       1875,
+       1557,
+       41,
+       30
+      ]
+     ],
+     "text": "Chinese and the Europeans state their age differently. As a result of",
+     "x0": 602,
+     "x1": 1916,
+     "y0": 1555,
+     "y1": 1596,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "misunderstanding",
+       602,
+       1615,
+       308,
+       40
+      ],
+      [
+       "about",
+       942,
+       1615,
+       98,
+       30
+      ],
+      [
+       "the",
+       1077,
+       1615,
+       53,
+       30
+      ],
+      [
+       "way",
+       1167,
+       1626,
+       70,
+       29
+      ],
+      [
+       "Chinese",
+       1274,
+       1615,
+       140,
+       31
+      ],
+      [
+       "speakers",
+       1451,
+       1616,
+       141,
+       40
+      ],
+      [
+       "round",
+       1630,
+       1616,
+       105,
+       31
+      ],
+      [
+       "off",
+       1772,
+       1616,
+       52,
+       31
+      ],
+      [
+       "the",
+       1855,
+       1616,
+       53,
+       31
+      ]
+     ],
+     "text": "misunderstanding about the way Chinese speakers round off the",
+     "x0": 602,
+     "x1": 1908,
+     "y0": 1615,
+     "y1": 1656,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "numbers,",
+       602,
+       1673,
+       167,
+       39
+      ],
+      [
+       "many",
+       794,
+       1685,
+       94,
+       29
+      ],
+      [
+       "Europeans",
+       906,
+       1675,
+       183,
+       39
+      ],
+      [
+       "believe",
+       1107,
+       1674,
+       122,
+       31
+      ],
+      [
+       "“in",
+       1251,
+       1672,
+       59,
+       33
+      ],
+      [
+       "China",
+       1330,
+       1674,
+       105,
+       31
+      ],
+      [
+       "you",
+       1453,
+       1686,
+       67,
+       29
+      ],
+      [
+       "are",
+       1540,
+       1686,
+       49,
+       19
+      ],
+      [
+       "a",
+       1609,
+       1686,
+       15,
+       20
+      ],
+      [
+       "year",
+       1643,
+       1686,
+       74,
+       29
+      ],
+      [
+       "old",
+       1737,
+       1675,
+       54,
+       31
+      ],
+      [
+       "when",
+       1810,
+       1675,
+       98,
+       31
+      ]
+     ],
+     "text": "numbers, many Europeans believe “in China you are a year old when",
+     "x0": 602,
+     "x1": 1908,
+     "y0": 1672,
+     "y1": 1715,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "you",
+       601,
+       1744,
+       65,
+       29
+      ],
+      [
+       "are",
+       685,
+       1744,
+       51,
+       20
+      ],
+      [
+       "born”.",
+       753,
+       1730,
+       121,
+       34
+      ],
+      [
+       "Most",
+       903,
+       1735,
+       89,
+       29
+      ],
+      [
+       "European",
+       1008,
+       1735,
+       168,
+       39
+      ],
+      [
+       "systems",
+       1193,
+       1742,
+       128,
+       32
+      ],
+      [
+       "of",
+       1338,
+       1733,
+       40,
+       31
+      ],
+      [
+       "stating",
+       1388,
+       1735,
+       112,
+       40
+      ],
+      [
+       "one’s",
+       1516,
+       1734,
+       88,
+       31
+      ],
+      [
+       "age",
+       1621,
+       1746,
+       56,
+       29
+      ],
+      [
+       "are",
+       1694,
+       1746,
+       50,
+       19
+      ],
+      [
+       "different",
+       1762,
+       1735,
+       147,
+       31
+      ]
+     ],
+     "text": "you are born”. Most European systems of stating one’s age are different",
+     "x0": 601,
+     "x1": 1909,
+     "y0": 1730,
+     "y1": 1775,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "from",
+       602,
+       1793,
+       84,
+       30
+      ],
+      [
+       "the",
+       705,
+       1793,
+       52,
+       31
+      ],
+      [
+       "Chinese",
+       781,
+       1793,
+       139,
+       31
+      ],
+      [
+       "system.",
+       944,
+       1801,
+       124,
+       33
+      ],
+      [
+       "In",
+       1104,
+       1795,
+       35,
+       29
+      ],
+      [
+       "English",
+       1161,
+       1793,
+       127,
+       41
+      ],
+      [
+       "culture,",
+       1312,
+       1794,
+       139,
+       38
+      ],
+      [
+       "for",
+       1479,
+       1794,
+       50,
+       31
+      ],
+      [
+       "example,",
+       1551,
+       1794,
+       162,
+       41
+      ],
+      [
+       "a",
+       1742,
+       1807,
+       15,
+       19
+      ],
+      [
+       "speaker",
+       1780,
+       1795,
+       129,
+       41
+      ]
+     ],
+     "text": "from the Chinese system. In English culture, for example, a speaker",
+     "x0": 602,
+     "x1": 1909,
+     "y0": 1793,
+     "y1": 1836,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "usually",
+       602,
+       1852,
+       118,
+       41
+      ],
+      [
+       "states",
+       738,
+       1861,
+       88,
+       23
+      ],
+      [
+       "his",
+       843,
+       1853,
+       45,
+       31
+      ],
+      [
+       "age",
+       905,
+       1864,
+       55,
+       29
+      ],
+      [
+       "as",
+       977,
+       1864,
+       29,
+       20
+      ],
+      [
+       "his",
+       1022,
+       1853,
+       46,
+       31
+      ],
+      [
+       "most",
+       1084,
+       1862,
+       84,
+       22
+      ],
+      [
+       "recent",
+       1184,
+       1862,
+       108,
+       22
+      ],
+      [
+       "birthday",
+       1307,
+       1853,
+       145,
+       41
+      ],
+      [
+       "followed",
+       1468,
+       1853,
+       154,
+       32
+      ],
+      [
+       "by",
+       1637,
+       1854,
+       43,
+       41
+      ],
+      [
+       "the",
+       1696,
+       1854,
+       54,
+       31
+      ],
+      [
+       "measure",
+       1767,
+       1866,
+       141,
+       20
+      ]
+     ],
+     "text": "usually states his age as his most recent birthday followed by the measure",
+     "x0": 602,
+     "x1": 1908,
+     "y0": 1852,
+     "y1": 1895,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "years",
+       603,
+       1924,
+       77,
+       29
+      ],
+      [
+       "old,",
+       698,
+       1913,
+       62,
+       36
+      ],
+      [
+       "though",
+       784,
+       1913,
+       125,
+       40
+      ],
+      [
+       "there",
+       928,
+       1913,
+       87,
+       31
+      ],
+      [
+       "are",
+       1034,
+       1924,
+       50,
+       20
+      ],
+      [
+       "exceptions",
+       1104,
+       1915,
+       184,
+       39
+      ],
+      [
+       "with",
+       1308,
+       1913,
+       78,
+       31
+      ],
+      [
+       "young",
+       1405,
+       1925,
+       113,
+       30
+      ],
+      [
+       "children,",
+       1536,
+       1914,
+       160,
+       38
+      ],
+      [
+       "who",
+       1720,
+       1915,
+       79,
+       31
+      ],
+      [
+       "often",
+       1819,
+       1915,
+       89,
+       31
+      ]
+     ],
+     "text": "years old, though there are exceptions with young children, who often",
+     "x0": 603,
+     "x1": 1908,
+     "y0": 1913,
+     "y1": 1955,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "place",
+       602,
+       1972,
+       87,
+       41
+      ],
+      [
+       "their",
+       708,
+       1972,
+       81,
+       31
+      ],
+      [
+       "age",
+       806,
+       1984,
+       56,
+       29
+      ],
+      [
+       "between",
+       880,
+       1972,
+       148,
+       31
+      ],
+      [
+       "birthdays,",
+       1047,
+       1972,
+       175,
+       42
+      ],
+      [
+       "as",
+       1247,
+       1984,
+       28,
+       20
+      ],
+      [
+       "in",
+       1294,
+       1974,
+       32,
+       29
+      ]
+     ],
+     "text": "place their age between birthdays, as in",
+     "x0": 602,
+     "x1": 1326,
+     "y0": 1972,
+     "y1": 2014,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 693,
+   "x1": 1916,
+   "y0": 1437,
+   "y1": 2014,
+   "kind": "body",
+   "cells": [
+    [
+     693
+    ],
+    [
+     601
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ],
+    [
+     601
+    ],
+    [
+     602
+    ],
+    [
+     602
+    ],
+    [
+     603
+    ],
+    [
+     602
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "The way that speakers round off numbers is often related to linguistic convenience, this can be illustrated by comparing how the Chinese and the Europeans state their age differently. As a result of misunderstanding about the way Chinese speakers round off the numbers, many Europeans believe “in China you are a year old when you are born”. Most European systems of stating one’s age are different from the Chinese system. In English culture, for example, a speaker usually states his age as his most recent birthday followed by the measure years old, though there are exceptions with young children, who often place their age between birthdays, as in",
+   "size": 13.06,
+   "text": "The way that speakers round off numbers is often related to linguistic convenience, this can be illustrated by comparing how the Chinese and the Europeans state their age differently. As a result of misunderstanding about the way Chinese speakers round off the numbers, many Europeans believe “in China you are a year old when you are born”. Most European systems of stating one’s age are different from the Chinese system. In English culture, for example, a speaker usually states his age as his most recent birthday followed by the measure years old, though there are exceptions with young children, who often place their age between birthdays, as in",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(9-1)",
+       698,
+       2052,
+       124,
+       40
+      ],
+      [
+       "I’m",
+       857,
+       2055,
+       59,
+       30
+      ],
+      [
+       "four",
+       934,
+       2054,
+       73,
+       31
+      ],
+      [
+       "and",
+       1024,
+       2055,
+       61,
+       30
+      ],
+      [
+       "a",
+       1093,
+       2048,
+       18,
+       51
+      ],
+      [
+       "half",
+       1137,
+       2055,
+       68,
+       31
+      ],
+      [
+       "years",
+       1216,
+       2066,
+       85,
+       29
+      ],
+      [
+       "old.",
+       1320,
+       2055,
+       64,
+       31
+      ]
+     ],
+     "text": "(9-1) I’m four and a half years old.",
+     "x0": 698,
+     "x1": 1384,
+     "y0": 2048,
+     "y1": 2099,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 698,
+   "x1": 1384,
+   "y0": 2048,
+   "y1": 2099,
+   "kind": "example",
+   "cells": [
+    [
+     698,
+     822
+    ]
+   ],
+   "style": "example",
+   "num": "9-1",
+   "title": "I’m four and a half years old.",
+   "size": 13.98,
+   "text": "(9-1) I’m four and a half years old.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "and",
+       602,
+       2136,
+       62,
+       30
+      ],
+      [
+       "with",
+       681,
+       2136,
+       79,
+       30
+      ],
+      [
+       "parents,",
+       778,
+       2144,
+       140,
+       32
+      ],
+      [
+       "who",
+       942,
+       2136,
+       77,
+       31
+      ],
+      [
+       "usually",
+       1038,
+       2136,
+       117,
+       40
+      ],
+      [
+       "express",
+       1175,
+       2148,
+       122,
+       29
+      ],
+      [
+       "the",
+       1316,
+       2136,
+       53,
+       31
+      ],
+      [
+       "age",
+       1388,
+       2148,
+       55,
+       29
+      ],
+      [
+       "of",
+       1463,
+       2137,
+       40,
+       30
+      ],
+      [
+       "infants",
+       1515,
+       2137,
+       112,
+       31
+      ],
+      [
+       "in",
+       1646,
+       2139,
+       33,
+       29
+      ],
+      [
+       "months",
+       1698,
+       2138,
+       130,
+       31
+      ],
+      [
+       "and",
+       1847,
+       2139,
+       61,
+       30
+      ]
+     ],
+     "text": "and with parents, who usually express the age of infants in months and",
+     "x0": 602,
+     "x1": 1908,
+     "y0": 2136,
+     "y1": 2177,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "weeks,",
+       602,
+       2196,
+       123,
+       37
+      ],
+      [
+       "as",
+       750,
+       2207,
+       29,
+       19
+      ]
+     ],
+     "text": "weeks, as",
+     "x0": 602,
+     "x1": 779,
+     "y0": 2196,
+     "y1": 2233,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 602,
+   "x1": 1908,
+   "y0": 2136,
+   "y1": 2233,
+   "kind": "body",
+   "cells": [
+    [
+     602
+    ],
+    [
+     602
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "and with parents, who usually express the age of infants in months and weeks, as",
+   "size": 12.66,
+   "text": "and with parents, who usually express the age of infants in months and weeks, as",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(9-2)",
+       698,
+       2275,
+       124,
+       41
+      ],
+      [
+       "The",
+       855,
+       2278,
+       71,
+       31
+      ],
+      [
+       "baby",
+       942,
+       2278,
+       82,
+       41
+      ],
+      [
+       "girl",
+       1042,
+       2278,
+       55,
+       41
+      ],
+      [
+       "will",
+       1115,
+       2278,
+       64,
+       31
+      ],
+      [
+       "be",
+       1196,
+       2279,
+       40,
+       31
+      ],
+      [
+       "thirteen",
+       1254,
+       2279,
+       135,
+       31
+      ],
+      [
+       "months",
+       1406,
+       2279,
+       130,
+       31
+      ],
+      [
+       "old",
+       1553,
+       2280,
+       55,
+       31
+      ],
+      [
+       "by",
+       1624,
+       2280,
+       42,
+       40
+      ],
+      [
+       "next",
+       1683,
+       2288,
+       76,
+       23
+      ],
+      [
+       "Friday.",
+       1777,
+       2281,
+       119,
+       41
+      ]
+     ],
+     "text": "(9-2) The baby girl will be thirteen months old by next Friday.",
+     "x0": 698,
+     "x1": 1896,
+     "y0": 2275,
+     "y1": 2322,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 698,
+   "x1": 1896,
+   "y0": 2275,
+   "y1": 2322,
+   "kind": "example",
+   "cells": [
+    [
+     698,
+     822
+    ]
+   ],
+   "style": "example",
+   "num": "9-2",
+   "title": "The baby girl will be thirteen months old by next Friday.",
+   "size": 12.66,
+   "text": "(9-2) The baby girl will be thirteen months old by next Friday.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "We",
+       603,
+       2361,
+       62,
+       29
+      ],
+      [
+       "Chinese",
+       684,
+       2360,
+       140,
+       31
+      ],
+      [
+       "also",
+       845,
+       2360,
+       62,
+       31
+      ],
+      [
+       "use",
+       930,
+       2371,
+       54,
+       20
+      ],
+      [
+       "a",
+       1006,
+       2371,
+       15,
+       20
+      ],
+      [
+       "round",
+       1044,
+       2361,
+       105,
+       30
+      ],
+      [
+       "number",
+       1171,
+       2361,
+       137,
+       30
+      ],
+      [
+       "followed",
+       1329,
+       2361,
+       154,
+       31
+      ],
+      [
+       "by",
+       1504,
+       2361,
+       42,
+       41
+      ],
+      [
+       "the",
+       1570,
+       2362,
+       53,
+       30
+      ],
+      [
+       "measure",
+       1645,
+       2373,
+       142,
+       20
+      ],
+      [
+       "sui",
+       1809,
+       2365,
+       46,
+       28
+      ],
+      [
+       "in",
+       1876,
+       2364,
+       32,
+       29
+      ]
+     ],
+     "text": "We Chinese also use a round number followed by the measure sui in",
+     "x0": 603,
+     "x1": 1908,
+     "y0": 2360,
+     "y1": 2402,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "place",
+       602,
+       2419,
+       87,
+       41
+      ],
+      [
+       "of",
+       708,
+       2419,
+       41,
+       31
+      ],
+      [
+       "the",
+       760,
+       2419,
+       53,
+       31
+      ],
+      [
+       "English",
+       832,
+       2419,
+       128,
+       41
+      ],
+      [
+       "measure",
+       978,
+       2431,
+       141,
+       20
+      ],
+      [
+       "years",
+       1138,
+       2432,
+       77,
+       29
+      ],
+      [
+       "old,",
+       1233,
+       2420,
+       62,
+       38
+      ],
+      [
+       "thus",
+       1319,
+       2421,
+       71,
+       31
+      ],
+      [
+       "leading",
+       1408,
+       2421,
+       125,
+       41
+      ],
+      [
+       "to",
+       1551,
+       2430,
+       33,
+       22
+      ],
+      [
+       "confusion.",
+       1603,
+       2422,
+       181,
+       31
+      ],
+      [
+       "Sui",
+       1817,
+       2424,
+       53,
+       29
+      ],
+      [
+       "is",
+       1888,
+       2424,
+       22,
+       29
+      ]
+     ],
+     "text": "place of the English measure years old, thus leading to confusion. Sui is",
+     "x0": 602,
+     "x1": 1910,
+     "y0": 2419,
+     "y1": 2462,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "not",
+       603,
+       2488,
+       57,
+       21
+      ],
+      [
+       "exactly",
+       682,
+       2479,
+       121,
+       40
+      ],
+      [
+       "equivalent",
+       827,
+       2480,
+       180,
+       39
+      ],
+      [
+       "to",
+       1031,
+       2488,
+       33,
+       22
+      ],
+      [
+       "“the",
+       1091,
+       2478,
+       81,
+       32
+      ],
+      [
+       "number",
+       1197,
+       2480,
+       137,
+       31
+      ],
+      [
+       "of",
+       1358,
+       2480,
+       40,
+       31
+      ],
+      [
+       "years",
+       1414,
+       2492,
+       85,
+       28
+      ],
+      [
+       "during",
+       1524,
+       2481,
+       116,
+       40
+      ],
+      [
+       "all",
+       1662,
+       2482,
+       37,
+       30
+      ],
+      [
+       "or",
+       1724,
+       2493,
+       37,
+       19
+      ],
+      [
+       "part",
+       1784,
+       2490,
+       67,
+       32
+      ],
+      [
+       "of",
+       1875,
+       2482,
+       41,
+       30
+      ]
+     ],
+     "text": "not exactly equivalent to “the number of years during all or part of",
+     "x0": 603,
+     "x1": 1916,
+     "y0": 2478,
+     "y1": 2522,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       602,
+       2538,
+       109,
+       30
+      ],
+      [
+       "one",
+       730,
+       2549,
+       63,
+       20
+      ],
+      [
+       "has",
+       812,
+       2538,
+       51,
+       31
+      ],
+      [
+       "been",
+       882,
+       2538,
+       83,
+       31
+      ],
+      [
+       "alive”.",
+       984,
+       2536,
+       117,
+       33
+      ],
+      [
+       "A",
+       1132,
+       2540,
+       28,
+       29
+      ],
+      [
+       "newly-born",
+       1181,
+       2539,
+       205,
+       41
+      ],
+      [
+       "infant,",
+       1406,
+       2539,
+       115,
+       37
+      ],
+      [
+       "according",
+       1547,
+       2540,
+       172,
+       41
+      ],
+      [
+       "to",
+       1738,
+       2549,
+       33,
+       22
+      ],
+      [
+       "the",
+       1792,
+       2541,
+       53,
+       30
+      ],
+      [
+       "sui",
+       1865,
+       2544,
+       45,
+       28
+      ]
+     ],
+     "text": "which one has been alive”. A newly-born infant, according to the sui",
+     "x0": 602,
+     "x1": 1910,
+     "y0": 2536,
+     "y1": 2581,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "measure",
+       603,
+       2609,
+       141,
+       19
+      ],
+      [
+       ",",
+       755,
+       2624,
+       7,
+       11
+      ],
+      [
+       "has",
+       784,
+       2598,
+       52,
+       30
+      ],
+      [
+       "already",
+       852,
+       2598,
+       122,
+       40
+      ],
+      [
+       "lived",
+       990,
+       2598,
+       84,
+       31
+      ],
+      [
+       "for",
+       1090,
+       2598,
+       50,
+       31
+      ],
+      [
+       "part",
+       1154,
+       2607,
+       67,
+       32
+      ],
+      [
+       "of",
+       1237,
+       2598,
+       40,
+       31
+      ],
+      [
+       "the",
+       1287,
+       2598,
+       53,
+       31
+      ],
+      [
+       "year",
+       1356,
+       2610,
+       72,
+       29
+      ],
+      [
+       "and",
+       1444,
+       2599,
+       62,
+       31
+      ],
+      [
+       "he",
+       1521,
+       2599,
+       41,
+       31
+      ],
+      [
+       "is",
+       1579,
+       2601,
+       22,
+       29
+      ],
+      [
+       "yi",
+       1618,
+       2602,
+       30,
+       38
+      ],
+      [
+       "sui,",
+       1661,
+       2602,
+       62,
+       35
+      ],
+      [
+       "which",
+       1744,
+       2600,
+       109,
+       31
+      ],
+      [
+       "an",
+       1870,
+       2612,
+       39,
+       19
+      ]
+     ],
+     "text": "measure , has already lived for part of the year and he is yi sui, which an",
+     "x0": 603,
+     "x1": 1909,
+     "y0": 2598,
+     "y1": 2640,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English",
+       603,
+       2656,
+       127,
+       40
+      ],
+      [
+       "translator",
+       750,
+       2656,
+       160,
+       31
+      ],
+      [
+       "usually",
+       926,
+       2657,
+       117,
+       39
+      ],
+      [
+       "renders",
+       1061,
+       2657,
+       125,
+       31
+      ],
+      [
+       "erroneously",
+       1204,
+       2658,
+       205,
+       40
+      ],
+      [
+       "as",
+       1426,
+       2669,
+       29,
+       19
+      ],
+      [
+       "“one",
+       1474,
+       2656,
+       79,
+       32
+      ],
+      [
+       "year",
+       1570,
+       2669,
+       66,
+       29
+      ],
+      [
+       "old”",
+       1650,
+       2656,
+       66,
+       33
+      ],
+      [
+       "instead",
+       1739,
+       2660,
+       119,
+       30
+      ],
+      [
+       "of",
+       1876,
+       2659,
+       40,
+       31
+      ]
+     ],
+     "text": "English translator usually renders erroneously as “one year old” instead of",
+     "x0": 603,
+     "x1": 1916,
+     "y0": 2656,
+     "y1": 2698,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 603,
+   "x1": 1916,
+   "y0": 2360,
+   "y1": 2698,
+   "kind": "body",
+   "cells": [
+    [
+     603
+    ],
+    [
+     602
+    ],
+    [
+     603
+    ],
+    [
+     602
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "We Chinese also use a round number followed by the measure sui in place of the English measure years old, thus leading to confusion. Sui is not exactly equivalent to “the number of years during all or part of which one has been alive”. A newly-born infant, according to the sui measure , has already lived for part of the year and he is yi sui, which an English translator usually renders erroneously as “one year old” instead of",
+   "size": 12.66,
+   "text": "We Chinese also use a round number followed by the measure sui in place of the English measure years old, thus leading to confusion. Sui is not exactly equivalent to “the number of years during all or part of which one has been alive”. A newly-born infant, according to the sui measure , has already lived for part of the year and he is yi sui, which an English translator usually renders erroneously as “one year old” instead of",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "“oe",
+       652,
+       2710,
+       16,
+       22
+      ],
+      [
+       "”",
+       939,
+       2714,
+       15,
+       10
+      ]
+     ],
+     "text": "“oe ”",
+     "x0": 652,
+     "x1": 954,
+     "y0": 2710,
+     "y1": 2732,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 652,
+   "x1": 954,
+   "y0": 2710,
+   "y1": 2732,
+   "kind": "body",
+   "cells": [
+    [
+     652,
+     939
+    ]
+   ],
+   "col2_x": 939,
+   "style": "table",
+   "num": null,
+   "title": "“oe ”",
+   "size": 12.66,
+   "text": "“oe ”",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "as",
+       603,
+       2727,
+       29,
+       19
+      ],
+      [
+       "“part",
+       675,
+       2723,
+       64,
+       33
+      ],
+      [
+       "of",
+       756,
+       2715,
+       35,
+       41
+      ],
+      [
+       "one",
+       800,
+       2727,
+       53,
+       19
+      ],
+      [
+       "year’.",
+       871,
+       2728,
+       100,
+       28
+      ]
+     ],
+     "text": "as “part of one year’.",
+     "x0": 603,
+     "x1": 971,
+     "y0": 2715,
+     "y1": 2756,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 603,
+   "x1": 971,
+   "y0": 2715,
+   "y1": 2756,
+   "kind": "body",
+   "cells": [
+    [
+     603
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "as “part of one year’.",
+   "size": 12.42,
+   "text": "as “part of one year’.",
+   "nlines": 1
+  }
+ ]
+}

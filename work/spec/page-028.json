@@ -1,0 +1,3051 @@
+{
+ "page": 28,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1929,
+ "body_size": 12.3,
+ "leading": 60.0,
+ "gap_med": 19.0,
+ "banners": [
+  {
+   "text": "| Culture contact, Cultural overlap and diffusion",
+   "x0": 576,
+   "x1": 1831,
+   "y0": 1525,
+   "y1": 1625,
+   "bar": [
+    28,
+    1501,
+    1927,
+    1596
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 9 Language and Culture",
+   "x0": 1403,
+   "x1": 1902,
+   "y0": 2892,
+   "y1": 2926
+  },
+  {
+   "text": "135",
+   "x0": 1956,
+   "x1": 2020,
+   "y0": 2899,
+   "y1": 2927
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "a",
+       703,
+       283,
+       16,
+       19
+      ],
+      [
+       "clever",
+       737,
+       272,
+       85,
+       30
+      ],
+      [
+       "dog:",
+       838,
+       272,
+       64,
+       40
+      ],
+      [
+       "a",
+       930,
+       283,
+       17,
+       19
+      ],
+      [
+       "clever",
+       964,
+       272,
+       86,
+       30
+      ],
+      [
+       "boy",
+       1066,
+       272,
+       54,
+       40
+      ],
+      [
+       "or",
+       1137,
+       283,
+       31,
+       19
+      ],
+      [
+       "smart",
+       1182,
+       279,
+       87,
+       23
+      ],
+      [
+       "lad",
+       1287,
+       271,
+       47,
+       31
+      ]
+     ],
+     "text": "a clever dog: a clever boy or smart lad",
+     "x0": 703,
+     "x1": 1334,
+     "y0": 271,
+     "y1": 312,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 703,
+   "x1": 1334,
+   "y0": 271,
+   "y1": 312,
+   "kind": "body",
+   "cells": [
+    [
+     703
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "a clever dog: a clever boy or smart lad",
+   "size": 11.69,
+   "text": "a clever dog: a clever boy or smart lad",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "a",
+       702,
+       343,
+       17,
+       20
+      ],
+      [
+       "dumb",
+       737,
+       332,
+       86,
+       31
+      ],
+      [
+       "dog:",
+       840,
+       332,
+       64,
+       41
+      ],
+      [
+       "a",
+       918,
+       327,
+       18,
+       50
+      ],
+      [
+       "silent",
+       961,
+       332,
+       83,
+       31
+      ],
+      [
+       "person",
+       1056,
+       343,
+       100,
+       30
+      ],
+      [
+       "or",
+       1172,
+       343,
+       30,
+       19
+      ],
+      [
+       "a",
+       1216,
+       343,
+       16,
+       19
+      ],
+      [
+       "person",
+       1244,
+       343,
+       100,
+       29
+      ],
+      [
+       "who",
+       1362,
+       331,
+       62,
+       31
+      ],
+      [
+       "keeps",
+       1440,
+       331,
+       83,
+       41
+      ],
+      [
+       "secrets",
+       1537,
+       339,
+       94,
+       24
+      ],
+      [
+       "lead",
+       1647,
+       332,
+       62,
+       31
+      ],
+      [
+       "a",
+       1724,
+       343,
+       15,
+       19
+      ],
+      [
+       "dog’s",
+       1757,
+       332,
+       77,
+       40
+      ],
+      [
+       "life:",
+       1851,
+       331,
+       56,
+       41
+      ]
+     ],
+     "text": "a dumb dog: a silent person or a person who keeps secrets lead a dog’s life:",
+     "x0": 702,
+     "x1": 1907,
+     "y0": 327,
+     "y1": 377,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       612,
+       400,
+       26,
+       22
+      ],
+      [
+       "live",
+       657,
+       392,
+       52,
+       30
+      ],
+      [
+       "an",
+       727,
+       403,
+       36,
+       19
+      ],
+      [
+       "exhausted",
+       783,
+       392,
+       156,
+       30
+      ],
+      [
+       "and",
+       956,
+       392,
+       59,
+       30
+      ],
+      [
+       "unhappy",
+       1033,
+       392,
+       137,
+       40
+      ],
+      [
+       "life",
+       1189,
+       391,
+       44,
+       41
+      ],
+      [
+       "put",
+       1248,
+       399,
+       55,
+       33
+      ],
+      [
+       "on",
+       1320,
+       403,
+       35,
+       19
+      ],
+      [
+       "(the)",
+       1377,
+       392,
+       79,
+       38
+      ],
+      [
+       "dog:",
+       1484,
+       392,
+       64,
+       40
+      ],
+      [
+       "put",
+       1572,
+       399,
+       56,
+       33
+      ],
+      [
+       "on",
+       1645,
+       403,
+       35,
+       19
+      ],
+      [
+       "airs",
+       1700,
+       394,
+       53,
+       28
+      ]
+     ],
+     "text": "to live an exhausted and unhappy life put on (the) dog: put on airs",
+     "x0": 612,
+     "x1": 1753,
+     "y0": 391,
+     "y1": 432,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 702,
+   "x1": 1907,
+   "y0": 327,
+   "y1": 432,
+   "kind": "body",
+   "cells": [
+    [
+     702
+    ],
+    [
+     612
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "a dumb dog: a silent person or a person who keeps secrets lead a dog’s life: to live an exhausted and unhappy life put on (the) dog: put on airs",
+   "size": 12.3,
+   "text": "a dumb dog: a silent person or a person who keeps secrets lead a dog’s life: to live an exhausted and unhappy life put on (the) dog: put on airs",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Some",
+       611,
+       475,
+       97,
+       30
+      ],
+      [
+       "proverbs",
+       726,
+       474,
+       151,
+       41
+      ],
+      [
+       "and",
+       896,
+       474,
+       62,
+       31
+      ],
+      [
+       "sayings",
+       975,
+       475,
+       120,
+       40
+      ],
+      [
+       "about",
+       1113,
+       474,
+       98,
+       31
+      ],
+      [
+       "dogs",
+       1229,
+       474,
+       78,
+       41
+      ],
+      [
+       "are",
+       1326,
+       485,
+       50,
+       20
+      ],
+      [
+       "listed",
+       1394,
+       474,
+       89,
+       31
+      ],
+      [
+       "as",
+       1501,
+       486,
+       29,
+       19
+      ],
+      [
+       "follows.",
+       1549,
+       474,
+       134,
+       31
+      ]
+     ],
+     "text": "Some proverbs and sayings about dogs are listed as follows.",
+     "x0": 611,
+     "x1": 1683,
+     "y0": 474,
+     "y1": 515,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 611,
+   "x1": 1683,
+   "y0": 474,
+   "y1": 515,
+   "kind": "body",
+   "cells": [
+    [
+     611
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Some proverbs and sayings about dogs are listed as follows.",
+   "size": 12.66,
+   "text": "Some proverbs and sayings about dogs are listed as follows.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Every",
+       703,
+       559,
+       92,
+       39
+      ],
+      [
+       "dog",
+       813,
+       557,
+       53,
+       41
+      ],
+      [
+       "has",
+       883,
+       557,
+       50,
+       31
+      ],
+      [
+       "his",
+       952,
+       557,
+       42,
+       31
+      ],
+      [
+       "day.",
+       1013,
+       557,
+       65,
+       41
+      ]
+     ],
+     "text": "Every dog has his day.",
+     "x0": 703,
+     "x1": 1078,
+     "y0": 557,
+     "y1": 598,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 703,
+   "x1": 1078,
+   "y0": 557,
+   "y1": 598,
+   "kind": "body",
+   "cells": [
+    [
+     703
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Every dog has his day.",
+   "size": 11.73,
+   "text": "Every dog has his day.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Dog",
+       704,
+       619,
+       67,
+       40
+      ],
+      [
+       "does",
+       788,
+       618,
+       64,
+       31
+      ],
+      [
+       "not",
+       871,
+       625,
+       49,
+       24
+      ],
+      [
+       "eat",
+       937,
+       625,
+       44,
+       24
+      ],
+      [
+       "dog.",
+       999,
+       618,
+       61,
+       41
+      ]
+     ],
+     "text": "Dog does not eat dog.",
+     "x0": 704,
+     "x1": 1060,
+     "y0": 618,
+     "y1": 659,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 704,
+   "x1": 1060,
+   "y0": 618,
+   "y1": 659,
+   "kind": "body",
+   "cells": [
+    [
+     704
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Dog does not eat dog.",
+   "size": 11.56,
+   "text": "Dog does not eat dog.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Give",
+       706,
+       680,
+       75,
+       30
+      ],
+      [
+       "a",
+       799,
+       690,
+       16,
+       19
+      ],
+      [
+       "dog",
+       834,
+       679,
+       52,
+       40
+      ],
+      [
+       "an",
+       904,
+       690,
+       37,
+       19
+      ],
+      [
+       "ill",
+       960,
+       679,
+       30,
+       30
+      ],
+      [
+       "name",
+       1008,
+       690,
+       83,
+       19
+      ],
+      [
+       "and",
+       1109,
+       679,
+       58,
+       31
+      ],
+      [
+       "hang",
+       1185,
+       679,
+       75,
+       40
+      ],
+      [
+       "him.",
+       1277,
+       679,
+       70,
+       30
+      ]
+     ],
+     "text": "Give a dog an ill name and hang him.",
+     "x0": 706,
+     "x1": 1347,
+     "y0": 679,
+     "y1": 719,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 706,
+   "x1": 1347,
+   "y0": 679,
+   "y1": 719,
+   "kind": "body",
+   "cells": [
+    [
+     706
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Give a dog an ill name and hang him.",
+   "size": 12.12,
+   "text": "Give a dog an ill name and hang him.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Barking",
+       704,
+       739,
+       125,
+       40
+      ],
+      [
+       "dogs",
+       847,
+       738,
+       65,
+       41
+      ],
+      [
+       "seldom",
+       929,
+       739,
+       105,
+       30
+      ],
+      [
+       "bite.",
+       1054,
+       738,
+       63,
+       31
+      ]
+     ],
+     "text": "Barking dogs seldom bite.",
+     "x0": 704,
+     "x1": 1117,
+     "y0": 738,
+     "y1": 779,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 704,
+   "x1": 1117,
+   "y0": 738,
+   "y1": 779,
+   "kind": "body",
+   "cells": [
+    [
+     704
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Barking dogs seldom bite.",
+   "size": 11.17,
+   "text": "Barking dogs seldom bite.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Let",
+       704,
+       800,
+       52,
+       29
+      ],
+      [
+       "sleeping",
+       771,
+       798,
+       123,
+       41
+      ],
+      [
+       "dogs",
+       912,
+       799,
+       65,
+       40
+      ],
+      [
+       "lie.",
+       996,
+       798,
+       44,
+       31
+      ]
+     ],
+     "text": "Let sleeping dogs lie.",
+     "x0": 704,
+     "x1": 1040,
+     "y0": 798,
+     "y1": 839,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 704,
+   "x1": 1040,
+   "y0": 798,
+   "y1": 839,
+   "kind": "body",
+   "cells": [
+    [
+     704
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Let sleeping dogs lie.",
+   "size": 11.16,
+   "text": "Let sleeping dogs lie.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Love",
+       704,
+       860,
+       76,
+       29
+      ],
+      [
+       "me,",
+       798,
+       869,
+       54,
+       26
+      ],
+      [
+       "love",
+       883,
+       858,
+       60,
+       31
+      ],
+      [
+       "my",
+       961,
+       870,
+       48,
+       29
+      ],
+      [
+       "dog.",
+       1027,
+       858,
+       61,
+       41
+      ]
+     ],
+     "text": "Love me, love my dog.",
+     "x0": 704,
+     "x1": 1088,
+     "y0": 858,
+     "y1": 899,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 704,
+   "x1": 1088,
+   "y0": 858,
+   "y1": 899,
+   "kind": "body",
+   "cells": [
+    [
+     704
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Love me, love my dog.",
+   "size": 11.76,
+   "text": "Love me, love my dog.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "As",
+       702,
+       941,
+       43,
+       30
+      ],
+      [
+       "to",
+       771,
+       949,
+       33,
+       22
+      ],
+      [
+       "metaphor,",
+       834,
+       941,
+       184,
+       40
+      ],
+      [
+       "we",
+       1054,
+       952,
+       50,
+       19
+      ],
+      [
+       "can",
+       1135,
+       952,
+       57,
+       20
+      ],
+      [
+       "easily",
+       1222,
+       941,
+       91,
+       40
+      ],
+      [
+       "find",
+       1342,
+       941,
+       68,
+       31
+      ],
+      [
+       "differences",
+       1439,
+       941,
+       186,
+       31
+      ],
+      [
+       "even",
+       1655,
+       953,
+       81,
+       19
+      ],
+      [
+       "in",
+       1766,
+       943,
+       32,
+       29
+      ],
+      [
+       "some",
+       1828,
+       953,
+       89,
+       19
+      ]
+     ],
+     "text": "As to metaphor, we can easily find differences even in some",
+     "x0": 702,
+     "x1": 1917,
+     "y0": 941,
+     "y1": 981,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "expressions",
+       612,
+       1002,
+       193,
+       39
+      ],
+      [
+       "common",
+       828,
+       1012,
+       157,
+       19
+      ],
+      [
+       "in",
+       1011,
+       1002,
+       32,
+       29
+      ],
+      [
+       "our",
+       1070,
+       1012,
+       59,
+       19
+      ],
+      [
+       "daily",
+       1155,
+       1001,
+       81,
+       40
+      ],
+      [
+       "life.",
+       1260,
+       1000,
+       63,
+       32
+      ],
+      [
+       "For",
+       1363,
+       1003,
+       60,
+       29
+      ],
+      [
+       "example,",
+       1448,
+       1001,
+       162,
+       41
+      ],
+      [
+       "while",
+       1642,
+       1001,
+       96,
+       31
+      ],
+      [
+       "anger",
+       1765,
+       1013,
+       95,
+       29
+      ],
+      [
+       "in",
+       1885,
+       1003,
+       33,
+       29
+      ]
+     ],
+     "text": "expressions common in our daily life. For example, while anger in",
+     "x0": 612,
+     "x1": 1918,
+     "y0": 1000,
+     "y1": 1042,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Chinese",
+       612,
+       1061,
+       140,
+       31
+      ],
+      [
+       "is",
+       770,
+       1062,
+       23,
+       30
+      ],
+      [
+       "compared",
+       812,
+       1061,
+       172,
+       41
+      ],
+      [
+       "with",
+       1005,
+       1061,
+       79,
+       31
+      ],
+      [
+       "“steam”",
+       1107,
+       1059,
+       146,
+       33
+      ],
+      [
+       "(ANGER",
+       1284,
+       1060,
+       185,
+       39
+      ],
+      [
+       "IS",
+       1492,
+       1063,
+       33,
+       30
+      ],
+      [
+       "STEAM)",
+       1548,
+       1060,
+       169,
+       39
+      ],
+      [
+       "or",
+       1747,
+       1073,
+       37,
+       20
+      ],
+      [
+       "“fire”",
+       1806,
+       1060,
+       106,
+       33
+      ]
+     ],
+     "text": "Chinese is compared with “steam” (ANGER IS STEAM) or “fire”",
+     "x0": 612,
+     "x1": 1912,
+     "y0": 1059,
+     "y1": 1102,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "(ANGER",
+       615,
+       1120,
+       184,
+       39
+      ],
+      [
+       "IS",
+       820,
+       1123,
+       33,
+       29
+      ],
+      [
+       "FIRE)",
+       872,
+       1120,
+       119,
+       39
+      ],
+      [
+       "as",
+       1020,
+       1133,
+       29,
+       19
+      ],
+      [
+       "in",
+       1071,
+       1123,
+       32,
+       29
+      ],
+      [
+       "“wo",
+       1127,
+       1120,
+       81,
+       32
+      ],
+      [
+       "qi",
+       1231,
+       1123,
+       31,
+       39
+      ],
+      [
+       "si",
+       1284,
+       1123,
+       22,
+       29
+      ],
+      [
+       "le”",
+       1328,
+       1119,
+       52,
+       33
+      ],
+      [
+       "(I",
+       1411,
+       1120,
+       37,
+       40
+      ],
+      [
+       "am",
+       1472,
+       1133,
+       51,
+       19
+      ],
+      [
+       "angry",
+       1544,
+       1133,
+       96,
+       29
+      ],
+      [
+       "to",
+       1662,
+       1131,
+       34,
+       21
+      ],
+      [
+       "death),",
+       1718,
+       1120,
+       140,
+       40
+      ],
+      [
+       "in",
+       1886,
+       1134,
+       32,
+       18
+      ]
+     ],
+     "text": "(ANGER IS FIRE) as in “wo qi si le” (I am angry to death), in",
+     "x0": 615,
+     "x1": 1918,
+     "y0": 1119,
+     "y1": 1162,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "English",
+       611,
+       1181,
+       127,
+       41
+      ],
+      [
+       "anger",
+       757,
+       1193,
+       95,
+       29
+      ],
+      [
+       "is",
+       870,
+       1183,
+       23,
+       29
+      ],
+      [
+       "suggestive",
+       911,
+       1183,
+       176,
+       39
+      ],
+      [
+       "of",
+       1106,
+       1181,
+       40,
+       31
+      ],
+      [
+       "“heat”",
+       1161,
+       1179,
+       121,
+       33
+      ],
+      [
+       "(ANGER",
+       1312,
+       1180,
+       187,
+       39
+      ],
+      [
+       "IS",
+       1521,
+       1183,
+       33,
+       30
+      ],
+      [
+       "HEAT)",
+       1576,
+       1180,
+       142,
+       40
+      ],
+      [
+       "or",
+       1747,
+       1194,
+       37,
+       19
+      ],
+      [
+       "“fire”",
+       1806,
+       1180,
+       106,
+       33
+      ]
+     ],
+     "text": "English anger is suggestive of “heat” (ANGER IS HEAT) or “fire”",
+     "x0": 611,
+     "x1": 1912,
+     "y0": 1179,
+     "y1": 1222,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "(ANGER",
+       615,
+       1240,
+       184,
+       38
+      ],
+      [
+       "IS",
+       820,
+       1242,
+       33,
+       30
+      ],
+      [
+       "FIRE)",
+       876,
+       1239,
+       120,
+       39
+      ],
+      [
+       "as",
+       1025,
+       1253,
+       29,
+       19
+      ],
+      [
+       "in",
+       1077,
+       1243,
+       32,
+       28
+      ],
+      [
+       "“",
+       1133,
+       1240,
+       16,
+       10
+      ],
+      [
+       "He",
+       1161,
+       1243,
+       49,
+       29
+      ],
+      [
+       "is",
+       1232,
+       1244,
+       21,
+       28
+      ],
+      [
+       "outraged.”",
+       1275,
+       1239,
+       173,
+       42
+      ],
+      [
+       "“",
+       1479,
+       1240,
+       16,
+       10
+      ],
+      [
+       "His",
+       1506,
+       1243,
+       57,
+       29
+      ],
+      [
+       "face",
+       1575,
+       1242,
+       65,
+       39
+      ],
+      [
+       "turned",
+       1663,
+       1242,
+       100,
+       30
+      ],
+      [
+       "red",
+       1785,
+       1242,
+       45,
+       30
+      ],
+      [
+       "with",
+       1852,
+       1242,
+       66,
+       30
+      ]
+     ],
+     "text": "(ANGER IS FIRE) as in “ He is outraged.” “ His face turned red with",
+     "x0": 615,
+     "x1": 1918,
+     "y0": 1239,
+     "y1": 1281,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "anger.”",
+       612,
+       1297,
+       125,
+       43
+      ],
+      [
+       "“She",
+       764,
+       1298,
+       84,
+       33
+      ],
+      [
+       "lost",
+       866,
+       1300,
+       51,
+       31
+      ],
+      [
+       "her",
+       935,
+       1300,
+       48,
+       31
+      ],
+      [
+       "temper”",
+       1000,
+       1298,
+       122,
+       42
+      ],
+      [
+       ",",
+       1138,
+       1326,
+       7,
+       11
+      ],
+      [
+       "to",
+       1170,
+       1308,
+       33,
+       23
+      ],
+      [
+       "mention",
+       1222,
+       1302,
+       148,
+       29
+      ],
+      [
+       "just",
+       1382,
+       1302,
+       65,
+       39
+      ],
+      [
+       "a",
+       1465,
+       1312,
+       15,
+       19
+      ],
+      [
+       "few.",
+       1498,
+       1300,
+       74,
+       31
+      ]
+     ],
+     "text": "anger.” “She lost her temper” , to mention just a few.",
+     "x0": 612,
+     "x1": 1572,
+     "y0": 1297,
+     "y1": 1341,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 702,
+   "x1": 1918,
+   "y0": 941,
+   "y1": 1341,
+   "kind": "body",
+   "cells": [
+    [
+     702
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     615
+    ],
+    [
+     611
+    ],
+    [
+     615
+    ],
+    [
+     612
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "As to metaphor, we can easily find differences even in some expressions common in our daily life. For example, while anger in Chinese is compared with “steam” (ANGER IS STEAM) or “fire” (ANGER IS FIRE) as in “wo qi si le” (I am angry to death), in English anger is suggestive of “heat” (ANGER IS HEAT) or “fire” (ANGER IS FIRE) as in “ He is outraged.” “ His face turned red with anger.” “She lost her temper” , to mention just a few.",
+   "size": 12.83,
+   "text": "As to metaphor, we can easily find differences even in some expressions common in our daily life. For example, while anger in Chinese is compared with “steam” (ANGER IS STEAM) or “fire” (ANGER IS FIRE) as in “wo qi si le” (I am angry to death), in English anger is suggestive of “heat” (ANGER IS HEAT) or “fire” (ANGER IS FIRE) as in “ He is outraged.” “ His face turned red with anger.” “She lost her temper” , to mention just a few.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Contacts",
+       613,
+       1754,
+       152,
+       30
+      ],
+      [
+       "between",
+       783,
+       1753,
+       149,
+       31
+      ],
+      [
+       "peoples",
+       950,
+       1753,
+       130,
+       41
+      ],
+      [
+       "with",
+       1097,
+       1753,
+       80,
+       31
+      ],
+      [
+       "different",
+       1197,
+       1753,
+       147,
+       31
+      ],
+      [
+       "cultures",
+       1364,
+       1754,
+       135,
+       30
+      ],
+      [
+       "usually",
+       1518,
+       1754,
+       118,
+       41
+      ],
+      [
+       "lead",
+       1655,
+       1754,
+       69,
+       31
+      ],
+      [
+       "to",
+       1744,
+       1762,
+       33,
+       23
+      ],
+      [
+       "change",
+       1798,
+       1754,
+       121,
+       41
+      ]
+     ],
+     "text": "Contacts between peoples with different cultures usually lead to change",
+     "x0": 613,
+     "x1": 1919,
+     "y0": 1753,
+     "y1": 1795,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       612,
+       1815,
+       32,
+       29
+      ],
+      [
+       "one",
+       663,
+       1825,
+       63,
+       20
+      ],
+      [
+       "or",
+       743,
+       1825,
+       37,
+       20
+      ],
+      [
+       "both",
+       794,
+       1813,
+       81,
+       32
+      ],
+      [
+       "systems.",
+       891,
+       1822,
+       137,
+       32
+      ],
+      [
+       "Traditionally,",
+       1057,
+       1814,
+       243,
+       40
+      ],
+      [
+       "three",
+       1322,
+       1814,
+       88,
+       31
+      ],
+      [
+       "forms",
+       1426,
+       1814,
+       98,
+       31
+      ],
+      [
+       "of",
+       1540,
+       1814,
+       40,
+       31
+      ],
+      [
+       "culture",
+       1590,
+       1814,
+       120,
+       31
+      ],
+      [
+       "contact",
+       1728,
+       1823,
+       126,
+       22
+      ],
+      [
+       "are",
+       1869,
+       1826,
+       50,
+       19
+      ]
+     ],
+     "text": "in one or both systems. Traditionally, three forms of culture contact are",
+     "x0": 612,
+     "x1": 1919,
+     "y0": 1813,
+     "y1": 1854,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "identified:",
+       612,
+       1874,
+       182,
+       36
+      ],
+      [
+       "‘©",
+       835,
+       1883,
+       3,
+       3
+      ],
+      [
+       "acculturation,",
+       879,
+       1875,
+       244,
+       37
+      ],
+      [
+       "assimilation",
+       1209,
+       1871,
+       192,
+       46
+      ],
+      [
+       ",",
+       1419,
+       1901,
+       8,
+       11
+      ],
+      [
+       "and",
+       1512,
+       1875,
+       62,
+       30
+      ],
+      [
+       "amalgamation.",
+       1655,
+       1875,
+       252,
+       40
+      ]
+     ],
+     "text": "identified: ‘© acculturation, assimilation , and amalgamation.",
+     "x0": 612,
+     "x1": 1907,
+     "y0": 1871,
+     "y1": 1917,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Acculturation",
+       612,
+       1934,
+       274,
+       31
+      ],
+      [
+       "is",
+       904,
+       1936,
+       23,
+       29
+      ],
+      [
+       "the",
+       944,
+       1934,
+       53,
+       31
+      ],
+      [
+       "process",
+       1013,
+       1945,
+       124,
+       30
+      ],
+      [
+       "of",
+       1154,
+       1934,
+       40,
+       31
+      ],
+      [
+       "changing",
+       1204,
+       1935,
+       159,
+       40
+      ],
+      [
+       "in",
+       1378,
+       1936,
+       33,
+       29
+      ],
+      [
+       "material",
+       1427,
+       1934,
+       139,
+       31
+      ],
+      [
+       "culture,",
+       1583,
+       1935,
+       138,
+       37
+      ],
+      [
+       "traditional",
+       1744,
+       1935,
+       176,
+       30
+      ]
+     ],
+     "text": "Acculturation is the process of changing in material culture, traditional",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 1934,
+     "y1": 1975,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "practices,",
+       612,
+       1995,
+       167,
+       40
+      ],
+      [
+       "and",
+       809,
+       1995,
+       62,
+       30
+      ],
+      [
+       "beliefs",
+       899,
+       1994,
+       107,
+       31
+      ],
+      [
+       "that",
+       1036,
+       1994,
+       65,
+       31
+      ],
+      [
+       "occurs",
+       1129,
+       2006,
+       111,
+       19
+      ],
+      [
+       "when",
+       1269,
+       1994,
+       98,
+       31
+      ],
+      [
+       "one",
+       1396,
+       2006,
+       63,
+       19
+      ],
+      [
+       "group’s",
+       1489,
+       1995,
+       128,
+       40
+      ],
+      [
+       "cultural",
+       1647,
+       1995,
+       129,
+       30
+      ],
+      [
+       "system",
+       1805,
+       2003,
+       115,
+       32
+      ]
+     ],
+     "text": "practices, and beliefs that occurs when one group’s cultural system",
+     "x0": 612,
+     "x1": 1920,
+     "y0": 1994,
+     "y1": 2035,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "interferes",
+       613,
+       2054,
+       160,
+       30
+      ],
+      [
+       "with",
+       795,
+       2054,
+       78,
+       30
+      ],
+      [
+       "that",
+       901,
+       2054,
+       64,
+       30
+      ],
+      [
+       "of",
+       991,
+       2054,
+       40,
+       30
+      ],
+      [
+       "another,",
+       1049,
+       2054,
+       151,
+       38
+      ],
+      [
+       "directly",
+       1231,
+       2054,
+       131,
+       40
+      ],
+      [
+       "or",
+       1388,
+       2066,
+       36,
+       19
+      ],
+      [
+       "indirectly",
+       1450,
+       2055,
+       165,
+       40
+      ],
+      [
+       "challenging",
+       1642,
+       2054,
+       200,
+       41
+      ],
+      [
+       "the",
+       1867,
+       2055,
+       53,
+       30
+      ]
+     ],
+     "text": "interferes with that of another, directly or indirectly challenging the",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 2054,
+     "y1": 2095,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "latter",
+       613,
+       2114,
+       88,
+       30
+      ],
+      [
+       "to",
+       717,
+       2122,
+       33,
+       22
+      ],
+      [
+       "adapt",
+       768,
+       2114,
+       92,
+       40
+      ],
+      [
+       "to",
+       877,
+       2122,
+       33,
+       22
+      ],
+      [
+       "the",
+       928,
+       2114,
+       53,
+       30
+      ],
+      [
+       "ways",
+       998,
+       2125,
+       84,
+       29
+      ],
+      [
+       "of",
+       1100,
+       2113,
+       40,
+       31
+      ],
+      [
+       "the",
+       1150,
+       2114,
+       53,
+       30
+      ],
+      [
+       "former.",
+       1221,
+       2113,
+       129,
+       31
+      ],
+      [
+       "Such",
+       1380,
+       2114,
+       86,
+       31
+      ],
+      [
+       "change",
+       1483,
+       2114,
+       121,
+       40
+      ],
+      [
+       "has",
+       1622,
+       2114,
+       52,
+       31
+      ],
+      [
+       "characterized",
+       1692,
+       2114,
+       228,
+       31
+      ]
+     ],
+     "text": "latter to adapt to the ways of the former. Such change has characterized",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 2113,
+     "y1": 2154,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "most",
+       613,
+       2182,
+       83,
+       23
+      ],
+      [
+       "political",
+       724,
+       2174,
+       137,
+       41
+      ],
+      [
+       "conquests",
+       894,
+       2182,
+       168,
+       33
+      ],
+      [
+       "and",
+       1094,
+       2174,
+       61,
+       31
+      ],
+      [
+       "expansions",
+       1187,
+       2176,
+       188,
+       39
+      ],
+      [
+       "over",
+       1407,
+       2185,
+       78,
+       20
+      ],
+      [
+       "the",
+       1516,
+       2174,
+       53,
+       31
+      ],
+      [
+       "centuries,",
+       1602,
+       2176,
+       172,
+       36
+      ],
+      [
+       "which",
+       1812,
+       2174,
+       108,
+       32
+      ]
+     ],
+     "text": "most political conquests and expansions over the centuries, which",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 2174,
+     "y1": 2215,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "accounts",
+       614,
+       2243,
+       149,
+       22
+      ],
+      [
+       "for",
+       790,
+       2234,
+       50,
+       31
+      ],
+      [
+       "the",
+       870,
+       2234,
+       52,
+       31
+      ],
+      [
+       "borrowing",
+       952,
+       2234,
+       189,
+       41
+      ],
+      [
+       "of",
+       1171,
+       2234,
+       40,
+       31
+      ],
+      [
+       "many",
+       1234,
+       2246,
+       96,
+       29
+      ],
+      [
+       "French",
+       1361,
+       2235,
+       122,
+       31
+      ],
+      [
+       "words",
+       1512,
+       2235,
+       107,
+       31
+      ],
+      [
+       "in",
+       1650,
+       2236,
+       31,
+       30
+      ],
+      [
+       "English",
+       1714,
+       2235,
+       127,
+       40
+      ],
+      [
+       "for",
+       1872,
+       2235,
+       50,
+       31
+      ]
+     ],
+     "text": "accounts for the borrowing of many French words in English for",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 2234,
+     "y1": 2275,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "instance.",
+       613,
+       2296,
+       149,
+       30
+      ]
+     ],
+     "text": "instance.",
+     "x0": 613,
+     "x1": 762,
+     "y0": 2296,
+     "y1": 2326,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 613,
+   "x1": 1922,
+   "y0": 1753,
+   "y1": 2326,
+   "kind": "body",
+   "cells": [
+    [
+     613
+    ],
+    [
+     612
+    ],
+    [
+     612,
+     1209,
+     1512,
+     1655
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ],
+    [
+     613
+    ]
+   ],
+   "col2_x": 1209,
+   "style": "table",
+   "num": null,
+   "title": "Contacts between peoples with different cultures usually lead to change in one or both systems. Traditionally, three forms of culture contact are identified: ‘© acculturation, assimilation , and amalgamation. Acculturation is the process of changing in material culture, traditional practices, and beliefs that occurs when one group’s cultural system interferes with that of another, directly or indirectly challenging the latter to adapt to the ways of the former. Such change has characterized most political conquests and expansions over the centuries, which accounts for the borrowing of many French words in English for instance.",
+   "size": 12.3,
+   "text": "Contacts between peoples with different cultures usually lead to change in one or both systems. Traditionally, three forms of culture contact are identified: ‘© acculturation, assimilation , and amalgamation. Acculturation is the process of changing in material culture, traditional practices, and beliefs that occurs when one group’s cultural system interferes with that of another, directly or indirectly challenging the latter to adapt to the ways of the former. Such change has characterized most political conquests and expansions over the centuries, which accounts for the borrowing of many French words in English for instance.",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Assimilation",
+       705,
+       2355,
+       247,
+       31
+      ],
+      [
+       "is",
+       979,
+       2357,
+       23,
+       29
+      ],
+      [
+       "the",
+       1033,
+       2356,
+       53,
+       30
+      ],
+      [
+       "process",
+       1117,
+       2367,
+       124,
+       29
+      ],
+      [
+       "whereby",
+       1272,
+       2356,
+       154,
+       40
+      ],
+      [
+       "individuals",
+       1456,
+       2356,
+       186,
+       31
+      ],
+      [
+       "or",
+       1674,
+       2367,
+       36,
+       19
+      ],
+      [
+       "groups",
+       1740,
+       2367,
+       116,
+       29
+      ],
+      [
+       "of",
+       1888,
+       2356,
+       40,
+       31
+      ]
+     ],
+     "text": "Assimilation is the process whereby individuals or groups of",
+     "x0": 705,
+     "x1": 1928,
+     "y0": 2355,
+     "y1": 2396,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "differing",
+       614,
+       2415,
+       148,
+       40
+      ],
+      [
+       "ethnicity",
+       777,
+       2415,
+       153,
+       40
+      ],
+      [
+       "are",
+       946,
+       2427,
+       50,
+       18
+      ],
+      [
+       "absorbed",
+       1013,
+       2415,
+       155,
+       31
+      ],
+      [
+       "into",
+       1184,
+       2417,
+       68,
+       28
+      ],
+      [
+       "the",
+       1269,
+       2415,
+       53,
+       30
+      ],
+      [
+       "dominant",
+       1339,
+       2416,
+       168,
+       30
+      ],
+      [
+       "culture",
+       1524,
+       2416,
+       121,
+       30
+      ],
+      [
+       "of",
+       1662,
+       2416,
+       40,
+       30
+      ],
+      [
+       "a",
+       1712,
+       2427,
+       14,
+       19
+      ],
+      [
+       "society",
+       1743,
+       2417,
+       119,
+       38
+      ],
+      [
+       "—",
+       1878,
+       2431,
+       44,
+       3
+      ]
+     ],
+     "text": "differing ethnicity are absorbed into the dominant culture of a society —",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 2415,
+     "y1": 2455,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "though",
+       614,
+       2475,
+       125,
+       40
+      ],
+      [
+       "not",
+       757,
+       2482,
+       57,
+       23
+      ],
+      [
+       "always",
+       829,
+       2475,
+       112,
+       39
+      ],
+      [
+       "completely.",
+       957,
+       2475,
+       203,
+       40
+      ],
+      [
+       "The",
+       1188,
+       2475,
+       71,
+       30
+      ],
+      [
+       "most",
+       1274,
+       2483,
+       84,
+       22
+      ],
+      [
+       "typical",
+       1374,
+       2475,
+       112,
+       40
+      ],
+      [
+       "example",
+       1503,
+       2475,
+       144,
+       40
+      ],
+      [
+       "for",
+       1663,
+       2475,
+       50,
+       30
+      ],
+      [
+       "this",
+       1728,
+       2475,
+       59,
+       30
+      ],
+      [
+       "is",
+       1802,
+       2477,
+       23,
+       29
+      ],
+      [
+       "“the",
+       1843,
+       2474,
+       78,
+       32
+      ]
+     ],
+     "text": "though not always completely. The most typical example for this is “the",
+     "x0": 614,
+     "x1": 1921,
+     "y0": 2474,
+     "y1": 2515,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "melting",
+       614,
+       2534,
+       134,
+       40
+      ],
+      [
+       "pot”,",
+       776,
+       2531,
+       109,
+       43
+      ],
+      [
+       "a",
+       923,
+       2546,
+       15,
+       19
+      ],
+      [
+       "unique",
+       970,
+       2536,
+       121,
+       39
+      ],
+      [
+       "cultural",
+       1124,
+       2534,
+       131,
+       31
+      ],
+      [
+       "feature",
+       1287,
+       2534,
+       118,
+       31
+      ],
+      [
+       "in",
+       1437,
+       2536,
+       32,
+       29
+      ],
+      [
+       "the",
+       1503,
+       2535,
+       53,
+       30
+      ],
+      [
+       "U.S.",
+       1588,
+       2536,
+       79,
+       30
+      ],
+      [
+       "Millions",
+       1712,
+       2535,
+       144,
+       31
+      ],
+      [
+       "of",
+       1889,
+       2535,
+       40,
+       30
+      ]
+     ],
+     "text": "melting pot”, a unique cultural feature in the U.S. Millions of",
+     "x0": 614,
+     "x1": 1929,
+     "y0": 2531,
+     "y1": 2575,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "European",
+       614,
+       2596,
+       169,
+       39
+      ],
+      [
+       "immigrants",
+       808,
+       2596,
+       196,
+       39
+      ],
+      [
+       "of",
+       1034,
+       2594,
+       40,
+       31
+      ],
+      [
+       "different",
+       1096,
+       2594,
+       147,
+       31
+      ],
+      [
+       "cultural",
+       1272,
+       2594,
+       131,
+       31
+      ],
+      [
+       "origins",
+       1432,
+       2596,
+       116,
+       39
+      ],
+      [
+       "became",
+       1576,
+       2595,
+       133,
+       30
+      ],
+      [
+       "assimilated",
+       1738,
+       2595,
+       184,
+       30
+      ]
+     ],
+     "text": "European immigrants of different cultural origins became assimilated",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 2594,
+     "y1": 2635,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "within",
+       614,
+       2654,
+       114,
+       30
+      ],
+      [
+       "two",
+       755,
+       2662,
+       66,
+       22
+      ],
+      [
+       "or",
+       852,
+       2666,
+       37,
+       18
+      ],
+      [
+       "three",
+       919,
+       2654,
+       87,
+       31
+      ],
+      [
+       "generations.",
+       1036,
+       2656,
+       210,
+       39
+      ],
+      [
+       "Despite",
+       1287,
+       2656,
+       132,
+       39
+      ],
+      [
+       "the",
+       1450,
+       2655,
+       53,
+       30
+      ],
+      [
+       "upheaval",
+       1533,
+       2655,
+       154,
+       40
+      ],
+      [
+       "of",
+       1718,
+       2654,
+       39,
+       31
+      ],
+      [
+       "overseas",
+       1781,
+       2666,
+       141,
+       20
+      ]
+     ],
+     "text": "within two or three generations. Despite the upheaval of overseas",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 2654,
+     "y1": 2695,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "relocation,",
+       614,
+       2714,
+       193,
+       38
+      ],
+      [
+       "the",
+       829,
+       2714,
+       53,
+       30
+      ],
+      [
+       "influences",
+       898,
+       2714,
+       174,
+       31
+      ],
+      [
+       "of",
+       1088,
+       2714,
+       41,
+       30
+      ],
+      [
+       "the",
+       1138,
+       2714,
+       53,
+       30
+      ],
+      [
+       "public",
+       1208,
+       2714,
+       106,
+       40
+      ],
+      [
+       "school",
+       1330,
+       2714,
+       112,
+       31
+      ],
+      [
+       "system",
+       1457,
+       2723,
+       115,
+       31
+      ],
+      [
+       "and",
+       1588,
+       2715,
+       61,
+       30
+      ],
+      [
+       "other",
+       1665,
+       2715,
+       93,
+       30
+      ],
+      [
+       "forces",
+       1773,
+       2714,
+       101,
+       31
+      ],
+      [
+       "in",
+       1890,
+       2716,
+       32,
+       29
+      ]
+     ],
+     "text": "relocation, the influences of the public school system and other forces in",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 2714,
+     "y1": 2754,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 705,
+   "x1": 1929,
+   "y0": 2355,
+   "y1": 2754,
+   "kind": "body",
+   "cells": [
+    [
+     705
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Assimilation is the process whereby individuals or groups of differing ethnicity are absorbed into the dominant culture of a society — though not always completely. The most typical example for this is “the melting pot”, a unique cultural feature in the U.S. Millions of European immigrants of different cultural origins became assimilated within two or three generations. Despite the upheaval of overseas relocation, the influences of the public school system and other forces in",
+   "size": 12.3,
+   "text": "Assimilation is the process whereby individuals or groups of differing ethnicity are absorbed into the dominant culture of a society — though not always completely. The most typical example for this is “the melting pot”, a unique cultural feature in the U.S. Millions of European immigrants of different cultural origins became assimilated within two or three generations. Despite the upheaval of overseas relocation, the influences of the public school system and other forces in",
+   "nlines": 7
+  }
+ ]
+}

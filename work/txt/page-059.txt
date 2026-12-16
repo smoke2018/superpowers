@@ -1,0 +1,50 @@
+174
+
+of the behaviour associated with the brain. The former includes
+“Sodium Amytal” Test (SAT), Computerized Axial
+Tomography (CT scanning) , Positron Emission Tomography
+(PET), Magnetic Resonance Imaging (MRI) and functional
+MRI (fMRI) and the latter includes dichotic listening studies and
+split brain studies. We shall introduce each one of the techniques
+briefly below.
+
+1) Autopsy studies
+
+Autopsy studies have been and continue to be an important tool in
+the understanding of the human brain. The technique is used to
+examine the brain after the patient’s death in order to find the
+relationship between the area of brain damage and the type of disorder
+the patient displayed while alive. A famous example of this type of
+analysis was undertaken by a nineteenth-century French neurologist Paul
+Broca. In 1860, he observed a patient who had been hospitalized for
+over twenty years in Paris almost completely unable to speak, but
+appeared to understand everything that was said to him. Towards the
+end of his life, the patient also developed a paralysis of the right arm and
+leg. Immediately after his death, Broca examined the brain. It showed
+severe damage (called a lesion) in the lower rear area of the left frontal
+lobe. Broca thus concluded that because the patient was unable to
+speak, this part of the frontal lobe must normally be responsible for
+speech production. Since that time, many other autopsy studies have
+supported Broca’s conclusions. This lower rear portion of the left frontal
+lobe is now called Broca’s area (See Figure 12-1).
+
+2) Methods to study the brain
+
+In SAT the patient is asked to count out aloud while sodium
+amytal is injected into an artery carrying blood to one side of the brain.
+If this is the hemisphere used in speech, the patient loses all track of his
+counting and experiences severe language difficulties for several minutes.
+If it is not, the patient can resume normal counting almost immediately
+after the injection. Though effective, the test is risky.
+
+CT scanning uses a narrow beam of X-ray to create brain images
+that take the form of a series of brain slices. That makes it possible for
+the researchers to look inside a living brain. It is very useful in
+identifying brain lesions and tumours, though the image that CT
+scanning provides is static.
+
+PET, however, makes it possible to study the brain in action. It
+has been found that when subjects speak, much blood flows to the left
+hemisphere of the cortex and to Broca’s area (See Figure 12-1) in
+
+A New Concise Course in Linguistics for Students of English

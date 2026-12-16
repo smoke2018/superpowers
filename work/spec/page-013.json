@@ -1,0 +1,3448 @@
+{
+ "page": 13,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 600,
+ "right_margin": 1919,
+ "body_size": 12.89,
+ "leading": 60,
+ "gap_med": 19.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 8 Language and Society | 117",
+   "x0": 1397,
+   "x1": 2011,
+   "y0": 2876,
+   "y1": 2918
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Some",
+       599,
+       263,
+       97,
+       30
+      ],
+      [
+       "people",
+       714,
+       261,
+       116,
+       41
+      ],
+      [
+       "consider",
+       847,
+       261,
+       146,
+       31
+      ],
+      [
+       "these",
+       1010,
+       261,
+       85,
+       31
+      ],
+      [
+       "sentences",
+       1112,
+       269,
+       162,
+       23
+      ],
+      [
+       "illogical",
+       1291,
+       260,
+       133,
+       41
+      ],
+      [
+       "because,",
+       1440,
+       260,
+       151,
+       38
+      ],
+      [
+       "they",
+       1614,
+       260,
+       74,
+       41
+      ],
+      [
+       "claim,",
+       1705,
+       260,
+       109,
+       37
+      ],
+      [
+       "two",
+       1837,
+       268,
+       67,
+       23
+      ]
+     ],
+     "text": "Some people consider these sentences illogical because, they claim, two",
+     "x0": 599,
+     "x1": 1904,
+     "y0": 260,
+     "y1": 302,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "negatives",
+       598,
+       323,
+       159,
+       40
+      ],
+      [
+       "make",
+       797,
+       321,
+       92,
+       31
+      ],
+      [
+       "a",
+       933,
+       333,
+       16,
+       19
+      ],
+      [
+       "positive.",
+       992,
+       322,
+       144,
+       40
+      ],
+      [
+       "But",
+       1190,
+       322,
+       65,
+       30
+      ],
+      [
+       "in",
+       1298,
+       322,
+       31,
+       29
+      ],
+      [
+       "fact",
+       1373,
+       320,
+       61,
+       31
+      ],
+      [
+       "such",
+       1476,
+       320,
+       78,
+       31
+      ],
+      [
+       "double",
+       1597,
+       320,
+       118,
+       31
+      ],
+      [
+       "negative",
+       1760,
+       322,
+       144,
+       38
+      ]
+     ],
+     "text": "negatives make a positive. But in fact such double negative",
+     "x0": 598,
+     "x1": 1904,
+     "y0": 320,
+     "y1": 363,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "constructions",
+       599,
+       384,
+       232,
+       29
+      ],
+      [
+       "were",
+       848,
+       393,
+       86,
+       19
+      ],
+      [
+       "found",
+       952,
+       381,
+       102,
+       31
+      ],
+      [
+       "in",
+       1071,
+       382,
+       33,
+       30
+      ],
+      [
+       "all",
+       1120,
+       381,
+       38,
+       31
+      ],
+      [
+       "dialects",
+       1174,
+       381,
+       125,
+       31
+      ],
+      [
+       "of",
+       1316,
+       381,
+       40,
+       31
+      ],
+      [
+       "English",
+       1366,
+       381,
+       128,
+       40
+      ],
+      [
+       "of",
+       1511,
+       380,
+       41,
+       31
+      ],
+      [
+       "the",
+       1562,
+       380,
+       53,
+       31
+      ],
+      [
+       "earlier",
+       1633,
+       380,
+       107,
+       31
+      ],
+      [
+       "periods.",
+       1756,
+       380,
+       136,
+       41
+      ]
+     ],
+     "text": "constructions were found in all dialects of English of the earlier periods.",
+     "x0": 599,
+     "x1": 1892,
+     "y0": 380,
+     "y1": 421,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 599,
+   "x1": 1904,
+   "y0": 260,
+   "y1": 421,
+   "kind": "body",
+   "cells": [
+    [
+     599
+    ],
+    [
+     598
+    ],
+    [
+     599
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Some people consider these sentences illogical because, they claim, two negatives make a positive. But in fact such double negative constructions were found in all dialects of English of the earlier periods.",
+   "size": 12.89,
+   "text": "Some people consider these sentences illogical because, they claim, two negatives make a positive. But in fact such double negative constructions were found in all dialects of English of the earlier periods.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.2.2",
+       402,
+       575,
+       128,
+       32
+      ],
+      [
+       "Register",
+       588,
+       569,
+       167,
+       47
+      ]
+     ],
+     "text": "8.2.2 Register",
+     "x0": 402,
+     "x1": 755,
+     "y0": 569,
+     "y1": 616,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 402,
+   "x1": 755,
+   "y0": 569,
+   "y1": 616,
+   "kind": "heading",
+   "cells": [
+    [
+     402
+    ]
+   ],
+   "style": "heading",
+   "num": "8.2.2",
+   "title": "Register",
+   "size": 17.27,
+   "text": "8.2.2 Register",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       601,
+       712,
+       36,
+       28
+      ],
+      [
+       "the",
+       659,
+       710,
+       53,
+       31
+      ],
+      [
+       "previous",
+       739,
+       711,
+       148,
+       39
+      ],
+      [
+       "section",
+       913,
+       711,
+       122,
+       29
+      ],
+      [
+       "we",
+       1060,
+       721,
+       52,
+       19
+      ],
+      [
+       "have",
+       1138,
+       709,
+       79,
+       31
+      ],
+      [
+       "looked",
+       1243,
+       709,
+       121,
+       31
+      ],
+      [
+       "at",
+       1390,
+       717,
+       29,
+       23
+      ],
+      [
+       "the",
+       1446,
+       709,
+       53,
+       31
+      ],
+      [
+       "varieties",
+       1525,
+       710,
+       142,
+       30
+      ],
+      [
+       "of",
+       1694,
+       709,
+       40,
+       31
+      ],
+      [
+       "language",
+       1753,
+       709,
+       152,
+       40
+      ]
+     ],
+     "text": "In the previous section we have looked at the varieties of language",
+     "x0": 601,
+     "x1": 1905,
+     "y0": 709,
+     "y1": 750,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "related",
+       600,
+       770,
+       117,
+       31
+      ],
+      [
+       "to",
+       736,
+       778,
+       33,
+       23
+      ],
+      [
+       "the",
+       788,
+       770,
+       52,
+       30
+      ],
+      [
+       "user.",
+       859,
+       781,
+       80,
+       19
+      ],
+      [
+       "But",
+       969,
+       771,
+       64,
+       29
+      ],
+      [
+       "language",
+       1051,
+       770,
+       152,
+       40
+      ],
+      [
+       "also",
+       1221,
+       770,
+       62,
+       30
+      ],
+      [
+       "varies",
+       1301,
+       771,
+       97,
+       29
+      ],
+      [
+       "with",
+       1416,
+       769,
+       80,
+       31
+      ],
+      [
+       "the",
+       1515,
+       769,
+       53,
+       31
+      ],
+      [
+       "use",
+       1586,
+       781,
+       54,
+       19
+      ],
+      [
+       "it",
+       1658,
+       771,
+       23,
+       29
+      ],
+      [
+       "is",
+       1698,
+       771,
+       23,
+       29
+      ],
+      [
+       "made",
+       1739,
+       769,
+       93,
+       31
+      ],
+      [
+       "of.",
+       1851,
+       769,
+       43,
+       31
+      ]
+     ],
+     "text": "related to the user. But language also varies with the use it is made of.",
+     "x0": 600,
+     "x1": 1894,
+     "y0": 769,
+     "y1": 810,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "In",
+       601,
+       832,
+       37,
+       28
+      ],
+      [
+       "a",
+       655,
+       841,
+       16,
+       20
+      ],
+      [
+       "monolingual",
+       685,
+       829,
+       222,
+       41
+      ],
+      [
+       "situation",
+       922,
+       831,
+       148,
+       29
+      ],
+      [
+       "where",
+       1085,
+       829,
+       108,
+       31
+      ],
+      [
+       "one",
+       1210,
+       841,
+       63,
+       19
+      ],
+      [
+       "language",
+       1288,
+       829,
+       152,
+       41
+      ],
+      [
+       "is",
+       1456,
+       831,
+       23,
+       29
+      ],
+      [
+       "supposed",
+       1494,
+       829,
+       159,
+       41
+      ],
+      [
+       "to",
+       1668,
+       838,
+       34,
+       22
+      ],
+      [
+       "be",
+       1716,
+       829,
+       41,
+       31
+      ],
+      [
+       "used",
+       1773,
+       829,
+       77,
+       31
+      ],
+      [
+       "by",
+       1864,
+       829,
+       43,
+       41
+      ]
+     ],
+     "text": "In a monolingual situation where one language is supposed to be used by",
+     "x0": 601,
+     "x1": 1907,
+     "y0": 829,
+     "y1": 870,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "all",
+       601,
+       890,
+       37,
+       31
+      ],
+      [
+       "members",
+       656,
+       890,
+       159,
+       31
+      ],
+      [
+       "of",
+       834,
+       890,
+       40,
+       31
+      ],
+      [
+       "the",
+       886,
+       890,
+       53,
+       31
+      ],
+      [
+       "community,",
+       958,
+       891,
+       220,
+       39
+      ],
+      [
+       "it",
+       1203,
+       891,
+       23,
+       30
+      ],
+      [
+       "can",
+       1246,
+       901,
+       58,
+       20
+      ],
+      [
+       "be",
+       1323,
+       890,
+       40,
+       31
+      ],
+      [
+       "easily",
+       1384,
+       890,
+       91,
+       40
+      ],
+      [
+       "observed",
+       1495,
+       890,
+       156,
+       31
+      ],
+      [
+       "that",
+       1670,
+       890,
+       65,
+       31
+      ],
+      [
+       "language",
+       1754,
+       890,
+       152,
+       41
+      ]
+     ],
+     "text": "all members of the community, it can be easily observed that language",
+     "x0": 601,
+     "x1": 1906,
+     "y0": 890,
+     "y1": 931,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "varies",
+       600,
+       952,
+       98,
+       30
+      ],
+      [
+       "with",
+       720,
+       951,
+       79,
+       31
+      ],
+      [
+       "the",
+       826,
+       951,
+       53,
+       31
+      ],
+      [
+       "user",
+       906,
+       962,
+       70,
+       20
+      ],
+      [
+       "and",
+       1002,
+       950,
+       61,
+       32
+      ],
+      [
+       "it",
+       1089,
+       952,
+       23,
+       29
+      ],
+      [
+       "also",
+       1138,
+       950,
+       62,
+       31
+      ],
+      [
+       "varies",
+       1227,
+       952,
+       97,
+       29
+      ],
+      [
+       "with",
+       1351,
+       950,
+       79,
+       31
+      ],
+      [
+       "the",
+       1457,
+       950,
+       53,
+       31
+      ],
+      [
+       "circumstances",
+       1538,
+       952,
+       241,
+       29
+      ],
+      [
+       "under",
+       1806,
+       950,
+       102,
+       31
+      ]
+     ],
+     "text": "varies with the user and it also varies with the circumstances under",
+     "x0": 600,
+     "x1": 1908,
+     "y0": 950,
+     "y1": 982,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 601,
+   "x1": 1908,
+   "y0": 709,
+   "y1": 982,
+   "kind": "body",
+   "cells": [
+    [
+     601
+    ],
+    [
+     600
+    ],
+    [
+     601
+    ],
+    [
+     601
+    ],
+    [
+     600
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "In the previous section we have looked at the varieties of language related to the user. But language also varies with the use it is made of. In a monolingual situation where one language is supposed to be used by all members of the community, it can be easily observed that language varies with the user and it also varies with the circumstances under",
+   "size": 12.89,
+   "text": "In the previous section we have looked at the varieties of language related to the user. But language also varies with the use it is made of. In a monolingual situation where one language is supposed to be used by all members of the community, it can be easily observed that language varies with the user and it also varies with the circumstances under",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "which",
+       600,
+       1011,
+       110,
+       31
+      ],
+      [
+       "it",
+       731,
+       1013,
+       23,
+       29
+      ],
+      [
+       "is",
+       779,
+       1013,
+       23,
+       29
+      ],
+      [
+       "used,",
+       828,
+       1011,
+       94,
+       38
+      ],
+      [
+       "i.e.",
+       954,
+       1013,
+       52,
+       29
+      ],
+      [
+       "according",
+       1045,
+       1011,
+       171,
+       41
+      ],
+      [
+       "to",
+       1242,
+       1019,
+       33,
+       23
+      ],
+      [
+       "the",
+       1302,
+       1011,
+       53,
+       31
+      ],
+      [
+       "social",
+       1382,
+       1011,
+       94,
+       31
+      ],
+      [
+       "context",
+       1502,
+       1019,
+       131,
+       23
+      ],
+      [
+       "in",
+       1659,
+       1013,
+       33,
+       29
+      ],
+      [
+       "which",
+       1718,
+       1011,
+       109,
+       31
+      ],
+      [
+       "the",
+       1854,
+       1011,
+       53,
+       31
+      ]
+     ],
+     "text": "which it is used, i.e. according to the social context in which the",
+     "x0": 600,
+     "x1": 1907,
+     "y0": 1011,
+     "y1": 1052,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       600,
+       1072,
+       153,
+       40
+      ],
+      [
+       "user",
+       772,
+       1083,
+       70,
+       19
+      ],
+      [
+       "finds",
+       864,
+       1071,
+       80,
+       31
+      ],
+      [
+       "himself.",
+       968,
+       1071,
+       134,
+       31
+      ],
+      [
+       "In",
+       1138,
+       1073,
+       36,
+       29
+      ],
+      [
+       "any",
+       1196,
+       1083,
+       60,
+       29
+      ],
+      [
+       "speech",
+       1278,
+       1071,
+       116,
+       41
+      ],
+      [
+       "community",
+       1417,
+       1073,
+       203,
+       39
+      ],
+      [
+       "there",
+       1643,
+       1072,
+       88,
+       30
+      ],
+      [
+       "is",
+       1754,
+       1073,
+       23,
+       29
+      ],
+      [
+       "hardly",
+       1800,
+       1072,
+       108,
+       40
+      ]
+     ],
+     "text": "language user finds himself. In any speech community there is hardly",
+     "x0": 600,
+     "x1": 1908,
+     "y0": 1071,
+     "y1": 1112,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "any",
+       601,
+       1143,
+       61,
+       28
+      ],
+      [
+       "speaker",
+       688,
+       1131,
+       129,
+       41
+      ],
+      [
+       "who",
+       847,
+       1131,
+       78,
+       31
+      ],
+      [
+       "sticks",
+       957,
+       1131,
+       91,
+       31
+      ],
+      [
+       "to",
+       1080,
+       1140,
+       33,
+       22
+      ],
+      [
+       "one",
+       1145,
+       1142,
+       63,
+       19
+      ],
+      [
+       "style",
+       1240,
+       1131,
+       75,
+       40
+      ],
+      [
+       "of",
+       1347,
+       1131,
+       41,
+       31
+      ],
+      [
+       "speaking",
+       1412,
+       1131,
+       151,
+       40
+      ],
+      [
+       "all",
+       1593,
+       1131,
+       37,
+       31
+      ],
+      [
+       "the",
+       1662,
+       1131,
+       53,
+       31
+      ],
+      [
+       "time.",
+       1748,
+       1133,
+       87,
+       29
+      ],
+      [
+       "A",
+       1879,
+       1133,
+       29,
+       29
+      ]
+     ],
+     "text": "any speaker who sticks to one style of speaking all the time. A",
+     "x0": 601,
+     "x1": 1908,
+     "y0": 1131,
+     "y1": 1172,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "competent",
+       602,
+       1199,
+       187,
+       32
+      ],
+      [
+       "native",
+       807,
+       1192,
+       104,
+       29
+      ],
+      [
+       "speaker",
+       931,
+       1191,
+       129,
+       40
+      ],
+      [
+       "of",
+       1081,
+       1191,
+       40,
+       30
+      ],
+      [
+       "a",
+       1136,
+       1202,
+       16,
+       19
+      ],
+      [
+       "language",
+       1172,
+       1191,
+       152,
+       40
+      ],
+      [
+       "is",
+       1346,
+       1192,
+       23,
+       29
+      ],
+      [
+       "in",
+       1390,
+       1192,
+       34,
+       29
+      ],
+      [
+       "possession",
+       1444,
+       1192,
+       176,
+       39
+      ],
+      [
+       "of",
+       1643,
+       1191,
+       40,
+       30
+      ],
+      [
+       "a",
+       1698,
+       1203,
+       16,
+       18
+      ],
+      [
+       "variety",
+       1734,
+       1192,
+       119,
+       39
+      ],
+      [
+       "of",
+       1875,
+       1191,
+       40,
+       31
+      ]
+     ],
+     "text": "competent native speaker of a language is in possession of a variety of",
+     "x0": 602,
+     "x1": 1915,
+     "y0": 1191,
+     "y1": 1231,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ways",
+       601,
+       1262,
+       84,
+       29
+      ],
+      [
+       "in",
+       704,
+       1252,
+       32,
+       29
+      ],
+      [
+       "using",
+       755,
+       1252,
+       92,
+       39
+      ],
+      [
+       "the",
+       864,
+       1251,
+       53,
+       30
+      ],
+      [
+       "language.",
+       936,
+       1251,
+       162,
+       40
+      ],
+      [
+       "The",
+       1129,
+       1251,
+       71,
+       30
+      ],
+      [
+       "totality",
+       1220,
+       1251,
+       121,
+       40
+      ],
+      [
+       "of",
+       1361,
+       1251,
+       40,
+       30
+      ],
+      [
+       "linguistic",
+       1412,
+       1251,
+       157,
+       40
+      ],
+      [
+       "varieties",
+       1588,
+       1252,
+       142,
+       30
+      ],
+      [
+       "possessed",
+       1748,
+       1251,
+       161,
+       40
+      ]
+     ],
+     "text": "ways in using the language. The totality of linguistic varieties possessed",
+     "x0": 601,
+     "x1": 1909,
+     "y0": 1251,
+     "y1": 1291,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "by",
+       601,
+       1311,
+       43,
+       40
+      ],
+      [
+       "an",
+       662,
+       1322,
+       39,
+       19
+      ],
+      [
+       "individual",
+       720,
+       1311,
+       173,
+       31
+      ],
+      [
+       "constitutes",
+       912,
+       1312,
+       183,
+       29
+      ],
+      [
+       "his",
+       1113,
+       1311,
+       46,
+       30
+      ],
+      [
+       "linguistic",
+       1176,
+       1310,
+       180,
+       41
+      ],
+      [
+       "repertoire.",
+       1375,
+       1311,
+       206,
+       40
+      ]
+     ],
+     "text": "by an individual constitutes his linguistic repertoire.",
+     "x0": 601,
+     "x1": 1581,
+     "y0": 1310,
+     "y1": 1351,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 600,
+   "x1": 1915,
+   "y0": 1011,
+   "y1": 1351,
+   "kind": "body",
+   "cells": [
+    [
+     600
+    ],
+    [
+     600
+    ],
+    [
+     601
+    ],
+    [
+     602
+    ],
+    [
+     601
+    ],
+    [
+     601
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "which it is used, i.e. according to the social context in which the language user finds himself. In any speech community there is hardly any speaker who sticks to one style of speaking all the time. A competent native speaker of a language is in possession of a variety of ways in using the language. The totality of linguistic varieties possessed by an individual constitutes his linguistic repertoire.",
+   "size": 13.38,
+   "text": "which it is used, i.e. according to the social context in which the language user finds himself. In any speech community there is hardly any speaker who sticks to one style of speaking all the time. A competent native speaker of a language is in possession of a variety of ways in using the language. The totality of linguistic varieties possessed by an individual constitutes his linguistic repertoire.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "There",
+       694,
+       1371,
+       106,
+       31
+      ],
+      [
+       "are",
+       820,
+       1383,
+       50,
+       19
+      ],
+      [
+       "many",
+       885,
+       1383,
+       97,
+       29
+      ],
+      [
+       "social",
+       997,
+       1371,
+       94,
+       31
+      ],
+      [
+       "constraints",
+       1107,
+       1373,
+       183,
+       29
+      ],
+      [
+       "that",
+       1306,
+       1371,
+       65,
+       31
+      ],
+      [
+       "come",
+       1387,
+       1383,
+       94,
+       19
+      ],
+      [
+       "into",
+       1497,
+       1372,
+       69,
+       30
+      ],
+      [
+       "play",
+       1583,
+       1371,
+       69,
+       41
+      ],
+      [
+       "in",
+       1668,
+       1373,
+       33,
+       29
+      ],
+      [
+       "controlling",
+       1717,
+       1371,
+       193,
+       41
+      ]
+     ],
+     "text": "There are many social constraints that come into play in controlling",
+     "x0": 694,
+     "x1": 1910,
+     "y0": 1371,
+     "y1": 1412,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "which",
+       602,
+       1432,
+       109,
+       31
+      ],
+      [
+       "variety",
+       730,
+       1433,
+       118,
+       39
+      ],
+      [
+       "from",
+       864,
+       1431,
+       85,
+       32
+      ],
+      [
+       "the",
+       966,
+       1432,
+       53,
+       31
+      ],
+      [
+       "linguistic",
+       1035,
+       1432,
+       156,
+       40
+      ],
+      [
+       "repertoire",
+       1208,
+       1433,
+       172,
+       40
+      ],
+      [
+       "of",
+       1397,
+       1431,
+       41,
+       32
+      ],
+      [
+       "a",
+       1447,
+       1443,
+       16,
+       20
+      ],
+      [
+       "speaker",
+       1479,
+       1432,
+       129,
+       41
+      ],
+      [
+       "is",
+       1624,
+       1433,
+       23,
+       30
+      ],
+      [
+       "to",
+       1664,
+       1440,
+       33,
+       23
+      ],
+      [
+       "be",
+       1713,
+       1432,
+       41,
+       31
+      ],
+      [
+       "used",
+       1771,
+       1432,
+       77,
+       31
+      ],
+      [
+       "on",
+       1865,
+       1444,
+       44,
+       19
+      ]
+     ],
+     "text": "which variety from the linguistic repertoire of a speaker is to be used on",
+     "x0": 602,
+     "x1": 1909,
+     "y0": 1431,
+     "y1": 1473,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "a",
+       603,
+       1504,
+       15,
+       19
+      ],
+      [
+       "particular",
+       636,
+       1492,
+       164,
+       41
+      ],
+      [
+       "occasion.",
+       819,
+       1493,
+       158,
+       30
+      ],
+      [
+       "One",
+       1008,
+       1493,
+       77,
+       30
+      ],
+      [
+       "could",
+       1105,
+       1492,
+       97,
+       31
+      ],
+      [
+       "probably",
+       1221,
+       1492,
+       153,
+       41
+      ],
+      [
+       "mention",
+       1394,
+       1494,
+       147,
+       29
+      ],
+      [
+       "the",
+       1561,
+       1493,
+       53,
+       31
+      ],
+      [
+       "subject",
+       1634,
+       1493,
+       121,
+       40
+      ],
+      [
+       "matter,",
+       1774,
+       1501,
+       129,
+       29
+      ]
+     ],
+     "text": "a particular occasion. One could probably mention the subject matter,",
+     "x0": 603,
+     "x1": 1903,
+     "y0": 1492,
+     "y1": 1533,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       603,
+       1553,
+       53,
+       30
+      ],
+      [
+       "physical",
+       673,
+       1553,
+       138,
+       41
+      ],
+      [
+       "setting",
+       827,
+       1554,
+       114,
+       40
+      ],
+      [
+       "of",
+       957,
+       1552,
+       41,
+       32
+      ],
+      [
+       "the",
+       1007,
+       1553,
+       53,
+       31
+      ],
+      [
+       "interaction,",
+       1076,
+       1554,
+       205,
+       38
+      ],
+      [
+       "the",
+       1304,
+       1553,
+       52,
+       31
+      ],
+      [
+       "participants",
+       1373,
+       1554,
+       197,
+       40
+      ],
+      [
+       "involved,",
+       1587,
+       1553,
+       169,
+       39
+      ],
+      [
+       "and",
+       1778,
+       1554,
+       62,
+       31
+      ],
+      [
+       "the",
+       1856,
+       1553,
+       53,
+       32
+      ]
+     ],
+     "text": "the physical setting of the interaction, the participants involved, and the",
+     "x0": 603,
+     "x1": 1909,
+     "y0": 1552,
+     "y1": 1594,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "medium",
+       603,
+       1614,
+       146,
+       30
+      ],
+      [
+       "of",
+       766,
+       1613,
+       41,
+       31
+      ],
+      [
+       "communication.",
+       817,
+       1615,
+       286,
+       29
+      ],
+      [
+       "Many",
+       1133,
+       1616,
+       101,
+       38
+      ],
+      [
+       "sociolinguists",
+       1251,
+       1614,
+       229,
+       40
+      ],
+      [
+       "have",
+       1497,
+       1614,
+       80,
+       31
+      ],
+      [
+       "tried",
+       1595,
+       1615,
+       79,
+       30
+      ],
+      [
+       "to",
+       1691,
+       1623,
+       34,
+       22
+      ],
+      [
+       "work",
+       1742,
+       1615,
+       93,
+       30
+      ],
+      [
+       "out",
+       1852,
+       1623,
+       58,
+       22
+      ]
+     ],
+     "text": "medium of communication. Many sociolinguists have tried to work out",
+     "x0": 603,
+     "x1": 1910,
+     "y0": 1613,
+     "y1": 1654,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "models",
+       603,
+       1674,
+       123,
+       31
+      ],
+      [
+       "to",
+       745,
+       1682,
+       34,
+       23
+      ],
+      [
+       "describe",
+       795,
+       1674,
+       140,
+       31
+      ],
+      [
+       "the",
+       952,
+       1674,
+       53,
+       31
+      ],
+      [
+       "relationship",
+       1022,
+       1674,
+       201,
+       41
+      ],
+      [
+       "between",
+       1239,
+       1674,
+       149,
+       31
+      ],
+      [
+       "social",
+       1403,
+       1675,
+       94,
+       30
+      ],
+      [
+       "variables",
+       1512,
+       1675,
+       148,
+       31
+      ],
+      [
+       "and",
+       1676,
+       1675,
+       62,
+       31
+      ],
+      [
+       "linguistic",
+       1752,
+       1675,
+       156,
+       41
+      ]
+     ],
+     "text": "models to describe the relationship between social variables and linguistic",
+     "x0": 603,
+     "x1": 1908,
+     "y0": 1674,
+     "y1": 1716,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "features.",
+       603,
+       1733,
+       142,
+       32
+      ],
+      [
+       "A",
+       782,
+       1735,
+       30,
+       29
+      ],
+      [
+       "well-known",
+       840,
+       1734,
+       214,
+       31
+      ],
+      [
+       "one",
+       1084,
+       1745,
+       63,
+       20
+      ],
+      [
+       "of",
+       1176,
+       1734,
+       41,
+       31
+      ],
+      [
+       "these",
+       1239,
+       1734,
+       86,
+       31
+      ],
+      [
+       "models",
+       1354,
+       1734,
+       122,
+       31
+      ],
+      [
+       "is",
+       1505,
+       1736,
+       23,
+       29
+      ],
+      [
+       "the",
+       1558,
+       1735,
+       53,
+       31
+      ],
+      [
+       "British",
+       1640,
+       1735,
+       115,
+       31
+      ],
+      [
+       "linguist",
+       1784,
+       1735,
+       126,
+       41
+      ]
+     ],
+     "text": "features. A well-known one of these models is the British linguist",
+     "x0": 603,
+     "x1": 1910,
+     "y0": 1733,
+     "y1": 1776,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Halliday’s",
+       603,
+       1793,
+       170,
+       42
+      ],
+      [
+       "register",
+       792,
+       1795,
+       127,
+       40
+      ],
+      [
+       "theory.",
+       936,
+       1794,
+       124,
+       41
+      ]
+     ],
+     "text": "Halliday’s register theory.",
+     "x0": 603,
+     "x1": 1060,
+     "y0": 1793,
+     "y1": 1835,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 694,
+   "x1": 1910,
+   "y0": 1371,
+   "y1": 1835,
+   "kind": "body",
+   "cells": [
+    [
+     694
+    ],
+    [
+     602
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ],
+    [
+     603
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "There are many social constraints that come into play in controlling which variety from the linguistic repertoire of a speaker is to be used on a particular occasion. One could probably mention the subject matter, the physical setting of the interaction, the participants involved, and the medium of communication. Many sociolinguists have tried to work out models to describe the relationship between social variables and linguistic features. A well-known one of these models is the British linguist Halliday’s register theory.",
+   "size": 12.4,
+   "text": "There are many social constraints that come into play in controlling which variety from the linguistic repertoire of a speaker is to be used on a particular occasion. One could probably mention the subject matter, the physical setting of the interaction, the participants involved, and the medium of communication. Many sociolinguists have tried to work out models to describe the relationship between social variables and linguistic features. A well-known one of these models is the British linguist Halliday’s register theory.",
+   "nlines": 8
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "While",
+       696,
+       1855,
+       108,
+       31
+      ],
+      [
+       "some",
+       822,
+       1866,
+       89,
+       20
+      ],
+      [
+       "linguists",
+       929,
+       1855,
+       140,
+       41
+      ],
+      [
+       "use",
+       1088,
+       1866,
+       53,
+       20
+      ],
+      [
+       "the",
+       1161,
+       1855,
+       52,
+       31
+      ],
+      [
+       "term",
+       1233,
+       1864,
+       81,
+       22
+      ],
+      [
+       "“register”",
+       1335,
+       1853,
+       173,
+       43
+      ],
+      [
+       "in",
+       1533,
+       1857,
+       33,
+       29
+      ],
+      [
+       "a",
+       1586,
+       1867,
+       15,
+       19
+      ],
+      [
+       "restricted",
+       1620,
+       1856,
+       161,
+       31
+      ],
+      [
+       "sense",
+       1800,
+       1867,
+       104,
+       27
+      ],
+      [
+       ",",
+       1887,
+       1849,
+       19,
+       52
+      ]
+     ],
+     "text": "While some linguists use the term “register” in a restricted sense ,",
+     "x0": 696,
+     "x1": 1906,
+     "y0": 1849,
+     "y1": 1901,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "referring",
+       603,
+       1914,
+       152,
+       41
+      ],
+      [
+       "to",
+       773,
+       1923,
+       33,
+       22
+      ],
+      [
+       "the",
+       823,
+       1915,
+       53,
+       30
+      ],
+      [
+       "variety",
+       892,
+       1916,
+       119,
+       40
+      ],
+      [
+       "of",
+       1027,
+       1915,
+       41,
+       31
+      ],
+      [
+       "language",
+       1076,
+       1915,
+       152,
+       41
+      ],
+      [
+       "related",
+       1245,
+       1915,
+       115,
+       31
+      ],
+      [
+       "to",
+       1377,
+       1924,
+       33,
+       22
+      ],
+      [
+       "one’s",
+       1428,
+       1916,
+       88,
+       30
+      ],
+      [
+       "occupation,",
+       1533,
+       1917,
+       210,
+       40
+      ],
+      [
+       "Halliday",
+       1766,
+       1916,
+       145,
+       41
+      ]
+     ],
+     "text": "referring to the variety of language related to one’s occupation, Halliday",
+     "x0": 603,
+     "x1": 1911,
+     "y0": 1914,
+     "y1": 1957,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "uses",
+       604,
+       1986,
+       67,
+       20
+      ],
+      [
+       "the",
+       700,
+       1975,
+       52,
+       31
+      ],
+      [
+       "word",
+       784,
+       1975,
+       94,
+       31
+      ],
+      [
+       "in",
+       909,
+       1976,
+       32,
+       29
+      ],
+      [
+       "a",
+       974,
+       1987,
+       15,
+       19
+      ],
+      [
+       "much",
+       1022,
+       1975,
+       99,
+       31
+      ],
+      [
+       "broader",
+       1152,
+       1975,
+       135,
+       31
+      ],
+      [
+       "sense.",
+       1318,
+       1987,
+       98,
+       20
+      ],
+      [
+       "According",
+       1460,
+       1976,
+       185,
+       41
+      ],
+      [
+       "to",
+       1676,
+       1984,
+       34,
+       23
+      ],
+      [
+       "Halliday,",
+       1744,
+       1976,
+       160,
+       41
+      ]
+     ],
+     "text": "uses the word in a much broader sense. According to Halliday,",
+     "x0": 604,
+     "x1": 1904,
+     "y0": 1975,
+     "y1": 2017,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "“Language",
+       605,
+       2034,
+       193,
+       42
+      ],
+      [
+       "varies",
+       814,
+       2037,
+       98,
+       30
+      ],
+      [
+       "as",
+       928,
+       2047,
+       29,
+       20
+      ],
+      [
+       "its",
+       974,
+       2037,
+       36,
+       30
+      ],
+      [
+       "function",
+       1027,
+       2036,
+       146,
+       31
+      ],
+      [
+       "varies;",
+       1189,
+       2038,
+       115,
+       37
+      ],
+      [
+       "it",
+       1326,
+       2038,
+       23,
+       29
+      ],
+      [
+       "differs",
+       1365,
+       2036,
+       104,
+       31
+      ],
+      [
+       "in",
+       1486,
+       2038,
+       34,
+       29
+      ],
+      [
+       "different",
+       1536,
+       2037,
+       147,
+       31
+      ],
+      [
+       "situations.",
+       1699,
+       2039,
+       171,
+       29
+      ],
+      [
+       "”",
+       1888,
+       2035,
+       16,
+       11
+      ]
+     ],
+     "text": "“Language varies as its function varies; it differs in different situations. ”",
+     "x0": 605,
+     "x1": 1904,
+     "y0": 2034,
+     "y1": 2076,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "The",
+       604,
+       2096,
+       71,
+       30
+      ],
+      [
+       "type",
+       695,
+       2105,
+       73,
+       32
+      ],
+      [
+       "of",
+       794,
+       2096,
+       40,
+       31
+      ],
+      [
+       "language",
+       849,
+       2096,
+       153,
+       41
+      ],
+      [
+       "which",
+       1026,
+       2096,
+       110,
+       31
+      ],
+      [
+       "is",
+       1159,
+       2098,
+       23,
+       29
+      ],
+      [
+       "selected",
+       1206,
+       2096,
+       136,
+       32
+      ],
+      [
+       "as",
+       1366,
+       2108,
+       29,
+       20
+      ],
+      [
+       "appropriate",
+       1419,
+       2098,
+       197,
+       40
+      ],
+      [
+       "to",
+       1642,
+       2106,
+       33,
+       22
+      ],
+      [
+       "the",
+       1700,
+       2097,
+       54,
+       31
+      ],
+      [
+       "type",
+       1779,
+       2105,
+       73,
+       33
+      ],
+      [
+       "of",
+       1878,
+       2097,
+       40,
+       31
+      ]
+     ],
+     "text": "The type of language which is selected as appropriate to the type of",
+     "x0": 604,
+     "x1": 1918,
+     "y0": 2096,
+     "y1": 2138,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "situation",
+       604,
+       2158,
+       148,
+       30
+      ],
+      [
+       "is",
+       770,
+       2158,
+       23,
+       30
+      ],
+      [
+       "a",
+       811,
+       2168,
+       16,
+       20
+      ],
+      [
+       "register.",
+       845,
+       2158,
+       157,
+       40
+      ]
+     ],
+     "text": "situation is a register.",
+     "x0": 604,
+     "x1": 1002,
+     "y0": 2158,
+     "y1": 2198,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 696,
+   "x1": 1918,
+   "y0": 1849,
+   "y1": 2198,
+   "kind": "body",
+   "cells": [
+    [
+     696
+    ],
+    [
+     603
+    ],
+    [
+     604
+    ],
+    [
+     605
+    ],
+    [
+     604
+    ],
+    [
+     604
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "While some linguists use the term “register” in a restricted sense , referring to the variety of language related to one’s occupation, Halliday uses the word in a much broader sense. According to Halliday, “Language varies as its function varies; it differs in different situations. ” The type of language which is selected as appropriate to the type of situation is a register.",
+   "size": 13.21,
+   "text": "While some linguists use the term “register” in a restricted sense , referring to the variety of language related to one’s occupation, Halliday uses the word in a much broader sense. According to Halliday, “Language varies as its function varies; it differs in different situations. ” The type of language which is selected as appropriate to the type of situation is a register.",
+   "nlines": 6
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Halliday",
+       696,
+       2217,
+       146,
+       41
+      ],
+      [
+       "further",
+       861,
+       2217,
+       121,
+       31
+      ],
+      [
+       "distinguishes",
+       1004,
+       2218,
+       219,
+       40
+      ],
+      [
+       "three",
+       1246,
+       2218,
+       88,
+       31
+      ],
+      [
+       "social",
+       1357,
+       2218,
+       94,
+       31
+      ],
+      [
+       "variables",
+       1472,
+       2219,
+       149,
+       30
+      ],
+      [
+       "that",
+       1645,
+       2219,
+       65,
+       30
+      ],
+      [
+       "determine",
+       1734,
+       2219,
+       176,
+       31
+      ]
+     ],
+     "text": "Halliday further distinguishes three social variables that determine",
+     "x0": 696,
+     "x1": 1910,
+     "y0": 2217,
+     "y1": 2258,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       605,
+       2277,
+       53,
+       31
+      ],
+      [
+       "register:",
+       676,
+       2278,
+       144,
+       39
+      ],
+      [
+       "field",
+       846,
+       2277,
+       86,
+       31
+      ],
+      [
+       "of",
+       954,
+       2277,
+       46,
+       31
+      ],
+      [
+       "discourse,",
+       1015,
+       2277,
+       199,
+       39
+      ],
+      [
+       "tenor",
+       1241,
+       2284,
+       106,
+       25
+      ],
+      [
+       "of",
+       1367,
+       2278,
+       46,
+       31
+      ],
+      [
+       "discourse,",
+       1428,
+       2278,
+       199,
+       38
+      ],
+      [
+       "and",
+       1655,
+       2279,
+       62,
+       30
+      ],
+      [
+       "mode",
+       1738,
+       2279,
+       112,
+       31
+      ],
+      [
+       "of",
+       1873,
+       2279,
+       46,
+       31
+      ]
+     ],
+     "text": "the register: field of discourse, tenor of discourse, and mode of",
+     "x0": 605,
+     "x1": 1919,
+     "y0": 2277,
+     "y1": 2317,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "discourse.",
+       604,
+       2337,
+       194,
+       31
+      ]
+     ],
+     "text": "discourse.",
+     "x0": 604,
+     "x1": 798,
+     "y0": 2337,
+     "y1": 2368,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 696,
+   "x1": 1919,
+   "y0": 2217,
+   "y1": 2368,
+   "kind": "body",
+   "cells": [
+    [
+     696
+    ],
+    [
+     605
+    ],
+    [
+     604
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Halliday further distinguishes three social variables that determine the register: field of discourse, tenor of discourse, and mode of discourse.",
+   "size": 12.89,
+   "text": "Halliday further distinguishes three social variables that determine the register: field of discourse, tenor of discourse, and mode of discourse.",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Field",
+       697,
+       2398,
+       86,
+       30
+      ],
+      [
+       "of",
+       807,
+       2397,
+       41,
+       31
+      ],
+      [
+       "discourse",
+       869,
+       2398,
+       158,
+       31
+      ],
+      [
+       "refers",
+       1057,
+       2398,
+       93,
+       31
+      ],
+      [
+       "to",
+       1180,
+       2406,
+       33,
+       23
+      ],
+      [
+       "what",
+       1242,
+       2398,
+       86,
+       31
+      ],
+      [
+       "is",
+       1357,
+       2400,
+       23,
+       29
+      ],
+      [
+       "going",
+       1410,
+       2400,
+       99,
+       40
+      ],
+      [
+       "on:",
+       1538,
+       2410,
+       60,
+       25
+      ],
+      [
+       "to",
+       1635,
+       2408,
+       32,
+       22
+      ],
+      [
+       "the",
+       1698,
+       2400,
+       53,
+       30
+      ],
+      [
+       "area",
+       1781,
+       2411,
+       67,
+       19
+      ],
+      [
+       "of",
+       1879,
+       2400,
+       40,
+       31
+      ]
+     ],
+     "text": "Field of discourse refers to what is going on: to the area of",
+     "x0": 697,
+     "x1": 1919,
+     "y0": 2397,
+     "y1": 2440,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "operation",
+       605,
+       2459,
+       167,
+       39
+      ],
+      [
+       "of",
+       789,
+       2458,
+       40,
+       31
+      ],
+      [
+       "the",
+       840,
+       2458,
+       53,
+       30
+      ],
+      [
+       "language",
+       909,
+       2458,
+       153,
+       41
+      ],
+      [
+       "activity.",
+       1079,
+       2460,
+       137,
+       39
+      ],
+      [
+       "It",
+       1247,
+       2460,
+       25,
+       29
+      ],
+      [
+       "is",
+       1288,
+       2460,
+       24,
+       29
+      ],
+      [
+       "concerned",
+       1329,
+       2459,
+       183,
+       31
+      ],
+      [
+       "with",
+       1528,
+       2459,
+       80,
+       31
+      ],
+      [
+       "the",
+       1625,
+       2459,
+       53,
+       31
+      ],
+      [
+       "purpose",
+       1696,
+       2471,
+       137,
+       29
+      ],
+      [
+       "and",
+       1850,
+       2460,
+       62,
+       31
+      ]
+     ],
+     "text": "operation of the language activity. It is concerned with the purpose and",
+     "x0": 605,
+     "x1": 1912,
+     "y0": 2458,
+     "y1": 2500,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "subject-matter",
+       604,
+       2518,
+       252,
+       40
+      ],
+      [
+       "of",
+       874,
+       2518,
+       40,
+       31
+      ],
+      [
+       "communication.",
+       931,
+       2520,
+       286,
+       29
+      ],
+      [
+       "It",
+       1253,
+       2520,
+       26,
+       30
+      ],
+      [
+       "answers",
+       1301,
+       2530,
+       134,
+       20
+      ],
+      [
+       "the",
+       1458,
+       2519,
+       53,
+       31
+      ],
+      [
+       "questions",
+       1535,
+       2521,
+       160,
+       39
+      ],
+      [
+       "of",
+       1719,
+       2520,
+       41,
+       30
+      ],
+      [
+       "“",
+       1777,
+       2518,
+       16,
+       11
+      ],
+      [
+       "why”",
+       1805,
+       2517,
+       100,
+       43
+      ]
+     ],
+     "text": "subject-matter of communication. It answers the questions of “ why”",
+     "x0": 604,
+     "x1": 1905,
+     "y0": 2517,
+     "y1": 2560,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       605,
+       2578,
+       61,
+       31
+      ],
+      [
+       "“about",
+       686,
+       2576,
+       124,
+       33
+      ],
+      [
+       "what”",
+       827,
+       2576,
+       109,
+       33
+      ],
+      [
+       "communication",
+       964,
+       2580,
+       276,
+       29
+      ],
+      [
+       "takes",
+       1261,
+       2579,
+       84,
+       31
+      ],
+      [
+       "place.",
+       1366,
+       2579,
+       98,
+       41
+      ],
+      [
+       "Field",
+       1498,
+       2579,
+       86,
+       31
+      ],
+      [
+       "of",
+       1605,
+       2580,
+       40,
+       31
+      ],
+      [
+       "discourse",
+       1659,
+       2580,
+       159,
+       31
+      ],
+      [
+       "may",
+       1840,
+       2592,
+       72,
+       29
+      ]
+     ],
+     "text": "and “about what” communication takes place. Field of discourse may",
+     "x0": 605,
+     "x1": 1912,
+     "y0": 2576,
+     "y1": 2621,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "be",
+       604,
+       2638,
+       41,
+       31
+      ],
+      [
+       "non-technical",
+       664,
+       2639,
+       240,
+       30
+      ],
+      [
+       "or",
+       923,
+       2650,
+       37,
+       20
+      ],
+      [
+       "technical;",
+       978,
+       2639,
+       171,
+       36
+      ],
+      [
+       "shopping,",
+       1173,
+       2640,
+       176,
+       40
+      ],
+      [
+       "game-playing,",
+       1375,
+       2640,
+       252,
+       41
+      ],
+      [
+       "and",
+       1653,
+       2641,
+       61,
+       30
+      ],
+      [
+       "a",
+       1734,
+       2652,
+       15,
+       19
+      ],
+      [
+       "personal",
+       1768,
+       2641,
+       144,
+       40
+      ]
+     ],
+     "text": "be non-technical or technical; shopping, game-playing, and a personal",
+     "x0": 604,
+     "x1": 1912,
+     "y0": 2638,
+     "y1": 2681,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "letter",
+       604,
+       2699,
+       92,
+       31
+      ],
+      [
+       "are",
+       713,
+       2710,
+       50,
+       20
+      ],
+      [
+       "instances",
+       781,
+       2701,
+       153,
+       30
+      ],
+      [
+       "of",
+       954,
+       2699,
+       40,
+       31
+      ],
+      [
+       "non-technical",
+       1008,
+       2699,
+       241,
+       32
+      ],
+      [
+       "fields.",
+       1270,
+       2699,
+       98,
+       32
+      ],
+      [
+       "Technical",
+       1401,
+       2700,
+       173,
+       32
+      ],
+      [
+       "fields",
+       1594,
+       2700,
+       88,
+       32
+      ],
+      [
+       "refer",
+       1703,
+       2701,
+       81,
+       31
+      ],
+      [
+       "to",
+       1804,
+       2710,
+       33,
+       22
+      ],
+      [
+       "the",
+       1859,
+       2701,
+       53,
+       32
+      ]
+     ],
+     "text": "letter are instances of non-technical fields. Technical fields refer to the",
+     "x0": 604,
+     "x1": 1912,
+     "y0": 2699,
+     "y1": 2733,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 697,
+   "x1": 1919,
+   "y0": 2397,
+   "y1": 2733,
+   "kind": "body",
+   "cells": [
+    [
+     697
+    ],
+    [
+     605
+    ],
+    [
+     604
+    ],
+    [
+     605
+    ],
+    [
+     604
+    ],
+    [
+     604
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Field of discourse refers to what is going on: to the area of operation of the language activity. It is concerned with the purpose and subject-matter of communication. It answers the questions of “ why” and “about what” communication takes place. Field of discourse may be non-technical or technical; shopping, game-playing, and a personal letter are instances of non-technical fields. Technical fields refer to the",
+   "size": 12.89,
+   "text": "Field of discourse refers to what is going on: to the area of operation of the language activity. It is concerned with the purpose and subject-matter of communication. It answers the questions of “ why” and “about what” communication takes place. Field of discourse may be non-technical or technical; shopping, game-playing, and a personal letter are instances of non-technical fields. Technical fields refer to the",
+   "nlines": 6
+  }
+ ]
+}

@@ -1,0 +1,3645 @@
+{
+ "page": 10,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 540,
+ "right_margin": 1863,
+ "body_size": 13.86,
+ "leading": 60.0,
+ "gap_med": 19,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 217,
+   "x1": 905,
+   "y0": 2912,
+   "y1": 2944
+  },
+  {
+   "text": "114",
+   "x0": 92,
+   "x1": 157,
+   "y0": 2915,
+   "y1": 2942
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Percentage",
+       798,
+       283,
+       191,
+       40
+      ],
+      [
+       "of",
+       1008,
+       280,
+       40,
+       32
+      ],
+      [
+       "speakers",
+       1060,
+       280,
+       141,
+       42
+      ],
+      [
+       "using",
+       1220,
+       282,
+       92,
+       39
+      ],
+      [
+       "[n]",
+       1333,
+       276,
+       65,
+       43
+      ],
+      [
+       "for",
+       1424,
+       280,
+       50,
+       31
+      ],
+      [
+       "[n",
+       1496,
+       275,
+       43,
+       46
+      ],
+      [
+       "|",
+       1565,
+       275,
+       11,
+       44
+      ]
+     ],
+     "text": "Percentage of speakers using [n] for [n |",
+     "x0": 798,
+     "x1": 1576,
+     "y0": 275,
+     "y1": 323,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 798,
+   "x1": 1576,
+   "y0": 275,
+   "y1": 323,
+   "kind": "body",
+   "cells": [
+    [
+     798
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Percentage of speakers using [n] for [n |",
+   "size": 13.86,
+   "text": "Percentage of speakers using [n] for [n |",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Middle",
+       629,
+       343,
+       126,
+       31
+      ],
+      [
+       "middle",
+       774,
+       342,
+       120,
+       31
+      ],
+      [
+       "class",
+       913,
+       342,
+       71,
+       31
+      ],
+      [
+       "31%",
+       1410,
+       341,
+       78,
+       31
+      ]
+     ],
+     "text": "Middle middle class 31%",
+     "x0": 629,
+     "x1": 1488,
+     "y0": 341,
+     "y1": 374,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 629,
+   "x1": 1488,
+   "y0": 341,
+   "y1": 374,
+   "kind": "body",
+   "cells": [
+    [
+     629,
+     1410
+    ]
+   ],
+   "col2_x": 1410,
+   "style": "table",
+   "num": null,
+   "title": "Middle middle class 31%",
+   "size": 23.93,
+   "text": "Middle middle class 31%",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Lower",
+       630,
+       404,
+       116,
+       29
+      ],
+      [
+       "middle",
+       762,
+       402,
+       120,
+       31
+      ],
+      [
+       "class",
+       901,
+       402,
+       72,
+       30
+      ],
+      [
+       "42%",
+       1410,
+       400,
+       78,
+       31
+      ]
+     ],
+     "text": "Lower middle class 42%",
+     "x0": 630,
+     "x1": 1488,
+     "y0": 400,
+     "y1": 433,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 630,
+   "x1": 1488,
+   "y0": 400,
+   "y1": 433,
+   "kind": "body",
+   "cells": [
+    [
+     630,
+     1410
+    ]
+   ],
+   "col2_x": 1410,
+   "style": "table",
+   "num": null,
+   "title": "Lower middle class 42%",
+   "size": 24.58,
+   "text": "Lower middle class 42%",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Upper",
+       630,
+       464,
+       114,
+       38
+      ],
+      [
+       "working",
+       761,
+       462,
+       150,
+       40
+      ],
+      [
+       "class",
+       929,
+       461,
+       71,
+       31
+      ],
+      [
+       "87%",
+       1411,
+       460,
+       78,
+       31
+      ]
+     ],
+     "text": "Upper working class 87%",
+     "x0": 630,
+     "x1": 1489,
+     "y0": 460,
+     "y1": 502,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 630,
+   "x1": 1489,
+   "y0": 460,
+   "y1": 502,
+   "kind": "body",
+   "cells": [
+    [
+     630,
+     1411
+    ]
+   ],
+   "col2_x": 1411,
+   "style": "table",
+   "num": null,
+   "title": "Upper working class 87%",
+   "size": 23.55,
+   "text": "Upper working class 87%",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Middle",
+       630,
+       522,
+       126,
+       31
+      ],
+      [
+       "working",
+       774,
+       521,
+       150,
+       41
+      ],
+      [
+       "class",
+       942,
+       521,
+       71,
+       31
+      ],
+      [
+       "95%",
+       1411,
+       520,
+       78,
+       32
+      ]
+     ],
+     "text": "Middle working class 95%",
+     "x0": 630,
+     "x1": 1489,
+     "y0": 520,
+     "y1": 562,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 630,
+   "x1": 1489,
+   "y0": 520,
+   "y1": 562,
+   "kind": "body",
+   "cells": [
+    [
+     630,
+     1411
+    ]
+   ],
+   "col2_x": 1411,
+   "style": "table",
+   "num": null,
+   "title": "Middle working class 95%",
+   "size": 22.7,
+   "text": "Middle working class 95%",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Lower",
+       631,
+       584,
+       115,
+       29
+      ],
+      [
+       "working",
+       764,
+       582,
+       149,
+       40
+      ],
+      [
+       "class",
+       931,
+       581,
+       71,
+       32
+      ],
+      [
+       "100%",
+       1415,
+       580,
+       97,
+       32
+      ]
+     ],
+     "text": "Lower working class 100%",
+     "x0": 631,
+     "x1": 1512,
+     "y0": 580,
+     "y1": 622,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 631,
+   "x1": 1512,
+   "y0": 580,
+   "y1": 622,
+   "kind": "body",
+   "cells": [
+    [
+     631,
+     1415
+    ]
+   ],
+   "col2_x": 1415,
+   "style": "table",
+   "num": null,
+   "title": "Lower working class 100%",
+   "size": 22.81,
+   "text": "Lower working class 100%",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Similar",
+       632,
+       665,
+       122,
+       31
+      ],
+      [
+       "investigations",
+       771,
+       666,
+       236,
+       39
+      ],
+      [
+       "have",
+       1025,
+       664,
+       79,
+       31
+      ],
+      [
+       "also",
+       1123,
+       664,
+       62,
+       31
+      ],
+      [
+       "been",
+       1203,
+       664,
+       85,
+       31
+      ],
+      [
+       "carried",
+       1306,
+       663,
+       118,
+       31
+      ],
+      [
+       "out",
+       1442,
+       672,
+       58,
+       22
+      ],
+      [
+       "at",
+       1517,
+       672,
+       29,
+       22
+      ],
+      [
+       "the",
+       1564,
+       663,
+       53,
+       31
+      ],
+      [
+       "grammatical",
+       1635,
+       662,
+       213,
+       41
+      ]
+     ],
+     "text": "Similar investigations have also been carried out at the grammatical",
+     "x0": 632,
+     "x1": 1848,
+     "y0": 662,
+     "y1": 705,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "level.",
+       539,
+       725,
+       91,
+       31
+      ],
+      [
+       "It",
+       662,
+       727,
+       25,
+       28
+      ],
+      [
+       "has",
+       705,
+       725,
+       52,
+       30
+      ],
+      [
+       "also",
+       776,
+       725,
+       62,
+       30
+      ],
+      [
+       "been",
+       856,
+       724,
+       83,
+       31
+      ],
+      [
+       "found",
+       958,
+       724,
+       103,
+       31
+      ],
+      [
+       "that",
+       1079,
+       724,
+       66,
+       31
+      ],
+      [
+       "the",
+       1163,
+       723,
+       53,
+       31
+      ],
+      [
+       "absence",
+       1235,
+       724,
+       132,
+       30
+      ],
+      [
+       "of",
+       1387,
+       723,
+       40,
+       31
+      ],
+      [
+       "the",
+       1439,
+       723,
+       53,
+       31
+      ],
+      [
+       "suffix",
+       1512,
+       723,
+       93,
+       30
+      ],
+      [
+       "of",
+       1624,
+       722,
+       40,
+       31
+      ],
+      [
+       "the",
+       1677,
+       722,
+       53,
+       31
+      ],
+      [
+       "third-",
+       1750,
+       722,
+       101,
+       31
+      ]
+     ],
+     "text": "level. It has also been found that the absence of the suffix of the third-",
+     "x0": 539,
+     "x1": 1851,
+     "y0": 722,
+     "y1": 756,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "person",
+       539,
+       796,
+       117,
+       30
+      ],
+      [
+       "present-tense",
+       672,
+       792,
+       231,
+       33
+      ],
+      [
+       "singular",
+       921,
+       784,
+       135,
+       40
+      ],
+      [
+       "form",
+       1073,
+       784,
+       86,
+       31
+      ],
+      [
+       "of",
+       1177,
+       783,
+       40,
+       31
+      ],
+      [
+       "verbs",
+       1227,
+       784,
+       91,
+       31
+      ],
+      [
+       "and",
+       1338,
+       783,
+       62,
+       31
+      ],
+      [
+       "the",
+       1419,
+       783,
+       53,
+       31
+      ],
+      [
+       "non-standard",
+       1492,
+       783,
+       229,
+       31
+      ],
+      [
+       "use",
+       1741,
+       794,
+       53,
+       19
+      ],
+      [
+       "of",
+       1815,
+       782,
+       40,
+       31
+      ]
+     ],
+     "text": "person present-tense singular form of verbs and the non-standard use of",
+     "x0": 539,
+     "x1": 1855,
+     "y0": 782,
+     "y1": 826,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "double",
+       541,
+       845,
+       118,
+       31
+      ],
+      [
+       "negation",
+       680,
+       846,
+       150,
+       39
+      ],
+      [
+       "like",
+       846,
+       844,
+       61,
+       31
+      ],
+      [
+       "I",
+       926,
+       846,
+       14,
+       29
+      ],
+      [
+       "can’t",
+       953,
+       845,
+       76,
+       30
+      ],
+      [
+       "eat",
+       1044,
+       850,
+       45,
+       25
+      ],
+      [
+       "nothing",
+       1104,
+       844,
+       118,
+       40
+      ],
+      [
+       "are",
+       1237,
+       855,
+       49,
+       19
+      ],
+      [
+       "both",
+       1302,
+       843,
+       82,
+       31
+      ],
+      [
+       "correlated",
+       1400,
+       843,
+       173,
+       30
+      ],
+      [
+       "with",
+       1588,
+       843,
+       81,
+       30
+      ],
+      [
+       "the",
+       1685,
+       842,
+       53,
+       31
+      ],
+      [
+       "social",
+       1754,
+       842,
+       94,
+       31
+      ]
+     ],
+     "text": "double negation like I can’t eat nothing are both correlated with the social",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 842,
+     "y1": 885,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "status",
+       540,
+       913,
+       92,
+       23
+      ],
+      [
+       "of",
+       651,
+       904,
+       40,
+       31
+      ],
+      [
+       "the",
+       703,
+       904,
+       53,
+       31
+      ],
+      [
+       "speaker.",
+       774,
+       904,
+       139,
+       41
+      ]
+     ],
+     "text": "status of the speaker.",
+     "x0": 540,
+     "x1": 913,
+     "y0": 904,
+     "y1": 945,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 632,
+   "x1": 1855,
+   "y0": 662,
+   "y1": 945,
+   "kind": "body",
+   "cells": [
+    [
+     632
+    ],
+    [
+     539
+    ],
+    [
+     539
+    ],
+    [
+     541
+    ],
+    [
+     540
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Similar investigations have also been carried out at the grammatical level. It has also been found that the absence of the suffix of the third- person present-tense singular form of verbs and the non-standard use of double negation like I can’t eat nothing are both correlated with the social status of the speaker.",
+   "size": 12.63,
+   "text": "Similar investigations have also been carried out at the grammatical level. It has also been found that the absence of the suffix of the third- person present-tense singular form of verbs and the non-standard use of double negation like I can’t eat nothing are both correlated with the social status of the speaker.",
+   "nlines": 5
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Accent",
+       632,
+       966,
+       124,
+       30
+      ],
+      [
+       "is",
+       774,
+       966,
+       23,
+       29
+      ],
+      [
+       "an",
+       816,
+       976,
+       38,
+       19
+      ],
+      [
+       "important",
+       872,
+       966,
+       174,
+       39
+      ],
+      [
+       "marker",
+       1064,
+       964,
+       124,
+       31
+      ],
+      [
+       "of",
+       1207,
+       963,
+       41,
+       32
+      ],
+      [
+       "sociolect.",
+       1259,
+       963,
+       162,
+       32
+      ],
+      [
+       "A",
+       1452,
+       964,
+       30,
+       30
+      ],
+      [
+       "case",
+       1502,
+       974,
+       66,
+       20
+      ],
+      [
+       "in",
+       1588,
+       964,
+       34,
+       29
+      ],
+      [
+       "point",
+       1640,
+       964,
+       92,
+       40
+      ],
+      [
+       "is",
+       1752,
+       964,
+       23,
+       29
+      ],
+      [
+       "the",
+       1795,
+       963,
+       53,
+       30
+      ]
+     ],
+     "text": "Accent is an important marker of sociolect. A case in point is the",
+     "x0": 632,
+     "x1": 1848,
+     "y0": 963,
+     "y1": 1005,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "so-called",
+       541,
+       1024,
+       152,
+       32
+      ],
+      [
+       "“Received",
+       712,
+       1023,
+       195,
+       33
+      ],
+      [
+       "Pronunciation”",
+       928,
+       1021,
+       275,
+       34
+      ],
+      [
+       "(RP)",
+       1236,
+       1021,
+       108,
+       41
+      ],
+      [
+       "in",
+       1374,
+       1025,
+       33,
+       29
+      ],
+      [
+       "British",
+       1430,
+       1023,
+       114,
+       32
+      ],
+      [
+       "English,",
+       1567,
+       1023,
+       145,
+       41
+      ],
+      [
+       "which",
+       1740,
+       1022,
+       108,
+       32
+      ]
+     ],
+     "text": "so-called “Received Pronunciation” (RP) in British English, which",
+     "x0": 541,
+     "x1": 1848,
+     "y0": 1021,
+     "y1": 1064,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "had",
+       541,
+       1085,
+       62,
+       31
+      ],
+      [
+       "become",
+       620,
+       1085,
+       138,
+       31
+      ],
+      [
+       "characteristic",
+       777,
+       1085,
+       225,
+       31
+      ],
+      [
+       "of",
+       1021,
+       1084,
+       40,
+       31
+      ],
+      [
+       "upper",
+       1073,
+       1095,
+       102,
+       30
+      ],
+      [
+       "class",
+       1194,
+       1084,
+       71,
+       31
+      ],
+      [
+       "speech",
+       1285,
+       1084,
+       116,
+       41
+      ],
+      [
+       "throughout",
+       1421,
+       1083,
+       200,
+       41
+      ],
+      [
+       "the",
+       1640,
+       1083,
+       53,
+       31
+      ],
+      [
+       "country",
+       1714,
+       1092,
+       136,
+       32
+      ]
+     ],
+     "text": "had become characteristic of upper class speech throughout the country",
+     "x0": 541,
+     "x1": 1850,
+     "y0": 1083,
+     "y1": 1125,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "by",
+       541,
+       1146,
+       43,
+       41
+      ],
+      [
+       "the",
+       602,
+       1145,
+       54,
+       31
+      ],
+      [
+       "19th",
+       681,
+       1145,
+       79,
+       31
+      ],
+      [
+       "century.",
+       784,
+       1154,
+       143,
+       32
+      ],
+      [
+       "For",
+       963,
+       1147,
+       61,
+       29
+      ],
+      [
+       "a",
+       1047,
+       1156,
+       15,
+       20
+      ],
+      [
+       "great",
+       1087,
+       1153,
+       84,
+       33
+      ],
+      [
+       "part",
+       1195,
+       1152,
+       67,
+       34
+      ],
+      [
+       "of",
+       1287,
+       1144,
+       40,
+       32
+      ],
+      [
+       "the",
+       1344,
+       1144,
+       53,
+       32
+      ],
+      [
+       "20th",
+       1420,
+       1144,
+       82,
+       31
+      ],
+      [
+       "century",
+       1527,
+       1152,
+       132,
+       33
+      ],
+      [
+       "this",
+       1684,
+       1144,
+       58,
+       31
+      ],
+      [
+       "non-",
+       1768,
+       1155,
+       85,
+       20
+      ]
+     ],
+     "text": "by the 19th century. For a great part of the 20th century this non-",
+     "x0": 541,
+     "x1": 1853,
+     "y0": 1144,
+     "y1": 1187,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "localized,",
+       541,
+       1206,
+       169,
+       39
+      ],
+      [
+       "particular",
+       746,
+       1206,
+       164,
+       41
+      ],
+      [
+       "way",
+       943,
+       1217,
+       71,
+       29
+      ],
+      [
+       "of",
+       1048,
+       1205,
+       40,
+       31
+      ],
+      [
+       "pronouncing",
+       1114,
+       1206,
+       229,
+       40
+      ],
+      [
+       "standard",
+       1376,
+       1205,
+       144,
+       31
+      ],
+      [
+       "English",
+       1552,
+       1204,
+       128,
+       41
+      ],
+      [
+       "was",
+       1714,
+       1216,
+       63,
+       20
+      ],
+      [
+       "an",
+       1811,
+       1216,
+       38,
+       20
+      ]
+     ],
+     "text": "localized, particular way of pronouncing standard English was an",
+     "x0": 541,
+     "x1": 1849,
+     "y0": 1204,
+     "y1": 1247,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "indicator",
+       542,
+       1267,
+       156,
+       30
+      ],
+      [
+       "of",
+       718,
+       1266,
+       40,
+       31
+      ],
+      [
+       "a",
+       766,
+       1278,
+       15,
+       19
+      ],
+      [
+       "public",
+       797,
+       1266,
+       107,
+       41
+      ],
+      [
+       "school",
+       920,
+       1266,
+       112,
+       31
+      ],
+      [
+       "education",
+       1047,
+       1266,
+       171,
+       30
+      ],
+      [
+       "and",
+       1233,
+       1265,
+       61,
+       31
+      ],
+      [
+       "thus",
+       1310,
+       1265,
+       71,
+       31
+      ],
+      [
+       "a",
+       1396,
+       1277,
+       16,
+       19
+      ],
+      [
+       "high",
+       1427,
+       1265,
+       77,
+       41
+      ],
+      [
+       "social",
+       1520,
+       1265,
+       94,
+       31
+      ],
+      [
+       "status",
+       1629,
+       1272,
+       92,
+       24
+      ],
+      [
+       "on",
+       1737,
+       1276,
+       44,
+       19
+      ],
+      [
+       "the",
+       1797,
+       1265,
+       53,
+       30
+      ]
+     ],
+     "text": "indicator of a public school education and thus a high social status on the",
+     "x0": 542,
+     "x1": 1850,
+     "y0": 1265,
+     "y1": 1307,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "part",
+       542,
+       1335,
+       67,
+       33
+      ],
+      [
+       "of",
+       628,
+       1326,
+       40,
+       31
+      ],
+      [
+       "the",
+       680,
+       1326,
+       53,
+       31
+      ],
+      [
+       "speaker.",
+       752,
+       1326,
+       139,
+       41
+      ],
+      [
+       "For",
+       922,
+       1328,
+       61,
+       29
+      ],
+      [
+       "several",
+       1000,
+       1326,
+       116,
+       31
+      ],
+      [
+       "decades",
+       1135,
+       1325,
+       132,
+       32
+      ],
+      [
+       "the",
+       1286,
+       1325,
+       54,
+       31
+      ],
+      [
+       "possession",
+       1358,
+       1326,
+       176,
+       41
+      ],
+      [
+       "of",
+       1553,
+       1325,
+       40,
+       31
+      ],
+      [
+       "an",
+       1605,
+       1336,
+       39,
+       20
+      ],
+      [
+       "RP",
+       1662,
+       1327,
+       59,
+       29
+      ],
+      [
+       "accent",
+       1741,
+       1334,
+       110,
+       22
+      ]
+     ],
+     "text": "part of the speaker. For several decades the possession of an RP accent",
+     "x0": 542,
+     "x1": 1851,
+     "y0": 1325,
+     "y1": 1368,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "was",
+       542,
+       1399,
+       63,
+       19
+      ],
+      [
+       "extremely",
+       624,
+       1387,
+       174,
+       41
+      ],
+      [
+       "important",
+       816,
+       1388,
+       173,
+       40
+      ],
+      [
+       "because",
+       1006,
+       1387,
+       133,
+       31
+      ],
+      [
+       "it",
+       1160,
+       1388,
+       22,
+       29
+      ],
+      [
+       "served",
+       1202,
+       1386,
+       110,
+       31
+      ],
+      [
+       "as",
+       1332,
+       1398,
+       28,
+       19
+      ],
+      [
+       "a",
+       1381,
+       1398,
+       16,
+       19
+      ],
+      [
+       "high-status",
+       1416,
+       1386,
+       187,
+       41
+      ],
+      [
+       "marker,",
+       1624,
+       1386,
+       140,
+       38
+      ],
+      [
+       "and",
+       1790,
+       1386,
+       60,
+       31
+      ]
+     ],
+     "text": "was extremely important because it served as a high-status marker, and",
+     "x0": 542,
+     "x1": 1850,
+     "y0": 1386,
+     "y1": 1428,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "also",
+       543,
+       1448,
+       62,
+       30
+      ],
+      [
+       "as",
+       629,
+       1459,
+       29,
+       19
+      ],
+      [
+       "a",
+       686,
+       1459,
+       15,
+       19
+      ],
+      [
+       "qualification",
+       729,
+       1447,
+       215,
+       41
+      ],
+      [
+       "for",
+       971,
+       1447,
+       49,
+       31
+      ],
+      [
+       "high-prestige",
+       1047,
+       1447,
+       229,
+       41
+      ],
+      [
+       "employment",
+       1305,
+       1446,
+       222,
+       41
+      ],
+      [
+       "no",
+       1554,
+       1458,
+       44,
+       19
+      ],
+      [
+       "matter",
+       1626,
+       1454,
+       113,
+       23
+      ],
+      [
+       "what",
+       1765,
+       1446,
+       86,
+       31
+      ]
+     ],
+     "text": "also as a qualification for high-prestige employment no matter what",
+     "x0": 543,
+     "x1": 1851,
+     "y0": 1446,
+     "y1": 1488,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "other",
+       544,
+       1507,
+       92,
+       31
+      ],
+      [
+       "abilities",
+       654,
+       1507,
+       129,
+       31
+      ],
+      [
+       "the",
+       802,
+       1507,
+       53,
+       31
+      ],
+      [
+       "work",
+       872,
+       1507,
+       93,
+       31
+      ],
+      [
+       "might",
+       982,
+       1507,
+       102,
+       40
+      ],
+      [
+       "require.",
+       1101,
+       1508,
+       135,
+       39
+      ],
+      [
+       "On",
+       1267,
+       1508,
+       57,
+       29
+      ],
+      [
+       "the",
+       1342,
+       1506,
+       53,
+       31
+      ],
+      [
+       "other",
+       1413,
+       1506,
+       93,
+       31
+      ],
+      [
+       "hand,",
+       1522,
+       1506,
+       102,
+       38
+      ],
+      [
+       "the",
+       1647,
+       1506,
+       53,
+       31
+      ],
+      [
+       "prestige",
+       1717,
+       1508,
+       134,
+       39
+      ]
+     ],
+     "text": "other abilities the work might require. On the other hand, the prestige",
+     "x0": 544,
+     "x1": 1851,
+     "y0": 1506,
+     "y1": 1547,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       544,
+       1567,
+       40,
+       31
+      ],
+      [
+       "local",
+       596,
+       1567,
+       80,
+       31
+      ],
+      [
+       "accents",
+       692,
+       1575,
+       123,
+       23
+      ],
+      [
+       "of",
+       832,
+       1567,
+       40,
+       30
+      ],
+      [
+       "English",
+       880,
+       1567,
+       129,
+       40
+      ],
+      [
+       "had",
+       1025,
+       1566,
+       62,
+       31
+      ],
+      [
+       "been",
+       1102,
+       1567,
+       83,
+       30
+      ],
+      [
+       "low",
+       1201,
+       1566,
+       66,
+       31
+      ],
+      [
+       "and",
+       1284,
+       1566,
+       61,
+       31
+      ],
+      [
+       "was",
+       1360,
+       1578,
+       64,
+       19
+      ],
+      [
+       "not",
+       1440,
+       1574,
+       58,
+       23
+      ],
+      [
+       "acceptable",
+       1514,
+       1566,
+       179,
+       41
+      ],
+      [
+       "for",
+       1709,
+       1566,
+       50,
+       31
+      ],
+      [
+       "such",
+       1774,
+       1566,
+       77,
+       31
+      ]
+     ],
+     "text": "of local accents of English had been low and was not acceptable for such",
+     "x0": 544,
+     "x1": 1851,
+     "y0": 1566,
+     "y1": 1607,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "positions",
+       544,
+       1628,
+       152,
+       40
+      ],
+      [
+       "as",
+       728,
+       1639,
+       29,
+       19
+      ],
+      [
+       "those",
+       789,
+       1627,
+       89,
+       31
+      ],
+      [
+       "in",
+       910,
+       1628,
+       34,
+       29
+      ],
+      [
+       "the",
+       974,
+       1626,
+       54,
+       31
+      ],
+      [
+       "Civil",
+       1061,
+       1626,
+       85,
+       31
+      ],
+      [
+       "Service",
+       1178,
+       1628,
+       125,
+       29
+      ],
+      [
+       "or",
+       1336,
+       1638,
+       36,
+       19
+      ],
+      [
+       "in",
+       1402,
+       1628,
+       33,
+       29
+      ],
+      [
+       "the",
+       1467,
+       1626,
+       53,
+       31
+      ],
+      [
+       "Foreign",
+       1553,
+       1628,
+       135,
+       39
+      ],
+      [
+       "Office.",
+       1720,
+       1626,
+       119,
+       31
+      ]
+     ],
+     "text": "positions as those in the Civil Service or in the Foreign Office.",
+     "x0": 544,
+     "x1": 1839,
+     "y0": 1626,
+     "y1": 1668,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Therefore,",
+       544,
+       1687,
+       193,
+       39
+      ],
+      [
+       "regional",
+       774,
+       1687,
+       140,
+       41
+      ],
+      [
+       "accents",
+       948,
+       1695,
+       123,
+       23
+      ],
+      [
+       "and",
+       1106,
+       1687,
+       62,
+       30
+      ],
+      [
+       "RP",
+       1202,
+       1688,
+       59,
+       29
+      ],
+      [
+       "took",
+       1296,
+       1686,
+       81,
+       31
+      ],
+      [
+       "on",
+       1412,
+       1698,
+       44,
+       19
+      ],
+      [
+       "social",
+       1490,
+       1687,
+       94,
+       30
+      ],
+      [
+       "implications,",
+       1619,
+       1686,
+       227,
+       41
+      ]
+     ],
+     "text": "Therefore, regional accents and RP took on social implications,",
+     "x0": 544,
+     "x1": 1846,
+     "y0": 1686,
+     "y1": 1728,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "becoming",
+       543,
+       1747,
+       176,
+       41
+      ],
+      [
+       "in",
+       736,
+       1749,
+       33,
+       29
+      ],
+      [
+       "effect",
+       788,
+       1747,
+       94,
+       31
+      ],
+      [
+       "social",
+       903,
+       1747,
+       93,
+       31
+      ],
+      [
+       "accents.",
+       1017,
+       1755,
+       134,
+       23
+      ],
+      [
+       "However,",
+       1184,
+       1748,
+       183,
+       37
+      ],
+      [
+       "this",
+       1394,
+       1746,
+       59,
+       31
+      ],
+      [
+       "is",
+       1475,
+       1748,
+       22,
+       29
+      ],
+      [
+       "a",
+       1519,
+       1758,
+       16,
+       19
+      ],
+      [
+       "very",
+       1554,
+       1758,
+       78,
+       29
+      ],
+      [
+       "exceptional",
+       1653,
+       1746,
+       199,
+       41
+      ]
+     ],
+     "text": "becoming in effect social accents. However, this is a very exceptional",
+     "x0": 543,
+     "x1": 1852,
+     "y0": 1746,
+     "y1": 1788,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "case;",
+       545,
+       1819,
+       84,
+       27
+      ],
+      [
+       "in",
+       653,
+       1809,
+       33,
+       29
+      ],
+      [
+       "most",
+       707,
+       1816,
+       84,
+       22
+      ],
+      [
+       "other",
+       813,
+       1807,
+       92,
+       31
+      ],
+      [
+       "countries,",
+       928,
+       1808,
+       176,
+       37
+      ],
+      [
+       "regional",
+       1132,
+       1807,
+       140,
+       41
+      ],
+      [
+       "accents",
+       1294,
+       1816,
+       123,
+       22
+      ],
+      [
+       "or",
+       1440,
+       1818,
+       36,
+       20
+      ],
+      [
+       "standard",
+       1498,
+       1807,
+       143,
+       31
+      ],
+      [
+       "accents",
+       1663,
+       1815,
+       123,
+       23
+      ],
+      [
+       "do",
+       1809,
+       1807,
+       42,
+       31
+      ]
+     ],
+     "text": "case; in most other countries, regional accents or standard accents do",
+     "x0": 545,
+     "x1": 1851,
+     "y0": 1807,
+     "y1": 1848,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "not",
+       544,
+       1876,
+       58,
+       22
+      ],
+      [
+       "play",
+       621,
+       1868,
+       71,
+       40
+      ],
+      [
+       "such",
+       716,
+       1868,
+       77,
+       31
+      ],
+      [
+       "an",
+       817,
+       1879,
+       39,
+       19
+      ],
+      [
+       "important",
+       880,
+       1869,
+       174,
+       39
+      ],
+      [
+       "part",
+       1077,
+       1875,
+       67,
+       33
+      ],
+      [
+       "in",
+       1168,
+       1869,
+       33,
+       29
+      ],
+      [
+       "the",
+       1226,
+       1867,
+       53,
+       31
+      ],
+      [
+       "status",
+       1304,
+       1875,
+       92,
+       23
+      ],
+      [
+       "hierarchy.",
+       1420,
+       1867,
+       174,
+       41
+      ],
+      [
+       "And",
+       1630,
+       1867,
+       77,
+       31
+      ],
+      [
+       "in",
+       1730,
+       1869,
+       33,
+       29
+      ],
+      [
+       "UK",
+       1787,
+       1869,
+       66,
+       29
+      ]
+     ],
+     "text": "not play such an important part in the status hierarchy. And in UK",
+     "x0": 544,
+     "x1": 1853,
+     "y0": 1867,
+     "y1": 1908,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "today",
+       545,
+       1928,
+       95,
+       40
+      ],
+      [
+       "RP",
+       658,
+       1929,
+       59,
+       30
+      ],
+      [
+       "is",
+       736,
+       1929,
+       23,
+       29
+      ],
+      [
+       "hardly",
+       777,
+       1927,
+       109,
+       41
+      ],
+      [
+       "heard",
+       904,
+       1928,
+       96,
+       30
+      ],
+      [
+       "and",
+       1018,
+       1928,
+       62,
+       30
+      ],
+      [
+       "it",
+       1097,
+       1929,
+       23,
+       29
+      ],
+      [
+       "is",
+       1138,
+       1928,
+       23,
+       30
+      ],
+      [
+       "considered",
+       1181,
+       1927,
+       187,
+       31
+      ],
+      [
+       "by",
+       1385,
+       1927,
+       43,
+       41
+      ],
+      [
+       "most",
+       1446,
+       1936,
+       84,
+       22
+      ],
+      [
+       "people",
+       1547,
+       1927,
+       116,
+       41
+      ],
+      [
+       "as",
+       1682,
+       1939,
+       29,
+       19
+      ],
+      [
+       "out-of-",
+       1730,
+       1927,
+       127,
+       31
+      ]
+     ],
+     "text": "today RP is hardly heard and it is considered by most people as out-of-",
+     "x0": 545,
+     "x1": 1857,
+     "y0": 1927,
+     "y1": 1968,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "date,",
+       545,
+       1988,
+       87,
+       37
+      ],
+      [
+       "and",
+       657,
+       1988,
+       62,
+       31
+      ],
+      [
+       "it",
+       736,
+       1989,
+       23,
+       29
+      ],
+      [
+       "certainly",
+       777,
+       1987,
+       149,
+       41
+      ],
+      [
+       "is",
+       944,
+       1989,
+       23,
+       29
+      ],
+      [
+       "no",
+       986,
+       1999,
+       44,
+       19
+      ],
+      [
+       "longer",
+       1049,
+       1987,
+       113,
+       41
+      ],
+      [
+       "a",
+       1181,
+       1999,
+       15,
+       19
+      ],
+      [
+       "marker",
+       1216,
+       1987,
+       124,
+       31
+      ],
+      [
+       "of",
+       1359,
+       1987,
+       41,
+       31
+      ],
+      [
+       "social",
+       1412,
+       1987,
+       93,
+       31
+      ],
+      [
+       "prestige",
+       1525,
+       1989,
+       133,
+       39
+      ],
+      [
+       "as",
+       1678,
+       1999,
+       29,
+       19
+      ],
+      [
+       "it",
+       1727,
+       1989,
+       23,
+       29
+      ],
+      [
+       "once",
+       1770,
+       1999,
+       82,
+       19
+      ]
+     ],
+     "text": "date, and it certainly is no longer a marker of social prestige as it once",
+     "x0": 545,
+     "x1": 1852,
+     "y0": 1987,
+     "y1": 2028,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 632,
+   "x1": 1857,
+   "y0": 963,
+   "y1": 2028,
+   "kind": "body",
+   "cells": [
+    [
+     632
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     541
+    ],
+    [
+     542
+    ],
+    [
+     542
+    ],
+    [
+     542
+    ],
+    [
+     543
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     544
+    ],
+    [
+     543
+    ],
+    [
+     545
+    ],
+    [
+     544
+    ],
+    [
+     545
+    ],
+    [
+     545
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Accent is an important marker of sociolect. A case in point is the so-called “Received Pronunciation” (RP) in British English, which had become characteristic of upper class speech throughout the country by the 19th century. For a great part of the 20th century this non- localized, particular way of pronouncing standard English was an indicator of a public school education and thus a high social status on the part of the speaker. For several decades the possession of an RP accent was extremely important because it served as a high-status marker, and also as a qualification for high-prestige employment no matter what other abilities the work might require. On the other hand, the prestige of local accents of English had been low and was not acceptable for such positions as those in the Civil Service or in the Foreign Office. Therefore, regional accents and RP took on social implications, becoming in effect social accents. However, this is a very exceptional case; in most other countries, regional accents or standard accents do not play such an important part in the status hierarchy. And in UK today RP is hardly heard and it is considered by most people as out-of- date, and it certainly is no longer a marker of social prestige as it once",
+   "size": 13.86,
+   "text": "Accent is an important marker of sociolect. A case in point is the so-called “Received Pronunciation” (RP) in British English, which had become characteristic of upper class speech throughout the country by the 19th century. For a great part of the 20th century this non- localized, particular way of pronouncing standard English was an indicator of a public school education and thus a high social status on the part of the speaker. For several decades the possession of an RP accent was extremely important because it served as a high-status marker, and also as a qualification for high-prestige employment no matter what other abilities the work might require. On the other hand, the prestige of local accents of English had been low and was not acceptable for such positions as those in the Civil Service or in the Foreign Office. Therefore, regional accents and RP took on social implications, becoming in effect social accents. However, this is a very exceptional case; in most other countries, regional accents or standard accents do not play such an important part in the status hierarchy. And in UK today RP is hardly heard and it is considered by most people as out-of- date, and it certainly is no longer a marker of social prestige as it once",
+   "nlines": 18
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "was.",
+       544,
+       2060,
+       74,
+       19
+      ]
+     ],
+     "text": "was.",
+     "x0": 544,
+     "x1": 618,
+     "y0": 2060,
+     "y1": 2079,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 544,
+   "x1": 618,
+   "y0": 2060,
+   "y1": 2079,
+   "kind": "body",
+   "cells": [
+    [
+     544
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "was.",
+   "size": 13.86,
+   "text": "was.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "8.2.1.3",
+       354,
+       2171,
+       147,
+       28
+      ]
+     ],
+     "text": "8.2.1.3",
+     "x0": 354,
+     "x1": 501,
+     "y0": 2171,
+     "y1": 2199,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Language",
+       546,
+       2171,
+       181,
+       36
+      ],
+      [
+       "and",
+       745,
+       2168,
+       66,
+       29
+      ],
+      [
+       "gender",
+       831,
+       2168,
+       128,
+       38
+      ]
+     ],
+     "text": "Language and gender",
+     "x0": 546,
+     "x1": 959,
+     "y0": 2168,
+     "y1": 2207,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 354,
+   "x1": 959,
+   "y0": 2171,
+   "y1": 2207,
+   "kind": "heading",
+   "num_x0": 354,
+   "title_x0": 546,
+   "merged_num": true,
+   "cells": [
+    [
+     354
+    ],
+    [
+     546
+    ]
+   ],
+   "style": "heading",
+   "num": "8.2.1.3",
+   "title": "Language and gender",
+   "size": 12.64,
+   "text": "8.2.1.3 Language and gender",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "It",
+       547,
+       2252,
+       25,
+       29
+      ],
+      [
+       "is",
+       588,
+       2252,
+       22,
+       29
+      ],
+      [
+       "interesting",
+       626,
+       2252,
+       184,
+       39
+      ],
+      [
+       "to",
+       824,
+       2259,
+       34,
+       22
+      ],
+      [
+       "know",
+       874,
+       2250,
+       101,
+       31
+      ],
+      [
+       "that",
+       990,
+       2250,
+       65,
+       31
+      ],
+      [
+       "the",
+       1070,
+       2250,
+       53,
+       31
+      ],
+      [
+       "language",
+       1138,
+       2249,
+       153,
+       42
+      ],
+      [
+       "used",
+       1308,
+       2250,
+       76,
+       31
+      ],
+      [
+       "by",
+       1399,
+       2250,
+       43,
+       41
+      ],
+      [
+       "men",
+       1457,
+       2261,
+       77,
+       20
+      ],
+      [
+       "and",
+       1549,
+       2250,
+       61,
+       31
+      ],
+      [
+       "women",
+       1624,
+       2261,
+       135,
+       20
+      ],
+      [
+       "have",
+       1774,
+       2250,
+       79,
+       31
+      ]
+     ],
+     "text": "It is interesting to know that the language used by men and women have",
+     "x0": 547,
+     "x1": 1853,
+     "y0": 2249,
+     "y1": 2291,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "some",
+       546,
+       2322,
+       89,
+       20
+      ],
+      [
+       "special",
+       653,
+       2311,
+       112,
+       41
+      ],
+      [
+       "features",
+       781,
+       2311,
+       132,
+       31
+      ],
+      [
+       "of",
+       930,
+       2311,
+       40,
+       31
+      ],
+      [
+       "their",
+       980,
+       2311,
+       81,
+       31
+      ],
+      [
+       "own.",
+       1077,
+       2322,
+       88,
+       20
+      ],
+      [
+       "It",
+       1195,
+       2312,
+       25,
+       30
+      ],
+      [
+       "has",
+       1236,
+       2310,
+       52,
+       32
+      ],
+      [
+       "been",
+       1304,
+       2311,
+       84,
+       31
+      ],
+      [
+       "observed",
+       1405,
+       2311,
+       155,
+       31
+      ],
+      [
+       "by",
+       1575,
+       2311,
+       43,
+       41
+      ],
+      [
+       "linguists",
+       1633,
+       2311,
+       140,
+       41
+      ],
+      [
+       "that",
+       1790,
+       2311,
+       65,
+       32
+      ]
+     ],
+     "text": "some special features of their own. It has been observed by linguists that",
+     "x0": 546,
+     "x1": 1855,
+     "y0": 2310,
+     "y1": 2352,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "women",
+       546,
+       2383,
+       134,
+       20
+      ],
+      [
+       "are",
+       704,
+       2383,
+       50,
+       20
+      ],
+      [
+       "usually",
+       784,
+       2371,
+       117,
+       41
+      ],
+      [
+       "more",
+       930,
+       2383,
+       91,
+       20
+      ],
+      [
+       "status-conscious",
+       1050,
+       2373,
+       278,
+       30
+      ],
+      [
+       "than",
+       1358,
+       2371,
+       75,
+       32
+      ],
+      [
+       "men",
+       1462,
+       2383,
+       75,
+       19
+      ],
+      [
+       "in",
+       1567,
+       2373,
+       33,
+       29
+      ],
+      [
+       "the",
+       1629,
+       2372,
+       53,
+       31
+      ],
+      [
+       "English-",
+       1712,
+       2372,
+       146,
+       41
+      ]
+     ],
+     "text": "women are usually more status-conscious than men in the English-",
+     "x0": 546,
+     "x1": 1858,
+     "y0": 2371,
+     "y1": 2413,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speaking",
+       546,
+       2432,
+       151,
+       40
+      ],
+      [
+       "world;",
+       720,
+       2432,
+       121,
+       37
+      ],
+      [
+       "therefore,",
+       872,
+       2431,
+       176,
+       38
+      ],
+      [
+       "their",
+       1080,
+       2432,
+       80,
+       30
+      ],
+      [
+       "speech",
+       1185,
+       2432,
+       116,
+       40
+      ],
+      [
+       "more",
+       1326,
+       2443,
+       91,
+       19
+      ],
+      [
+       "closely",
+       1443,
+       2432,
+       115,
+       40
+      ],
+      [
+       "approaches",
+       1584,
+       2432,
+       191,
+       40
+      ],
+      [
+       "the",
+       1801,
+       2432,
+       53,
+       30
+      ]
+     ],
+     "text": "speaking world; therefore, their speech more closely approaches the",
+     "x0": 546,
+     "x1": 1854,
+     "y0": 2431,
+     "y1": 2472,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "standard",
+       546,
+       2491,
+       144,
+       31
+      ],
+      [
+       "variety",
+       707,
+       2492,
+       119,
+       40
+      ],
+      [
+       "than",
+       844,
+       2491,
+       76,
+       31
+      ],
+      [
+       "the",
+       938,
+       2491,
+       52,
+       30
+      ],
+      [
+       "speech",
+       1009,
+       2491,
+       116,
+       41
+      ],
+      [
+       "of",
+       1144,
+       2491,
+       40,
+       30
+      ],
+      [
+       "men.",
+       1196,
+       2502,
+       87,
+       20
+      ],
+      [
+       "For",
+       1315,
+       2493,
+       60,
+       29
+      ],
+      [
+       "instance,",
+       1393,
+       2492,
+       156,
+       37
+      ],
+      [
+       "an",
+       1575,
+       2502,
+       39,
+       20
+      ],
+      [
+       "investigation",
+       1633,
+       2492,
+       223,
+       40
+      ]
+     ],
+     "text": "standard variety than the speech of men. For instance, an investigation",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 2491,
+     "y1": 2532,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       547,
+       2553,
+       33,
+       29
+      ],
+      [
+       "Norwich,",
+       600,
+       2552,
+       177,
+       37
+      ],
+      [
+       "England",
+       808,
+       2552,
+       143,
+       40
+      ],
+      [
+       "shows",
+       975,
+       2551,
+       105,
+       31
+      ],
+      [
+       "that",
+       1105,
+       2551,
+       65,
+       31
+      ],
+      [
+       "women",
+       1195,
+       2563,
+       133,
+       19
+      ],
+      [
+       "have",
+       1352,
+       2551,
+       80,
+       31
+      ],
+      [
+       "a",
+       1458,
+       2563,
+       15,
+       19
+      ],
+      [
+       "lower",
+       1498,
+       2552,
+       101,
+       30
+      ],
+      [
+       "frequency",
+       1623,
+       2551,
+       174,
+       41
+      ],
+      [
+       "of",
+       1823,
+       2551,
+       40,
+       31
+      ]
+     ],
+     "text": "in Norwich, England shows that women have a lower frequency of",
+     "x0": 547,
+     "x1": 1863,
+     "y0": 2551,
+     "y1": 2592,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "using",
+       547,
+       2613,
+       92,
+       39
+      ],
+      [
+       "-n",
+       658,
+       2623,
+       34,
+       19
+      ],
+      [
+       "for",
+       708,
+       2611,
+       49,
+       31
+      ],
+      [
+       "-ng",
+       773,
+       2623,
+       52,
+       29
+      ],
+      [
+       "than",
+       840,
+       2611,
+       74,
+       31
+      ],
+      [
+       "men",
+       930,
+       2623,
+       77,
+       19
+      ],
+      [
+       "do.",
+       1023,
+       2611,
+       53,
+       31
+      ],
+      [
+       "This",
+       1105,
+       2611,
+       77,
+       31
+      ],
+      [
+       "means",
+       1198,
+       2623,
+       107,
+       19
+      ],
+      [
+       "that",
+       1321,
+       2611,
+       65,
+       31
+      ],
+      [
+       "women",
+       1401,
+       2623,
+       135,
+       20
+      ],
+      [
+       "are",
+       1551,
+       2623,
+       49,
+       20
+      ],
+      [
+       "on",
+       1618,
+       2623,
+       43,
+       19
+      ],
+      [
+       "the",
+       1678,
+       2611,
+       53,
+       32
+      ],
+      [
+       "whole",
+       1747,
+       2612,
+       108,
+       31
+      ]
+     ],
+     "text": "using -n for -ng than men do. This means that women are on the whole",
+     "x0": 547,
+     "x1": 1855,
+     "y0": 2611,
+     "y1": 2652,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "more",
+       548,
+       2683,
+       90,
+       19
+      ],
+      [
+       "“correct”",
+       659,
+       2669,
+       173,
+       33
+      ],
+      [
+       "in",
+       862,
+       2673,
+       32,
+       29
+      ],
+      [
+       "their",
+       918,
+       2671,
+       81,
+       31
+      ],
+      [
+       "pronunciation",
+       1020,
+       2673,
+       249,
+       39
+      ],
+      [
+       "than",
+       1293,
+       2671,
+       75,
+       31
+      ],
+      [
+       "men",
+       1391,
+       2683,
+       76,
+       19
+      ],
+      [
+       "are.",
+       1491,
+       2683,
+       60,
+       19
+      ],
+      [
+       "In",
+       1588,
+       2673,
+       36,
+       29
+      ],
+      [
+       "a",
+       1648,
+       2683,
+       16,
+       19
+      ],
+      [
+       "survey",
+       1686,
+       2683,
+       113,
+       29
+      ],
+      [
+       "of",
+       1823,
+       2672,
+       40,
+       30
+      ]
+     ],
+     "text": "more “correct” in their pronunciation than men are. In a survey of",
+     "x0": 548,
+     "x1": 1863,
+     "y0": 2669,
+     "y1": 2712,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "speech",
+       548,
+       2731,
+       116,
+       40
+      ],
+      [
+       "of",
+       682,
+       2731,
+       40,
+       30
+      ],
+      [
+       "Australian",
+       732,
+       2731,
+       175,
+       30
+      ],
+      [
+       "adolescents,",
+       927,
+       2731,
+       210,
+       37
+      ],
+      [
+       "most",
+       1164,
+       2739,
+       84,
+       22
+      ],
+      [
+       "of",
+       1268,
+       2730,
+       40,
+       31
+      ],
+      [
+       "the",
+       1322,
+       2731,
+       53,
+       30
+      ],
+      [
+       "boys",
+       1395,
+       2731,
+       79,
+       40
+      ],
+      [
+       "have",
+       1495,
+       2731,
+       79,
+       31
+      ],
+      [
+       "been",
+       1594,
+       2731,
+       85,
+       30
+      ],
+      [
+       "found",
+       1698,
+       2731,
+       104,
+       31
+      ],
+      [
+       "to",
+       1822,
+       2740,
+       33,
+       22
+      ]
+     ],
+     "text": "speech of Australian adolescents, most of the boys have been found to",
+     "x0": 548,
+     "x1": 1855,
+     "y0": 2730,
+     "y1": 2771,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 547,
+   "x1": 1863,
+   "y0": 2249,
+   "y1": 2771,
+   "kind": "body",
+   "cells": [
+    [
+     547
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     547
+    ],
+    [
+     547
+    ],
+    [
+     548
+    ],
+    [
+     548
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "It is interesting to know that the language used by men and women have some special features of their own. It has been observed by linguists that women are usually more status-conscious than men in the English- speaking world; therefore, their speech more closely approaches the standard variety than the speech of men. For instance, an investigation in Norwich, England shows that women have a lower frequency of using -n for -ng than men do. This means that women are on the whole more “correct” in their pronunciation than men are. In a survey of speech of Australian adolescents, most of the boys have been found to",
+   "size": 13.86,
+   "text": "It is interesting to know that the language used by men and women have some special features of their own. It has been observed by linguists that women are usually more status-conscious than men in the English- speaking world; therefore, their speech more closely approaches the standard variety than the speech of men. For instance, an investigation in Norwich, England shows that women have a lower frequency of using -n for -ng than men do. This means that women are on the whole more “correct” in their pronunciation than men are. In a survey of speech of Australian adolescents, most of the boys have been found to",
+   "nlines": 9
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+12.3.3.2 Morphological processing
+
+Psycholinguistic research reveals that like phonemic units morphological
+structures also play a substantial role in the representation of words in the
+mind and in word recognition. In the recognition of multimorphemic
+words (compound words, derivational words and inflectional words),
+which are composed of two or more morphemes, individual
+morphemes are automatically activated. Priming experiments show that
+when a subject is exposed to a multimorphemic word such as boyish, the
+activation of that word in the mind automatically activates the lexical
+entry for its root boy, which results in its showing a faster response time
+as the target in a lexical decision task. They also show that the
+presentation of a compound such as crowbar will produce a priming effect
+for the subsequent lexical decision time for a word such as bird. For this
+priming effect to take place, the morpheme crow would have to be
+individually activated during word recognition because, as a whole, the
+compound crowbar has nothing to do with birds.
+
+Selectional restrictions. In English morphology, there are some
+restrictions when affixes are attached to stems. For example, the suffix
+-en can be attached to a monosyllabic adjective which ends in a stop, a
+fricative or an affricate to form verbs but not to disyllabic or multisyllabic
+words or monosyllabic words which do not end in a stop, a fricative or
+an affricate. Research shows that knowledge of such  selectional
+restrictions of affixes does indeed form part of the word-processing
+system. For example, in an experiment in morphological processing,
+subjects were presented with nonsense roots (roots which do not exist )
+that had prefixes and suffixes attached to them. Some of the words
+presented are morphologically permissible while others are
+impermissible. It was found that response times were significantly longer
+for the impermissible nonsense words than for the morphologically
+permissible words.
+
+Hierarchical structure. In English, multimorphemic words are
+not formed by attaching all the affixes to a root at a time. For different
+words, affixes are added in different order. For example, the word
+uneatable is derived by first attaching the suffix -able to the root eat and
+then adding the prefix un- while the word refillable is formed by first
+attaching re- to fill and then adding the suffix -able. That is to say
+multimorphemic words have hierarchical structures. However, does the
+representation of such words in the mind also represent such structures?
+Priming experiments have been used to investigate this question. In the
+experiments, stimuli such as refillable and uneatable, which are formed
+
+differently , are presented. Subjects were first shown the right substrings
+
+Chapter 12 Language and the Brain | 185

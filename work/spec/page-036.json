@@ -1,0 +1,2508 @@
+{
+ "page": 36,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 645,
+ "right_margin": 1866,
+ "body_size": 12.85,
+ "leading": 62,
+ "gap_med": 21.0,
+ "banners": [],
+ "footers": [
+  {
+   "text": "A New Concise Course in Linguistics for Students of English",
+   "x0": 219,
+   "x1": 909,
+   "y0": 2893,
+   "y1": 2926
+  },
+  {
+   "text": "146",
+   "x0": 93,
+   "x1": 158,
+   "y0": 2896,
+   "y1": 2924
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Secondly,",
+       638,
+       272,
+       177,
+       41
+      ],
+      [
+       "the",
+       843,
+       272,
+       53,
+       32
+      ],
+      [
+       "cognitive",
+       923,
+       273,
+       161,
+       40
+      ],
+      [
+       "factors",
+       1112,
+       272,
+       111,
+       31
+      ],
+      [
+       "determine",
+       1249,
+       272,
+       177,
+       31
+      ],
+      [
+       "how",
+       1452,
+       271,
+       79,
+       31
+      ],
+      [
+       "the",
+       1558,
+       271,
+       52,
+       31
+      ],
+      [
+       "child",
+       1638,
+       271,
+       84,
+       31
+      ],
+      [
+       "makes",
+       1748,
+       271,
+       107,
+       31
+      ]
+     ],
+     "text": "Secondly, the cognitive factors determine how the child makes",
+     "x0": 638,
+     "x1": 1855,
+     "y0": 271,
+     "y1": 313,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sense",
+       546,
+       346,
+       87,
+       20
+      ],
+      [
+       "of",
+       652,
+       334,
+       40,
+       31
+      ],
+      [
+       "the",
+       704,
+       334,
+       53,
+       31
+      ],
+      [
+       "linguistic",
+       776,
+       334,
+       156,
+       40
+      ],
+      [
+       "system",
+       951,
+       342,
+       115,
+       32
+      ],
+      [
+       "himself",
+       1083,
+       333,
+       131,
+       31
+      ],
+      [
+       "instead",
+       1225,
+       333,
+       119,
+       31
+      ],
+      [
+       "of",
+       1362,
+       333,
+       40,
+       31
+      ],
+      [
+       "what",
+       1413,
+       333,
+       86,
+       31
+      ],
+      [
+       "meanings",
+       1517,
+       334,
+       163,
+       39
+      ],
+      [
+       "the",
+       1699,
+       332,
+       53,
+       31
+      ],
+      [
+       "child",
+       1770,
+       332,
+       86,
+       31
+      ]
+     ],
+     "text": "sense of the linguistic system himself instead of what meanings the child",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 332,
+     "y1": 374,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "perceives",
+       546,
+       397,
+       160,
+       39
+      ],
+      [
+       "and",
+       727,
+       395,
+       62,
+       31
+      ],
+      [
+       "expresses.",
+       812,
+       406,
+       168,
+       29
+      ],
+      [
+       "Many",
+       1014,
+       396,
+       103,
+       38
+      ],
+      [
+       "careful",
+       1141,
+       394,
+       115,
+       30
+      ],
+      [
+       "studies",
+       1279,
+       394,
+       115,
+       30
+      ],
+      [
+       "of",
+       1418,
+       393,
+       40,
+       31
+      ],
+      [
+       "children’s",
+       1475,
+       393,
+       168,
+       31
+      ],
+      [
+       "acquisition",
+       1667,
+       395,
+       189,
+       38
+      ]
+     ],
+     "text": "perceives and expresses. Many careful studies of children’s acquisition",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 393,
+     "y1": 436,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sequences",
+       546,
+       467,
+       173,
+       29
+      ],
+      [
+       "and",
+       740,
+       456,
+       62,
+       30
+      ],
+      [
+       "errors",
+       827,
+       467,
+       99,
+       19
+      ],
+      [
+       "in",
+       950,
+       457,
+       34,
+       29
+      ],
+      [
+       "various",
+       1008,
+       456,
+       124,
+       30
+      ],
+      [
+       "languages",
+       1156,
+       455,
+       167,
+       40
+      ],
+      [
+       "have",
+       1347,
+       455,
+       80,
+       30
+      ],
+      [
+       "revealed",
+       1452,
+       455,
+       146,
+       30
+      ],
+      [
+       "that",
+       1622,
+       454,
+       65,
+       31
+      ],
+      [
+       "children",
+       1713,
+       454,
+       143,
+       31
+      ]
+     ],
+     "text": "sequences and errors in various languages have revealed that children",
+     "x0": 546,
+     "x1": 1856,
+     "y0": 454,
+     "y1": 496,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "have",
+       546,
+       517,
+       80,
+       31
+      ],
+      [
+       "some",
+       645,
+       528,
+       90,
+       20
+      ],
+      [
+       "“",
+       760,
+       515,
+       15,
+       11
+      ],
+      [
+       "operating",
+       788,
+       518,
+       166,
+       39
+      ],
+      [
+       "principles”",
+       976,
+       513,
+       191,
+       44
+      ],
+      [
+       "for",
+       1197,
+       516,
+       49,
+       30
+      ],
+      [
+       "making",
+       1269,
+       516,
+       130,
+       40
+      ],
+      [
+       "sense",
+       1421,
+       527,
+       87,
+       19
+      ],
+      [
+       "of",
+       1532,
+       515,
+       41,
+       31
+      ],
+      [
+       "language",
+       1588,
+       515,
+       152,
+       41
+      ],
+      [
+       "data.",
+       1764,
+       516,
+       79,
+       30
+      ]
+     ],
+     "text": "have some “ operating principles” for making sense of language data.",
+     "x0": 546,
+     "x1": 1843,
+     "y0": 513,
+     "y1": 557,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "For",
+       548,
+       580,
+       60,
+       29
+      ],
+      [
+       "example,",
+       626,
+       578,
+       162,
+       41
+      ],
+      [
+       "most",
+       812,
+       586,
+       84,
+       22
+      ],
+      [
+       "children",
+       914,
+       577,
+       143,
+       31
+      ],
+      [
+       "experience",
+       1076,
+       579,
+       189,
+       39
+      ],
+      [
+       "the",
+       1286,
+       577,
+       52,
+       31
+      ],
+      [
+       "following",
+       1358,
+       577,
+       168,
+       40
+      ],
+      [
+       "similar",
+       1545,
+       577,
+       114,
+       31
+      ],
+      [
+       "process",
+       1678,
+       588,
+       124,
+       30
+      ],
+      [
+       "of",
+       1823,
+       576,
+       40,
+       32
+      ]
+     ],
+     "text": "For example, most children experience the following similar process of",
+     "x0": 548,
+     "x1": 1863,
+     "y0": 576,
+     "y1": 619,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "learning",
+       546,
+       640,
+       142,
+       40
+      ],
+      [
+       "the",
+       706,
+       640,
+       53,
+       31
+      ],
+      [
+       "negative",
+       778,
+       641,
+       145,
+       39
+      ],
+      [
+       "form.",
+       942,
+       639,
+       94,
+       31
+      ]
+     ],
+     "text": "learning the negative form.",
+     "x0": 546,
+     "x1": 1036,
+     "y0": 639,
+     "y1": 680,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 638,
+   "x1": 1863,
+   "y0": 271,
+   "y1": 680,
+   "kind": "body",
+   "cells": [
+    [
+     638
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     546
+    ],
+    [
+     548
+    ],
+    [
+     546
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Secondly, the cognitive factors determine how the child makes sense of the linguistic system himself instead of what meanings the child perceives and expresses. Many careful studies of children’s acquisition sequences and errors in various languages have revealed that children have some “ operating principles” for making sense of language data. For example, most children experience the following similar process of learning the negative form.",
+   "size": 12.85,
+   "text": "Secondly, the cognitive factors determine how the child makes sense of the linguistic system himself instead of what meanings the child perceives and expresses. Many careful studies of children’s acquisition sequences and errors in various languages have revealed that children have some “ operating principles” for making sense of language data. For example, most children experience the following similar process of learning the negative form.",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "i.",
+       639,
+       764,
+       25,
+       30
+      ],
+      [
+       "At",
+       700,
+       765,
+       42,
+       29
+      ],
+      [
+       "first,",
+       760,
+       763,
+       80,
+       39
+      ],
+      [
+       "the",
+       864,
+       763,
+       54,
+       31
+      ],
+      [
+       "negative",
+       936,
+       764,
+       144,
+       40
+      ],
+      [
+       "element",
+       1100,
+       763,
+       139,
+       31
+      ],
+      [
+       "is",
+       1256,
+       764,
+       23,
+       29
+      ],
+      [
+       "not",
+       1297,
+       771,
+       58,
+       22
+      ],
+      [
+       "part",
+       1372,
+       771,
+       67,
+       32
+      ],
+      [
+       "of",
+       1457,
+       762,
+       40,
+       31
+      ],
+      [
+       "the",
+       1508,
+       762,
+       54,
+       31
+      ],
+      [
+       "structure",
+       1580,
+       771,
+       153,
+       22
+      ],
+      [
+       "of",
+       1752,
+       762,
+       40,
+       31
+      ],
+      [
+       "the",
+       1803,
+       762,
+       53,
+       31
+      ]
+     ],
+     "text": "i. At first, the negative element is not part of the structure of the",
+     "x0": 639,
+     "x1": 1856,
+     "y0": 762,
+     "y1": 804,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "sentences.",
+       547,
+       833,
+       174,
+       23
+      ],
+      [
+       "It",
+       753,
+       826,
+       25,
+       29
+      ],
+      [
+       "is",
+       796,
+       826,
+       23,
+       30
+      ],
+      [
+       "simply",
+       837,
+       825,
+       114,
+       40
+      ],
+      [
+       "attached",
+       969,
+       824,
+       144,
+       32
+      ],
+      [
+       "to",
+       1131,
+       832,
+       33,
+       23
+      ],
+      [
+       "the",
+       1184,
+       824,
+       53,
+       31
+      ],
+      [
+       "beginning",
+       1255,
+       824,
+       177,
+       41
+      ],
+      [
+       "or",
+       1450,
+       835,
+       37,
+       20
+      ],
+      [
+       "end,",
+       1504,
+       824,
+       80,
+       39
+      ],
+      [
+       "as",
+       1608,
+       835,
+       29,
+       20
+      ],
+      [
+       "in;",
+       1655,
+       825,
+       50,
+       35
+      ]
+     ],
+     "text": "sentences. It is simply attached to the beginning or end, as in;",
+     "x0": 547,
+     "x1": 1705,
+     "y0": 824,
+     "y1": 865,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 639,
+   "x1": 1856,
+   "y0": 762,
+   "y1": 865,
+   "kind": "body",
+   "cells": [
+    [
+     639
+    ],
+    [
+     547
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "i. At first, the negative element is not part of the structure of the sentences. It is simply attached to the beginning or end, as in;",
+   "size": 13.38,
+   "text": "i. At first, the negative element is not part of the structure of the sentences. It is simply attached to the beginning or end, as in;",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(10-5)",
+       644,
+       907,
+       146,
+       40
+      ],
+      [
+       "No",
+       824,
+       911,
+       58,
+       29
+      ],
+      [
+       "singing",
+       901,
+       910,
+       125,
+       39
+      ],
+      [
+       "song.",
+       1043,
+       920,
+       89,
+       29
+      ]
+     ],
+     "text": "(10-5) No singing song.",
+     "x0": 644,
+     "x1": 1132,
+     "y0": 907,
+     "y1": 949,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 644,
+   "x1": 1132,
+   "y0": 907,
+   "y1": 949,
+   "kind": "example",
+   "cells": [
+    [
+     644,
+     790
+    ]
+   ],
+   "style": "example",
+   "num": "10-5",
+   "title": "No singing song.",
+   "size": 14.5,
+   "text": "(10-5) No singing song.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "No",
+       826,
+       972,
+       56,
+       29
+      ],
+      [
+       "the",
+       902,
+       970,
+       53,
+       31
+      ],
+      [
+       "sun",
+       974,
+       981,
+       57,
+       20
+      ],
+      [
+       "shining.",
+       1050,
+       970,
+       136,
+       40
+      ]
+     ],
+     "text": "No the sun shining.",
+     "x0": 826,
+     "x1": 1186,
+     "y0": 970,
+     "y1": 1010,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 826,
+   "x1": 1186,
+   "y0": 970,
+   "y1": 1010,
+   "kind": "body",
+   "cells": [
+    [
+     826
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "No the sun shining.",
+   "size": 13.15,
+   "text": "No the sun shining.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "ii.",
+       640,
+       1055,
+       38,
+       30
+      ],
+      [
+       "The",
+       715,
+       1054,
+       72,
+       31
+      ],
+      [
+       "negative",
+       807,
+       1056,
+       144,
+       39
+      ],
+      [
+       "element",
+       972,
+       1054,
+       139,
+       31
+      ],
+      [
+       "is",
+       1130,
+       1056,
+       23,
+       29
+      ],
+      [
+       "inserted",
+       1173,
+       1054,
+       136,
+       31
+      ],
+      [
+       "into",
+       1328,
+       1056,
+       68,
+       29
+      ],
+      [
+       "the",
+       1416,
+       1054,
+       54,
+       31
+      ],
+      [
+       "sentence.",
+       1490,
+       1063,
+       159,
+       22
+      ],
+      [
+       "Instead",
+       1683,
+       1054,
+       122,
+       31
+      ],
+      [
+       "of",
+       1824,
+       1054,
+       40,
+       31
+      ]
+     ],
+     "text": "ii. The negative element is inserted into the sentence. Instead of",
+     "x0": 640,
+     "x1": 1864,
+     "y0": 1054,
+     "y1": 1095,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "no",
+       550,
+       1128,
+       36,
+       19
+      ],
+      [
+       "or",
+       604,
+       1128,
+       37,
+       19
+      ],
+      [
+       "not,",
+       660,
+       1123,
+       64,
+       31
+      ],
+      [
+       "children",
+       751,
+       1116,
+       141,
+       31
+      ],
+      [
+       "may",
+       914,
+       1127,
+       72,
+       29
+      ],
+      [
+       "use",
+       1007,
+       1127,
+       54,
+       19
+      ],
+      [
+       "don’t",
+       1083,
+       1115,
+       82,
+       31
+      ],
+      [
+       "or",
+       1184,
+       1127,
+       36,
+       19
+      ],
+      [
+       "can’t,",
+       1241,
+       1117,
+       91,
+       37
+      ],
+      [
+       "but",
+       1358,
+       1115,
+       58,
+       31
+      ],
+      [
+       "they",
+       1437,
+       1115,
+       75,
+       41
+      ],
+      [
+       "do",
+       1533,
+       1116,
+       43,
+       30
+      ],
+      [
+       "not",
+       1598,
+       1124,
+       58,
+       22
+      ],
+      [
+       "yet",
+       1676,
+       1124,
+       53,
+       32
+      ],
+      [
+       "inflect",
+       1750,
+       1115,
+       108,
+       32
+      ]
+     ],
+     "text": "no or not, children may use don’t or can’t, but they do not yet inflect",
+     "x0": 550,
+     "x1": 1858,
+     "y0": 1115,
+     "y1": 1156,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "these",
+       549,
+       1178,
+       86,
+       30
+      ],
+      [
+       "for",
+       654,
+       1177,
+       50,
+       31
+      ],
+      [
+       "different",
+       722,
+       1177,
+       147,
+       31
+      ],
+      [
+       "persons",
+       886,
+       1188,
+       129,
+       30
+      ],
+      [
+       "or",
+       1035,
+       1189,
+       36,
+       19
+      ],
+      [
+       "tenses:",
+       1089,
+       1185,
+       117,
+       27
+      ]
+     ],
+     "text": "these for different persons or tenses:",
+     "x0": 549,
+     "x1": 1206,
+     "y0": 1177,
+     "y1": 1218,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 640,
+   "x1": 1864,
+   "y0": 1054,
+   "y1": 1218,
+   "kind": "body",
+   "cells": [
+    [
+     640
+    ],
+    [
+     550
+    ],
+    [
+     549
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "ii. The negative element is inserted into the sentence. Instead of no or not, children may use don’t or can’t, but they do not yet inflect these for different persons or tenses:",
+   "size": 12.85,
+   "text": "ii. The negative element is inserted into the sentence. Instead of no or not, children may use don’t or can’t, but they do not yet inflect these for different persons or tenses:",
+   "nlines": 3
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "I",
+       642,
+       1263,
+       16,
+       28
+      ],
+      [
+       "no",
+       673,
+       1272,
+       36,
+       20
+      ],
+      [
+       "want",
+       728,
+       1268,
+       78,
+       24
+      ],
+      [
+       "envelope.",
+       823,
+       1261,
+       141,
+       41
+      ]
+     ],
+     "text": "I no want envelope.",
+     "x0": 642,
+     "x1": 964,
+     "y0": 1261,
+     "y1": 1302,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 642,
+   "x1": 964,
+   "y0": 1261,
+   "y1": 1302,
+   "kind": "body",
+   "cells": [
+    [
+     642
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "I no want envelope.",
+   "size": 11.6,
+   "text": "I no want envelope.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "He",
+       642,
+       1324,
+       49,
+       29
+      ],
+      [
+       "no",
+       709,
+       1334,
+       36,
+       19
+      ],
+      [
+       "bite",
+       764,
+       1323,
+       54,
+       30
+      ],
+      [
+       "you.",
+       836,
+       1334,
+       66,
+       29
+      ]
+     ],
+     "text": "He no bite you.",
+     "x0": 642,
+     "x1": 902,
+     "y0": 1323,
+     "y1": 1363,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 642,
+   "x1": 902,
+   "y0": 1323,
+   "y1": 1363,
+   "kind": "body",
+   "cells": [
+    [
+     642
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "He no bite you.",
+   "size": 11.98,
+   "text": "He no bite you.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "He",
+       641,
+       1386,
+       50,
+       29
+      ],
+      [
+       "don’t",
+       709,
+       1384,
+       82,
+       31
+      ],
+      [
+       "want",
+       808,
+       1392,
+       78,
+       23
+      ],
+      [
+       "it.",
+       904,
+       1386,
+       29,
+       29
+      ]
+     ],
+     "text": "He don’t want it.",
+     "x0": 641,
+     "x1": 933,
+     "y0": 1384,
+     "y1": 1415,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 641,
+   "x1": 933,
+   "y0": 1384,
+   "y1": 1415,
+   "kind": "body",
+   "cells": [
+    [
+     641
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "He don’t want it.",
+   "size": 12.24,
+   "text": "He don’t want it.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "iii.",
+       641,
+       1469,
+       51,
+       30
+      ],
+      [
+       "Children",
+       744,
+       1468,
+       156,
+       31
+      ],
+      [
+       "begin",
+       918,
+       1469,
+       98,
+       40
+      ],
+      [
+       "to",
+       1036,
+       1477,
+       33,
+       22
+      ],
+      [
+       "produce",
+       1090,
+       1468,
+       143,
+       41
+      ],
+      [
+       "the",
+       1255,
+       1468,
+       53,
+       31
+      ],
+      [
+       "appropriate",
+       1329,
+       1470,
+       197,
+       39
+      ],
+      [
+       "part",
+       1547,
+       1477,
+       67,
+       32
+      ],
+      [
+       "of",
+       1635,
+       1469,
+       41,
+       31
+      ],
+      [
+       "do,",
+       1691,
+       1469,
+       50,
+       38
+      ],
+      [
+       "be",
+       1770,
+       1469,
+       32,
+       31
+      ],
+      [
+       "or",
+       1823,
+       1481,
+       36,
+       19
+      ]
+     ],
+     "text": "iii. Children begin to produce the appropriate part of do, be or",
+     "x0": 641,
+     "x1": 1859,
+     "y0": 1468,
+     "y1": 1509,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       550,
+       1530,
+       53,
+       30
+      ],
+      [
+       "model",
+       622,
+       1530,
+       110,
+       30
+      ],
+      [
+       "verbs,",
+       750,
+       1530,
+       108,
+       37
+      ],
+      [
+       "to",
+       882,
+       1538,
+       33,
+       22
+      ],
+      [
+       "suit",
+       934,
+       1531,
+       60,
+       29
+      ],
+      [
+       "the",
+       1012,
+       1530,
+       53,
+       30
+      ],
+      [
+       "person",
+       1083,
+       1540,
+       117,
+       30
+      ],
+      [
+       "or",
+       1218,
+       1541,
+       37,
+       19
+      ],
+      [
+       "tense;",
+       1272,
+       1538,
+       104,
+       27
+      ]
+     ],
+     "text": "the model verbs, to suit the person or tense;",
+     "x0": 550,
+     "x1": 1376,
+     "y0": 1530,
+     "y1": 1570,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 641,
+   "x1": 1859,
+   "y0": 1468,
+   "y1": 1570,
+   "kind": "body",
+   "cells": [
+    [
+     641
+    ],
+    [
+     550
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "iii. Children begin to produce the appropriate part of do, be or the model verbs, to suit the person or tense;",
+   "size": 13.47,
+   "text": "iii. Children begin to produce the appropriate part of do, be or the model verbs, to suit the person or tense;",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "You",
+       646,
+       1614,
+       60,
+       29
+      ],
+      [
+       "don’t",
+       727,
+       1613,
+       81,
+       30
+      ],
+      [
+       "want",
+       826,
+       1619,
+       77,
+       24
+      ],
+      [
+       "some",
+       919,
+       1624,
+       77,
+       19
+      ],
+      [
+       "supper.",
+       1013,
+       1624,
+       110,
+       29
+      ]
+     ],
+     "text": "You don’t want some supper.",
+     "x0": 646,
+     "x1": 1123,
+     "y0": 1613,
+     "y1": 1653,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 646,
+   "x1": 1123,
+   "y0": 1613,
+   "y1": 1653,
+   "kind": "body",
+   "cells": [
+    [
+     646
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "You don’t want some supper.",
+   "size": 11.48,
+   "text": "You don’t want some supper.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Paul",
+       643,
+       1674,
+       74,
+       30
+      ],
+      [
+       "didn’t",
+       735,
+       1674,
+       94,
+       30
+      ],
+      [
+       "laugh.",
+       847,
+       1674,
+       94,
+       40
+      ]
+     ],
+     "text": "Paul didn’t laugh.",
+     "x0": 643,
+     "x1": 941,
+     "y0": 1674,
+     "y1": 1714,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 643,
+   "x1": 941,
+   "y0": 1674,
+   "y1": 1714,
+   "kind": "body",
+   "cells": [
+    [
+     643
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Paul didn’t laugh.",
+   "size": 11.86,
+   "text": "Paul didn’t laugh.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "I",
+       643,
+       1737,
+       15,
+       28
+      ],
+      [
+       "am",
+       673,
+       1747,
+       47,
+       19
+      ],
+      [
+       "not",
+       740,
+       1742,
+       49,
+       24
+      ],
+      [
+       "a",
+       806,
+       1747,
+       16,
+       19
+      ],
+      [
+       "doctor.",
+       841,
+       1735,
+       98,
+       31
+      ]
+     ],
+     "text": "I am not a doctor.",
+     "x0": 643,
+     "x1": 939,
+     "y0": 1735,
+     "y1": 1766,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 643,
+   "x1": 939,
+   "y0": 1735,
+   "y1": 1766,
+   "kind": "body",
+   "cells": [
+    [
+     643
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "I am not a doctor.",
+   "size": 11.87,
+   "text": "I am not a doctor.",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "(",
+       646,
+       1794,
+       12,
+       41
+      ],
+      [
+       "Adapted",
+       670,
+       1797,
+       147,
+       41
+      ],
+      [
+       "from",
+       834,
+       1797,
+       86,
+       31
+      ],
+      [
+       "Littlewood,",
+       936,
+       1797,
+       211,
+       38
+      ],
+      [
+       "1986:",
+       1172,
+       1798,
+       96,
+       30
+      ],
+      [
+       "11)",
+       1284,
+       1795,
+       61,
+       41
+      ]
+     ],
+     "text": "( Adapted from Littlewood, 1986: 11)",
+     "x0": 646,
+     "x1": 1345,
+     "y0": 1794,
+     "y1": 1838,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 646,
+   "x1": 1345,
+   "y0": 1794,
+   "y1": 1838,
+   "kind": "body",
+   "cells": [
+    [
+     646
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "( Adapted from Littlewood, 1986: 11)",
+   "size": 13.09,
+   "text": "( Adapted from Littlewood, 1986: 11)",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "However,",
+       643,
+       1883,
+       183,
+       37
+      ],
+      [
+       "there",
+       853,
+       1881,
+       88,
+       31
+      ],
+      [
+       "also",
+       963,
+       1881,
+       62,
+       31
+      ],
+      [
+       "exist",
+       1048,
+       1883,
+       77,
+       29
+      ],
+      [
+       "some",
+       1146,
+       1893,
+       89,
+       19
+      ],
+      [
+       "extreme",
+       1257,
+       1890,
+       141,
+       23
+      ],
+      [
+       "cases",
+       1421,
+       1893,
+       80,
+       20
+      ],
+      [
+       "in",
+       1522,
+       1883,
+       33,
+       29
+      ],
+      [
+       "which",
+       1576,
+       1882,
+       109,
+       31
+      ],
+      [
+       "language",
+       1706,
+       1882,
+       152,
+       41
+      ]
+     ],
+     "text": "However, there also exist some extreme cases in which language",
+     "x0": 643,
+     "x1": 1858,
+     "y0": 1881,
+     "y1": 1923,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "development",
+       551,
+       1944,
+       229,
+       40
+      ],
+      [
+       "progresses",
+       809,
+       1955,
+       175,
+       29
+      ],
+      [
+       "either",
+       1019,
+       1944,
+       100,
+       30
+      ],
+      [
+       "in",
+       1152,
+       1945,
+       32,
+       29
+      ],
+      [
+       "the",
+       1218,
+       1944,
+       53,
+       31
+      ],
+      [
+       "absence",
+       1305,
+       1944,
+       132,
+       31
+      ],
+      [
+       "of",
+       1472,
+       1944,
+       40,
+       31
+      ],
+      [
+       "normal",
+       1539,
+       1944,
+       124,
+       31
+      ],
+      [
+       "cognitive",
+       1697,
+       1946,
+       161,
+       39
+      ]
+     ],
+     "text": "development progresses either in the absence of normal cognitive",
+     "x0": 551,
+     "x1": 1858,
+     "y0": 1944,
+     "y1": 1985,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "development",
+       551,
+       2005,
+       229,
+       42
+      ],
+      [
+       "or",
+       798,
+       2017,
+       36,
+       19
+      ],
+      [
+       "with",
+       850,
+       2005,
+       78,
+       31
+      ],
+      [
+       "mental",
+       946,
+       2006,
+       118,
+       31
+      ],
+      [
+       "impairment.",
+       1080,
+       2007,
+       212,
+       40
+      ],
+      [
+       "Such",
+       1322,
+       2006,
+       85,
+       31
+      ],
+      [
+       "cases",
+       1424,
+       2017,
+       80,
+       20
+      ],
+      [
+       "suggest",
+       1520,
+       2014,
+       124,
+       33
+      ],
+      [
+       "that",
+       1661,
+       2006,
+       65,
+       32
+      ],
+      [
+       "certain",
+       1742,
+       2008,
+       116,
+       30
+      ]
+     ],
+     "text": "development or with mental impairment. Such cases suggest that certain",
+     "x0": 551,
+     "x1": 1858,
+     "y0": 2005,
+     "y1": 2047,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "aspects",
+       551,
+       2076,
+       116,
+       32
+      ],
+      [
+       "of",
+       691,
+       2067,
+       40,
+       31
+      ],
+      [
+       "language",
+       748,
+       2067,
+       152,
+       41
+      ],
+      [
+       "(in",
+       930,
+       2065,
+       59,
+       40
+      ],
+      [
+       "morphology",
+       1014,
+       2068,
+       218,
+       40
+      ],
+      [
+       "and",
+       1256,
+       2068,
+       62,
+       31
+      ],
+      [
+       "syntax)",
+       1342,
+       2066,
+       131,
+       42
+      ],
+      [
+       "are",
+       1506,
+       2080,
+       50,
+       19
+      ],
+      [
+       "independent",
+       1582,
+       2069,
+       218,
+       40
+      ],
+      [
+       "of",
+       1826,
+       2069,
+       40,
+       31
+      ]
+     ],
+     "text": "aspects of language (in morphology and syntax) are independent of",
+     "x0": 551,
+     "x1": 1866,
+     "y0": 2065,
+     "y1": 2109,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "non-linguistic",
+       552,
+       2128,
+       241,
+       41
+      ],
+      [
+       "types",
+       814,
+       2137,
+       87,
+       32
+      ],
+      [
+       "of",
+       924,
+       2129,
+       41,
+       31
+      ],
+      [
+       "cognitive",
+       981,
+       2130,
+       161,
+       39
+      ],
+      [
+       "development,",
+       1165,
+       2129,
+       245,
+       41
+      ],
+      [
+       "which",
+       1438,
+       2130,
+       110,
+       30
+      ],
+      [
+       "implies",
+       1571,
+       2130,
+       123,
+       41
+      ],
+      [
+       "that",
+       1718,
+       2130,
+       64,
+       31
+      ],
+      [
+       "the",
+       1806,
+       2131,
+       53,
+       30
+      ]
+     ],
+     "text": "non-linguistic types of cognitive development, which implies that the",
+     "x0": 552,
+     "x1": 1859,
+     "y0": 2128,
+     "y1": 2171,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "mental",
+       551,
+       2190,
+       118,
+       31
+      ],
+      [
+       "mechanisms",
+       687,
+       2190,
+       210,
+       31
+      ],
+      [
+       "responsible",
+       917,
+       2191,
+       191,
+       41
+      ],
+      [
+       "for",
+       1130,
+       2191,
+       49,
+       31
+      ],
+      [
+       "the",
+       1200,
+       2191,
+       52,
+       31
+      ],
+      [
+       "acquisition",
+       1274,
+       2193,
+       188,
+       39
+      ],
+      [
+       "of",
+       1484,
+       2191,
+       39,
+       31
+      ],
+      [
+       "those",
+       1538,
+       2192,
+       90,
+       31
+      ],
+      [
+       "parts",
+       1650,
+       2200,
+       79,
+       33
+      ],
+      [
+       "of",
+       1751,
+       2192,
+       40,
+       31
+      ],
+      [
+       "the",
+       1806,
+       2192,
+       53,
+       31
+      ]
+     ],
+     "text": "mental mechanisms responsible for the acquisition of those parts of the",
+     "x0": 551,
+     "x1": 1859,
+     "y0": 2190,
+     "y1": 2233,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "grammar",
+       551,
+       2263,
+       157,
+       29
+      ],
+      [
+       "are",
+       733,
+       2264,
+       50,
+       19
+      ],
+      [
+       "relatively",
+       812,
+       2252,
+       158,
+       41
+      ],
+      [
+       "autonomous",
+       999,
+       2261,
+       217,
+       22
+      ],
+      [
+       "and",
+       1245,
+       2253,
+       61,
+       30
+      ],
+      [
+       "that",
+       1336,
+       2253,
+       64,
+       31
+      ],
+      [
+       "their",
+       1431,
+       2253,
+       80,
+       31
+      ],
+      [
+       "operation",
+       1540,
+       2255,
+       167,
+       39
+      ],
+      [
+       "neither",
+       1736,
+       2254,
+       124,
+       31
+      ]
+     ],
+     "text": "grammar are relatively autonomous and that their operation neither",
+     "x0": 551,
+     "x1": 1860,
+     "y0": 2252,
+     "y1": 2294,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "follows",
+       550,
+       2313,
+       126,
+       31
+      ],
+      [
+       "from",
+       694,
+       2314,
+       86,
+       30
+      ],
+      [
+       "nor",
+       798,
+       2326,
+       60,
+       18
+      ],
+      [
+       "guarantees",
+       875,
+       2323,
+       181,
+       32
+      ],
+      [
+       "general",
+       1075,
+       2314,
+       125,
+       41
+      ],
+      [
+       "cognitive",
+       1219,
+       2316,
+       160,
+       39
+      ],
+      [
+       "development.",
+       1399,
+       2315,
+       239,
+       41
+      ]
+     ],
+     "text": "follows from nor guarantees general cognitive development.",
+     "x0": 550,
+     "x1": 1638,
+     "y0": 2313,
+     "y1": 2356,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 643,
+   "x1": 1866,
+   "y0": 1881,
+   "y1": 2356,
+   "kind": "body",
+   "cells": [
+    [
+     643
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ],
+    [
+     552
+    ],
+    [
+     551
+    ],
+    [
+     551
+    ],
+    [
+     550
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "However, there also exist some extreme cases in which language development progresses either in the absence of normal cognitive development or with mental impairment. Such cases suggest that certain aspects of language (in morphology and syntax) are independent of non-linguistic types of cognitive development, which implies that the mental mechanisms responsible for the acquisition of those parts of the grammar are relatively autonomous and that their operation neither follows from nor guarantees general cognitive development.",
+   "size": 12.81,
+   "text": "However, there also exist some extreme cases in which language development progresses either in the absence of normal cognitive development or with mental impairment. Such cases suggest that certain aspects of language (in morphology and syntax) are independent of non-linguistic types of cognitive development, which implies that the mental mechanisms responsible for the acquisition of those parts of the grammar are relatively autonomous and that their operation neither follows from nor guarantees general cognitive development.",
+   "nlines": 8
+  }
+ ]
+}

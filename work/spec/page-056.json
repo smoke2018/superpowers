@@ -1,0 +1,1490 @@
+{
+ "page": 56,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1875,
+ "body_size": 16.25,
+ "leading": 69,
+ "gap_med": 27,
+ "banners": [],
+ "footers": [
+  {
+   "text": "170 | A New Concise Course in Linguistics for Students of English",
+   "x0": 50,
+   "x1": 889,
+   "y0": 2927,
+   "y1": 2970
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "LANGUAGE",
+       648,
+       447,
+       706,
+       98
+      ],
+      [
+       "AND",
+       1408,
+       464,
+       269,
+       79
+      ]
+     ],
+     "text": "LANGUAGE AND",
+     "x0": 648,
+     "x1": 1677,
+     "y0": 447,
+     "y1": 545,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 1677,
+   "y0": 447,
+   "y1": 545,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "LANGUAGE AND",
+   "size": 16.25,
+   "text": "LANGUAGE AND",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "THE",
+       648,
+       620,
+       250,
+       76
+      ],
+      [
+       "BRAIN",
+       956,
+       600,
+       414,
+       98
+      ]
+     ],
+     "text": "THE BRAIN",
+     "x0": 648,
+     "x1": 1370,
+     "y0": 600,
+     "y1": 698,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 648,
+   "x1": 1370,
+   "y0": 600,
+   "y1": 698,
+   "kind": "body",
+   "cells": [
+    [
+     648
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "THE BRAIN",
+   "size": 16.25,
+   "text": "THE BRAIN",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       613,
+       1248,
+       35,
+       30
+      ],
+      [
+       "the",
+       668,
+       1247,
+       54,
+       31
+      ],
+      [
+       "linguistic",
+       742,
+       1246,
+       161,
+       42
+      ],
+      [
+       "circle,",
+       923,
+       1246,
+       113,
+       39
+      ],
+      [
+       "researchers",
+       1062,
+       1246,
+       195,
+       32
+      ],
+      [
+       "traditionally",
+       1278,
+       1246,
+       216,
+       41
+      ],
+      [
+       "pay",
+       1513,
+       1258,
+       62,
+       30
+      ],
+      [
+       "more",
+       1595,
+       1258,
+       94,
+       20
+      ],
+      [
+       "attention",
+       1710,
+       1248,
+       161,
+       30
+      ]
+     ],
+     "text": "In the linguistic circle, researchers traditionally pay more attention",
+     "x0": 613,
+     "x1": 1871,
+     "y0": 1246,
+     "y1": 1288,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "to",
+       612,
+       1324,
+       35,
+       23
+      ],
+      [
+       "the",
+       669,
+       1316,
+       55,
+       31
+      ],
+      [
+       "study",
+       745,
+       1316,
+       95,
+       41
+      ],
+      [
+       "of",
+       862,
+       1315,
+       41,
+       32
+      ],
+      [
+       "language",
+       917,
+       1316,
+       157,
+       41
+      ],
+      [
+       "system",
+       1096,
+       1323,
+       119,
+       34
+      ],
+      [
+       "itself",
+       1235,
+       1315,
+       89,
+       32
+      ],
+      [
+       "and",
+       1337,
+       1315,
+       64,
+       32
+      ],
+      [
+       "less",
+       1422,
+       1315,
+       57,
+       32
+      ],
+      [
+       "to",
+       1501,
+       1324,
+       35,
+       23
+      ],
+      [
+       "that",
+       1558,
+       1315,
+       68,
+       32
+      ],
+      [
+       "of",
+       1647,
+       1315,
+       42,
+       31
+      ],
+      [
+       "the",
+       1704,
+       1315,
+       54,
+       32
+      ],
+      [
+       "brain",
+       1780,
+       1315,
+       92,
+       32
+      ]
+     ],
+     "text": "to the study of language system itself and less to that of the brain",
+     "x0": 612,
+     "x1": 1872,
+     "y0": 1315,
+     "y1": 1357,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "where",
+       612,
+       1384,
+       112,
+       31
+      ],
+      [
+       "language",
+       743,
+       1384,
+       156,
+       41
+      ],
+      [
+       "is",
+       919,
+       1385,
+       23,
+       30
+      ],
+      [
+       "represented",
+       962,
+       1384,
+       208,
+       41
+      ],
+      [
+       "and",
+       1188,
+       1384,
+       64,
+       31
+      ],
+      [
+       "processed",
+       1270,
+       1384,
+       173,
+       41
+      ],
+      [
+       "since",
+       1461,
+       1385,
+       88,
+       30
+      ],
+      [
+       "the",
+       1569,
+       1384,
+       55,
+       31
+      ],
+      [
+       "investigation",
+       1643,
+       1385,
+       230,
+       40
+      ]
+     ],
+     "text": "where language is represented and processed since the investigation",
+     "x0": 612,
+     "x1": 1873,
+     "y0": 1384,
+     "y1": 1425,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       612,
+       1452,
+       42,
+       32
+      ],
+      [
+       "the",
+       666,
+       1453,
+       54,
+       31
+      ],
+      [
+       "processing",
+       740,
+       1454,
+       187,
+       40
+      ],
+      [
+       "in",
+       944,
+       1454,
+       34,
+       30
+      ],
+      [
+       "the",
+       997,
+       1452,
+       55,
+       32
+      ],
+      [
+       "brain",
+       1069,
+       1452,
+       91,
+       32
+      ],
+      [
+       "is",
+       1178,
+       1454,
+       23,
+       30
+      ],
+      [
+       "much",
+       1219,
+       1452,
+       102,
+       32
+      ],
+      [
+       "more",
+       1339,
+       1464,
+       94,
+       20
+      ],
+      [
+       "difficult",
+       1452,
+       1452,
+       139,
+       32
+      ],
+      [
+       "than",
+       1608,
+       1452,
+       78,
+       32
+      ],
+      [
+       "the",
+       1704,
+       1453,
+       55,
+       31
+      ],
+      [
+       "study",
+       1777,
+       1453,
+       95,
+       41
+      ]
+     ],
+     "text": "of the processing in the brain is much more difficult than the study",
+     "x0": 612,
+     "x1": 1872,
+     "y0": 1452,
+     "y1": 1494,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       613,
+       1521,
+       41,
+       32
+      ],
+      [
+       "language",
+       664,
+       1522,
+       158,
+       41
+      ],
+      [
+       "system.",
+       845,
+       1530,
+       128,
+       32
+      ],
+      [
+       "Recent",
+       1009,
+       1523,
+       134,
+       30
+      ],
+      [
+       "decades,",
+       1165,
+       1521,
+       154,
+       39
+      ],
+      [
+       "however,",
+       1348,
+       1521,
+       177,
+       39
+      ],
+      [
+       "have",
+       1554,
+       1521,
+       82,
+       32
+      ],
+      [
+       "witnessed",
+       1658,
+       1522,
+       175,
+       31
+      ],
+      [
+       "a",
+       1856,
+       1533,
+       16,
+       20
+      ]
+     ],
+     "text": "of language system. Recent decades, however, have witnessed a",
+     "x0": 613,
+     "x1": 1872,
+     "y0": 1521,
+     "y1": 1563,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "number",
+       613,
+       1590,
+       141,
+       31
+      ],
+      [
+       "of",
+       773,
+       1590,
+       41,
+       31
+      ],
+      [
+       "technological",
+       824,
+       1590,
+       240,
+       41
+      ],
+      [
+       "advances",
+       1083,
+       1590,
+       157,
+       31
+      ],
+      [
+       "which",
+       1258,
+       1590,
+       112,
+       30
+      ],
+      [
+       "have",
+       1388,
+       1590,
+       82,
+       31
+      ],
+      [
+       "greatly",
+       1488,
+       1590,
+       120,
+       41
+      ],
+      [
+       "facilitated",
+       1627,
+       1589,
+       172,
+       32
+      ],
+      [
+       "the",
+       1817,
+       1590,
+       55,
+       31
+      ]
+     ],
+     "text": "number of technological advances which have greatly facilitated the",
+     "x0": 613,
+     "x1": 1872,
+     "y0": 1589,
+     "y1": 1631,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "investigation",
+       612,
+       1660,
+       228,
+       40
+      ],
+      [
+       "of",
+       863,
+       1658,
+       41,
+       32
+      ],
+      [
+       "the",
+       922,
+       1658,
+       54,
+       32
+      ],
+      [
+       "human",
+       1001,
+       1658,
+       124,
+       32
+      ],
+      [
+       "brain",
+       1150,
+       1658,
+       90,
+       32
+      ],
+      [
+       "and",
+       1266,
+       1658,
+       63,
+       31
+      ],
+      [
+       "language",
+       1352,
+       1658,
+       159,
+       42
+      ],
+      [
+       "processing.",
+       1536,
+       1659,
+       198,
+       41
+      ],
+      [
+       "More",
+       1771,
+       1660,
+       101,
+       30
+      ]
+     ],
+     "text": "investigation of the human brain and language processing. More",
+     "x0": 612,
+     "x1": 1872,
+     "y0": 1658,
+     "y1": 1700,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       613,
+       1728,
+       63,
+       31
+      ],
+      [
+       "more",
+       696,
+       1739,
+       93,
+       20
+      ],
+      [
+       "people",
+       808,
+       1727,
+       119,
+       42
+      ],
+      [
+       "are",
+       947,
+       1739,
+       51,
+       20
+      ],
+      [
+       "devoting",
+       1019,
+       1727,
+       159,
+       42
+      ],
+      [
+       "themselves",
+       1198,
+       1727,
+       193,
+       32
+      ],
+      [
+       "to",
+       1413,
+       1736,
+       34,
+       23
+      ],
+      [
+       "the",
+       1469,
+       1727,
+       55,
+       32
+      ],
+      [
+       "investigation.",
+       1545,
+       1728,
+       240,
+       41
+      ],
+      [
+       "To",
+       1818,
+       1729,
+       54,
+       30
+      ]
+     ],
+     "text": "and more people are devoting themselves to the investigation. To",
+     "x0": 613,
+     "x1": 1872,
+     "y0": 1727,
+     "y1": 1769,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "help",
+       613,
+       1797,
+       75,
+       41
+      ],
+      [
+       "students",
+       708,
+       1797,
+       144,
+       31
+      ],
+      [
+       "to",
+       872,
+       1805,
+       33,
+       23
+      ],
+      [
+       "get",
+       928,
+       1805,
+       54,
+       33
+      ],
+      [
+       "the",
+       1003,
+       1796,
+       55,
+       32
+      ],
+      [
+       "basics",
+       1080,
+       1796,
+       98,
+       32
+      ],
+      [
+       "of",
+       1200,
+       1796,
+       42,
+       31
+      ],
+      [
+       "these",
+       1256,
+       1796,
+       89,
+       31
+      ],
+      [
+       "new",
+       1367,
+       1808,
+       77,
+       19
+      ],
+      [
+       "areas,",
+       1465,
+       1808,
+       102,
+       27
+      ],
+      [
+       "we",
+       1595,
+       1808,
+       53,
+       19
+      ],
+      [
+       "will",
+       1669,
+       1796,
+       67,
+       31
+      ],
+      [
+       "briefly",
+       1757,
+       1796,
+       115,
+       42
+      ]
+     ],
+     "text": "help students to get the basics of these new areas, we will briefly",
+     "x0": 613,
+     "x1": 1872,
+     "y0": 1796,
+     "y1": 1838,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "introduce",
+       613,
+       1866,
+       165,
+       31
+      ],
+      [
+       "two",
+       798,
+       1874,
+       66,
+       22
+      ],
+      [
+       "sub-branches",
+       886,
+       1865,
+       224,
+       32
+      ],
+      [
+       "of",
+       1132,
+       1865,
+       40,
+       31
+      ],
+      [
+       "linguistics,",
+       1187,
+       1865,
+       184,
+       42
+      ],
+      [
+       "namely,",
+       1398,
+       1865,
+       140,
+       41
+      ],
+      [
+       "neurolinguistics",
+       1564,
+       1865,
+       309,
+       42
+      ]
+     ],
+     "text": "introduce two sub-branches of linguistics, namely, neurolinguistics",
+     "x0": 613,
+     "x1": 1873,
+     "y0": 1865,
+     "y1": 1907,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "and",
+       613,
+       1935,
+       64,
+       31
+      ],
+      [
+       "psycholinguistics.",
+       695,
+       1935,
+       360,
+       41
+      ]
+     ],
+     "text": "and psycholinguistics.",
+     "x0": 613,
+     "x1": 1055,
+     "y0": 1935,
+     "y1": 1976,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 613,
+   "x1": 1873,
+   "y0": 1246,
+   "y1": 1976,
+   "kind": "body",
+   "cells": [
+    [
+     613
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     612
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "In the linguistic circle, researchers traditionally pay more attention to the study of language system itself and less to that of the brain where language is represented and processed since the investigation of the processing in the brain is much more difficult than the study of language system. Recent decades, however, have witnessed a number of technological advances which have greatly facilitated the investigation of the human brain and language processing. More and more people are devoting themselves to the investigation. To help students to get the basics of these new areas, we will briefly introduce two sub-branches of linguistics, namely, neurolinguistics and psycholinguistics.",
+   "size": 14.12,
+   "text": "In the linguistic circle, researchers traditionally pay more attention to the study of language system itself and less to that of the brain where language is represented and processed since the investigation of the processing in the brain is much more difficult than the study of language system. Recent decades, however, have witnessed a number of technological advances which have greatly facilitated the investigation of the human brain and language processing. More and more people are devoting themselves to the investigation. To help students to get the basics of these new areas, we will briefly introduce two sub-branches of linguistics, namely, neurolinguistics and psycholinguistics.",
+   "nlines": 11
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.2",
+       842,
+       2178,
+       121,
+       49
+      ],
+      [
+       "Neurolinguistics",
+       1067,
+       2178,
+       413,
+       54
+      ]
+     ],
+     "text": "12.2 Neurolinguistics",
+     "x0": 842,
+     "x1": 1480,
+     "y0": 2178,
+     "y1": 2232,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 842,
+   "x1": 1480,
+   "y0": 2178,
+   "y1": 2232,
+   "kind": "heading",
+   "cells": [
+    [
+     842,
+     1067
+    ]
+   ],
+   "style": "heading",
+   "num": "12.2",
+   "title": "Neurolinguistics",
+   "size": 20.26,
+   "text": "12.2 Neurolinguistics",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.2.1",
+       617,
+       2414,
+       146,
+       31
+      ],
+      [
+       "What",
+       827,
+       2409,
+       105,
+       37
+      ],
+      [
+       "is",
+       955,
+       2409,
+       30,
+       37
+      ],
+      [
+       "neurolinguistics?",
+       1006,
+       2409,
+       350,
+       48
+      ]
+     ],
+     "text": "12.2.1 What is neurolinguistics?",
+     "x0": 617,
+     "x1": 1356,
+     "y0": 2409,
+     "y1": 2457,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 617,
+   "x1": 1356,
+   "y0": 2409,
+   "y1": 2457,
+   "kind": "body",
+   "cells": [
+    [
+     617
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "12.2.1 What is neurolinguistics?",
+   "size": 16.25,
+   "text": "12.2.1 What is neurolinguistics?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Neurolinguistics",
+       616,
+       2543,
+       296,
+       41
+      ],
+      [
+       "is",
+       946,
+       2544,
+       24,
+       30
+      ],
+      [
+       "the",
+       1008,
+       2543,
+       55,
+       31
+      ],
+      [
+       "study",
+       1101,
+       2543,
+       94,
+       41
+      ],
+      [
+       "of",
+       1234,
+       2543,
+       41,
+       31
+      ],
+      [
+       "two",
+       1306,
+       2552,
+       69,
+       22
+      ],
+      [
+       "related",
+       1413,
+       2543,
+       121,
+       32
+      ],
+      [
+       "areas:",
+       1572,
+       2555,
+       101,
+       25
+      ],
+      [
+       "language",
+       1717,
+       2544,
+       157,
+       41
+      ]
+     ],
+     "text": "Neurolinguistics is the study of two related areas: language",
+     "x0": 616,
+     "x1": 1874,
+     "y0": 2543,
+     "y1": 2585,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "disorders",
+       616,
+       2612,
+       159,
+       31
+      ],
+      [
+       "and",
+       794,
+       2612,
+       62,
+       31
+      ],
+      [
+       "the",
+       880,
+       2612,
+       54,
+       31
+      ],
+      [
+       "relationship",
+       958,
+       2612,
+       207,
+       42
+      ],
+      [
+       "between",
+       1189,
+       2612,
+       154,
+       32
+      ],
+      [
+       "the",
+       1366,
+       2612,
+       55,
+       32
+      ],
+      [
+       "brain",
+       1444,
+       2612,
+       92,
+       32
+      ],
+      [
+       "and",
+       1558,
+       2613,
+       64,
+       31
+      ],
+      [
+       "language.",
+       1644,
+       2612,
+       168,
+       42
+      ],
+      [
+       "It",
+       1850,
+       2615,
+       25,
+       29
+      ]
+     ],
+     "text": "disorders and the relationship between the brain and language. It",
+     "x0": 616,
+     "x1": 1875,
+     "y0": 2612,
+     "y1": 2654,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "includes",
+       616,
+       2681,
+       145,
+       31
+      ],
+      [
+       "research",
+       779,
+       2681,
+       145,
+       31
+      ],
+      [
+       "into",
+       940,
+       2682,
+       71,
+       30
+      ],
+      [
+       "how",
+       1028,
+       2681,
+       80,
+       31
+      ],
+      [
+       "the",
+       1125,
+       2681,
+       54,
+       31
+      ],
+      [
+       "brain",
+       1195,
+       2681,
+       91,
+       31
+      ],
+      [
+       "is",
+       1302,
+       2683,
+       24,
+       29
+      ],
+      [
+       "structured",
+       1341,
+       2682,
+       183,
+       30
+      ],
+      [
+       "and",
+       1539,
+       2682,
+       63,
+       30
+      ],
+      [
+       "what",
+       1618,
+       2681,
+       89,
+       32
+      ],
+      [
+       "function",
+       1723,
+       2681,
+       151,
+       32
+      ]
+     ],
+     "text": "includes research into how the brain is structured and what function",
+     "x0": 616,
+     "x1": 1874,
+     "y0": 2681,
+     "y1": 2713,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "each",
+       617,
+       2749,
+       79,
+       31
+      ],
+      [
+       "part",
+       719,
+       2758,
+       68,
+       32
+      ],
+      [
+       "of",
+       810,
+       2749,
+       41,
+       31
+      ],
+      [
+       "the",
+       866,
+       2749,
+       55,
+       31
+      ],
+      [
+       "brain",
+       944,
+       2749,
+       90,
+       31
+      ],
+      [
+       "performs,",
+       1056,
+       2749,
+       177,
+       42
+      ],
+      [
+       "how",
+       1263,
+       2750,
+       79,
+       30
+      ],
+      [
+       "and",
+       1365,
+       2750,
+       63,
+       31
+      ],
+      [
+       "in",
+       1451,
+       2751,
+       33,
+       30
+      ],
+      [
+       "which",
+       1506,
+       2750,
+       112,
+       31
+      ],
+      [
+       "parts",
+       1641,
+       2758,
+       83,
+       33
+      ],
+      [
+       "of",
+       1747,
+       2750,
+       41,
+       31
+      ],
+      [
+       "the",
+       1820,
+       2751,
+       55,
+       30
+      ]
+     ],
+     "text": "each part of the brain performs, how and in which parts of the",
+     "x0": 617,
+     "x1": 1875,
+     "y0": 2749,
+     "y1": 2791,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 616,
+   "x1": 1875,
+   "y0": 2543,
+   "y1": 2791,
+   "kind": "body",
+   "cells": [
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     617
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Neurolinguistics is the study of two related areas: language disorders and the relationship between the brain and language. It includes research into how the brain is structured and what function each part of the brain performs, how and in which parts of the",
+   "size": 16.25,
+   "text": "Neurolinguistics is the study of two related areas: language disorders and the relationship between the brain and language. It includes research into how the brain is structured and what function each part of the brain performs, how and in which parts of the",
+   "nlines": 4
+  }
+ ]
+}

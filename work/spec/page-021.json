@@ -1,0 +1,3610 @@
+{
+ "page": 21,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1933,
+ "body_size": 12.8,
+ "leading": 60,
+ "gap_med": 18,
+ "banners": [],
+ "footers": [
+  {
+   "text": "Chapter 9 Language and Culture",
+   "x0": 1409,
+   "x1": 1908,
+   "y0": 2896,
+   "y1": 2929
+  },
+  {
+   "text": "127",
+   "x0": 1961,
+   "x1": 2025,
+   "y0": 2899,
+   "y1": 2927
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "system",
+       610,
+       282,
+       116,
+       32
+      ],
+      [
+       "of",
+       746,
+       273,
+       40,
+       31
+      ],
+      [
+       "signs",
+       799,
+       274,
+       94,
+       40
+      ],
+      [
+       "with",
+       913,
+       273,
+       79,
+       31
+      ],
+      [
+       "their",
+       1013,
+       273,
+       82,
+       31
+      ],
+      [
+       "own",
+       1114,
+       284,
+       78,
+       19
+      ],
+      [
+       "cultural",
+       1212,
+       273,
+       130,
+       31
+      ],
+      [
+       "substances",
+       1362,
+       273,
+       177,
+       30
+      ],
+      [
+       "and",
+       1559,
+       273,
+       62,
+       30
+      ],
+      [
+       "values,",
+       1640,
+       272,
+       122,
+       38
+      ],
+      [
+       "may",
+       1787,
+       284,
+       73,
+       28
+      ],
+      [
+       "be",
+       1879,
+       272,
+       40,
+       31
+      ]
+     ],
+     "text": "system of signs with their own cultural substances and values, may be",
+     "x0": 610,
+     "x1": 1919,
+     "y0": 272,
+     "y1": 314,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "viewed",
+       610,
+       333,
+       127,
+       31
+      ],
+      [
+       "as",
+       756,
+       344,
+       29,
+       20
+      ],
+      [
+       "a",
+       803,
+       344,
+       15,
+       20
+      ],
+      [
+       "symbol",
+       836,
+       333,
+       124,
+       40
+      ],
+      [
+       "of",
+       978,
+       333,
+       41,
+       30
+      ],
+      [
+       "social",
+       1029,
+       332,
+       94,
+       31
+      ],
+      [
+       "identity.",
+       1140,
+       333,
+       145,
+       40
+      ],
+      [
+       "People",
+       1314,
+       332,
+       119,
+       41
+      ],
+      [
+       "are",
+       1451,
+       343,
+       50,
+       20
+      ],
+      [
+       "identified",
+       1518,
+       332,
+       165,
+       31
+      ],
+      [
+       "via",
+       1700,
+       333,
+       50,
+       30
+      ],
+      [
+       "their",
+       1768,
+       331,
+       81,
+       32
+      ],
+      [
+       "use",
+       1865,
+       343,
+       55,
+       20
+      ]
+     ],
+     "text": "viewed as a symbol of social identity. People are identified via their use",
+     "x0": 610,
+     "x1": 1920,
+     "y0": 331,
+     "y1": 373,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "of",
+       611,
+       392,
+       41,
+       31
+      ],
+      [
+       "language",
+       662,
+       393,
+       153,
+       40
+      ],
+      [
+       "in",
+       836,
+       394,
+       33,
+       29
+      ],
+      [
+       "the",
+       892,
+       392,
+       53,
+       31
+      ],
+      [
+       "society.",
+       967,
+       393,
+       130,
+       39
+      ],
+      [
+       "In",
+       1133,
+       393,
+       35,
+       29
+      ],
+      [
+       "this",
+       1190,
+       391,
+       59,
+       32
+      ],
+      [
+       "sense,",
+       1271,
+       403,
+       105,
+       27
+      ],
+      [
+       "language",
+       1404,
+       391,
+       153,
+       41
+      ],
+      [
+       "symbolizes",
+       1579,
+       391,
+       188,
+       41
+      ],
+      [
+       "cultural",
+       1790,
+       391,
+       130,
+       31
+      ]
+     ],
+     "text": "of language in the society. In this sense, language symbolizes cultural",
+     "x0": 611,
+     "x1": 1920,
+     "y0": 391,
+     "y1": 433,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "reality.",
+       611,
+       452,
+       117,
+       41
+      ]
+     ],
+     "text": "reality.",
+     "x0": 611,
+     "x1": 728,
+     "y0": 452,
+     "y1": 493,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 610,
+   "x1": 1920,
+   "y0": 272,
+   "y1": 493,
+   "kind": "body",
+   "cells": [
+    [
+     610
+    ],
+    [
+     610
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "system of signs with their own cultural substances and values, may be viewed as a symbol of social identity. People are identified via their use of language in the society. In this sense, language symbolizes cultural reality.",
+   "size": 12.8,
+   "text": "system of signs with their own cultural substances and values, may be viewed as a symbol of social identity. People are identified via their use of language in the society. In this sense, language symbolizes cultural reality.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "As",
+       703,
+       513,
+       42,
+       30
+      ],
+      [
+       "social",
+       768,
+       512,
+       95,
+       31
+      ],
+      [
+       "conventions,",
+       889,
+       513,
+       230,
+       37
+      ],
+      [
+       "norms",
+       1152,
+       523,
+       108,
+       20
+      ],
+      [
+       "and",
+       1286,
+       512,
+       62,
+       30
+      ],
+      [
+       "social",
+       1374,
+       512,
+       94,
+       30
+      ],
+      [
+       "appropriateness",
+       1494,
+       513,
+       268,
+       39
+      ],
+      [
+       "are",
+       1789,
+       523,
+       50,
+       19
+      ],
+      [
+       "the",
+       1867,
+       512,
+       53,
+       30
+      ]
+     ],
+     "text": "As social conventions, norms and social appropriateness are the",
+     "x0": 703,
+     "x1": 1920,
+     "y0": 512,
+     "y1": 552,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "products",
+       611,
+       572,
+       150,
+       41
+      ],
+      [
+       "of",
+       782,
+       572,
+       40,
+       31
+      ],
+      [
+       "community",
+       839,
+       573,
+       204,
+       39
+      ],
+      [
+       "culture",
+       1067,
+       571,
+       121,
+       31
+      ],
+      [
+       "reflected",
+       1212,
+       571,
+       150,
+       31
+      ],
+      [
+       "in",
+       1386,
+       573,
+       33,
+       29
+      ],
+      [
+       "the",
+       1442,
+       571,
+       54,
+       31
+      ],
+      [
+       "language",
+       1520,
+       571,
+       152,
+       41
+      ],
+      [
+       "use,",
+       1697,
+       582,
+       71,
+       27
+      ],
+      [
+       "culture",
+       1799,
+       571,
+       121,
+       31
+      ]
+     ],
+     "text": "products of community culture reflected in the language use, culture",
+     "x0": 611,
+     "x1": 1920,
+     "y0": 571,
+     "y1": 613,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "both",
+       611,
+       631,
+       80,
+       31
+      ],
+      [
+       "emancipates",
+       711,
+       633,
+       210,
+       39
+      ],
+      [
+       "and",
+       940,
+       631,
+       62,
+       31
+      ],
+      [
+       "constrains",
+       1022,
+       632,
+       171,
+       30
+      ],
+      [
+       "the",
+       1213,
+       630,
+       54,
+       31
+      ],
+      [
+       "individual",
+       1288,
+       630,
+       173,
+       31
+      ],
+      [
+       "socially,",
+       1481,
+       630,
+       143,
+       41
+      ],
+      [
+       "historically",
+       1650,
+       630,
+       189,
+       41
+      ],
+      [
+       "and",
+       1859,
+       631,
+       61,
+       30
+      ]
+     ],
+     "text": "both emancipates and constrains the individual socially, historically and",
+     "x0": 611,
+     "x1": 1920,
+     "y0": 630,
+     "y1": 672,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "metaphorically.",
+       612,
+       691,
+       269,
+       41
+      ],
+      [
+       "People",
+       919,
+       690,
+       118,
+       42
+      ],
+      [
+       "in",
+       1066,
+       692,
+       33,
+       29
+      ],
+      [
+       "a",
+       1128,
+       702,
+       16,
+       19
+      ],
+      [
+       "local",
+       1171,
+       690,
+       81,
+       31
+      ],
+      [
+       "community",
+       1281,
+       692,
+       203,
+       39
+      ],
+      [
+       "identify",
+       1512,
+       690,
+       134,
+       41
+      ],
+      [
+       "themselves",
+       1675,
+       690,
+       188,
+       31
+      ],
+      [
+       "as",
+       1892,
+       702,
+       29,
+       19
+      ]
+     ],
+     "text": "metaphorically. People in a local community identify themselves as",
+     "x0": 612,
+     "x1": 1921,
+     "y0": 690,
+     "y1": 732,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "members",
+       611,
+       750,
+       160,
+       31
+      ],
+      [
+       "of",
+       790,
+       750,
+       40,
+       31
+      ],
+      [
+       "a",
+       841,
+       762,
+       16,
+       19
+      ],
+      [
+       "social",
+       874,
+       750,
+       94,
+       31
+      ],
+      [
+       "group",
+       986,
+       761,
+       102,
+       30
+      ],
+      [
+       "and",
+       1107,
+       750,
+       63,
+       31
+      ],
+      [
+       "have",
+       1187,
+       750,
+       79,
+       31
+      ],
+      [
+       "acquired",
+       1284,
+       750,
+       150,
+       41
+      ],
+      [
+       "common",
+       1452,
+       761,
+       158,
+       20
+      ],
+      [
+       "ways",
+       1627,
+       761,
+       84,
+       30
+      ],
+      [
+       "of",
+       1730,
+       750,
+       40,
+       31
+      ],
+      [
+       "viewing",
+       1780,
+       751,
+       142,
+       40
+      ]
+     ],
+     "text": "members of a social group and have acquired common ways of viewing",
+     "x0": 611,
+     "x1": 1922,
+     "y0": 750,
+     "y1": 791,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       613,
+       811,
+       53,
+       30
+      ],
+      [
+       "world",
+       688,
+       810,
+       104,
+       31
+      ],
+      [
+       "through",
+       817,
+       810,
+       140,
+       40
+      ],
+      [
+       "their",
+       984,
+       810,
+       81,
+       31
+      ],
+      [
+       "interactions",
+       1090,
+       811,
+       201,
+       30
+      ],
+      [
+       "with",
+       1317,
+       810,
+       80,
+       30
+      ],
+      [
+       "other",
+       1424,
+       810,
+       93,
+       31
+      ],
+      [
+       "members",
+       1541,
+       809,
+       160,
+       32
+      ],
+      [
+       "within",
+       1726,
+       810,
+       114,
+       31
+      ],
+      [
+       "the",
+       1867,
+       810,
+       53,
+       31
+      ]
+     ],
+     "text": "the world through their interactions with other members within the",
+     "x0": 613,
+     "x1": 1920,
+     "y0": 809,
+     "y1": 850,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "group.",
+       612,
+       881,
+       114,
+       29
+      ],
+      [
+       "Such",
+       757,
+       869,
+       86,
+       32
+      ],
+      [
+       "commonness",
+       861,
+       881,
+       228,
+       19
+      ],
+      [
+       "is",
+       1107,
+       870,
+       23,
+       30
+      ],
+      [
+       "constantly",
+       1149,
+       869,
+       176,
+       41
+      ],
+      [
+       "reinforced",
+       1344,
+       869,
+       180,
+       31
+      ],
+      [
+       "mainly",
+       1543,
+       869,
+       118,
+       40
+      ],
+      [
+       "through",
+       1681,
+       869,
+       140,
+       41
+      ],
+      [
+       "their",
+       1841,
+       870,
+       81,
+       30
+      ]
+     ],
+     "text": "group. Such commonness is constantly reinforced mainly through their",
+     "x0": 612,
+     "x1": 1922,
+     "y0": 869,
+     "y1": 910,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "languages",
+       612,
+       929,
+       166,
+       41
+      ],
+      [
+       "used",
+       799,
+       930,
+       77,
+       30
+      ],
+      [
+       "in",
+       900,
+       931,
+       33,
+       29
+      ],
+      [
+       "various",
+       956,
+       931,
+       125,
+       29
+      ],
+      [
+       "activities",
+       1105,
+       930,
+       150,
+       30
+      ],
+      [
+       "and",
+       1280,
+       929,
+       62,
+       31
+      ],
+      [
+       "forms",
+       1365,
+       929,
+       98,
+       31
+      ],
+      [
+       "of",
+       1488,
+       929,
+       40,
+       30
+      ],
+      [
+       "socialization",
+       1546,
+       929,
+       212,
+       31
+      ],
+      [
+       "in",
+       1783,
+       930,
+       33,
+       30
+      ],
+      [
+       "their",
+       1841,
+       929,
+       81,
+       31
+      ]
+     ],
+     "text": "languages used in various activities and forms of socialization in their",
+     "x0": 612,
+     "x1": 1922,
+     "y0": 929,
+     "y1": 970,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "life.",
+       612,
+       988,
+       63,
+       31
+      ],
+      [
+       "They",
+       706,
+       989,
+       93,
+       40
+      ],
+      [
+       "speak",
+       817,
+       988,
+       94,
+       41
+      ],
+      [
+       "of",
+       930,
+       988,
+       41,
+       31
+      ],
+      [
+       "discourse",
+       983,
+       988,
+       183,
+       31
+      ],
+      [
+       "communities,",
+       1187,
+       988,
+       277,
+       38
+      ],
+      [
+       "e.g.",
+       1490,
+       999,
+       62,
+       29
+      ],
+      [
+       "the",
+       1585,
+       988,
+       53,
+       31
+      ],
+      [
+       "common",
+       1660,
+       999,
+       157,
+       20
+      ],
+      [
+       "ways",
+       1837,
+       1000,
+       84,
+       28
+      ]
+     ],
+     "text": "life. They speak of discourse communities, e.g. the common ways",
+     "x0": 612,
+     "x1": 1921,
+     "y0": 988,
+     "y1": 1029,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       613,
+       1049,
+       32,
+       29
+      ],
+      [
+       "which",
+       664,
+       1048,
+       110,
+       30
+      ],
+      [
+       "members",
+       790,
+       1048,
+       160,
+       30
+      ],
+      [
+       "of",
+       967,
+       1047,
+       40,
+       31
+      ],
+      [
+       "the",
+       1017,
+       1047,
+       53,
+       31
+      ],
+      [
+       "social",
+       1087,
+       1047,
+       94,
+       31
+      ],
+      [
+       "group",
+       1198,
+       1058,
+       102,
+       29
+      ],
+      [
+       "use",
+       1318,
+       1058,
+       54,
+       20
+      ],
+      [
+       "similar",
+       1388,
+       1047,
+       115,
+       31
+      ],
+      [
+       "language",
+       1517,
+       1047,
+       153,
+       40
+      ],
+      [
+       "to",
+       1688,
+       1056,
+       33,
+       21
+      ],
+      [
+       "meet",
+       1739,
+       1056,
+       85,
+       22
+      ],
+      [
+       "their",
+       1841,
+       1047,
+       82,
+       31
+      ]
+     ],
+     "text": "in which members of the social group use similar language to meet their",
+     "x0": 613,
+     "x1": 1923,
+     "y0": 1047,
+     "y1": 1087,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "needs.",
+       613,
+       1107,
+       107,
+       30
+      ],
+      [
+       "For",
+       763,
+       1108,
+       60,
+       29
+      ],
+      [
+       "example,",
+       856,
+       1106,
+       162,
+       41
+      ],
+      [
+       "people",
+       1057,
+       1106,
+       116,
+       41
+      ],
+      [
+       "in",
+       1208,
+       1108,
+       32,
+       28
+      ],
+      [
+       "the",
+       1274,
+       1106,
+       54,
+       31
+      ],
+      [
+       "West",
+       1361,
+       1108,
+       91,
+       29
+      ],
+      [
+       "End",
+       1485,
+       1106,
+       70,
+       31
+      ],
+      [
+       "in",
+       1589,
+       1107,
+       33,
+       29
+      ],
+      [
+       "London",
+       1656,
+       1106,
+       139,
+       31
+      ],
+      [
+       "speak",
+       1828,
+       1106,
+       94,
+       41
+      ]
+     ],
+     "text": "needs. For example, people in the West End in London speak",
+     "x0": 613,
+     "x1": 1922,
+     "y0": 1106,
+     "y1": 1147,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "differently",
+       613,
+       1165,
+       179,
+       41
+      ],
+      [
+       "from",
+       820,
+       1165,
+       84,
+       31
+      ],
+      [
+       "the",
+       936,
+       1165,
+       53,
+       31
+      ],
+      [
+       "East",
+       1020,
+       1167,
+       69,
+       29
+      ],
+      [
+       "Enders.",
+       1120,
+       1166,
+       129,
+       30
+      ],
+      [
+       "The",
+       1293,
+       1165,
+       71,
+       31
+      ],
+      [
+       "uniqueness",
+       1397,
+       1166,
+       190,
+       40
+      ],
+      [
+       "of",
+       1619,
+       1165,
+       40,
+       31
+      ],
+      [
+       "each",
+       1685,
+       1165,
+       76,
+       31
+      ],
+      [
+       "group’s",
+       1793,
+       1166,
+       129,
+       40
+      ]
+     ],
+     "text": "differently from the East Enders. The uniqueness of each group’s",
+     "x0": 613,
+     "x1": 1922,
+     "y0": 1165,
+     "y1": 1206,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       613,
+       1226,
+       152,
+       40
+      ],
+      [
+       "uses",
+       784,
+       1237,
+       67,
+       19
+      ],
+      [
+       "in",
+       867,
+       1227,
+       34,
+       29
+      ],
+      [
+       "grammatical,",
+       916,
+       1225,
+       230,
+       41
+      ],
+      [
+       "lexical",
+       1167,
+       1224,
+       110,
+       32
+      ],
+      [
+       "and",
+       1292,
+       1225,
+       62,
+       31
+      ],
+      [
+       "phonological",
+       1368,
+       1225,
+       230,
+       41
+      ],
+      [
+       "aspects,",
+       1613,
+       1233,
+       134,
+       33
+      ],
+      [
+       "the",
+       1769,
+       1225,
+       52,
+       31
+      ],
+      [
+       "ways",
+       1838,
+       1236,
+       84,
+       30
+      ]
+     ],
+     "text": "language uses in grammatical, lexical and phonological aspects, the ways",
+     "x0": 613,
+     "x1": 1922,
+     "y0": 1224,
+     "y1": 1266,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "they",
+       615,
+       1286,
+       73,
+       40
+      ],
+      [
+       "talk",
+       707,
+       1285,
+       62,
+       31
+      ],
+      [
+       "and",
+       791,
+       1285,
+       62,
+       31
+      ],
+      [
+       "the",
+       874,
+       1284,
+       54,
+       32
+      ],
+      [
+       "style",
+       950,
+       1285,
+       76,
+       41
+      ],
+      [
+       "with",
+       1048,
+       1284,
+       81,
+       32
+      ],
+      [
+       "which",
+       1150,
+       1285,
+       110,
+       31
+      ],
+      [
+       "they",
+       1282,
+       1284,
+       76,
+       42
+      ],
+      [
+       "talk,",
+       1379,
+       1284,
+       79,
+       39
+      ],
+      [
+       "etc.",
+       1487,
+       1293,
+       60,
+       23
+      ],
+      [
+       "constitute",
+       1582,
+       1286,
+       170,
+       30
+      ],
+      [
+       "different",
+       1775,
+       1284,
+       148,
+       32
+      ]
+     ],
+     "text": "they talk and the style with which they talk, etc. constitute different",
+     "x0": 615,
+     "x1": 1923,
+     "y0": 1284,
+     "y1": 1326,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "discourse",
+       614,
+       1345,
+       182,
+       31
+      ],
+      [
+       "accents.",
+       815,
+       1350,
+       154,
+       26
+      ]
+     ],
+     "text": "discourse accents.",
+     "x0": 614,
+     "x1": 969,
+     "y0": 1345,
+     "y1": 1376,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 703,
+   "x1": 1923,
+   "y0": 512,
+   "y1": 1376,
+   "kind": "body",
+   "cells": [
+    [
+     703
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ],
+    [
+     612
+    ],
+    [
+     611
+    ],
+    [
+     613
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     612
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     615
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "As social conventions, norms and social appropriateness are the products of community culture reflected in the language use, culture both emancipates and constrains the individual socially, historically and metaphorically. People in a local community identify themselves as members of a social group and have acquired common ways of viewing the world through their interactions with other members within the group. Such commonness is constantly reinforced mainly through their languages used in various activities and forms of socialization in their life. They speak of discourse communities, e.g. the common ways in which members of the social group use similar language to meet their needs. For example, people in the West End in London speak differently from the East Enders. The uniqueness of each group’s language uses in grammatical, lexical and phonological aspects, the ways they talk and the style with which they talk, etc. constitute different discourse accents.",
+   "size": 13.97,
+   "text": "As social conventions, norms and social appropriateness are the products of community culture reflected in the language use, culture both emancipates and constrains the individual socially, historically and metaphorically. People in a local community identify themselves as members of a social group and have acquired common ways of viewing the world through their interactions with other members within the group. Such commonness is constantly reinforced mainly through their languages used in various activities and forms of socialization in their life. They speak of discourse communities, e.g. the common ways in which members of the social group use similar language to meet their needs. For example, people in the West End in London speak differently from the East Enders. The uniqueness of each group’s language uses in grammatical, lexical and phonological aspects, the ways they talk and the style with which they talk, etc. constitute different discourse accents.",
+   "nlines": 15
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "From",
+       707,
+       1406,
+       96,
+       29
+      ],
+      [
+       "a",
+       807,
+       1399,
+       17,
+       50
+      ],
+      [
+       "historical",
+       854,
+       1404,
+       157,
+       31
+      ],
+      [
+       "perspective,",
+       1028,
+       1405,
+       213,
+       40
+      ],
+      [
+       "the",
+       1266,
+       1404,
+       53,
+       30
+      ],
+      [
+       "culture",
+       1338,
+       1404,
+       121,
+       30
+      ],
+      [
+       "of",
+       1478,
+       1403,
+       40,
+       31
+      ],
+      [
+       "everyday",
+       1529,
+       1404,
+       157,
+       40
+      ],
+      [
+       "practices",
+       1703,
+       1405,
+       149,
+       40
+      ],
+      [
+       "has",
+       1870,
+       1404,
+       52,
+       31
+      ]
+     ],
+     "text": "From a historical perspective, the culture of everyday practices has",
+     "x0": 707,
+     "x1": 1922,
+     "y0": 1399,
+     "y1": 1449,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "been",
+       614,
+       1464,
+       82,
+       30
+      ],
+      [
+       "evolved",
+       719,
+       1464,
+       136,
+       30
+      ],
+      [
+       "and",
+       880,
+       1463,
+       62,
+       31
+      ],
+      [
+       "become",
+       965,
+       1463,
+       138,
+       31
+      ],
+      [
+       "consolidated",
+       1129,
+       1463,
+       217,
+       31
+      ],
+      [
+       "over",
+       1371,
+       1474,
+       78,
+       20
+      ],
+      [
+       "time;",
+       1474,
+       1464,
+       94,
+       37
+      ],
+      [
+       "to",
+       1599,
+       1472,
+       33,
+       22
+      ],
+      [
+       "put",
+       1657,
+       1472,
+       58,
+       32
+      ],
+      [
+       "it",
+       1739,
+       1465,
+       23,
+       29
+      ],
+      [
+       "simply,",
+       1787,
+       1463,
+       130,
+       41
+      ]
+     ],
+     "text": "been evolved and become consolidated over time; to put it simply,",
+     "x0": 614,
+     "x1": 1917,
+     "y0": 1463,
+     "y1": 1504,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "culture",
+       615,
+       1523,
+       121,
+       31
+      ],
+      [
+       "has",
+       755,
+       1523,
+       52,
+       31
+      ],
+      [
+       "its",
+       825,
+       1524,
+       36,
+       30
+      ],
+      [
+       "history",
+       880,
+       1523,
+       119,
+       41
+      ],
+      [
+       "and",
+       1017,
+       1523,
+       62,
+       31
+      ],
+      [
+       "traditions.",
+       1096,
+       1523,
+       172,
+       31
+      ],
+      [
+       "Diachronically,",
+       1298,
+       1523,
+       274,
+       41
+      ],
+      [
+       "any",
+       1597,
+       1534,
+       60,
+       30
+      ],
+      [
+       "culture",
+       1676,
+       1523,
+       120,
+       31
+      ],
+      [
+       "has",
+       1816,
+       1523,
+       52,
+       31
+      ],
+      [
+       "its",
+       1886,
+       1524,
+       37,
+       30
+      ]
+     ],
+     "text": "culture has its history and traditions. Diachronically, any culture has its",
+     "x0": 615,
+     "x1": 1923,
+     "y0": 1523,
+     "y1": 1564,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "focus",
+       614,
+       1583,
+       90,
+       31
+      ],
+      [
+       "on",
+       735,
+       1594,
+       44,
+       20
+      ],
+      [
+       "how",
+       812,
+       1583,
+       78,
+       31
+      ],
+      [
+       "the",
+       924,
+       1583,
+       53,
+       31
+      ],
+      [
+       "social",
+       1012,
+       1583,
+       94,
+       31
+      ],
+      [
+       "group",
+       1140,
+       1594,
+       102,
+       30
+      ],
+      [
+       "represents",
+       1276,
+       1591,
+       173,
+       33
+      ],
+      [
+       "itself,",
+       1483,
+       1582,
+       96,
+       39
+      ],
+      [
+       "its",
+       1619,
+       1584,
+       36,
+       30
+      ],
+      [
+       "technological",
+       1690,
+       1583,
+       232,
+       41
+      ]
+     ],
+     "text": "focus on how the social group represents itself, its technological",
+     "x0": 614,
+     "x1": 1922,
+     "y0": 1582,
+     "y1": 1624,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "achievements,",
+       615,
+       1643,
+       252,
+       37
+      ],
+      [
+       "monuments",
+       910,
+       1651,
+       209,
+       23
+      ],
+      [
+       "and",
+       1157,
+       1643,
+       61,
+       31
+      ],
+      [
+       "works",
+       1256,
+       1642,
+       106,
+       31
+      ],
+      [
+       "of",
+       1400,
+       1642,
+       40,
+       31
+      ],
+      [
+       "art;",
+       1471,
+       1651,
+       61,
+       30
+      ],
+      [
+       "synchronically,",
+       1575,
+       1643,
+       268,
+       41
+      ],
+      [
+       "its",
+       1887,
+       1644,
+       36,
+       30
+      ]
+     ],
+     "text": "achievements, monuments and works of art; synchronically, its",
+     "x0": 615,
+     "x1": 1923,
+     "y0": 1642,
+     "y1": 1684,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "historical",
+       615,
+       1703,
+       156,
+       31
+      ],
+      [
+       "identity",
+       793,
+       1703,
+       135,
+       40
+      ],
+      [
+       "is",
+       955,
+       1704,
+       22,
+       29
+      ],
+      [
+       "recorded",
+       1004,
+       1703,
+       156,
+       30
+      ],
+      [
+       "and",
+       1186,
+       1703,
+       62,
+       30
+      ],
+      [
+       "passed",
+       1273,
+       1703,
+       109,
+       40
+      ],
+      [
+       "down",
+       1408,
+       1702,
+       101,
+       31
+      ],
+      [
+       "by",
+       1534,
+       1702,
+       43,
+       41
+      ],
+      [
+       "the",
+       1604,
+       1702,
+       54,
+       31
+      ],
+      [
+       "pop",
+       1684,
+       1713,
+       66,
+       30
+      ],
+      [
+       "culture.",
+       1779,
+       1703,
+       132,
+       31
+      ]
+     ],
+     "text": "historical identity is recorded and passed down by the pop culture.",
+     "x0": 615,
+     "x1": 1911,
+     "y0": 1702,
+     "y1": 1743,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "These",
+       615,
+       1762,
+       104,
+       31
+      ],
+      [
+       "altogether",
+       738,
+       1762,
+       175,
+       41
+      ],
+      [
+       "make",
+       930,
+       1762,
+       93,
+       31
+      ],
+      [
+       "up",
+       1043,
+       1773,
+       42,
+       30
+      ],
+      [
+       "its",
+       1102,
+       1763,
+       37,
+       30
+      ],
+      [
+       "social",
+       1155,
+       1761,
+       95,
+       32
+      ],
+      [
+       "identity.",
+       1266,
+       1762,
+       144,
+       40
+      ],
+      [
+       "Therefore,",
+       1440,
+       1761,
+       193,
+       39
+      ],
+      [
+       "language",
+       1656,
+       1762,
+       152,
+       40
+      ],
+      [
+       "is",
+       1826,
+       1764,
+       22,
+       29
+      ],
+      [
+       "not",
+       1866,
+       1771,
+       58,
+       22
+      ]
+     ],
+     "text": "These altogether make up its social identity. Therefore, language is not",
+     "x0": 615,
+     "x1": 1924,
+     "y0": 1761,
+     "y1": 1803,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "culture-free,",
+       616,
+       1821,
+       221,
+       38
+      ],
+      [
+       "but",
+       863,
+       1821,
+       58,
+       31
+      ],
+      [
+       "plays",
+       946,
+       1821,
+       85,
+       41
+      ],
+      [
+       "a",
+       1056,
+       1833,
+       16,
+       19
+      ],
+      [
+       "major",
+       1098,
+       1823,
+       102,
+       39
+      ],
+      [
+       "role",
+       1225,
+       1821,
+       66,
+       31
+      ],
+      [
+       "in",
+       1317,
+       1823,
+       33,
+       29
+      ],
+      [
+       "socializing",
+       1376,
+       1822,
+       180,
+       40
+      ],
+      [
+       "the",
+       1582,
+       1822,
+       53,
+       30
+      ],
+      [
+       "people",
+       1661,
+       1822,
+       116,
+       40
+      ],
+      [
+       "and",
+       1803,
+       1822,
+       62,
+       30
+      ],
+      [
+       "in",
+       1891,
+       1823,
+       32,
+       29
+      ]
+     ],
+     "text": "culture-free, but plays a major role in socializing the people and in",
+     "x0": 616,
+     "x1": 1923,
+     "y0": 1821,
+     "y1": 1862,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "perpetuating",
+       615,
+       1883,
+       222,
+       40
+      ],
+      [
+       "of",
+       855,
+       1881,
+       40,
+       31
+      ],
+      [
+       "a",
+       904,
+       1893,
+       16,
+       19
+      ],
+      [
+       "culture,",
+       936,
+       1881,
+       139,
+       38
+      ],
+      [
+       "especially",
+       1096,
+       1881,
+       165,
+       41
+      ],
+      [
+       "in",
+       1275,
+       1882,
+       34,
+       30
+      ],
+      [
+       "print",
+       1324,
+       1882,
+       84,
+       40
+      ],
+      [
+       "form,",
+       1423,
+       1881,
+       101,
+       38
+      ],
+      [
+       "written",
+       1546,
+       1882,
+       128,
+       30
+      ],
+      [
+       "form",
+       1689,
+       1881,
+       84,
+       31
+      ],
+      [
+       "or",
+       1790,
+       1893,
+       37,
+       19
+      ],
+      [
+       "even",
+       1842,
+       1893,
+       82,
+       19
+      ]
+     ],
+     "text": "perpetuating of a culture, especially in print form, written form or even",
+     "x0": 615,
+     "x1": 1924,
+     "y0": 1881,
+     "y1": 1923,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "in",
+       616,
+       1943,
+       32,
+       29
+      ],
+      [
+       "digital",
+       667,
+       1941,
+       105,
+       41
+      ],
+      [
+       "form.",
+       791,
+       1941,
+       94,
+       31
+      ]
+     ],
+     "text": "in digital form.",
+     "x0": 616,
+     "x1": 885,
+     "y0": 1941,
+     "y1": 1982,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 707,
+   "x1": 1924,
+   "y0": 1399,
+   "y1": 1982,
+   "kind": "body",
+   "cells": [
+    [
+     707
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     614
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     615
+    ],
+    [
+     616
+    ],
+    [
+     615
+    ],
+    [
+     616
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "From a historical perspective, the culture of everyday practices has been evolved and become consolidated over time; to put it simply, culture has its history and traditions. Diachronically, any culture has its focus on how the social group represents itself, its technological achievements, monuments and works of art; synchronically, its historical identity is recorded and passed down by the pop culture. These altogether make up its social identity. Therefore, language is not culture-free, but plays a major role in socializing the people and in perpetuating of a culture, especially in print form, written form or even in digital form.",
+   "size": 12.68,
+   "text": "From a historical perspective, the culture of everyday practices has been evolved and become consolidated over time; to put it simply, culture has its history and traditions. Diachronically, any culture has its focus on how the social group represents itself, its technological achievements, monuments and works of art; synchronically, its historical identity is recorded and passed down by the pop culture. These altogether make up its social identity. Therefore, language is not culture-free, but plays a major role in socializing the people and in perpetuating of a culture, especially in print form, written form or even in digital form.",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "In",
+       709,
+       2003,
+       35,
+       29
+      ],
+      [
+       "addition,",
+       788,
+       2001,
+       159,
+       38
+      ],
+      [
+       "culture",
+       1000,
+       2001,
+       121,
+       31
+      ],
+      [
+       "also",
+       1168,
+       2000,
+       62,
+       32
+      ],
+      [
+       "affects",
+       1277,
+       2001,
+       105,
+       31
+      ],
+      [
+       "a",
+       1428,
+       2012,
+       16,
+       19
+      ],
+      [
+       "discourse",
+       1490,
+       2001,
+       158,
+       31
+      ],
+      [
+       "community’s",
+       1696,
+       2001,
+       228,
+       41
+      ]
+     ],
+     "text": "In addition, culture also affects a discourse community’s",
+     "x0": 709,
+     "x1": 1924,
+     "y0": 2000,
+     "y1": 2042,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "imagination,",
+       616,
+       2062,
+       224,
+       40
+      ],
+      [
+       "or",
+       875,
+       2072,
+       36,
+       20
+      ],
+      [
+       "common",
+       942,
+       2072,
+       158,
+       20
+      ],
+      [
+       "dreams",
+       1132,
+       2061,
+       121,
+       31
+      ],
+      [
+       "which",
+       1284,
+       2061,
+       109,
+       30
+      ],
+      [
+       "are",
+       1424,
+       2072,
+       50,
+       19
+      ],
+      [
+       "mediated",
+       1507,
+       2061,
+       160,
+       30
+      ],
+      [
+       "through",
+       1699,
+       2061,
+       139,
+       40
+      ],
+      [
+       "the",
+       1871,
+       2061,
+       53,
+       31
+      ]
+     ],
+     "text": "imagination, or common dreams which are mediated through the",
+     "x0": 616,
+     "x1": 1924,
+     "y0": 2061,
+     "y1": 2102,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       616,
+       2121,
+       152,
+       41
+      ],
+      [
+       "and",
+       786,
+       2121,
+       62,
+       31
+      ],
+      [
+       "reflected",
+       864,
+       2120,
+       150,
+       32
+      ],
+      [
+       "in",
+       1029,
+       2122,
+       33,
+       29
+      ],
+      [
+       "their",
+       1078,
+       2121,
+       82,
+       30
+      ],
+      [
+       "behavior",
+       1174,
+       2120,
+       154,
+       31
+      ],
+      [
+       "and",
+       1344,
+       2120,
+       61,
+       31
+      ],
+      [
+       "life.",
+       1421,
+       2120,
+       62,
+       31
+      ],
+      [
+       "They",
+       1512,
+       2120,
+       93,
+       41
+      ],
+      [
+       "serve",
+       1621,
+       2132,
+       87,
+       19
+      ],
+      [
+       "a",
+       1725,
+       2132,
+       16,
+       19
+      ],
+      [
+       "metaphor",
+       1757,
+       2121,
+       169,
+       40
+      ]
+     ],
+     "text": "language and reflected in their behavior and life. They serve a metaphor",
+     "x0": 616,
+     "x1": 1926,
+     "y0": 2120,
+     "y1": 2162,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "for",
+       616,
+       2180,
+       50,
+       31
+      ],
+      [
+       "its",
+       683,
+       2182,
+       37,
+       29
+      ],
+      [
+       "cultural",
+       738,
+       2180,
+       130,
+       31
+      ],
+      [
+       "reality.",
+       887,
+       2180,
+       117,
+       40
+      ],
+      [
+       "The",
+       1034,
+       2180,
+       72,
+       30
+      ],
+      [
+       "well-known",
+       1124,
+       2180,
+       215,
+       30
+      ],
+      [
+       "American",
+       1357,
+       2181,
+       151,
+       29
+      ],
+      [
+       "Dream,",
+       1528,
+       2181,
+       125,
+       36
+      ],
+      [
+       "which",
+       1679,
+       2180,
+       88,
+       30
+      ],
+      [
+       "has",
+       1787,
+       2180,
+       50,
+       30
+      ],
+      [
+       "been",
+       1858,
+       2180,
+       67,
+       31
+      ]
+     ],
+     "text": "for its cultural reality. The well-known American Dream, which has been",
+     "x0": 616,
+     "x1": 1925,
+     "y0": 2180,
+     "y1": 2220,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "perfectly",
+       614,
+       2239,
+       129,
+       41
+      ],
+      [
+       "exemplified",
+       759,
+       2239,
+       180,
+       40
+      ],
+      [
+       "by",
+       953,
+       2239,
+       43,
+       40
+      ],
+      [
+       "Abraham",
+       1012,
+       2239,
+       163,
+       30
+      ],
+      [
+       "Lincoln",
+       1192,
+       2239,
+       133,
+       30
+      ],
+      [
+       "and",
+       1342,
+       2238,
+       62,
+       31
+      ],
+      [
+       "Benjamin",
+       1420,
+       2240,
+       170,
+       39
+      ],
+      [
+       "Franklin,",
+       1608,
+       2239,
+       144,
+       30
+      ],
+      [
+       "is",
+       1792,
+       2240,
+       23,
+       30
+      ],
+      [
+       "just",
+       1827,
+       2240,
+       66,
+       39
+      ],
+      [
+       "a",
+       1909,
+       2250,
+       16,
+       20
+      ]
+     ],
+     "text": "perfectly exemplified by Abraham Lincoln and Benjamin Franklin, is just a",
+     "x0": 614,
+     "x1": 1925,
+     "y0": 2238,
+     "y1": 2280,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "case",
+       618,
+       2310,
+       66,
+       20
+      ],
+      [
+       "in",
+       704,
+       2300,
+       32,
+       29
+      ],
+      [
+       "point.",
+       760,
+       2300,
+       101,
+       39
+      ],
+      [
+       "Therefore,",
+       897,
+       2298,
+       194,
+       38
+      ],
+      [
+       "language",
+       1120,
+       2298,
+       151,
+       41
+      ],
+      [
+       "is",
+       1295,
+       2300,
+       23,
+       29
+      ],
+      [
+       "intrinsically",
+       1341,
+       2298,
+       200,
+       41
+      ],
+      [
+       "related",
+       1565,
+       2298,
+       116,
+       31
+      ],
+      [
+       "to",
+       1704,
+       2307,
+       34,
+       22
+      ],
+      [
+       "what",
+       1762,
+       2299,
+       86,
+       30
+      ],
+      [
+       "the",
+       1872,
+       2299,
+       53,
+       30
+      ]
+     ],
+     "text": "case in point. Therefore, language is intrinsically related to what the",
+     "x0": 618,
+     "x1": 1925,
+     "y0": 2298,
+     "y1": 2339,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "culture",
+       618,
+       2358,
+       121,
+       31
+      ],
+      [
+       "is",
+       767,
+       2360,
+       23,
+       29
+      ],
+      [
+       "and",
+       823,
+       2358,
+       62,
+       31
+      ],
+      [
+       "what",
+       916,
+       2358,
+       87,
+       31
+      ],
+      [
+       "it",
+       1035,
+       2359,
+       23,
+       30
+      ],
+      [
+       "was",
+       1090,
+       2369,
+       63,
+       20
+      ],
+      [
+       "and",
+       1187,
+       2358,
+       61,
+       31
+      ],
+      [
+       "is",
+       1280,
+       2359,
+       24,
+       30
+      ],
+      [
+       "also",
+       1337,
+       2358,
+       62,
+       31
+      ],
+      [
+       "related",
+       1432,
+       2357,
+       117,
+       32
+      ],
+      [
+       "to",
+       1582,
+       2366,
+       33,
+       23
+      ],
+      [
+       "the",
+       1649,
+       2358,
+       53,
+       31
+      ],
+      [
+       "culture",
+       1737,
+       2358,
+       121,
+       31
+      ],
+      [
+       "of",
+       1893,
+       2358,
+       40,
+       31
+      ]
+     ],
+     "text": "culture is and what it was and is also related to the culture of",
+     "x0": 618,
+     "x1": 1933,
+     "y0": 2357,
+     "y1": 2389,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 709,
+   "x1": 1933,
+   "y0": 2000,
+   "y1": 2389,
+   "kind": "body",
+   "cells": [
+    [
+     709
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     614
+    ],
+    [
+     618
+    ],
+    [
+     618
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "In addition, culture also affects a discourse community’s imagination, or common dreams which are mediated through the language and reflected in their behavior and life. They serve a metaphor for its cultural reality. The well-known American Dream, which has been perfectly exemplified by Abraham Lincoln and Benjamin Franklin, is just a case in point. Therefore, language is intrinsically related to what the culture is and what it was and is also related to the culture of",
+   "size": 12.8,
+   "text": "In addition, culture also affects a discourse community’s imagination, or common dreams which are mediated through the language and reflected in their behavior and life. They serve a metaphor for its cultural reality. The well-known American Dream, which has been perfectly exemplified by Abraham Lincoln and Benjamin Franklin, is just a case in point. Therefore, language is intrinsically related to what the culture is and what it was and is also related to the culture of",
+   "nlines": 7
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "imagination,",
+       617,
+       2419,
+       224,
+       40
+      ],
+      [
+       "which",
+       864,
+       2418,
+       109,
+       31
+      ],
+      [
+       "governs",
+       996,
+       2429,
+       135,
+       29
+      ],
+      [
+       "people’s",
+       1152,
+       2418,
+       142,
+       40
+      ],
+      [
+       "decisions",
+       1316,
+       2418,
+       155,
+       31
+      ],
+      [
+       "as",
+       1494,
+       2429,
+       28,
+       19
+      ],
+      [
+       "well",
+       1544,
+       2418,
+       72,
+       30
+      ],
+      [
+       "as",
+       1639,
+       2429,
+       29,
+       19
+      ],
+      [
+       "actions.",
+       1690,
+       2419,
+       129,
+       29
+      ],
+      [
+       "The",
+       1854,
+       2418,
+       71,
+       31
+      ]
+     ],
+     "text": "imagination, which governs people’s decisions as well as actions. The",
+     "x0": 617,
+     "x1": 1925,
+     "y0": 2418,
+     "y1": 2459,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "screws",
+       617,
+       2489,
+       113,
+       20
+      ],
+      [
+       "that",
+       757,
+       2478,
+       65,
+       31
+      ],
+      [
+       "language",
+       852,
+       2478,
+       152,
+       41
+      ],
+      [
+       "and",
+       1035,
+       2478,
+       62,
+       31
+      ],
+      [
+       "culture",
+       1128,
+       2478,
+       121,
+       30
+      ],
+      [
+       "imposes",
+       1280,
+       2479,
+       138,
+       39
+      ],
+      [
+       "on",
+       1449,
+       2489,
+       44,
+       19
+      ],
+      [
+       "nature",
+       1524,
+       2486,
+       110,
+       23
+      ],
+      [
+       "correspond",
+       1666,
+       2478,
+       195,
+       41
+      ],
+      [
+       "to",
+       1892,
+       2487,
+       33,
+       22
+      ]
+     ],
+     "text": "screws that language and culture imposes on nature correspond to",
+     "x0": 617,
+     "x1": 1925,
+     "y0": 2478,
+     "y1": 2519,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "various",
+       618,
+       2539,
+       124,
+       29
+      ],
+      [
+       "forms",
+       773,
+       2537,
+       97,
+       31
+      ],
+      [
+       "of",
+       905,
+       2537,
+       39,
+       31
+      ],
+      [
+       "socialization",
+       972,
+       2537,
+       247,
+       31
+      ],
+      [
+       "or",
+       1254,
+       2549,
+       37,
+       19
+      ],
+      [
+       "acculturation,",
+       1324,
+       2537,
+       279,
+       38
+      ],
+      [
+       "which",
+       1643,
+       2537,
+       109,
+       31
+      ],
+      [
+       "will",
+       1787,
+       2537,
+       64,
+       31
+      ],
+      [
+       "be",
+       1885,
+       2538,
+       41,
+       30
+      ]
+     ],
+     "text": "various forms of socialization or acculturation, which will be",
+     "x0": 618,
+     "x1": 1926,
+     "y0": 2537,
+     "y1": 2575,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "explained",
+       619,
+       2597,
+       167,
+       40
+      ],
+      [
+       "further",
+       803,
+       2596,
+       121,
+       31
+      ],
+      [
+       "in",
+       941,
+       2598,
+       33,
+       29
+      ],
+      [
+       "the",
+       992,
+       2597,
+       54,
+       30
+      ],
+      [
+       "following",
+       1064,
+       2596,
+       169,
+       41
+      ],
+      [
+       "sections.",
+       1250,
+       2598,
+       145,
+       29
+      ]
+     ],
+     "text": "explained further in the following sections.",
+     "x0": 619,
+     "x1": 1395,
+     "y0": 2596,
+     "y1": 2637,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 617,
+   "x1": 1926,
+   "y0": 2418,
+   "y1": 2637,
+   "kind": "body",
+   "cells": [
+    [
+     617
+    ],
+    [
+     617
+    ],
+    [
+     618
+    ],
+    [
+     619
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "imagination, which governs people’s decisions as well as actions. The screws that language and culture imposes on nature correspond to various forms of socialization or acculturation, which will be explained further in the following sections.",
+   "size": 12.8,
+   "text": "imagination, which governs people’s decisions as well as actions. The screws that language and culture imposes on nature correspond to various forms of socialization or acculturation, which will be explained further in the following sections.",
+   "nlines": 4
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Although",
+       710,
+       2656,
+       168,
+       40
+      ],
+      [
+       "language",
+       899,
+       2656,
+       152,
+       40
+      ],
+      [
+       "and",
+       1076,
+       2656,
+       62,
+       30
+      ],
+      [
+       "culture",
+       1163,
+       2656,
+       121,
+       30
+      ],
+      [
+       "are",
+       1310,
+       2667,
+       50,
+       19
+      ],
+      [
+       "inextricably",
+       1385,
+       2656,
+       205,
+       40
+      ],
+      [
+       "intertwined,",
+       1616,
+       2656,
+       220,
+       37
+      ],
+      [
+       "this",
+       1868,
+       2656,
+       59,
+       30
+      ]
+     ],
+     "text": "Although language and culture are inextricably intertwined, this",
+     "x0": 710,
+     "x1": 1927,
+     "y0": 2656,
+     "y1": 2696,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "relationship",
+       619,
+       2716,
+       201,
+       41
+      ],
+      [
+       "is",
+       839,
+       2717,
+       23,
+       30
+      ],
+      [
+       "not",
+       881,
+       2723,
+       58,
+       24
+      ],
+      [
+       "simply",
+       959,
+       2715,
+       113,
+       42
+      ],
+      [
+       "analogous",
+       1092,
+       2715,
+       171,
+       42
+      ],
+      [
+       "to",
+       1284,
+       2724,
+       33,
+       23
+      ],
+      [
+       "that",
+       1339,
+       2715,
+       64,
+       32
+      ],
+      [
+       "of",
+       1424,
+       2715,
+       40,
+       31
+      ],
+      [
+       "structures",
+       1477,
+       2723,
+       167,
+       24
+      ],
+      [
+       "and",
+       1664,
+       2716,
+       62,
+       31
+      ],
+      [
+       "processes.",
+       1746,
+       2727,
+       168,
+       30
+      ]
+     ],
+     "text": "relationship is not simply analogous to that of structures and processes.",
+     "x0": 619,
+     "x1": 1914,
+     "y0": 2715,
+     "y1": 2757,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 710,
+   "x1": 1927,
+   "y0": 2656,
+   "y1": 2757,
+   "kind": "body",
+   "cells": [
+    [
+     710
+    ],
+    [
+     619
+    ]
+   ],
+   "style": "quote",
+   "num": null,
+   "title": "Although language and culture are inextricably intertwined, this relationship is not simply analogous to that of structures and processes.",
+   "size": 12.8,
+   "text": "Although language and culture are inextricably intertwined, this relationship is not simply analogous to that of structures and processes.",
+   "nlines": 2
+  }
+ ]
+}

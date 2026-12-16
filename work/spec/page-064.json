@@ -1,0 +1,2640 @@
+{
+ "page": 64,
+ "page_w": 595.276,
+ "page_h": 861.957,
+ "base_left": 615,
+ "right_margin": 1930,
+ "body_size": 14.41,
+ "leading": 60.0,
+ "gap_med": 18,
+ "banners": [
+  {
+   "text": "Psycholinguistics",
+   "x0": 636,
+   "x1": 1066,
+   "y0": 339,
+   "y1": 413,
+   "bar": [
+    28,
+    312,
+    1253,
+    406
+   ]
+  }
+ ],
+ "footers": [
+  {
+   "text": "Chapter 12 Language and the Brain",
+   "x0": 1359,
+   "x1": 1910,
+   "y0": 2894,
+   "y1": 2928
+  },
+  {
+   "text": "179",
+   "x0": 1965,
+   "x1": 2030,
+   "y0": 2899,
+   "y1": 2927
+  }
+ ],
+ "blocks": [
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.3.1",
+       424,
+       555,
+       144,
+       31
+      ]
+     ],
+     "text": "12.3.1",
+     "x0": 424,
+     "x1": 568,
+     "y0": 555,
+     "y1": 586,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "What",
+       613,
+       550,
+       104,
+       36
+      ],
+      [
+       "is",
+       738,
+       549,
+       30,
+       37
+      ],
+      [
+       "psycholinguistics?",
+       787,
+       548,
+       361,
+       47
+      ]
+     ],
+     "text": "What is psycholinguistics?",
+     "x0": 613,
+     "x1": 1148,
+     "y0": 548,
+     "y1": 595,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 424,
+   "x1": 1148,
+   "y0": 555,
+   "y1": 595,
+   "kind": "heading",
+   "num_x0": 424,
+   "title_x0": 613,
+   "merged_num": true,
+   "cells": [
+    [
+     424
+    ],
+    [
+     613
+    ]
+   ],
+   "style": "heading",
+   "num": "12.3.1",
+   "title": "What is psycholinguistics?",
+   "size": 13.47,
+   "text": "12.3.1 What is psycholinguistics?",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Psycholinguistics",
+       612,
+       668,
+       282,
+       41
+      ],
+      [
+       "is",
+       917,
+       669,
+       23,
+       30
+      ],
+      [
+       "the",
+       967,
+       668,
+       51,
+       31
+      ],
+      [
+       "study",
+       1044,
+       668,
+       88,
+       40
+      ],
+      [
+       "of",
+       1159,
+       667,
+       39,
+       31
+      ],
+      [
+       "psychological",
+       1217,
+       667,
+       224,
+       41
+      ],
+      [
+       "states",
+       1468,
+       675,
+       83,
+       22
+      ],
+      [
+       "and",
+       1579,
+       667,
+       59,
+       30
+      ],
+      [
+       "mental",
+       1664,
+       667,
+       111,
+       30
+      ],
+      [
+       "activity",
+       1803,
+       668,
+       121,
+       39
+      ]
+     ],
+     "text": "Psycholinguistics is the study of psychological states and mental activity",
+     "x0": 612,
+     "x1": 1924,
+     "y0": 667,
+     "y1": 709,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "associated",
+       613,
+       728,
+       161,
+       31
+      ],
+      [
+       "with",
+       798,
+       728,
+       76,
+       30
+      ],
+      [
+       "the",
+       903,
+       727,
+       51,
+       31
+      ],
+      [
+       "use",
+       982,
+       739,
+       52,
+       19
+      ],
+      [
+       "of",
+       1063,
+       727,
+       39,
+       31
+      ],
+      [
+       "language.",
+       1123,
+       726,
+       156,
+       42
+      ],
+      [
+       "It",
+       1320,
+       728,
+       24,
+       30
+      ],
+      [
+       "concerns",
+       1372,
+       738,
+       147,
+       20
+      ],
+      [
+       "the",
+       1548,
+       727,
+       51,
+       30
+      ],
+      [
+       "representation",
+       1628,
+       728,
+       234,
+       39
+      ],
+      [
+       "of",
+       1892,
+       726,
+       38,
+       31
+      ]
+     ],
+     "text": "associated with the use of language. It concerns the representation of",
+     "x0": 613,
+     "x1": 1930,
+     "y0": 726,
+     "y1": 768,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "language",
+       612,
+       788,
+       146,
+       40
+      ],
+      [
+       "in",
+       795,
+       789,
+       31,
+       29
+      ],
+      [
+       "the",
+       867,
+       787,
+       51,
+       31
+      ],
+      [
+       "mind,",
+       958,
+       787,
+       102,
+       38
+      ],
+      [
+       "the",
+       1105,
+       787,
+       51,
+       30
+      ],
+      [
+       "planning,",
+       1196,
+       787,
+       161,
+       40
+      ],
+      [
+       "production,",
+       1401,
+       786,
+       202,
+       41
+      ],
+      [
+       "perception",
+       1647,
+       787,
+       178,
+       40
+      ],
+      [
+       "and",
+       1866,
+       785,
+       58,
+       31
+      ]
+     ],
+     "text": "language in the mind, the planning, production, perception and",
+     "x0": 612,
+     "x1": 1924,
+     "y0": 785,
+     "y1": 828,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "comprehension",
+       613,
+       847,
+       258,
+       41
+      ],
+      [
+       "of",
+       905,
+       847,
+       39,
+       30
+      ],
+      [
+       "speech,",
+       973,
+       847,
+       127,
+       40
+      ],
+      [
+       "and",
+       1140,
+       847,
+       60,
+       30
+      ],
+      [
+       "language",
+       1235,
+       846,
+       145,
+       41
+      ],
+      [
+       "acquisition.",
+       1416,
+       847,
+       189,
+       39
+      ],
+      [
+       "Since",
+       1653,
+       847,
+       89,
+       29
+      ],
+      [
+       "language",
+       1779,
+       846,
+       145,
+       40
+      ]
+     ],
+     "text": "comprehension of speech, and language acquisition. Since language",
+     "x0": 613,
+     "x1": 1924,
+     "y0": 846,
+     "y1": 888,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "acquisition",
+       613,
+       908,
+       180,
+       39
+      ],
+      [
+       "has",
+       810,
+       906,
+       50,
+       31
+      ],
+      [
+       "been",
+       876,
+       906,
+       80,
+       30
+      ],
+      [
+       "dealt",
+       972,
+       906,
+       78,
+       30
+      ],
+      [
+       "with",
+       1067,
+       905,
+       74,
+       31
+      ],
+      [
+       "separately",
+       1158,
+       906,
+       160,
+       40
+      ],
+      [
+       "in",
+       1334,
+       907,
+       32,
+       29
+      ],
+      [
+       "this",
+       1383,
+       905,
+       55,
+       31
+      ],
+      [
+       "book,",
+       1454,
+       905,
+       103,
+       37
+      ],
+      [
+       "it",
+       1578,
+       907,
+       22,
+       29
+      ],
+      [
+       "is",
+       1616,
+       907,
+       22,
+       29
+      ],
+      [
+       "not",
+       1655,
+       913,
+       55,
+       23
+      ],
+      [
+       "going",
+       1727,
+       907,
+       95,
+       38
+      ],
+      [
+       "to",
+       1838,
+       913,
+       31,
+       23
+      ],
+      [
+       "be",
+       1886,
+       905,
+       38,
+       31
+      ]
+     ],
+     "text": "acquisition has been dealt with separately in this book, it is not going to be",
+     "x0": 613,
+     "x1": 1924,
+     "y0": 905,
+     "y1": 947,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "introduced",
+       613,
+       965,
+       184,
+       31
+      ],
+      [
+       "here.",
+       813,
+       965,
+       82,
+       31
+      ],
+      [
+       "In",
+       925,
+       967,
+       35,
+       28
+      ],
+      [
+       "this",
+       980,
+       965,
+       55,
+       30
+      ],
+      [
+       "section",
+       1056,
+       966,
+       115,
+       29
+      ],
+      [
+       "we",
+       1191,
+       976,
+       49,
+       19
+      ],
+      [
+       "are",
+       1260,
+       976,
+       48,
+       19
+      ],
+      [
+       "going",
+       1329,
+       966,
+       95,
+       39
+      ],
+      [
+       "to",
+       1444,
+       973,
+       32,
+       22
+      ],
+      [
+       "introduce",
+       1497,
+       964,
+       160,
+       31
+      ],
+      [
+       "some",
+       1678,
+       976,
+       85,
+       18
+      ],
+      [
+       "methods",
+       1784,
+       964,
+       141,
+       31
+      ]
+     ],
+     "text": "introduced here. In this section we are going to introduce some methods",
+     "x0": 613,
+     "x1": 1925,
+     "y0": 964,
+     "y1": 1005,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "employed",
+       614,
+       1024,
+       165,
+       41
+      ],
+      [
+       "by",
+       797,
+       1024,
+       42,
+       41
+      ],
+      [
+       "psycholinguists",
+       861,
+       1024,
+       249,
+       41
+      ],
+      [
+       "to",
+       1134,
+       1032,
+       33,
+       22
+      ],
+      [
+       "explore",
+       1192,
+       1024,
+       123,
+       40
+      ],
+      [
+       "how",
+       1339,
+       1023,
+       75,
+       31
+      ],
+      [
+       "language",
+       1436,
+       1023,
+       146,
+       41
+      ],
+      [
+       "is",
+       1606,
+       1025,
+       22,
+       29
+      ],
+      [
+       "represented",
+       1652,
+       1024,
+       192,
+       40
+      ],
+      [
+       "and",
+       1866,
+       1024,
+       59,
+       31
+      ]
+     ],
+     "text": "employed by psycholinguists to explore how language is represented and",
+     "x0": 614,
+     "x1": 1925,
+     "y0": 1023,
+     "y1": 1065,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "processed",
+       614,
+       1085,
+       159,
+       41
+      ],
+      [
+       "in",
+       791,
+       1086,
+       32,
+       29
+      ],
+      [
+       "the",
+       838,
+       1084,
+       51,
+       31
+      ],
+      [
+       "mind,",
+       904,
+       1084,
+       103,
+       38
+      ],
+      [
+       "how",
+       1027,
+       1084,
+       74,
+       31
+      ],
+      [
+       "the",
+       1115,
+       1084,
+       51,
+       31
+      ],
+      [
+       "concepts",
+       1182,
+       1093,
+       143,
+       32
+      ],
+      [
+       "and",
+       1340,
+       1084,
+       60,
+       31
+      ],
+      [
+       "principles",
+       1413,
+       1084,
+       160,
+       41
+      ],
+      [
+       "are",
+       1588,
+       1095,
+       47,
+       20
+      ],
+      [
+       "used",
+       1651,
+       1084,
+       73,
+       31
+      ],
+      [
+       "in",
+       1738,
+       1085,
+       32,
+       29
+      ],
+      [
+       "different",
+       1786,
+       1083,
+       139,
+       32
+      ]
+     ],
+     "text": "processed in the mind, how the concepts and principles are used in different",
+     "x0": 614,
+     "x1": 1925,
+     "y0": 1083,
+     "y1": 1126,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "levels",
+       614,
+       1145,
+       89,
+       31
+      ],
+      [
+       "of",
+       722,
+       1145,
+       38,
+       31
+      ],
+      [
+       "language",
+       771,
+       1145,
+       145,
+       40
+      ],
+      [
+       "processing,",
+       934,
+       1146,
+       188,
+       39
+      ],
+      [
+       "and",
+       1144,
+       1144,
+       60,
+       31
+      ],
+      [
+       "how",
+       1221,
+       1144,
+       75,
+       31
+      ],
+      [
+       "speech",
+       1312,
+       1144,
+       110,
+       41
+      ],
+      [
+       "is",
+       1440,
+       1146,
+       22,
+       29
+      ],
+      [
+       "produced.",
+       1480,
+       1144,
+       167,
+       40
+      ]
+     ],
+     "text": "levels of language processing, and how speech is produced.",
+     "x0": 614,
+     "x1": 1647,
+     "y0": 1144,
+     "y1": 1185,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 612,
+   "x1": 1930,
+   "y0": 667,
+   "y1": 1185,
+   "kind": "body",
+   "cells": [
+    [
+     612
+    ],
+    [
+     613
+    ],
+    [
+     612
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     613
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ],
+    [
+     614
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Psycholinguistics is the study of psychological states and mental activity associated with the use of language. It concerns the representation of language in the mind, the planning, production, perception and comprehension of speech, and language acquisition. Since language acquisition has been dealt with separately in this book, it is not going to be introduced here. In this section we are going to introduce some methods employed by psycholinguists to explore how language is represented and processed in the mind, how the concepts and principles are used in different levels of language processing, and how speech is produced.",
+   "size": 12.31,
+   "text": "Psycholinguistics is the study of psychological states and mental activity associated with the use of language. It concerns the representation of language in the mind, the planning, production, perception and comprehension of speech, and language acquisition. Since language acquisition has been dealt with separately in this book, it is not going to be introduced here. In this section we are going to introduce some methods employed by psycholinguists to explore how language is represented and processed in the mind, how the concepts and principles are used in different levels of language processing, and how speech is produced.",
+   "nlines": 9
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.3.2",
+       427,
+       1321,
+       148,
+       32
+      ]
+     ],
+     "text": "12.3.2",
+     "x0": 427,
+     "x1": 575,
+     "y0": 1321,
+     "y1": 1353,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Psycholinguistic",
+       619,
+       1315,
+       317,
+       47
+      ],
+      [
+       "research",
+       954,
+       1315,
+       177,
+       37
+      ],
+      [
+       "methods",
+       1150,
+       1315,
+       183,
+       37
+      ]
+     ],
+     "text": "Psycholinguistic research methods",
+     "x0": 619,
+     "x1": 1333,
+     "y0": 1315,
+     "y1": 1362,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 427,
+   "x1": 1333,
+   "y0": 1321,
+   "y1": 1362,
+   "kind": "heading",
+   "num_x0": 427,
+   "title_x0": 619,
+   "merged_num": true,
+   "cells": [
+    [
+     427
+    ],
+    [
+     619
+    ]
+   ],
+   "style": "heading",
+   "num": "12.3.2",
+   "title": "Psycholinguistic research methods",
+   "size": 13.83,
+   "text": "12.3.2 Psycholinguistic research methods",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12.3.2.1",
+       424,
+       1443,
+       168,
+       28
+      ]
+     ],
+     "text": "12.3.2.1",
+     "x0": 424,
+     "x1": 592,
+     "y0": 1443,
+     "y1": 1471,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "Field",
+       624,
+       1441,
+       91,
+       29
+      ],
+      [
+       "work",
+       732,
+       1441,
+       98,
+       29
+      ]
+     ],
+     "text": "Field work",
+     "x0": 624,
+     "x1": 830,
+     "y0": 1441,
+     "y1": 1470,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 424,
+   "x1": 830,
+   "y0": 1443,
+   "y1": 1471,
+   "kind": "heading",
+   "num_x0": 424,
+   "title_x0": 624,
+   "merged_num": true,
+   "cells": [
+    [
+     424
+    ],
+    [
+     624
+    ]
+   ],
+   "style": "heading",
+   "num": "12.3.2.1",
+   "title": "Field work",
+   "size": 12.61,
+   "text": "12.3.2.1 Field work",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "Since",
+       616,
+       1522,
+       93,
+       30
+      ],
+      [
+       "language",
+       728,
+       1521,
+       152,
+       40
+      ],
+      [
+       "processing",
+       900,
+       1522,
+       183,
+       40
+      ],
+      [
+       "does",
+       1103,
+       1520,
+       77,
+       31
+      ],
+      [
+       "not",
+       1201,
+       1530,
+       58,
+       21
+      ],
+      [
+       "involve",
+       1280,
+       1520,
+       129,
+       31
+      ],
+      [
+       "observable",
+       1431,
+       1520,
+       183,
+       31
+      ],
+      [
+       "physical",
+       1635,
+       1520,
+       138,
+       41
+      ],
+      [
+       "events,",
+       1795,
+       1530,
+       125,
+       28
+      ]
+     ],
+     "text": "Since language processing does not involve observable physical events,",
+     "x0": 616,
+     "x1": 1920,
+     "y0": 1520,
+     "y1": 1562,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "but",
+       616,
+       1582,
+       57,
+       30
+      ],
+      [
+       "rather",
+       691,
+       1581,
+       103,
+       31
+      ],
+      [
+       "involves",
+       811,
+       1581,
+       143,
+       30
+      ],
+      [
+       "mental",
+       973,
+       1581,
+       118,
+       30
+      ],
+      [
+       "computations",
+       1110,
+       1582,
+       236,
+       39
+      ],
+      [
+       "and",
+       1365,
+       1581,
+       61,
+       30
+      ],
+      [
+       "representations",
+       1445,
+       1582,
+       261,
+       39
+      ],
+      [
+       "that",
+       1726,
+       1581,
+       64,
+       30
+      ],
+      [
+       "cannot",
+       1810,
+       1589,
+       116,
+       22
+      ]
+     ],
+     "text": "but rather involves mental computations and representations that cannot",
+     "x0": 616,
+     "x1": 1926,
+     "y0": 1581,
+     "y1": 1621,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "be",
+       616,
+       1641,
+       39,
+       31
+      ],
+      [
+       "observed",
+       675,
+       1641,
+       156,
+       30
+      ],
+      [
+       "and",
+       852,
+       1641,
+       62,
+       30
+      ],
+      [
+       "measured",
+       935,
+       1640,
+       164,
+       31
+      ],
+      [
+       "directly,",
+       1122,
+       1640,
+       148,
+       40
+      ],
+      [
+       "psycholinguists",
+       1298,
+       1640,
+       262,
+       40
+      ],
+      [
+       "have",
+       1582,
+       1640,
+       80,
+       30
+      ],
+      [
+       "to",
+       1685,
+       1648,
+       33,
+       22
+      ],
+      [
+       "infer",
+       1741,
+       1640,
+       80,
+       30
+      ],
+      [
+       "from",
+       1843,
+       1639,
+       84,
+       31
+      ]
+     ],
+     "text": "be observed and measured directly, psycholinguists have to infer from",
+     "x0": 616,
+     "x1": 1927,
+     "y0": 1639,
+     "y1": 1680,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "the",
+       617,
+       1701,
+       53,
+       30
+      ],
+      [
+       "observable",
+       689,
+       1700,
+       183,
+       30
+      ],
+      [
+       "behaviour.",
+       891,
+       1700,
+       187,
+       30
+      ],
+      [
+       "Thus",
+       1108,
+       1699,
+       89,
+       31
+      ],
+      [
+       "the",
+       1216,
+       1699,
+       53,
+       31
+      ],
+      [
+       "scientific",
+       1288,
+       1699,
+       152,
+       31
+      ],
+      [
+       "analysis",
+       1459,
+       1699,
+       126,
+       40
+      ],
+      [
+       "of",
+       1604,
+       1699,
+       41,
+       30
+      ],
+      [
+       "such",
+       1656,
+       1699,
+       77,
+       30
+      ],
+      [
+       "behaviour",
+       1752,
+       1699,
+       176,
+       31
+      ]
+     ],
+     "text": "the observable behaviour. Thus the scientific analysis of such behaviour",
+     "x0": 617,
+     "x1": 1928,
+     "y0": 1699,
+     "y1": 1739,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "as",
+       616,
+       1770,
+       29,
+       19
+      ],
+      [
+       "slip",
+       664,
+       1759,
+       55,
+       40
+      ],
+      [
+       "of",
+       744,
+       1758,
+       40,
+       31
+      ],
+      [
+       "the",
+       801,
+       1759,
+       53,
+       30
+      ],
+      [
+       "tongue",
+       878,
+       1767,
+       121,
+       32
+      ],
+      [
+       "becomes",
+       1022,
+       1758,
+       152,
+       31
+      ],
+      [
+       "one",
+       1198,
+       1769,
+       63,
+       20
+      ],
+      [
+       "of",
+       1286,
+       1758,
+       40,
+       31
+      ],
+      [
+       "the",
+       1343,
+       1758,
+       52,
+       31
+      ],
+      [
+       "earliest",
+       1420,
+       1758,
+       118,
+       31
+      ],
+      [
+       "and",
+       1561,
+       1758,
+       61,
+       30
+      ],
+      [
+       "most",
+       1646,
+       1766,
+       83,
+       22
+      ],
+      [
+       "influential",
+       1752,
+       1758,
+       174,
+       30
+      ]
+     ],
+     "text": "as slip of the tongue becomes one of the earliest and most influential",
+     "x0": 616,
+     "x1": 1926,
+     "y0": 1758,
+     "y1": 1799,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "ways",
+       616,
+       1830,
+       84,
+       29
+      ],
+      [
+       "to",
+       720,
+       1827,
+       33,
+       22
+      ],
+      [
+       "study",
+       771,
+       1818,
+       92,
+       40
+      ],
+      [
+       "language",
+       882,
+       1818,
+       153,
+       40
+      ],
+      [
+       "processing.",
+       1056,
+       1819,
+       190,
+       39
+      ],
+      [
+       "One",
+       1281,
+       1819,
+       77,
+       30
+      ],
+      [
+       "kind",
+       1379,
+       1817,
+       77,
+       31
+      ],
+      [
+       "of",
+       1477,
+       1817,
+       40,
+       31
+      ],
+      [
+       "humorous",
+       1530,
+       1817,
+       179,
+       31
+      ],
+      [
+       "slips",
+       1729,
+       1818,
+       70,
+       41
+      ],
+      [
+       "of",
+       1820,
+       1817,
+       40,
+       31
+      ],
+      [
+       "the",
+       1874,
+       1818,
+       52,
+       30
+      ]
+     ],
+     "text": "ways to study language processing. One kind of humorous slips of the",
+     "x0": 616,
+     "x1": 1926,
+     "y0": 1817,
+     "y1": 1859,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "tongue",
+       617,
+       1887,
+       121,
+       32
+      ],
+      [
+       "called",
+       759,
+       1878,
+       97,
+       31
+      ],
+      [
+       "Spoonerisms",
+       880,
+       1879,
+       253,
+       40
+      ],
+      [
+       "was",
+       1156,
+       1889,
+       63,
+       20
+      ],
+      [
+       "named",
+       1242,
+       1878,
+       116,
+       31
+      ],
+      [
+       "after",
+       1381,
+       1877,
+       77,
+       32
+      ],
+      [
+       "William",
+       1480,
+       1878,
+       141,
+       31
+      ],
+      [
+       "A.",
+       1643,
+       1879,
+       40,
+       30
+      ],
+      [
+       "Spooner,",
+       1719,
+       1879,
+       164,
+       39
+      ],
+      [
+       "a",
+       1912,
+       1889,
+       15,
+       20
+      ]
+     ],
+     "text": "tongue called Spoonerisms was named after William A. Spooner, a",
+     "x0": 617,
+     "x1": 1927,
+     "y0": 1877,
+     "y1": 1919,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "distinguished",
+       618,
+       1938,
+       228,
+       41
+      ],
+      [
+       "head",
+       869,
+       1937,
+       80,
+       31
+      ],
+      [
+       "of",
+       973,
+       1937,
+       40,
+       31
+      ],
+      [
+       "an",
+       1029,
+       1949,
+       39,
+       19
+      ],
+      [
+       "Oxford",
+       1091,
+       1937,
+       131,
+       31
+      ],
+      [
+       "College",
+       1245,
+       1937,
+       134,
+       41
+      ],
+      [
+       "in",
+       1402,
+       1939,
+       34,
+       29
+      ],
+      [
+       "the",
+       1458,
+       1937,
+       54,
+       31
+      ],
+      [
+       "early",
+       1535,
+       1937,
+       82,
+       41
+      ],
+      [
+       "1900s",
+       1641,
+       1939,
+       100,
+       29
+      ],
+      [
+       "who",
+       1764,
+       1938,
+       78,
+       30
+      ],
+      [
+       "was",
+       1866,
+       1949,
+       62,
+       19
+      ]
+     ],
+     "text": "distinguished head of an Oxford College in the early 1900s who was",
+     "x0": 618,
+     "x1": 1928,
+     "y0": 1937,
+     "y1": 1979,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "infamous",
+       617,
+       1997,
+       159,
+       31
+      ],
+      [
+       "for",
+       808,
+       1997,
+       50,
+       31
+      ],
+      [
+       "blundering",
+       892,
+       1997,
+       194,
+       41
+      ],
+      [
+       "through",
+       1121,
+       1997,
+       139,
+       40
+      ],
+      [
+       "many",
+       1297,
+       2008,
+       96,
+       29
+      ],
+      [
+       "lectures",
+       1429,
+       1997,
+       132,
+       30
+      ],
+      [
+       "or",
+       1598,
+       2008,
+       37,
+       19
+      ],
+      [
+       "sermons",
+       1671,
+       2008,
+       141,
+       20
+      ],
+      [
+       "with",
+       1848,
+       1997,
+       80,
+       30
+      ]
+     ],
+     "text": "infamous for blundering through many lectures or sermons with",
+     "x0": 617,
+     "x1": 1928,
+     "y0": 1997,
+     "y1": 2038,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "humorous",
+       618,
+       2057,
+       178,
+       31
+      ],
+      [
+       "speech",
+       815,
+       2057,
+       115,
+       40
+      ],
+      [
+       "errors",
+       950,
+       2068,
+       99,
+       20
+      ],
+      [
+       "such",
+       1068,
+       2056,
+       76,
+       31
+      ],
+      [
+       "as",
+       1164,
+       2068,
+       28,
+       19
+      ],
+      [
+       "shown",
+       1210,
+       2057,
+       115,
+       30
+      ],
+      [
+       "below:",
+       1344,
+       2056,
+       124,
+       36
+      ]
+     ],
+     "text": "humorous speech errors such as shown below:",
+     "x0": 618,
+     "x1": 1468,
+     "y0": 2056,
+     "y1": 2097,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 616,
+   "x1": 1928,
+   "y0": 1520,
+   "y1": 2097,
+   "kind": "body",
+   "cells": [
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     617
+    ],
+    [
+     616
+    ],
+    [
+     616
+    ],
+    [
+     617
+    ],
+    [
+     618
+    ],
+    [
+     617
+    ],
+    [
+     618
+    ]
+   ],
+   "style": "body",
+   "num": null,
+   "title": "Since language processing does not involve observable physical events, but rather involves mental computations and representations that cannot be observed and measured directly, psycholinguists have to infer from the observable behaviour. Thus the scientific analysis of such behaviour as slip of the tongue becomes one of the earliest and most influential ways to study language processing. One kind of humorous slips of the tongue called Spoonerisms was named after William A. Spooner, a distinguished head of an Oxford College in the early 1900s who was infamous for blundering through many lectures or sermons with humorous speech errors such as shown below:",
+   "size": 13.01,
+   "text": "Since language processing does not involve observable physical events, but rather involves mental computations and representations that cannot be observed and measured directly, psycholinguists have to infer from the observable behaviour. Thus the scientific analysis of such behaviour as slip of the tongue becomes one of the earliest and most influential ways to study language processing. One kind of humorous slips of the tongue called Spoonerisms was named after William A. Spooner, a distinguished head of an Oxford College in the early 1900s who was infamous for blundering through many lectures or sermons with humorous speech errors such as shown below:",
+   "nlines": 10
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "What",
+       979,
+       2154,
+       88,
+       25
+      ],
+      [
+       "is",
+       1081,
+       2154,
+       23,
+       25
+      ],
+      [
+       "intended",
+       1120,
+       2154,
+       141,
+       25
+      ],
+      [
+       "What",
+       1562,
+       2154,
+       87,
+       26
+      ],
+      [
+       "is",
+       1664,
+       2154,
+       23,
+       25
+      ],
+      [
+       "said",
+       1703,
+       2154,
+       61,
+       26
+      ]
+     ],
+     "text": "What is intended What is said",
+     "x0": 979,
+     "x1": 1764,
+     "y0": 2154,
+     "y1": 2180,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 979,
+   "x1": 1764,
+   "y0": 2154,
+   "y1": 2180,
+   "kind": "body",
+   "cells": [
+    [
+     979,
+     1562
+    ]
+   ],
+   "col2_x": 1562,
+   "style": "table",
+   "num": null,
+   "title": "What is intended What is said",
+   "size": 18.63,
+   "text": "What is intended What is said",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12-1",
+       691,
+       2231,
+       77,
+       24
+      ],
+      [
+       "Is",
+       867,
+       2231,
+       20,
+       24
+      ],
+      [
+       "the",
+       903,
+       2230,
+       43,
+       25
+      ],
+      [
+       "dean",
+       963,
+       2230,
+       63,
+       25
+      ],
+      [
+       "busy?",
+       1043,
+       2230,
+       73,
+       33
+      ],
+      [
+       "Is",
+       1418,
+       2231,
+       20,
+       24
+      ],
+      [
+       "the",
+       1454,
+       2230,
+       43,
+       25
+      ],
+      [
+       "bean",
+       1513,
+       2230,
+       63,
+       25
+      ],
+      [
+       "dizzy?",
+       1593,
+       2230,
+       83,
+       33
+      ]
+     ],
+     "text": "12-1 Is the dean busy? Is the bean dizzy?",
+     "x0": 691,
+     "x1": 1676,
+     "y0": 2230,
+     "y1": 2263,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 691,
+   "x1": 1676,
+   "y0": 2230,
+   "y1": 2263,
+   "kind": "body",
+   "cells": [
+    [
+     691,
+     867,
+     1418
+    ]
+   ],
+   "col2_x": 1418,
+   "style": "table",
+   "num": null,
+   "title": "12-1 Is the dean busy? Is the bean dizzy?",
+   "size": 17.02,
+   "text": "12-1 Is the dean busy? Is the bean dizzy?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12-2",
+       690,
+       2306,
+       82,
+       24
+      ],
+      [
+       "Is",
+       866,
+       2306,
+       21,
+       24
+      ],
+      [
+       "it",
+       903,
+       2306,
+       18,
+       24
+      ],
+      [
+       "customary",
+       936,
+       2312,
+       141,
+       26
+      ],
+      [
+       "to",
+       1092,
+       2312,
+       28,
+       18
+      ],
+      [
+       "kiss",
+       1136,
+       2305,
+       46,
+       25
+      ],
+      [
+       "the",
+       1197,
+       2304,
+       43,
+       26
+      ],
+      [
+       "bride?",
+       1255,
+       2305,
+       86,
+       25
+      ],
+      [
+       "Is",
+       1418,
+       2306,
+       20,
+       24
+      ],
+      [
+       "it",
+       1454,
+       2306,
+       18,
+       24
+      ],
+      [
+       "kisstomary",
+       1488,
+       2305,
+       150,
+       33
+      ],
+      [
+       "to",
+       1653,
+       2312,
+       27,
+       19
+      ],
+      [
+       "cuss",
+       1696,
+       2315,
+       48,
+       16
+      ],
+      [
+       "the",
+       1759,
+       2305,
+       43,
+       26
+      ],
+      [
+       "bride?",
+       1818,
+       2305,
+       86,
+       26
+      ]
+     ],
+     "text": "12-2 Is it customary to kiss the bride? Is it kisstomary to cuss the bride?",
+     "x0": 690,
+     "x1": 1904,
+     "y0": 2304,
+     "y1": 2338,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 690,
+   "x1": 1904,
+   "y0": 2304,
+   "y1": 2338,
+   "kind": "body",
+   "cells": [
+    [
+     690,
+     866
+    ]
+   ],
+   "col2_x": 866,
+   "style": "table",
+   "num": null,
+   "title": "12-2 Is it customary to kiss the bride? Is it kisstomary to cuss the bride?",
+   "size": 14.41,
+   "text": "12-2 Is it customary to kiss the bride? Is it kisstomary to cuss the bride?",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12-3",
+       692,
+       2381,
+       80,
+       25
+      ],
+      [
+       "big",
+       867,
+       2380,
+       41,
+       34
+      ],
+      [
+       "and",
+       922,
+       2376,
+       42,
+       43
+      ],
+      [
+       "fat",
+       977,
+       2380,
+       43,
+       33
+      ],
+      [
+       "pig",
+       1415,
+       2381,
+       45,
+       33
+      ],
+      [
+       "and",
+       1474,
+       2380,
+       51,
+       25
+      ],
+      [
+       "vat",
+       1541,
+       2388,
+       38,
+       18
+      ]
+     ],
+     "text": "12-3 big and fat pig and vat",
+     "x0": 692,
+     "x1": 1579,
+     "y0": 2376,
+     "y1": 2419,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 692,
+   "x1": 1579,
+   "y0": 2376,
+   "y1": 2419,
+   "kind": "body",
+   "cells": [
+    [
+     692,
+     867,
+     1415
+    ]
+   ],
+   "col2_x": 1415,
+   "style": "table",
+   "num": null,
+   "title": "12-3 big and fat pig and vat",
+   "size": 22.79,
+   "text": "12-3 big and fat pig and vat",
+   "nlines": 1
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "There",
+       866,
+       2457,
+       87,
+       25
+      ],
+      [
+       "are",
+       977,
+       2466,
+       40,
+       16
+      ],
+      [
+       "many",
+       1041,
+       2466,
+       79,
+       24
+      ],
+      [
+       "ministers",
+       1144,
+       2459,
+       111,
+       23
+      ],
+      [
+       "in",
+       1279,
+       2458,
+       25,
+       24
+      ],
+      [
+       "our",
+       1329,
+       2466,
+       49,
+       16
+      ],
+      [
+       "|",
+       1395,
+       2453,
+       14,
+       41
+      ],
+      [
+       "There",
+       1417,
+       2457,
+       87,
+       25
+      ],
+      [
+       "are",
+       1524,
+       2466,
+       41,
+       16
+      ],
+      [
+       "many",
+       1588,
+       2466,
+       79,
+       24
+      ],
+      [
+       "churches",
+       1689,
+       2457,
+       102,
+       26
+      ],
+      [
+       "in",
+       1814,
+       2458,
+       26,
+       24
+      ],
+      [
+       "our",
+       1864,
+       2467,
+       48,
+       16
+      ]
+     ],
+     "text": "There are many ministers in our | There are many churches in our",
+     "x0": 866,
+     "x1": 1912,
+     "y0": 2453,
+     "y1": 2494,
+     "banner": false,
+     "footer": false
+    },
+    {
+     "words": [
+      [
+       "church.",
+       867,
+       2509,
+       86,
+       25
+      ],
+      [
+       "minister.",
+       1418,
+       2511,
+       108,
+       23
+      ]
+     ],
+     "text": "church. minister.",
+     "x0": 867,
+     "x1": 1526,
+     "y0": 2509,
+     "y1": 2534,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 866,
+   "x1": 1912,
+   "y0": 2453,
+   "y1": 2534,
+   "kind": "body",
+   "cells": [
+    [
+     866
+    ],
+    [
+     867,
+     1418
+    ]
+   ],
+   "col2_x": 1418,
+   "style": "table",
+   "num": null,
+   "title": "There are many ministers in our | There are many churches in our church. minister.",
+   "size": 27.74,
+   "text": "There are many ministers in our | There are many churches in our church. minister.",
+   "nlines": 2
+  },
+  {
+   "lines": [
+    {
+     "words": [
+      [
+       "12-5",
+       692,
+       2586,
+       80,
+       24
+      ],
+      [
+       "John",
+       862,
+       2585,
+       71,
+       34
+      ],
+      [
+       "sliced",
+       949,
+       2585,
+       77,
+       25
+      ],
+      [
+       "the",
+       1043,
+       2585,
+       37,
+       26
+      ],
+      [
+       "salami",
+       1094,
+       2585,
+       82,
+       26
+      ],
+      [
+       "with",
+       1191,
+       2586,
+       53,
+       25
+      ],
+      [
+       "a",
+       1260,
+       2595,
+       13,
+       15
+      ],
+      [
+       "knife.",
+       1289,
+       2585,
+       69,
+       26
+      ],
+      [
+       "|",
+       1390,
+       2581,
+       14,
+       42
+      ],
+      [
+       "John",
+       1413,
+       2585,
+       72,
+       33
+      ],
+      [
+       "sliced",
+       1499,
+       2585,
+       77,
+       26
+      ],
+      [
+       "a",
+       1590,
+       2595,
+       13,
+       15
+      ],
+      [
+       "knife",
+       1618,
+       2585,
+       62,
+       34
+      ],
+      [
+       "with",
+       1694,
+       2586,
+       54,
+       25
+      ],
+      [
+       "the",
+       1764,
+       2586,
+       36,
+       25
+      ],
+      [
+       "salami.",
+       1813,
+       2586,
+       89,
+       25
+      ]
+     ],
+     "text": "12-5 John sliced the salami with a knife. | John sliced a knife with the salami.",
+     "x0": 692,
+     "x1": 1902,
+     "y0": 2581,
+     "y1": 2623,
+     "banner": false,
+     "footer": false
+    }
+   ],
+   "x0": 692,
+   "x1": 1902,
+   "y0": 2581,
+   "y1": 2623,
+   "kind": "body",
+   "cells": [
+    [
+     692,
+     862
+    ]
+   ],
+   "col2_x": 862,
+   "style": "table",
+   "num": null,
+   "title": "12-5 John sliced the salami with a knife. | John sliced a knife with the salami.",
+   "size": 14.41,
+   "text": "12-5 John sliced the salami with a knife. | John sliced a knife with the salami.",
+   "nlines": 1
+  }
+ ]
+}

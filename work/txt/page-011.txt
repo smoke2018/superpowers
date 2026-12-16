@@ -1,0 +1,53 @@
+116
+
+8.2.1.6
+
+his/her gender and age jointly determine the way he/she talks. And the
+language he/she uses, which bears distinctive features of his/her own,
+is his/her idiolect. In a narrower sense, what makes up a person’s
+idiolect also includes such factors as voice quality, pitch and speech
+tempo and rhythm. While the language system provides all its users with
+the same set of potentials, the realization of these potentials is
+individualized by a number of social factors, resulting in idiolects. This
+
+makes it possible for us to recognize a speaker by the way he/she
+speaks.
+
+Ethnic dialect
+
+An ethnic dialect is a social dialect of a language that cuts across regional
+differences; it is mainly spoken by a less privileged population that has
+experienced some form of social isolation such as racial discrimination or
+segregation. An ethnic dialect of English that has received a lot of
+attention in recent studies of sociolinguistics is Black English, the kind
+of English spoken mostly by a large section of non-middle-class
+American Blacks. Black English often impresses people as “bad” or
+“poor” or “uneducated” speech. Such an evaluation is to a large extent
+socially prejudiced. As far as we understand, Black English is just
+another non-standard variety of English, which differs from standard
+English in ways similar to those in which other non-standard varieties of
+English differ from the standard variety. Like other varieties of English,
+Black English has its own features at the phonological, morphological,
+syntactic, and lexical level.
+
+A prominent phonological feature of Black English is the
+simplification of consonant clusters at the end of a word. According to
+this consonant deletion rule, the final-position consonants are often
+deleted ; thus passed is pronounced [ pars |, mend [ men], desk [ des],
+and told [ toul |.
+
+A syntactic feature of Black English that has often been cited to
+show its illogicality is the deletion of the link verb “be”. In Black
+English we frequently come across sentences without the copula verb:
+“They mine”, “You crazy”, “Her hands cold”, and “That house
+big”. In fact, copula verb deletion is not a unique feature of Black
+English; it is also found in some other dialects of English and in
+languages like Russian and Chinese.
+
+Another syntactic feature of Black English that has been the target
+of attack is the use of double negation constructions, e.g.
+
+(8-2) He don’t know nothing. (He doesn’t know anything. )
+(8-3) I ain’t afraid of no ghosts. (I’m not afraid of ghosts. )
+
+A New Concise Course in Linguistics for Students of English
